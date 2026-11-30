@@ -61,7 +61,7 @@ Segundo vídeo da semana 13 do [[wiki/entities/javascript-ninja|JavaScript Ninja
 7. **Versão sem mutação.** `[external]` O ES2023 trouxe `toSpliced`, que devolve a cópia já alterada e deixa o original: `t.toSpliced(1, 2)` dá `[1, 4, 5]` e `t` fica intacto (verificado no Node 22). Diferente do `splice`, ele devolve o array resultante, não os removidos ([[wiki/concepts/imutabilidade]]).
 8. **Strings têm `slice`, mas não `splice`.** `'abcdef'.slice(1, -1)` dá `'bcde'`, e `typeof ''.splice` é `'undefined'` (verificado), coerente com string imutável ([[wiki/concepts/string]]).
 9. **Custo.** `[external]` `splice` no meio move todos os índices depois do ponto, como `shift` e `unshift` ([[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]). `slice` copia `fim - início` itens.
-10. **Semana 13 é inferida**, como no vídeo 01.
+10. **Semana 13 confirmada** pelo fecho do vídeo 04 ([[wiki/sources/javascript-ninja-arrays-map-e-filter]]).
 11. **Legenda.** Trocas principais:
     - **Abertura:** "e já vi escrito que"→JavaScript Ninja; "da Silva"→Daciuk.
     - **array:** "Harry"/"Rei"/"rei"/"a raiz"/"da rede".

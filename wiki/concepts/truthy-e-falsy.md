@@ -4,7 +4,7 @@ title: "Truthy e falsy em JavaScript"
 aliases: ["truthy", "falsy", "valores falsos", "ToBoolean", "coerção para booleano", "!!"]
 date_created: 2026-11-16
 date_updated: 2026-11-30
-source_count: 10
+source_count: 11
 tags: [javascript, booleano, coercao, condicionais, tipos]
 skill: lang-dynamic
 status: draft
@@ -73,6 +73,10 @@ Em [[wiki/sources/javascript-ninja-lacos-loops]], a condição do `while` e do `
 
 Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], `every` e `some` testam o retorno do callback como truthy: `[1, 0, 3].every(i => i)` dá `false` e `[0, '', null].some(i => i)` dá `false` (verificado).
 
+## No JavaScript Ninja, semana 13, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], o `filter` mantém os itens em que a função dá truthy: `[0, 1, '', 2, null].filter(Boolean)` dá `[1, 2]` (verificado).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-estruturas-condicionais-booleanos-comparadores-javascript]]: FrontPUSH, JavaScript aula 03: string vazia, 0, undefined e NaN como falsos
@@ -85,3 +89,4 @@ Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], `every` e `some`
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: !valor como teste de ausência; barra o 0
 - [[wiki/sources/javascript-ninja-lacos-loops]]: JavaScript Ninja, semana 11, vídeo 01: condição do while avaliada antes, do do...while depois
 - [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: every e some leem o retorno como truthy
+- [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: filter(Boolean)

@@ -3,8 +3,8 @@ type: concept
 title: "Arrow functions em JavaScript"
 aliases: ["arrow function", "função de seta", "=>", "fat arrow", "retorno implícito", "this léxico"]
 date_created: 2026-11-16
-date_updated: 2026-11-26
-source_count: 11
+date_updated: 2026-11-30
+source_count: 12
 tags: [javascript, funcoes, arrow-function, es6, this, react, vue]
 skill: lang-dynamic
 status: stub
@@ -68,6 +68,10 @@ Em [[wiki/sources/javascript-ninja-escopo-de-funcoes]], a declaração `function
 
 Em [[wiki/sources/javascript-ninja-hoisting]], a função atribuída a `var` depois do `return` dá `TypeError: sum is not a function`. `[external]` Uma arrow em `const` no mesmo lugar dá `ReferenceError` de zona morta temporal: qualquer função guardada em variável segue o hoisting da variável ([[wiki/concepts/hoisting-javascript]]).
 
+## No JavaScript Ninja, semana 13, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], a aula usa `function`. `[external]` Com arrow function, devolver um objeto no `map` exige parênteses: `i => ({ index: i })`; sem eles, `{ index: i }` é um bloco com rótulo e o `map` dá `undefined` (verificado).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-functions-e-arrow-functions-javascript]]: FrontPUSH, JavaScript aula 04: de function a arrow com retorno implícito
@@ -81,3 +85,4 @@ Em [[wiki/sources/javascript-ninja-hoisting]], a função atribuída a `var` dep
 - [[wiki/sources/javascript-ninja-programacao-funcional-parte-2]]: JavaScript Ninja, semana 8, vídeo 03: adder em uma linha com arrow
 - [[wiki/sources/javascript-ninja-escopo-de-funcoes]]: JavaScript Ninja, semana 9, vídeo 01: declaração içada; arrow em const não
 - [[wiki/sources/javascript-ninja-hoisting]]: JavaScript Ninja, semana 9, vídeo 02: função em variável não é içada com o corpo
+- [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: objeto literal no map exige parênteses

@@ -4,7 +4,7 @@ title: "Fernando Daciuk"
 aliases: ["Daciuk", "da2k"]
 date_created: 2026-11-24
 date_updated: 2026-11-30
-source_count: 39
+source_count: 40
 tags: [pessoa, instrutor, javascript, educacao]
 skill: lang-dynamic
 status: stub
@@ -148,6 +148,10 @@ Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], `slice` e `splice`, 
 
 Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], `forEach`, `every` e `some`; o `forEach` como `for` "mais elegante" e "mais funcional", com a ressalva de que o `for` é mais rápido.
 
+## Semana 13, vídeo 04
+
+Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], `map`, `filter` e o encadeamento dos dois; fecha a semana com o desafio da semana 13.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis com `var` e os tipos de dados
@@ -189,3 +193,4 @@ Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], `forEach`, `ever
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: semana 13, vídeo 01: toString, concat, unshift e shift
 - [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: semana 13, vídeo 02: slice e splice
 - [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: semana 13, vídeo 03: forEach, every e some
+- [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: semana 13, vídeo 04: map e filter; desafio da semana 13

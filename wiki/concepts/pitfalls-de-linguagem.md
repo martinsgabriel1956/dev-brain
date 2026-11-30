@@ -4,7 +4,7 @@ title: "Pitfalls de Linguagem"
 aliases: ["language pitfalls", "armadilhas de linguagem", "gotchas", "bad parts"]
 date_created: 2026-04-22
 date_updated: 2026-11-30
-source_count: 22
+source_count: 23
 tags: [javascript, typescript, linguagem, qualidade, anti-pattern]
 skill: tech-mentor-leadership
 status: stable
@@ -143,6 +143,10 @@ Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], dois nomes que difer
 
 Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], a aula mostra os logs certos do `every(i => i < 5)` (1 a 5), mas explica que "ele já achou o 6, o 7". `[external]` `every` para no primeiro false e `some` no primeiro true, então efeitos dentro do callback não rodam para os itens seguintes (verificado). E `[].every(...)` é sempre `true`.
 
+## No JavaScript Ninja, semana 13, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], a aula diz que "o map vai receber o retorno do filter", o contrário do que acontece (a cadeia roda da esquerda para a direita). `[external]` `['1', '2', '3'].map(parseInt)` dá `[1, NaN, NaN]`, e `map(i => { i + 1 })` dá só `undefined` (verificado).
+
 ## Key Sources
 
 - [[wiki/sources/principio-da-inversao-programador]]
@@ -167,3 +171,4 @@ Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], a aula mostra os
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: concat espalha um nível; toString apaga null e achata
 - [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice × splice; splice(1, undefined) não remove
 - [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: every e some param cedo; every vazio é true
+- [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: ordem da cadeia; map(parseInt); map sem return

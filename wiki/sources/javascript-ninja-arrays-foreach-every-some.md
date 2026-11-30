@@ -51,7 +51,7 @@ Terceiro vídeo da semana 13 do [[wiki/entities/javascript-ninja|JavaScript Ninj
 - "[O some] faz basicamente o que o método [every] faz. Só que ele faz para alguns elementos. Ou seja, se pelo menos um elemento do array for true, ele vai retornar [true]; senão, ele vai retornar falso."
 - Demo: o item "pode ser dividido por 2" (`item % 2 === 0`). O 1 não é, "mas o 2 é", então dá true.
 - "Essa é a diferença entre o some e o every": no `every` "todos os itens tem que ser true", e no `some` "pelo menos um item tem que ser true".
-- **Próximo:** "mais alguns métodos". Na pasta, o arquivo seguinte é `04 - map, filter.srt` (ainda não ingerido).
+- **Próximo:** "mais alguns métodos". O seguinte é [[wiki/sources/javascript-ninja-arrays-map-e-filter]].
 
 ## Precisões e tensões com a wiki
 
@@ -65,7 +65,7 @@ Terceiro vídeo da semana 13 do [[wiki/entities/javascript-ninja|JavaScript Ninj
 6. **Buracos e itens novos.** `forEach` pula buracos (`[1, , 3]` visita 1 e 3, verificado), e itens adicionados durante a volta não são visitados, porque o tamanho é lido no início (verificado com `push(9)`).
 7. **"O for é mais rápido".** `[external]` Historicamente, o `for` clássico costumava ser mais rápido que `forEach` por evitar uma chamada de função por item. Nos motores atuais, o JIT costuma inlinear o callback, e a diferença depende do caso. Não foi medido aqui; vale medir antes de trocar por desempenho ([[wiki/concepts/event-loop-performance-js]]).
 8. **Parâmetros extras são ignorados**, como a aula diz: uma função com menos parâmetros recebe só os primeiros. `[external]` O inverso pega gente: `['1', '2', '3'].map(parseInt)` passa o índice como segundo argumento ([[wiki/concepts/funcoes-javascript]]).
-9. **Semana 13 é inferida**, como nos vídeos 01 e 02.
+9. **Semana 13 confirmada** pelo fecho do vídeo 04 ([[wiki/sources/javascript-ninja-arrays-map-e-filter]]).
 10. **Legenda.** Trocas principais:
     - **array:** "Harry"/"Rei"/"rei"/"uma rede"/"r"/"Sr."/"deixarei" (2×, "do array").
     - **forEach:** "fork it"/"foi" (o método)/"site" (2×)/"foco" (2×)/"fato"/"metro foi"; "Harry Potter e"→array.forEach.

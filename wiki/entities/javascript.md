@@ -4,7 +4,7 @@ title: "JavaScript"
 aliases: ["JS", "Javascript"]
 date_created: 2026-11-16
 date_updated: 2026-11-30
-source_count: 62
+source_count: 63
 tags: [linguagem, javascript, ecmascript, frontend, backend, web]
 skill: lang-dynamic
 status: stub
@@ -205,6 +205,10 @@ Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], `Array.prototype.sli
 
 Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], `Array.prototype.forEach`, `every` e `some`.
 
+## No JavaScript Ninja, semana 13, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], `Array.prototype.map`, `filter` e o encadeamento de métodos.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, módulo de JavaScript, aula 01: o que é JS e o que é ES6+
@@ -269,3 +273,4 @@ Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], `Array.prototype
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: toString, concat, unshift e shift
 - [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice e splice
 - [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: forEach, every e some
+- [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: map e filter

@@ -4,7 +4,7 @@ title: "Imutabilidade"
 aliases: ["immutability", "dados imutáveis", "readonly"]
 date_created: 2026-04-25
 date_updated: 2026-11-30
-source_count: 18
+source_count: 19
 tags: [imutabilidade, software-design, estado, clean-code, programacao-funcional, datomic, event-sourcing, strings, encoding]
 skill: tech-mentor-backend
 status: stable
@@ -100,6 +100,10 @@ Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], `conc
 
 Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], `slice` devolve um array novo e deixa o original, enquanto `splice` muda o array no lugar. `[external]` `toSpliced` (ES2023) dá o resultado do `splice` numa cópia; `slice()` e `[...arr]` são os jeitos comuns de copiar antes de mutar (verificado).
 
+## No JavaScript Ninja, semana 13, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], `map` e `filter` devolvem arrays novos: o original "se mantém o mesmo, por mais que o filter retorne qualquer outra coisa". `[external]` A cópia é rasa: os objetos dentro são os mesmos (verificado).
+
 ## Key sources
 
 - [[wiki/sources/acoplamento-abstracao-estado]]
@@ -147,3 +151,4 @@ Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], `reverse` e `sort
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: sort e reverse mutam; toSorted e toReversed não
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: concat devolve array novo; cópia rasa
 - [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice copia; splice muta; toSpliced
+- [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: map e filter não mutam

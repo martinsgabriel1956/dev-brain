@@ -4,7 +4,7 @@ title: "Estruturas de repetição em JavaScript (for, while, for...of, forEach)"
 aliases: ["loop", "loops", "for", "while", "do...while", "for...of", "for...in", "forEach", "loop infinito", "off-by-one", "iteração"]
 date_created: 2026-11-16
 date_updated: 2026-11-30
-source_count: 10
+source_count: 11
 tags: [javascript, loops, for, while, iteracao, array, controle-de-fluxo]
 skill: lang-dynamic
 status: stub
@@ -89,6 +89,10 @@ Em [[wiki/sources/javascript-ninja-saltos]], os saltos dentro do laço: `if (i =
 
 Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], `forEach` como substituto "mais elegante" do `for (var i = 0; i < array.length; i++)`, com o aviso de que "o for, ele é mais rápido". `[external]` `forEach` não aceita `break`; só um `throw` interrompe (verificado). Para sair no meio, `for...of` com `break`, ou `some`/`every`, que param sozinhos.
 
+## No JavaScript Ninja, semana 13, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], o mesmo array de objetos feito de dois jeitos: `map` devolvendo `{ index, item }`, ou `forEach` com um array vazio e `push` em cada volta (verificado: mesmo resultado). Regra da aula: `forEach` para fazer algo com cada item, `map` para gerar um array.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-arrays-e-loops-for-while-javascript]]: FrontPUSH, JavaScript aula 06: for, while, loop infinito ao vivo, i < length
@@ -101,3 +105,4 @@ Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], `forEach` como s
 - [[wiki/sources/javascript-ninja-lacos-loops]]: JavaScript Ninja, semana 11, vídeo 01: do...while × while, revisão do for, for...in em objeto
 - [[wiki/sources/javascript-ninja-saltos]]: JavaScript Ninja, semana 11, vídeo 02: break e continue no for; ímpares com continue
 - [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: forEach × for; sem break no forEach
+- [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: map × forEach com push

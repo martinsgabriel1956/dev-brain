@@ -16958,3 +16958,39 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 3. **Imprecisão:** "ele já achou o 6, o 7"; o `every` para no 5. `some` também para cedo.
 4. **Omissões:** `[].every` é true e `[].some` é false; o retorno é lido como truthy; `forEach` não tem `break`, devolve `undefined` e pula buracos.
 5. **Performance:** "o for é mais rápido" não foi medido; a diferença nos motores atuais depende do caso. A aula promete mostrar a medição mais à frente.
+
+## [2026-11-30] ingest | Arrays: map e filter (JavaScript Ninja, semana 13, vídeo 04)
+
+**Fonte:** [[wiki/sources/javascript-ninja-arrays-map-e-filter]] (raw: `raw/javascript-ninja-arrays-map-e-filter.md`, limpo com text-cleaner de `04 - map, filter.srt`). O vídeo já é em português, então não houve tradução. O diff palavra por palavra contra o SRT deixou só correções de legenda e uma inserção, `[no]` em "que ele criou [no] map". Na primeira passada o diff pegou um "é" a mais e um "com" faltando; os dois foram corrigidos.
+
+**Skill:** lang-dynamic (`⚠️` não há arquivo de referência para métodos de array; precisões `[external]` pela MDN e pela especificação, sem fetch). Reproduzido no Node 22.23.5, as demos batem:
+- **map:** em `[1..5]`, `map(item => item)` copia (`=== a` é false, conteúdo igual). `map(i => i + 1)` dá `[2..6]` com o original intacto. `map((item, index) => ({ index, item }))` é igual a `forEach` com `push`.
+- **filter e cadeia:** `filter(i => i > 2)` dá `[3, 4, 5]`. `map(+10).filter(> 20)` dá `[]`; `map(+10).filter(> 13)` dá `[14, 15]`. `flatMap`, `reduce` e `values().map().filter().toArray()` (iterator helpers) também dão `[14, 15]`.
+- **Armadilhas:** `map(i => { i + 1 })` e `map(i => { index: i })` dão só `undefined`. `['1','2','3'].map(parseInt)` dá `[1, NaN, NaN]`; com `map(Number)`, `[1, 2, 3]`.
+- **Buracos e cópia:** `[1, , 3].map` mantém o buraco e `filter` o remove. `filter(Boolean)` tira falsy. A cópia é rasa.
+
+**Criado:** [[wiki/sources/javascript-ninja-arrays-map-e-filter]].
+
+**Tocadas (16 existentes):**
+- **Concepts:** metodos-de-array-javascript, array, funcao-de-ordem-superior, programacao-funcional, callback-javascript, imutabilidade, estruturas-de-repeticao-javascript, arrow-functions, truthy-e-falsy, pitfalls-de-linguagem.
+- **Entities:** fernando-daciuk, javascript-ninja (bullet do vídeo 04; a semana 13 deixa de ser "inferida"), javascript.
+- **Sources:** javascript-ninja-arrays-foreach-every-some (o "Próximo" aponta para esta source). Nas sources dos vídeos 01, 02 e 03, a precisão "Semana 13 é inferida" virou "Semana 13 confirmada".
+- **Também:** index.md (linha da source; tirado "semana 13 inferida" das linhas dos vídeos 01 a 03) e log.md.
+
+**Correções de ASR:**
+- **Abertura:** "Ora"→Olá; "os jovens ninja"→JavaScript Ninja; "da Silva"→Daciuk.
+- **array:** "Harry" (várias)/"Rei"/"rei" (várias)/"a Rei"/"uma Rei"/"Tio Rei" (2×)/"Ultra Rei"→outro array/"na rede"→no array/"Warren"→array.
+- **map:** "MAP"/"meta"/"Mac" (várias)/"MEP" (3×)/"BAD"/"Imp"→[no] map; "Harry ponto Mac"→array.map; "Mac Rei ponto Mac"→map, array.map.
+- **forEach:** "foi te"/"foi" (4×)/"foguete"/"forte" (2×)/"fait"/"como foi"→com o forEach.
+- **Encadear:** "um cadeado" (2×)→encadear; "cadê"→encadeia; "Cade"→encadeei.
+- **Função:** "fonte"/"foto"/"faixa"→função; "fantástico"/"fantochada"→function.
+- **Outras:** "web Same"→every, some; "fora"→for; "hit" (2×)→item; "indico"→índice; "em que se"→index, que; "indique"→index; "ID informar"→item for maior; "seu item informar"→se o item for maior; "metro" (3×)→método; "tornar"→retornar (1×); "Rei ponto pois"→array.push; "item Index é"→item, index e; "pontuou logo"/"consolo um ponto logo"/"apontou logo"→console.log; "D é um"→dê um; "isso"→issue; "email"→e-mail.
+
+**Ambíguos (literais no raw):** "que é agora nós vamos"; "como você na prática"; "pegar ou criar"; "Segue o método"; "como os outros métodos que o faz"; "Mas exatamente"; "e mesmo o array final, e você pode"; "só para você ver o arquivo aqui"; "o item, o array" (o índice caiu); "vai estourar o item"; "Fiz o item, mas vi que não existe"; "ele vai se tornar um array"; "aio modificado"; "Vocês chamam aqui"; "que ele queria" (2×); "como o clássico"; "Ele pegou só dois"; "4, 1, 5; 5, 6"; "Entrou aqui primeiro"; "ele não modificar"; "pode se tornar o item"; "eu posso entrar qualquer coisa"; "tem sido trocado pelo índice"; "aquele que ele entrou em um objeto"; "o endereço dele"; "o item roubo"; "um item 2, 22, tem 3 x 3, tem 4 x 0"; "Você não precisa utilizar... Qualquer diferença"; "passar um valor pra ele"; "no mínimo vai receber o Winning"; "Estava só"; "Então Rui"; "esperar pela Rui"; "Encerrei"; "gerando uma barreira"; "essa a implementação"; "vai criar um filtro aqui e outro filtro"; "e disse que sou mais que 2"; "do 13 pra cima"; "é que eu queria uma function"; "detonar"; "colocar o item"; "O que eu posso gerar um novo, novo item"; "Ai guerra aqui"; "esse amigo aqui"; "tolhe"; "internet"; "Principalmente esse"; "traga só ele do 11 e 15"; "Que só"; "pelo filtro junto"; "espero que mandou mal, não está cabeça agora"; "a Apple o map"; "14 ou 15"; "ele já disse que o cliente"; "é o único valor"; "já está no rabo"; "Você pode baixá-la"; "Gente, teve" e "Gente, vai focar"; "mandou e-mail"; "no seu reconhecimento".
+
+**Notas:**
+1. **Sem conceito novo:** map e filter já estavam na tabela de metodos-de-array-javascript; o encadeamento entra em funcao-de-ordem-superior e programacao-funcional (não há página de *method chaining*).
+2. **Semana 13 confirmada** pelo fecho ("o desafio da semana 13 já está lançado"). Era a última transcrição pendente da pasta `Javascript Ninja`.
+3. **Erro de fala:** "o map vai receber o retorno do filter"; é o contrário, e a própria aula corrige na frase seguinte.
+4. **Omissões:** `map` sem `return`, objeto literal em arrow function, `map(parseInt)`, buracos e o custo de duas voltas.
+5. **"Fantochada" = function:** neste vídeo o contexto (`array.map(function...)`) deixa claro. No raw do vídeo 03 ("São uma fantochada") ficou literal, e a Open Question de lá continua válida.

@@ -4,7 +4,7 @@ title: "Array"
 aliases: ["vetor", "lista indexada", "indexed array"]
 date_created: 2026-06-01
 date_updated: 2026-11-30
-source_count: 34
+source_count: 35
 tags: [cs-fundamentals, estruturas-de-dados, array, performance, big-o]
 skill: cs-fundamentals
 status: draft
@@ -157,6 +157,10 @@ Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], `slice(início, fim)
 
 Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], `forEach` percorre o array com uma função (item, índice, array), e `every`/`some` testam se todos ou algum item passam num predicado. `[external]` `forEach` pula buracos e não visita itens adicionados durante a volta (verificado).
 
+## No JavaScript Ninja, semana 13, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], `map` devolve um array novo do mesmo tamanho e `filter` um array só com os itens que passam; o original fica intacto. `[external]` `map` mantém buracos e `filter` os remove (verificado).
+
 ## Key sources
 
 - [[wiki/sources/estruturas-de-dados-pratica-array-hashmap-fila-pilha-arvore]]
@@ -193,3 +197,4 @@ Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], `forEach` percor
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: toString, concat (não mutam); unshift e shift (mutam)
 - [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice (não muta, fim exclusivo) × splice (muta, devolve removidos)
 - [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: forEach, every e some
+- [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: map e filter; buracos
