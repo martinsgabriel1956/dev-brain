@@ -1,5 +1,6 @@
 import uvicorn
 from mcp.server.fastmcp import FastMCP
+from mcp.server.transport_security import TransportSecuritySettings
 from openai import OpenAI
 from starlette.middleware.base import BaseHTTPMiddleware
 from starlette.responses import PlainTextResponse
@@ -7,7 +8,13 @@ from starlette.responses import PlainTextResponse
 import config
 import db
 
-mcp = FastMCP("oracle")
+# FastMCP only accepts localhost Host headers by default (DNS rebinding protection);
+# behind Caddy the Host is the public name, so it has to be allowed explicitly.
+allowed_hosts = ["127.0.0.1:*", "localhost:*", "[::1]:*"] + ([config.PUBLIC_HOST] if config.PUBLIC_HOST else [])
+mcp = FastMCP(
+    "oracle",
+    transport_security=TransportSecuritySettings(enable_dns_rebinding_protection=True, allowed_hosts=allowed_hosts),
+)
 openai_client = OpenAI(api_key=config.OPENAI_API_KEY)
 
 

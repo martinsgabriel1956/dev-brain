@@ -117,8 +117,11 @@ cat > .env <<'EOF'
 OPENAI_API_KEY=...
 ORACLE_API_KEY=...
 DB_PATH=/srv/oracle/brain.db
+PUBLIC_HOST=<DOMINIO>
 EOF
 ```
+
+`PUBLIC_HOST` é obrigatório atrás do Caddy: o SDK do MCP só aceita `Host` de localhost por padrão (proteção contra DNS rebinding) e responde `Invalid Host header` para qualquer outro.
 
 O `.env` é ignorado pelo git; o banco fica fora do repo para o `git pull` nunca tocar nele.
 

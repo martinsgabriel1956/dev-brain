@@ -9,6 +9,8 @@ ORACLE_API_KEY = os.environ["ORACLE_API_KEY"]
 
 DB_PATH = os.environ.get("DB_PATH") or os.path.join(os.path.dirname(__file__), "brain.db")
 PORT = int(os.environ.get("PORT") or 8000)
+# Public hostname clients use (e.g. srv123.hstgr.cloud). The MCP SDK rejects any other Host header.
+PUBLIC_HOST = os.environ.get("PUBLIC_HOST")
 
 EMBEDDING_MODEL = "text-embedding-3-small"
 EMBEDDING_DIMENSIONS = 1536
