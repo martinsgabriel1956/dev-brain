@@ -42,6 +42,8 @@ oracle/
   instructions.md  # metodologia do tutor, enviada aos clients via MCP instructions
   learning.py      # Learning Engine: SM-2, reviews + review_log, resolução segura de páginas (wiki/ e raw/)
   server.py        # servidor MCP (FastMCP): tools search_wiki, get_page, next_reviews, record_review; prompts revisar, estudar
+  eval_search.py   # mede a busca (hit@1, hit@5, MRR) por modo: vetor, palavra-chave, híbrida
+  eval_questions.jsonl  # perguntas de avaliação com as páginas esperadas
   test_ingest.py   # self-check sem rede: python test_ingest.py
   test_learning.py # self-check sem rede: python test_learning.py
   .env.example     # variáveis necessárias
@@ -262,6 +264,36 @@ zcat /srv/oracle/backups/reviews-AAAA-MM-DD.sql.gz | sqlite3 /srv/oracle/brain.d
 ```
 
 Esses arquivos ficam na própria VPS: protegem contra erro e corrupção, não contra perder a máquina. Para isso conta o backup do painel da Hostinger; se quiser uma cópia fora dela, puxe `/srv/oracle/backups/` periodicamente para outro lugar.
+
+## Avaliar a busca
+
+`eval_search.py` roda as perguntas de `eval_questions.jsonl` contra o `brain.db` real e compara três modos: só vetor, só palavra-chave e híbrida (o que o `search_wiki` usa). Uma pergunta acerta quando algum chunk de uma página esperada aparece entre os k primeiros, que é o que o client recebe. Na VPS (como `voce`):
+
+```bash
+sudo -u oracle sh -c 'cd /srv/oracle/dev-brain/oracle && .venv/bin/python eval_search.py'
+```
+
+Só lê o banco; o custo é uma chamada de embedding para todas as perguntas (frações de centavo). Saída:
+
+```
+modo           tipo        hit@1   hit@5    MRR
+vetor          todas         ...
+palavra-chave  todas         ...
+híbrida        todas         ...
+falhas da híbrida (fora do top 5): ...
+```
+
+- **hit@1 / hit@5:** fração das perguntas com a página certa em 1º / entre os 5 primeiros chunks.
+- **MRR:** média de 1/posição do primeiro acerto (1.0 = sempre em 1º; acerto em 2º vale 0.5).
+- Se a híbrida não ganhar dos dois modos isolados, a fusão está atrapalhando. Se as falhas forem páginas certas em posições 6–15, aí um reranking começa a valer a pena.
+
+**Adicionar perguntas:** uma linha por pergunta em `eval_questions.jsonl`:
+
+```json
+{"q": "a pergunta como você faria", "expect": ["wiki/concepts/pagina-certa.md"], "kind": "parafrase"}
+```
+
+`kind` é `parafrase` (sem as palavras do título da página, o que testa o entendimento semântico) ou `termo` (nome exato de API, sigla, termo técnico). As melhores perguntas são as que você fez de verdade e a busca errou. O script avisa se alguma página esperada deixou de existir.
 
 ## Custo estimado
 

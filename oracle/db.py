@@ -149,32 +149,53 @@ def _fts_query(text: str) -> str | None:
     return " OR ".join(f'"{t}"' for t in terms) or None
 
 
-def search(embedding: list[float], query: str, k: int = 5, pool: int = 50) -> list[dict]:
-    """Hybrid search: vector ranking + BM25 keyword ranking, fused with Reciprocal Rank Fusion.
-    Vectors catch paraphrases; keywords catch exact terms (splice, vector_top_k) embeddings blur."""
-    c = get_conn()
+def rank_vector(embedding: list[float], pool: int = 50) -> list[int]:
+    """Chunk ids, closest embedding first."""
     # ponytail: brute-force vector scan (~90 ms at ~23k chunks, measured); vec0 virtual table past ~200k
-    by_vector = [
-        r[0] for r in c.execute(
+    return [
+        r[0] for r in get_conn().execute(
             "select id from documents order by vec_distance_cosine(embedding, ?) limit ?",
             [sqlite_vec.serialize_float32(embedding), pool],
         )
     ]
+
+
+def rank_keyword(query: str, pool: int = 50) -> list[int]:
+    """Chunk ids, best BM25 first."""
     fts = _fts_query(query)
-    by_keyword = [
-        r[0] for r in c.execute(
+    return [
+        r[0] for r in get_conn().execute(
             "select rowid from documents_fts where documents_fts match ? order by rank limit ?", [fts, pool]
         )
     ] if fts else []
 
-    score: dict[int, float] = {}
-    for ranking in (by_vector, by_keyword):
-        for position, doc_id in enumerate(ranking):
-            score[doc_id] = score.get(doc_id, 0.0) + 1 / (60 + position + 1)  # RRF, k=60
-    top = sorted(score, key=score.get, reverse=True)[:k]
 
+def fuse(*rankings: list[int]) -> list[int]:
+    """Reciprocal Rank Fusion (k=60): rewards ids ranked high in any list, more so in several."""
+    score: dict[int, float] = {}
+    for ranking in rankings:
+        for position, doc_id in enumerate(ranking):
+            score[doc_id] = score.get(doc_id, 0.0) + 1 / (60 + position + 1)
+    return sorted(score, key=score.get, reverse=True)
+
+
+def sources_of(ids: list[int]) -> list[str]:
+    """Source path of each chunk id, same order."""
+    if not ids:
+        return []
+    rows = dict(get_conn().execute(
+        f"select id, source from documents where id in ({','.join('?' * len(ids))})", ids
+    ).fetchall())
+    return [rows[i] for i in ids]
+
+
+def search(embedding: list[float], query: str, k: int = 5, pool: int = 50) -> list[dict]:
+    """Hybrid search: vector ranking + BM25 keyword ranking, fused with Reciprocal Rank Fusion.
+    Vectors catch paraphrases; keywords catch exact terms (splice, vector_top_k) embeddings blur."""
+    by_vector, by_keyword = rank_vector(embedding, pool), rank_keyword(query, pool)
+    top = fuse(by_vector, by_keyword)[:k]
     rows = {
-        r[0]: r for r in c.execute(
+        r[0]: r for r in get_conn().execute(
             f"select id, source, content from documents where id in ({','.join('?' * len(top))})", top
         )
     } if top else {}
