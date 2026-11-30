@@ -3,8 +3,8 @@ type: concept
 title: "Distributed Tracing"
 aliases: ["tracing distribuído", "opentelemetry", "spans", "trace context"]
 date_created: 2026-04-23
-date_updated: 2026-10-08
-source_count: 8
+date_updated: 2026-11-30
+source_count: 9
 tags: [distributed-tracing, observabilidade, opentelemetry, jaeger, spans, w3c-trace-context]
 skill: tech-mentor-infra
 status: draft
@@ -44,6 +44,10 @@ Diferente do formato de dado (padronizado pelo OpenTelemetry), a linguagem de co
 
 Segundo [[wiki/sources/comunicacao-assincrona-arquiteturas-distribuidas-bernardo-lobato]], a falta de ordem visível entre serviços na [[wiki/concepts/comunicacao-assincrona]] torna o debug difícil; rastreabilidade é a mitigação prometida pelo autor (sem ferramenta específica).
 
+## Demo A → B → C no Jaeger
+
+Em [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]], três réplicas de um app Python se chamam em cadeia, com latência e erro simulados. No Jaeger aparecem as durações diferentes e o span com erro no serviço C. O vídeo não menciona a propagação de contexto (`traceparent`) que costura os spans num único trace.
+
 ## Key Sources
 
 - [[wiki/sources/otel-sdk]] — OpenTelemetry: padrão unificado para traces, métricas e logs — vendor-agnostic. SDK TypeScript inicializa ANTES de qualquer import. Auto-instrumentation cobre HTTP, Express, Prisma, Redis...
@@ -55,3 +59,4 @@ Segundo [[wiki/sources/comunicacao-assincrona-arquiteturas-distribuidas-bernardo
 
 - [[wiki/sources/decisoes-de-arquitetura-tradeoffs-e-contexto-bernardo-lobato]] — tracing (OpenTelemetry, Jaeger, Zipkin) como ferramenta de diagnóstico de gargalo antes de reestruturar o sistema.
 - [[wiki/sources/arquitetura-orientada-a-eventos-luiz-gago-faria-otavio-santana-eduardo-macris]] — rastrear origem/destino/falha de eventos é custo real de EDA; nem todo broker propaga trace sozinho ([[wiki/concepts/event-driven-architecture]])
+- [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]]: demo de trace A→B→C com erro e latência simulados

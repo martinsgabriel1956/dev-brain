@@ -3,8 +3,8 @@ type: entity
 title: "OpenAI"
 aliases: ["Open AI"]
 date_created: 2026-05-17
-date_updated: 2026-11-24
-source_count: 32
+date_updated: 2026-11-30
+source_count: 34
 tags: [openai, organização, llm, ia, cartao-corporativo, prompt-caching]
 skill: tech-mentor-ai
 status: stable
@@ -129,6 +129,14 @@ Em [[wiki/sources/frontpush-ia-como-eu-crio-imagens-e-videos-com-ia]], o ChatGPT
 
 Em [[wiki/sources/frontpush-google-pagespeed-core-web-vitals-acessibilidade-meta-tags]], o instrutor gera as `meta keywords` perguntando ao ChatGPT pelas palavras do nicho (energia solar). A tag é ignorada pelo Google; as palavras servem melhor ao conteúdo e ao `<title>`.
 
+## ChatGPT por Gerações em Vídeo de Divulgação
+
+Um vídeo para leigos ([[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]) narra o ChatGPT por gerações. O GPT-3.5 viralizou, mas errava "com muita confiança" e ia mal em matemática; o GPT-4 deu um salto de raciocínio; o GPT-4 Turbo focou em velocidade; o GPT-4o trouxe multimodalidade; o GPT-5 melhorou o raciocínio em várias etapas; e o GPT-5.2 é apresentado como "agora", com melhor memória contextual. O vídeo omite os modelos open-weight da OpenAI (gpt-oss) e trata o ChatGPT (produto) e o GPT (modelo) como uma coisa só ([[wiki/concepts/modelo-vs-produto-de-ia]]).
+
+## GPT-3.5 Turbo vs. GPT-4 num Tutorial de 2023
+
+Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], o GPT-3.5 Turbo é o padrão "rápido e barato" para tarefas rotineiras, e o GPT-4 fica para precisão e prompts grandes, "muito mais caro". A API de Completion aparece como legacy frente à de Chat.
+
 ## Key Sources
 
 - [[wiki/sources/novos-cargos-ia-e-hunting-de-vagas-fora-do-linkedin]] — vagas da OpenAI no Ashby como exemplo
@@ -148,3 +156,5 @@ Citada em [[wiki/sources/5-modelos-economicos-para-vender-servicos-de-ia-ronald-
 
 - [[wiki/sources/polling-sse-websocket-comunicacao-em-tempo-real]] — streaming do ChatGPT citado como "SSE puro"; a documentação da API confirma SSE e oferece também modo WebSocket
 - [[wiki/sources/frontpush-google-pagespeed-core-web-vitals-acessibilidade-meta-tags]]: FrontPUSH, otimização aula 05: palavras-chave via ChatGPT
+- [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]: gerações do GPT-3.5 ao GPT-5.2 contadas para leigos
+- [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: GPT-3.5 Turbo como padrão rotineiro; Completion legacy

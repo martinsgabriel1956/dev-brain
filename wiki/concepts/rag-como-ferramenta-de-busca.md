@@ -3,8 +3,8 @@ type: concept
 title: "RAG como Ferramenta de Busca"
 aliases: ["RAG é um problema de busca", "retrieval como tool", "agentic RAG (visão prática)"]
 date_created: 2026-09-29
-date_updated: 2026-10-14
-source_count: 2
+date_updated: 2026-11-30
+source_count: 3
 tags: [rag, tool-use, retrieval, agentes]
 skill: tech-mentor-ai
 status: draft
@@ -21,9 +21,14 @@ Enquadramento em que RAG é, acima de tudo, um **problema de busca**. Depois que
 - A qualidade da resposta depende mais da qualidade da busca ([[wiki/concepts/hybrid-search]], [[wiki/concepts/top-k-retrieval]]) do que do modelo.
 - Para o pipeline completo (ingestão, chunking, metadados), ver [[wiki/concepts/rag-arquitetura-avancada]] e [[wiki/sources/rag-introducao-pipeline-completo]].
 
+## Perplexity Como Produto de Busca + Geração
+
+O [[wiki/entities/perplexity]] é o exemplo de consumidor desse padrão: busca na web, recupera, gera a resposta e cita as fontes ([[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]).
+
 ## Key sources
 
 - [[wiki/sources/rag-busca-hibrida-semantica-e-textual-ronald-hulk]]
+- [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]: Perplexity como RAG de busca para o consumidor
 
 ## Adição (2026-10-14)
 

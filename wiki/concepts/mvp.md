@@ -3,8 +3,8 @@ type: concept
 title: "MVP (Minimum Viable Product)"
 aliases: ["mvp", "produto mínimo viável", "minimum viable product"]
 date_created: 2026-04-29
-date_updated: 2026-11-25
-source_count: 13
+date_updated: 2026-11-30
+source_count: 14
 tags: [projetos, produtividade, entrega, planejamento, carreira, startup]
 skill: tech-mentor-leadership
 status: stable
@@ -87,6 +87,10 @@ Em [[wiki/sources/pare-de-ter-ideias-icp-lean-canvas-obsoleto-ia]], o autor argu
 
 A 3.4 de *A Philosophy of Software Design* contesta a ideia de lançar rápido sacrificando o design: o retorno do bom design vem cedo, então a programação tática talvez nem acelere o primeiro produto, e uma base espaguete é quase impossível de consertar depois ([[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]). A tensão com esta página é parcial: o MVP corta **escopo**, e a programação tática corta **cuidado**. Um MVP feito de forma estratégica é possível ([[wiki/concepts/programacao-tatica-vs-estrategica]]; conciliação da wiki).
 
+## MVP = Lógica de Negócio (Encurtador de URL)
+
+[[wiki/entities/augusto-galego]] define o MVP do encurtador como só a lógica de negócio (criar e redirecionar). Autenticação, escala, interface e monetização são "embelezamento" ([[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]). Ressalva: num encurtador público, validação e proteção contra abuso fazem parte do mínimo.
+
 ## Key Sources
 
 - [[wiki/sources/por-que-devs-nao-terminam-projetos]]
@@ -102,3 +106,4 @@ A 3.4 de *A Philosophy of Software Design* contesta a ideia de lançar rápido s
 - [[wiki/sources/aprendizado-gestao-e-beira-do-caos-fabio-akita]] — definir custo/tempo primeiro e encaixar escopo depois; nunca comprometer-se com planejamento de longo prazo adiantado
 - [[wiki/sources/como-evitar-overengineering-kiss-yagni-decisoes-embasadas-abordagem-evolutiva]] — feedback do MVP como dado para decidir o caminho
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: contraponto, a tática talvez nem acelere o primeiro lançamento
+- [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: MVP como lógica de negócio; resto é embelezamento

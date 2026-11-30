@@ -3,8 +3,8 @@ type: concept
 title: "Fatores Externos de Promoção"
 aliases: ["promoção depende de outros fatores", "cultura de promoção"]
 date_created: 2026-09-30
-date_updated: 2026-09-30
-source_count: 1
+date_updated: 2026-11-30
+source_count: 2
 tags: [carreira, promocao, cultura, gestao]
 skill: tech-mentor-leadership
 status: draft
@@ -30,6 +30,11 @@ Como o gestor é o canal, o dev precisa que ele **saiba o que quer** ([[wiki/con
 
 Generalização do autor, sem dados de mercado ("grandes empresas preferem sênior de fora").
 
+## Promoção Como Cenoura Salarial
+
+[[wiki/entities/valdemar-neto]] acrescenta um fator: a empresa sem referências de tech lead que promove só para dar aumento a quem chegou ao teto de sênior, e depois se arrepende. A recomendação dele é analisar a cultura antes de aceitar ([[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]). Ver [[wiki/concepts/promocao-prematura-a-tech-lead]].
+
 ## Key Sources
 
 - [[wiki/sources/como-ser-promovido-dev-jogar-o-jogo-da-carreira-andre-casciotti]]
+- [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]: promoção a tech lead como cenoura salarial; analisar a cultura

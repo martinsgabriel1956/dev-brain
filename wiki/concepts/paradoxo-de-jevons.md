@@ -3,8 +3,8 @@ type: concept
 title: "Paradoxo de Jevons"
 aliases: ["jevons paradox", "efeito rebote", "rebound effect", "paradoxo jevons ia"]
 date_created: 2026-05-31
-date_updated: 2026-09-15
-source_count: 5
+date_updated: 2026-11-30
+source_count: 6
 tags: [paradoxo-de-jevons, token-economics, era-agentica, custo-ia, economia]
 skill: tech-mentor-ai
 status: stable
@@ -72,6 +72,10 @@ A conclusão da fonte é que o caso da profissão de dev de software se parece m
 
 [[wiki/sources/ia-produtividade-nao-reduz-trabalho-corrida-da-ia-profecia-autorrealizavel]] aplica a mesma lógica de rebote a um terceiro nível, além de custo de token (organizacional) e headcount (emprego): **carga horária individual**. O argumento histórico: cada ganho de eficiência em comunicação (carta → e-mail → mensagem instantânea) não reduziu a carga de trabalho — aumentou a expectativa de disponibilidade. A IA, segundo a fonte, repete o padrão: "5 a 8x mais produtivo" não se traduz em trabalhar proporcionalmente menos. É estruturalmente o mesmo mecanismo (eficiência maior expande o total consumido — aqui, horas/tarefas — em vez de reduzir proporcionalmente o esforço), mas no nível da experiência individual do trabalhador, não da conta da empresa ou do total de empregos no setor. Ver também [[wiki/concepts/ia-como-chicote-de-produtividade]], que documenta o mesmo padrão com foco no mecanismo organizacional (cobrança sem autonomia).
 
+## O Nome do Jev
+
+Em [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]], o nome do [[wiki/entities/jev]] é lido como referência proposital a William Stanley Jevons: se decidir fica barato, a decisão vai parar em teste unitário, build e qualquer lugar, e a conta total pode passar a de LLM hoje, pelo volume. A intenção da TypeSafe ao escolher o nome é especulação do autor.
+
 ## Key Sources
 
 - [[wiki/sources/ia-custo-roi-bolha-ou-realidade]]
@@ -79,3 +83,4 @@ A conclusão da fonte é que o caso da profissão de dev de software se parece m
 - [[wiki/sources/custo-real-ia-tokens-produtividade-demissoes]] — segunda confirmação do caso Uber, com crítica do CEO da Palantir ao timing token maxing vs. ROI
 - [[wiki/sources/oracle-demite-milhares-anatomia-agente-dba-autonomo]] — aplicação do mesmo mecanismo a headcount/emprego em vez de custo de token
 - [[wiki/sources/ia-paradoxo-de-jevons-camada-de-abstracao-futuro-do-programador]] — três casos históricos adicionais (radiologia/Hinton, ATM/Bessen, mecanização agrícola como contraexemplo) aplicando o paradoxo a emprego, não a custo de inferência
+- [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]]: Jev como provocação: decisão barata → uso em todo lugar

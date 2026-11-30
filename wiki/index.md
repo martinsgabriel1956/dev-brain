@@ -1,6 +1,6 @@
 ---
 type: index
-date_updated: 2026-11-25
+date_updated: 2026-11-30
 ---
 
 
@@ -56,6 +56,12 @@ date_updated: 2026-11-25
 | [[wiki/sources/javascript-ninja-arrays-map-e-filter]] | Semana 13, vídeo 04 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 10,5 min): `map` (array novo com o retorno da função; `item + 1`, `{ index, item }`), o mesmo com `forEach` + `push`, `filter` (`> 2` dá 3 a 5) e o encadeamento `map(+10).filter(> 13)`, que dá 14 e 15. "O map recebe o retorno do filter" está invertido; `map(parseInt)` e objeto em arrow function pegam; confirma a semana 13 |
 | [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]] | Semana 14, vídeo 01 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 11,5 min): `reduce(fn, inicial)` com callback (acumulado, atual, índice, array); `[1..5]` dá 1, 3, 6, 10, 15; sem inicial o primeiro item vira o acumulado; letras viram o nome; `reduceRight` inverte. "Retornam um número" vale só para a demo; `[].reduce` sem inicial lança TypeError; objetos pedem inicial; ordem importa em `-` e `**`; semana 14 inferida |
 | [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]] | Semana 14, vídeo 02 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 10,5 min): `indexOf(valor, início)` dá o índice ou -1 (`[1..5].indexOf(3)` é 2; letras de "Daciuk"); checar com `> -1` porque 0 é índice; `lastIndexOf` procura do fim mas devolve o índice normal; `Array.isArray` porque `typeof []` é `'object'`. `indexOf` usa `===` e não acha `NaN` (`includes` acha); início negativo; legenda cola "2" nos índices |
+| [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]] | Papinho Tech com [[wiki/entities/valdemar-neto\|Valdemar Neto]] ([[wiki/entities/tech-leads-club\|Tech Leads Club]]): liderança técnica é prática, não cargo; quem mais quer ser tech lead é o pleno, e sem referências nem tempo livre a [[wiki/concepts/promocao-prematura-a-tech-lead\|promoção prematura]] vira burnout; IE + controle de ego para formar os outros e virar staff ("impacto entre times"); [[wiki/concepts/disagree-and-commit\|disagree and commit]] por convicção; teste e maturidade de entrega antes de arquitetura; over engineering só contra métricas acordadas; decidir por escrito; IA não conserta fluxo nem cultura (meça antes); pós/MBA de 400h não protege; livros XP, Staff Engineer's Path, Projeto Fênix, DDIA |
+| [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]] | Vídeo de divulgação (canal não identificado): ChatGPT por gerações (GPT-3.5 a GPT-5.2), Gemini pelo ecossistema Google, Claude por segurança e texto longo, DeepSeek por raciocínio e eficiência, Llama como modelo base, [[wiki/entities/perplexity\|Perplexity]] como busca com citações, Grok pelo tempo real via X, Midjourney por imagem. Mistura [[wiki/concepts/modelo-vs-produto-de-ia\|modelo e produto]], chama Llama de "código aberto" e trata como exclusivo o que já é comum (multimodal, contexto longo) |
+| [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]] | [[wiki/entities/fabricio-veronez\|Fabrício Veronez]]: introdução ao [[wiki/concepts/opentelemetry\|OpenTelemetry]] — observabilidade em três pilares, instrumentação (expor) vs. telemetria (coletar e enviar), o problema de um SDK e um formato por backend, e a resposta: SDK único + OTLP + [[wiki/concepts/opentelemetry-collector\|Collector]]. Demo em Docker Compose: três apps Python A→B→C com erro e latência simulados → Collector → Prometheus, Loki, Jaeger e Grafana. Sem sampling, correlação nem config do Collector |
+| [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]] | [[wiki/entities/augusto-galego\|Augusto Galego]] faz um [[wiki/concepts/encurtador-de-url\|encurtador de URL]] ao vivo: duas ações, MVP = lógica de negócio, intuição [[wiki/concepts/hashmap\|hashmap]] (O(1)) corrigida para chave-valor persistida, MongoDB (DynamoDB se sério), checagem com IA (Abacus, patrocínio), escala com Lambda + DynamoDB + SPA em S3/CDN + WAF; código Express + Mongoose em JS puro, ID com Math.random/shortid, bug de schema antigo no Mongo. Sem cache, 301/302 ou ID Base62 |
+| [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]] | [[wiki/entities/diego-fernandes\|Diego Fernandes]] (Rocketseat, ~2023): IA vale mais como feature de produto do que para escrever código (exemplo: títulos de aula gerados do slug); chatbot em Next.js com [[wiki/concepts/design-by-copy-and-paste\|shadcn/ui]] e a primeira versão da [[wiki/entities/vercel-ai-sdk\|Vercel AI SDK]] (`ai` + `openai-edge`, rota Edge com GPT-3.5 Turbo em streaming, `useChat`); system message para formato e RAG como próximos passos. API hoje desatualizada |
+| [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]] | Páscoa Dev: [[wiki/entities/jev\|Jev]] lido como "tornar estados inválidos irrepresentáveis" para IA — System 1 vs. 2, choice/score/Noul, RLCD vs. RLHF, limites (só texto, ruim em matemática, injection continua), números auto-reportados da TypeSafe com ressalva, paradoxo de Jevons no nome; teste caseiro com 34 comentários (Jev ~4,5x mais rápido que Claude, zero fora de formato, discordâncias nos ambíguos). Calibração contestada por pesquisa externa ([[wiki/concepts/calibracao-de-probabilidade\|calibração]]) |
 | [[wiki/sources/javascript-ninja-arrays-propriedade-length]] | Semana 7, vídeo 02 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 11 min): [[wiki/concepts/array\|array]] como objeto embutido com propriedades e métodos; `length` dá "a quantidade de itens"; array com string, `null`, `true`, objeto e função; percurso de trás para frente com `while` e `qtd = array.length`, de `array[qtd--]` (lê o 5, `undefined`, e pula o 0) até `array[--qtd]` (4 a 0); `array[3].bola` dá "azul"; anuncia métodos. `length` é maior índice + 1, não contagem; `array[-1]` é `undefined` (use `at(-1)`); `null.bola` lança TypeError |
 | [[wiki/sources/javascript-ninja-operador-modulo]] | Semana 7, vídeo 01 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 9 min): o [[wiki/concepts/operadores-aritmeticos-javascript\|operador %]] devolve o resto da divisão (bolas e carros, `5 % 2` é 1); par quando `n % 2 === 0`; pares de 0 a 20 com `while`, com off-by-one (`<= 20`) e um erro ao vivo (incremento antes do teste mostra os ímpares); "você vai errar"; anuncia arrays como "objetos disfarçados". `%` é resto, não módulo (`-13 % 2` dá -1); com fração não é inteiro; `n += 2` dispensa o `%` |
 | [[wiki/sources/javascript-ninja-estrutura-de-repeticao-while]] | Semana 6, vídeo 02 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 9,5 min): primeira [[wiki/concepts/estruturas-de-repeticao-javascript\|estrutura de repetição]]; `while (cond)` converte em booleano e repete "enquanto esse valor for verdadeiro"; contador de 0 a 9; `while (true)` trava o navegador; 0 na condição não entra (`0 == false`); contador descendente com `counter--` no corpo (10 a 1) e na condição (9 a 0); desafio 6 com o mesmo fluxo de fork. O "último retorno" é o valor de conclusão; `> 0` é mais seguro que truthy; `counter--` testa o valor antigo e termina em -1; faltam `do...while`, `break`, `continue` |
@@ -1151,6 +1157,45 @@ date_updated: 2026-11-25
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Jev: saída tipada e confiança calibrada (2026-11-30)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/calibracao-de-probabilidade]] | Confiança declarada = taxa de acerto (diagonal; ECE); calibrar não reduz erro, torna-o detectável (threshold de "não sei"); evidência 2026 sobre o Jev é mista e não transfere entre domínios |
+| [[wiki/concepts/tornar-estados-invalidos-irrepresentaveis]] | Modelar tipos para que estado inválido não compile (String vs. Email; nullables como antipadrão); aplicado à saída de modelos de IA, garante forma, não correção |
+
+### Chatbot com OpenAI e Vercel AI SDK (2026-11-30)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/design-by-copy-and-paste]] | Modelo do shadcn/ui: o CLI copia o código do componente para o projeto em vez de instalar dependência; ganha customização total, perde updates automáticos (fork por componente) |
+
+### Encurtador de URL: do brainstorm ao MVP (2026-11-30)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/encurtador-de-url]] | Hub do caso clássico: duas operações (criar/redirecionar), três fontes em três níveis (processo, decisões de escala, MVP), decisões recorrentes (ID, persistência, cache, 301/302, proteção contra abuso) |
+
+### OpenTelemetry: padrão de instrumentação e telemetria (2026-11-30)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/opentelemetry-collector]] | Componente central do OTel: recebe OTLP, processa (batch, tail sampling, transform) e exporta por backend; agente (DaemonSet) ou gateway (Deployment); torna o destino transparente para a aplicação |
+| [[wiki/concepts/opentelemetry]] | Promovido de stub de lint para draft: instrumentação vs. telemetria, OTLP, semantic conventions, SDKs, Collector; o que as introduções omitem (sampling, correlação, `traceparent`) |
+
+### Os principais modelos de IA e o que diferencia cada um (2026-11-30)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/modelo-vs-produto-de-ia]] | Modelo (pesos) ≠ produto (busca, integrações, memória, tom); comparações populares misturam os dois; "tempo real" é ferramenta do produto, não treino; para construir sistema, escolha o modelo e refaça a camada de produto |
+
+### Papinho Tech com Valdemar Neto: sênior+ e tech lead (2026-11-30)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/promocao-prematura-a-tech-lead]] | Pleno de "peito inflado" recebe o chapéu numa empresa sem plano de carreira; sinais de risco: nenhum tech lead de referência e 100% do tempo já ocupado; promoção como cenoura salarial; alternativa: liderança técnica sem cargo |
+| [[wiki/concepts/disagree-and-commit]] | Discordar abertamente e, decidido, executar sem sabotar; condição: comprometer-se por entender o porquê, não por insegurança (caso do time desfeito na Atlassian); decisão entre duas opções ruins |
 
 ### JavaScript Ninja, semana 12, vídeos 01 a 03: criação de objetos, Object.create e métodos de objeto (2026-11-27)
 
@@ -4146,7 +4191,6 @@ date_updated: 2026-11-25
 | [[wiki/concepts/monorepo]] | Stub gerado no sweep de lint (links quebrados) a partir de 2 citações — conteúdo completo pendente de ingest dedicado |
 | [[wiki/concepts/network-policy]] | Stub gerado no sweep de lint (links quebrados) a partir de 2 citações — conteúdo completo pendente de ingest dedicado |
 | [[wiki/concepts/one-person-company]] | Stub gerado no sweep de lint (links quebrados) a partir de 4 citações — conteúdo completo pendente de ingest dedicado |
-| [[wiki/concepts/opentelemetry]] | Stub gerado no sweep de lint (links quebrados) a partir de 3 citações — conteúdo completo pendente de ingest dedicado |
 | [[wiki/concepts/orchestration]] | Stub gerado no sweep de lint (links quebrados) a partir de 2 citações — conteúdo completo pendente de ingest dedicado |
 | [[wiki/concepts/owasp]] | Stub gerado no sweep de lint (links quebrados) a partir de 2 citações — conteúdo completo pendente de ingest dedicado |
 | [[wiki/concepts/pacelc]] | Stub gerado no sweep de lint (links quebrados) a partir de 2 citações — conteúdo completo pendente de ingest dedicado |
@@ -4457,6 +4501,12 @@ date_updated: 2026-11-25
 | [[wiki/concepts/ami]] | Imagem/SO da EC2; obrigatória sem launch_template |
 
 ## Entities
+
+### Os principais modelos de IA e o que diferencia cada um (2026-11-30)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/perplexity]] | Busca com IA que cita fontes; produto que orquestra modelos (padrão RAG de busca), não modelo de fundação |
 
 - [[wiki/entities/fernando-daciuk]] — instrutor do curso JavaScript Ninja ("Fernanda Gentil" na legenda)
 - [[wiki/entities/javascript-ninja]] — curso de JavaScript de Fernando Daciuk, era ES5 (não confundir com o Lapa Ninja)

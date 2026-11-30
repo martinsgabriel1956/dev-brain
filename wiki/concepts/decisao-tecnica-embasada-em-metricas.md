@@ -3,8 +3,8 @@ type: concept
 title: "Decisão Técnica Embasada em Métricas"
 aliases: ["decisão embasada em números", "justificar adoção com números", "decisão baseada em dados"]
 date_created: 2026-11-03
-date_updated: 2026-11-24
-source_count: 3
+date_updated: 2026-11-30
+source_count: 4
 tags: [decisao-arquitetural, metricas, prova-de-conceito, over-engineering, comunicacao]
 skill: tech-mentor-backend
 status: stub
@@ -46,8 +46,13 @@ Os exemplos da fonte são ilustrativos, não medições: sair de 5 para 1.000 us
 
 Na [[wiki/sources/frontpush-dashboards-introducao-para-que-serve-utilidades-tipos|aula de abertura do módulo de dashboards]], o mesmo princípio aparece no nível do negócio: "para poder tomar alguma decisão a nível empresarial, nós precisamos de dados". Filtros, comparação de períodos e visualização servem para "fazer a minimização de riscos". Ver [[wiki/concepts/dashboard]].
 
+## Decisão Consciente vs. Reativa
+
+[[wiki/entities/valdemar-neto]] contrasta a decisão reativa ("vamos usar NoSQL, MongoDB", do dia para a noite, num ERP altamente relacional) com dois ou três dias estudando o modelo de dados, que "ia salvar sei lá quantos dias pro futuro". Antes de refatorar, ele pergunta qual métrica vai melhorar ([[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]).
+
 ## Key Sources
 
 - [[wiki/sources/como-evitar-overengineering-kiss-yagni-decisoes-embasadas-abordagem-evolutiva]]
 - [[wiki/sources/cpu-profiling-nodejs-inspector-autocannon-erick-wendel]]: cada linha alterada medida no mesmo teste de carga (2000, 11.000, 13.000) e uma rodada repetida para separar ruído de ganho
 - [[wiki/sources/frontpush-dashboards-introducao-para-que-serve-utilidades-tipos]]: FrontPUSH, dashboards aula 01: dashboards como apoio à decisão de negócio
+- [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]: decisão reativa (MongoDB em ERP relacional) vs. consciente

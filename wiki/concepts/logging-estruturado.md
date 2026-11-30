@@ -3,8 +3,8 @@ type: concept
 title: "Logging Estruturado"
 aliases: ["structured logging", "logs estruturados", "logging com contexto"]
 date_created: 2026-06-02
-date_updated: 2026-06-02
-source_count: 1
+date_updated: 2026-11-30
+source_count: 2
 tags: [logging, observabilidade, producao, debugging, boas-praticas]
 skill: tech-mentor-leadership
 status: stable
@@ -55,6 +55,11 @@ logger.error("Falha ao processar pagamento", extra={
 
 Logging estruturado é um dos três pilares da [[wiki/concepts/observabilidade|observabilidade]] junto com métricas e traces. Logs sem estrutura não integram bem com ferramentas de agregação como Datadog, Grafana Loki ou ELK Stack.
 
+## Logs Pelo SDK do OpenTelemetry
+
+Na demo de [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]], os logs saem do *logger provider* do SDK OpenTelemetry em Python, passam pelo Collector e chegam ao Loki, filtrados por `service_name`. O vídeo não mostra a correlação por `trace_id`, que é o que liga um log ao trace correspondente.
+
 ## Key Sources
 
 - [[wiki/sources/5-principles-that-changed-me-as-a-programmer]]
+- [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]]: logs via SDK OTel → Collector → Loki; sem correlação por trace_id

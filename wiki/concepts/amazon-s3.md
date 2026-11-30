@@ -3,8 +3,8 @@ type: concept
 title: "Amazon S3"
 aliases: ["S3", "Simple Storage Service"]
 date_created: 2026-08-04
-date_updated: 2026-11-16
-source_count: 6
+date_updated: 2026-11-30
+source_count: 7
 tags: ["aws", "s3", "storage", "cdn", "infra", "cloud"]
 skill: tech-mentor-infra
 status: stub
@@ -40,6 +40,10 @@ No Instagram simplificado, a imagem sai do disco local do back end para um bucke
 
 Em [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-ecoleta]], citado como hospedagem do front-end React "conforme a sua aplicação for crescendo".
 
+## SPA Estática Para um Encurtador
+
+Em [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], o front-end do encurtador seria um `index.html` no S3 (ou no Cloudflare Pages), sem framework, distribuído por CDN.
+
 ## Key Sources
 
 - [[wiki/sources/toolkit-aws-servicos-essenciais-para-aplicacoes-escalaveis]]
@@ -55,3 +59,4 @@ PUT único: até 5 GB; AWS recomenda [[wiki/concepts/multipart-upload]] a partir
 
 - [[wiki/sources/upload-download-arquivos-gigantes-presigned-url-multipart-tier-s]] — presigned URL (PUT/GET), multipart até 50 TB, durabilidade, integração com SQS/CloudFront
 - [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-ecoleta]]: hospedagem de front estático
+- [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: index.html no S3 como front-end mínimo

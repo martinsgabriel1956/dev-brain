@@ -3,8 +3,8 @@ type: concept
 title: "Alucinação de LLM"
 aliases: ["hallucination", "llm hallucination", "alucinacao", "llm mente"]
 date_created: 2026-07-30
-date_updated: 2026-11-24
-source_count: 11
+date_updated: 2026-11-30
+source_count: 13
 tags: [alucinacao, hallucination, ai-safety, rag, guardrails, llm-as-judge, faithfulness]
 skill: tech-mentor-ai
 status: draft
@@ -74,6 +74,14 @@ Causa conceitual no nível mais básico: o LLM prevê a sequência de tokens mai
 
 [[wiki/sources/frontpush-ia-o-que-sao-as-llms]]: sem contexto "minimamente correto", "ela vai começar a alucinar, vai começar a inventar"; pedido genérico → resposta genérica. A aula diz que o modelo "confirma em vários lugares" o que é confiável. Sem uma tool de busca, porém, não há verificação: só a frequência do fato nos dados de treino.
 
+## "Erros com Muita Confiança" no GPT-3
+
+O vídeo de divulgação [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]] descreve a limitação dos modelos GPT-3 como "cometiam erros com muita confiança" e diz que gerações seguintes cometem "menos erros óbvios". É a alucinação descrita para leigos. O vídeo sugere que ela diminui a cada geração, mas não diz que continua existindo.
+
+## Tipo Garantido Não Elimina Alucinação
+
+Em [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]]: o modelo tipado "pode alucinar", escolhendo a opção errada, mas não sai do formato. A afirmação de que, por ser calibrado, "a chance de alucinar é muito menor" confunde detectar o erro com reduzi-lo ([[wiki/concepts/calibracao-de-probabilidade]]).
+
 ## Key Sources
 
 - [[wiki/sources/building-projects-in-the-ai-era-himanshu-singh]] — reinício heurístico de sessão (sem threshold técnico) como mitigação prática de alucinação/degradação
@@ -91,3 +99,5 @@ Causa conceitual no nível mais básico: o LLM prevê a sequência de tokens mai
 - [[wiki/sources/por-que-programadores-tem-os-melhores-prompts-ia-amplia-distancia-balta]] — Prompt vago leva o modelo a preencher lacunas com o padrão do treino ([[wiki/concepts/prompt-vago-vs-prompt-especifico-demais]]).
 
 - [[wiki/sources/jev-typesafe-ai-system-one-model-decisoes-tipadas-codigo-fonte-tv]] — modelo que expõe confiança calibrada ([[wiki/concepts/rlcd]]) mitiga; schema válido não garante acerto
+- [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]: "erros com muita confiança" como descrição leiga
+- [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]]: alucinação continua; calibração ajuda a detectar, não a evitar

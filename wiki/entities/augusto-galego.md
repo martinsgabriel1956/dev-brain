@@ -3,8 +3,8 @@ type: entity
 title: "Augusto Galego"
 aliases: ["Augusto Galego", "augustogalego.com"]
 date_created: 2026-07-20
-date_updated: 2026-11-25
-source_count: 27
+date_updated: 2026-11-30
+source_count: 28
 tags: [pessoa, programador, youtuber, brasil, devops, system-design, carreira, agentes-ia, code-review]
 skill: tech-mentor-infra
 status: stub
@@ -103,6 +103,10 @@ Em [[wiki/sources/acompanhando-as-applications-galego]] diz que já aplicou em v
 
 Em [[wiki/sources/aula-bonus-artigo-salarios-invisiveis-galego]] comenta o artigo trimodal de [[wiki/entities/gergely-orosz]] e o traduz para o Brasil (agência local × Banrisul × Nubank/Brex). Diz que o modelo é "uma verdade quase que auto-evidente" e que vale no Brasil "tranquilamente". É a aula de faixas salariais "invisíveis" anunciada na introdução do módulo ([[wiki/concepts/modelo-trimodal-compensacao]]). Autoria inferida; o nome não é dito.
 
+## Encurtador de URL ao Vivo: do Brainstorm ao MVP
+
+Em [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], Galego constrói um [[wiki/concepts/encurtador-de-url]] para mostrar o processo. Começa pelo brainstorm das duas ações, passa pela intuição "hashmap" (com referência a Kahneman) corrigida para chave-valor persistida, escolhe MongoDB (DynamoDB num projeto sério), checa o raciocínio com IA e esboça a versão escalável (Lambda, DynamoDB, SPA em S3/CDN, WAF e rate limit). Implementa em Express + Mongoose, culpa a falta de TypeScript por um bug e diz que aceitar código do agente sem revisar "não é algo que eu faço na vida real". Patrocínio da [[wiki/entities/abacus-ai]].
+
 ## Key Sources
 
 - [[wiki/sources/deploy-blue-green-na-pratica-vps-nginx]]
@@ -129,3 +133,4 @@ Em [[wiki/sources/aula-bonus-artigo-salarios-invisiveis-galego]] comenta o artig
 - [[wiki/sources/networking-com-criacao-de-conteudo-galego]] — conteúdo é opcional; começou em 2024 com LeetCode; post na íntegra (autoria inferida)
 - [[wiki/sources/acompanhando-as-applications-galego]] — board de candidaturas, aplicação em volume × seletiva (autoria inferida)
 - [[wiki/sources/aula-bonus-artigo-salarios-invisiveis-galego]] — leitura comentada do modelo trimodal, com exemplos brasileiros (autoria inferida)
+- [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: encurtador de URL do brainstorm ao MVP

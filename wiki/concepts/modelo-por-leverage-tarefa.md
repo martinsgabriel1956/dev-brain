@@ -3,8 +3,8 @@ type: concept
 title: "Alocação de Modelo por Alavancagem da Tarefa"
 aliases: ["model routing by leverage", "leverage-based model selection", "alavancagem de tarefa"]
 date_created: 2026-07-21
-date_updated: 2026-11-10
-source_count: 6
+date_updated: 2026-11-30
+source_count: 7
 tags: [claude-code, model-routing, agentes, custo, arquitetura-de-agentes]
 skill: tech-mentor-ai
 status: draft
@@ -54,6 +54,10 @@ No benchmark de [[wiki/sources/avaliacao-de-skills-skill-creator-description-e-b
 
 [[wiki/sources/fluxo-completo-feature-com-ia-design-doc-worktrees-valdemar-neto]] planeja com Sonnet e executa com o Composer, do [[wiki/entities/cursor|Cursor]], porque "o plano é um monte de steps". A [tabela atual](https://cursor.com/docs/models) `[external]` lista Composer 2.5 a US$ 0,50/2,50 por milhão de tokens e Claude 4.6 Sonnet a US$ 3/15; a variante Fast do Composer custa como o Sonnet. O vídeo não informa a versão usada.
 
+## Mapa Popular de "Qual IA Para Qual Tarefa"
+
+Uma versão leiga da alocação por tarefa aparece em [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]: cada IA "foi criada com objetivos completamente diferentes". A diferença é o critério: aqui a escolha é pela marca e pelo produto, não pela alavancagem da tarefa ou pelo custo por token.
+
 ## Key Sources
 
 - [[wiki/sources/fluxo-completo-feature-com-ia-design-doc-worktrees-valdemar-neto]] — plano com Sonnet e execução com Composer
@@ -62,3 +66,4 @@ No benchmark de [[wiki/sources/avaliacao-de-skills-skill-creator-description-e-b
 - [[wiki/sources/gestao-de-custo-velocidade-modelos-de-ia-fable-sol]] — adiciona velocidade como terceiro eixo de decisão, além de alavancagem/custo
 - [[wiki/sources/avaliacao-de-skills-skill-creator-description-e-benchmark]] — skill eleva Haiku de ~50% a ~90%; Opus dispensa a skill
 - [[wiki/sources/google-nao-esta-perdendo-corrida-ia-memory-caching-gemini-live]] — eficiência de custo exige resultado ao usuário
+- [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]: versão leiga: escolher a IA pela marca e pelo objetivo

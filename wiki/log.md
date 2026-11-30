@@ -17059,3 +17059,202 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 1. **Sem conceito novo:** busca linear já está em algoritmos-de-busca, e `typeof` já tem página.
 2. **Leitura dos números:** a legenda cola "2" antes do índice ("no 22" = no 2) e troca as letras ("Wii"/"Chauí" = i, "Caio" = k). As leituras estão na source, conferidas pelas saídas do Node, e o raw ficou literal.
 3. **Omissões:** `===` (NaN, objetos), `includes`, início negativo, valores repetidos no `lastIndexOf`, `instanceof` × `isArray`.
+
+## [2026-11-30] ingest | Papinho Tech com Valdemar Neto: sênior+, tech lead e liderança técnica na era da IA
+
+**Fonte:** [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]] (raw: `raw/papinho-tech-valdemar-neto-senior-mais-tech-lead.md`, limpo com text-cleaner a partir da transcrição colada no chat). O vídeo é em português, então não houve tradução. Não há falantes rotulados: as falas estão separadas por parágrafo, e os `##` marcam os blocos de assunto. O diff palavra por palavra contra o original deixou só correções de legenda e as inserções `[IA]` (5×), `[and]`, `[ou]`, `[se]`, `[com]`, `[a]` (2×) e `[que]`. Uma correção mexe no título de um livro: "The Hard Things About The Hard Things"→*The Hard Thing About Hard Things*. Na primeira passada, o diff pegou cinco "IA" inseridos sem colchete, um "querendo ou não" sem colchete, um "o" duplicado e um "eu" perdido em "E eu, é verdade"; todos foram corrigidos.
+
+**Skill:** tech-mentor-leadership (`references/career-progression.md`: o gap sênior → staff, glue work e influência sem autoridade). Os dados de livros e autores (Kocienda, Patty McCord, Ben Horowitz, Tanya Reilly, Gene Kim et al.) estão marcados `[external, não verificado nesta sessão]`, sem fetch.
+
+**Criados:** [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]], [[wiki/concepts/promocao-prematura-a-tech-lead]], [[wiki/concepts/disagree-and-commit]].
+
+**Tocadas (17 existentes):**
+- **Entities:** valdemar-neto, tech-leads-club, linuxtips, kent-beck, martin-kleppmann.
+- **Concepts:** senior-vs-staff-visao-arquitetural, inteligencia-emocional, mentoria-tecnica, burnout-dev, over-engineering, decisao-tecnica-embasada-em-metricas, rfc-request-for-comments, ia-como-amplificador, hype-de-ia, extreme-programming, livros-recomendados-programador, fatores-externos-de-promocao.
+- **Também:** index.md (linha da source e bloco de concepts novos) e log.md.
+
+**Correções de ASR:**
+- **Senioridade:** "sior"/"sênor"/"semior"/"séor"/"sor"/"snior"/"Siior"/"sénior"/"senior"/"sender"/"Cero"/"s sior"→sênior; "semioris"/"sênores"→sêniores; "semior mais"/"sior mais"/"snior mais"/"ser normais" (1×)→sênior+; "júior"→júnior.
+- **Tech lead:** "teclade"/"teclad"/"tec lead"/"te lead"/"Techlead"/"techad"/"tec leader"→tech lead/tech leader; "tec"→tech; "STF"/"Stef"→staff; "engineiro"→engineer.
+- **Empresas e pessoas:** "Touchworks"→Thoughtworks; "Melt Water"→Meltwater; "Atlesian"/"Atlá lá"/"Atlácia"/"Atlas"→Atlassian; "gira"/"Gira"/"giro"→Jira; "Teclids Clube"/"Techlades Club"/"Deckl Clube"/"Teclid Clube"→Tech Leads Club; "Valdemar da Costa Net"→Neto; "Vodemar"→Valdemar; "Martin Fler"→Martin Fowler; "Al Star Cockbor"→Alistair Cockburn; "Kentck"→Kent Beck; "Anderson Harwits"→Andreessen Horowitz; "Codcom"→CodeCon; "no bank"→Nubank; "Antropic"/"antrópica"→Anthropic; "Open AI"→OpenAI; "Black Bear(ry)"→BlackBerry; "web kit"→WebKit; "Liben"→LibGen; "Pelota"→Pelotas; "Papinhotec"→Papinho Tech; "Linux Tips"→LinuxTips.
+- **IA e ferramentas:** "a"/"A"/"i"/"I"/"Y"/"Iá"/"Iar"/"iado"/"irá"→IA; "Iar nso"→IA nisso; "Iala"→IA ela; "IABI"→IA bem; "construir a gente"→construir agente; "concurso cloud code"→com Cursor, Claude Code; "cloud code max"→Claude Code Max; "Soneio"→Sonnet; "LM"→LLM; "index um conteúdo"→indexar; "Roy"→ROI.
+- **Processo e jargão:** "pro/por request(s)"→pull request(s); "Scroll Masters"/"Scromaster"→Scrum Master(s); "Kyway"/"Kway"→QA; "deops"→DevOps; "tesque(s)"→task(s); "deve(s)"/"Devis"→dev(s); "tradeoffice"/"tradeoffs"→trade-offs; "elastic search"→Elasticsearch; "nocico"→NoSQL; "mongo dbotou"→MongoDB, botou; "um RP"→um ERP; "serves"→services; "comits"→commits; "end point"→endpoint; "rails"→Rails; "postgres"→Postgres; "CFunder"→cofounder; "red de marketing"→head de marketing; "fintec"→fintech; "e exgoogle"→ex-Google; "bigtech(s)"→big tech(s); "o Mac permitiu que Editec"→o MEC permitiu que edtechs; "Disagree commit"→disagree [and] commit; "coach"→quote; "pré-sessor"→precursor; "programing"→programming.
+- **Outras:** "se" (SEO); "seg"→sigo; "Maria não"→maioria não; "paraa"→para a; "est"→estar; "lideran essa"→liderança; "tecninhas"→teclinhas; "fronte"→front; "posse"/"póst"/"posa"/"pos"→pós; "a tua/a toa"→à toa; "à parte"; "acostumad"→acostumadas; "carga"→cargo (um monte de cargo); "apresente"→apresenta; "acompamento"→acompanhamento; "tr dias"→três dias; "guela baixo"→goela abaixo; "longo de ser nativo"→longe; "queal"→qual; "er"→era; "elá"→e lá; "cent"→cento; "Car"→Cara (2×); "t"→têm (2×); "usa"→usar; "time"→timing (surf); "vã"→van; "croc"→Crocs; "pr caramba"→pra caramba; "livrinhas"→livrinhos; "Stephen de Nearph"→Staff Engineer's Path; "Feniênix"→Fênix; "ouvi"→ouviu; "SPF"→'s Path.
+
+**Ambíguos (literais no raw):** "a Tech" / "Tech Effectex" (patrocinador fintech, nome não confirmado); "até cri clube"; "Como diria Carac"; "Se anos eu do Jira"; "Contas, mas doideira"; "edificador"; "full stack power"; "ponto a ponto"/"ponto a ponta"; "farmar a coisa"; "Ada Mole" (terceiro sócio); "E cascava"; "demora qu anos"; "programar, programa"; "bundaá"; "gospe"/"guspiu" (coloquial); "Masar"; "Problem triplicar"; "uma automática"; "tuaçada"; "posp"; "Unifeses"; "Sabor Tech"; "techo"; "engir"; "Pago, né?"; "Que MongoDB"; "i do COD"; "Leado"; "Pá, Mari"; "Cidade"; "Dem mais"; "Santopeia"; "Eu sou um canal"; "tuou"; "vel"; "senora de merecimento"; "Kelem"; "Book" (audiobook?); "deve ser normais" (encerramento); "Valdemar Costa Neto" (mantido de propósito: é a piada com o político).
+
+**Notas:**
+1. **Autoria:** o apresentador é chamado de "Gus" na abertura e fala dos cursos da LinuxTips, por isso ficou como "Gus (apresentador do Papinho Tech, LinuxTips)". As sources solo anteriores do Papinho Tech registram o apresentador como "não identificado pelo nome"; não conciliei as duas atribuições.
+2. **Primeira fonte de carreira e liderança de Valdemar Neto** na wiki. As anteriores eram de arquitetura modular e fluxo com IA.
+3. **Sem contradição** com a wiki. Tensão leve: microsserviços em startup aparecem aqui como erro de trade-off, enquanto o corpus dele propõe arquitetura modular como caminho intermediário. É a mesma posição vista de dois lados.
+4. **Imprecisões:** "90, 80% das startups quebram" sem fonte; "a maioria dos investimentos em IA não teve retorno" sem citar a pesquisa; o MEC "permitiu que edtechs dessem pós" simplifica o quadro regulatório; *Powerful* é atribuído a "ele" (a autora é Patty McCord).
+5. **Pré-existente, fora do escopo:** `wiki/entities/kent-beck.md` tem um link quebrado para `ward-cunningham`.
+
+## [2026-11-30] ingest | Os principais modelos de IA e o que diferencia cada um
+
+**Fonte:** [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]] (raw: `raw/principais-modelos-de-ia-e-o-que-diferencia-cada-um.md`, limpo com text-cleaner a partir da transcrição colada no chat). O vídeo já é em português, então não houve tradução. O patrocínio da AVP (curso de investimentos) e o CTA final para outro vídeo ficaram no raw, como fala do autor. O diff palavra por palavra contra o original deixou só correções de legenda e uma inserção, `[passou]` em "o ChatGPT [passou] por múltiplas gerações".
+
+**Skill:** tech-mentor-ai (`references/ai/llm-providers-2026.md`: panorama de modelos de 2026, open-weight e licenças, comparativo por caso de uso).
+
+**Criados:** [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]], [[wiki/concepts/modelo-vs-produto-de-ia]], [[wiki/entities/perplexity]].
+
+**Tocadas (15 existentes):**
+- **Entities:** openai, google, anthropic, deepseek, meta, xai, midjourney.
+- **Concepts:** llm-large-language-model, aprendizado-multimodal, open-weight-model, alucinacao-llm, janela-de-contexto, criterios-de-selecao-de-provedor-llm, rag-como-ferramenta-de-busca, modelo-por-leverage-tarefa.
+- **Também:** index.md (source, concept e entity novos) e log.md.
+
+**Correções de ASR:**
+- **ChatGPT:** "Chat GPT"/"chat GPT"→ChatGPT; "chat deptou"→ChatGPT [passou]; "GPT3"/"GPT4"/"GPT4O"/"GPT5"/"GPT 5.2"→GPT-3/GPT-4/GPT-4o/GPT-5/GPT-5.2; "GPT4 turbo"→GPT-4 Turbo.
+- **Outros nomes:** "Grock"→Grok; "XAI"→xAI; "Deep Seek"/"deep"/"deepic"/"Deep Six"→DeepSeek; "cloud"→Claude; "Antropic"→Anthropic; "Liama"/"lhama"/"Lema"/"lama"→Llama; "meta"→Meta; "Mid Journey"→Midjourney; "AOVP"→AVP.
+- **IA:** "modelos de a"/"projetos de a"/"pesquisa em A"/"sistemas de A"→IA; "geradas por as"→IAs; "IAS"→IAs.
+- **Outras:** "se entregar diretamente ao ecossistema"→se integrar; "auto desempenho"→alto; "promptes"/"promp"→prompts/prompt; "paraa"→para a; "de como ele está integrado"→E como.
+
+**Ambíguos (literais no raw):** "pode interagir mais rápido a novos acontecimentos" (reagir?); "menos corporativo e mais convencional" (conversacional?).
+
+**Notas:**
+1. **Autoria e data:** o canal não se identifica. O GPT-5.2 tratado como "agora" sugere fim de 2025 ou início de 2026.
+2. **Contra a referência de 2026 da skill:**
+   - O contexto longo como marca do Claude está desatualizado (Gemini tem 1M–2M; Llama 4 Scout, 10M).
+   - O Llama é open-weight com licença comunitária, não "código aberto".
+   - O DeepSeek tem pesos abertos (MIT), o que o vídeo não diz.
+   - A OpenAI também tem modelos open-weight (gpt-oss).
+3. **Conceito novo:** modelo-vs-produto-de-ia nasce da principal confusão do vídeo. ChatGPT, Gemini, Claude, Grok e Perplexity são produtos; GPT e Llama são modelos.
+4. **Omissões:** a abertura promete vídeo, mas não cobre Sora, Veo ou Kling; Qwen, Mistral, GLM e Kimi também ficam de fora.
+5. **Sem contradição** com páginas existentes da wiki.
+
+## [2026-11-30] ingest | OpenTelemetry: o padrão de instrumentação e telemetria (Fabrício Veronez)
+
+**Fonte:** [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]] (raw: `raw/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez.md`, limpo com text-cleaner a partir da transcrição colada no chat). O vídeo já é em português, então não houve tradução. Os CTAs (inscrição, sininho, Formação DevOps Pro) ficaram no raw, como fala do autor. O diff palavra por palavra contra o original deixou só correções de legenda e as inserções `[a]`, `[o]`, `[de]`, `[C]`, `[Jaeger]` (2×) e `[mais]`. Na primeira passada, o diff pegou três ajustes de forma: "[a]s"→"às", "vi[e]r"→"vier", "[mais d]e"→"[mais] de".
+
+**Skill:** tech-mentor-infra (`references/observability/opentelemetry-deep.md`: sinais, SDK, auto-instrumentação, Collector, sampling, correlação, stack Grafana).
+
+**Criados:** [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]], [[wiki/concepts/opentelemetry-collector]].
+
+**Reescrito:** [[wiki/concepts/opentelemetry]]. Era um stub de lint com o aviso "precisa de fonte dedicada"; virou `draft`. As citações anteriores e o Key sources foram preservados.
+
+**Tocadas (10 existentes, além da reescrita):**
+- **Entities:** fabricio-veronez, opentelemetry, prometheus, grafana-labs.
+- **Concepts:** observabilidade, distributed-tracing, auto-instrumentation, logging-estruturado, vendor-lock-in-cloud, microsservicos.
+- **Também:** index.md (source e dois concepts) e log.md.
+
+**Correções de ASR:**
+- **OpenTelemetry:** "Open Telemetry"/"Open Telemet"/"Open Telemity"/"Open Telemit"/"Open Telem"/"openem"/"openemetry"/"o telemetry"→OpenTelemetry.
+- **Nomes:** "Fabrício Veronês"→Veronez (o autor se apresenta pelo nome, e isso confirma a identificação que antes era inferida na entity); "Evops"/"do Evops Pro"→DevOps Pro.
+- **Ferramentas:** "prometeus"/"Prometeus"→Prometheus; "Zabic"→Zabbix; "DataD"→Datadog; "Elastic Steack"→Elastic Stack; "Dana Trace"/"Dyrace"→Dynatrace; "Lock"/"Grafana Lock"→Loki/Grafana Loki; "Eeger"/"Eager"→Jaeger; "noer search"→no Jaeger, Search; "grafal"→Grafana; "Cubernetes"/"Cubernets"/"Cubernet"→Kubernetes.
+- **Jargão:** "SDCAD"/"SD"→SDK(s); "Open Sece"→open source; "C#ARP"→C#; "semantic conversions"→semantic conventions; "expansãos"→spans; "end point"/"endp"→endpoint; "endpace"→endpoint de trace; "Dnet"→.NET; "CCD"→CI/CD.
+- **Comandos e endereços:** "docker compose up D"→`docker compose up -d`; "app.p"→`app.py`; "local host"→localhost; "8.000"/"3.000"→8000/3000.
+- **Outras:** "log 3"→log e trace; "t objetivo"→têm [o] objetivo [de]; "est"→estar; "virar aqui em Explore"→vier.
+
+**Ambíguos (literais no raw):** "implementações de em automações"; "entendeu momento"; "por utilizar"; "app A, app, app" e "app, app" (letras dos apps engolidas); "exibir lá suas informações" (expor?); "se datgorta" (Datadog?); "#RUME".
+
+**Notas:**
+1. **Sobreposição:** é o quarto material da wiki sobre OTel (ver distributed-tracing, otel-sdk, otel-collector-sampling e as duas palestras com Grafana). Este é o mais introdutório. O que ele traz de novo é a separação instrumentação × telemetria e uma demo mínima em Docker Compose.
+2. **Imprecisões frente à referência:** "a melhor forma de instrumentar é via código" ignora a auto-instrumentação zero-code; as semantic conventions não são "principalmente de trace".
+3. **Omissões:** sampling, correlação por trace_id, propagação de contexto (`traceparent`) e configuração do Collector, que o autor adia para outro vídeo e para o curso.
+4. **Não verificado:** estágio de maturidade na CNCF (a skill diz "graduated"); status experimental do SDK de logs em Python.
+5. **Pré-existente, fora do escopo:** `concepts/microsservicos.md` tem um link quebrado para `ddd-strategic`.
+
+## [2026-11-30] ingest | Fazendo um encurtador de URL: do brainstorm ao MVP (Augusto Galego)
+
+**Fonte:** [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]] (raw: `raw/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego.md`, limpo com text-cleaner a partir da transcrição colada no chat). O vídeo já é em português, então não houve tradução. O patrocínio da Abacus ficou no raw, como fala do autor.
+
+**Autoria inferida:** a transcrição não traz o nome do autor. Ela foi atribuída a [[wiki/entities/augusto-galego]] porque o domínio de exemplo é `galego.com` e porque a Abacus é patrocinadora recorrente do canal.
+
+**Diff:** o diff palavra por palavra contra o original deixou só correções de legenda, "ponto" escrito como `.` (em `.save` e `cd ..`) e as inserções `[é]` (2×), `[IA]` (5×), `[dados]`, `[e]`, `[que]`, `[o]` e `[á]`. Na primeira passada, o diff pegou cinco "IA" inseridos sem colchete, um "que" que tinha caído, a ordem invertida de "framework Serverless" e um "a" acrescentado; todos foram corrigidos.
+
+**Skill:** tech-mentor-system-design (`references/system-design-cases.md`, seção URL Shortener: requisitos, estimativas, geração de ID, 301 vs 302, cache).
+
+**Criados:** [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], [[wiki/concepts/encurtador-de-url]] (hub que reúne as três fontes da wiki sobre o caso).
+
+**Tocadas (17 existentes):**
+- **Entities:** augusto-galego, abacus-ai, express, typescript, cloudflare.
+- **Concepts:** hashmap, chave-valor, dados-em-memoria-vs-persistencia, nosql, relational-vs-nosql, dynamodb, aws-lambda, amazon-s3, mvp, validacao-de-entrada, snowflake-id, dados-vs-intuicao.
+- **Também:** index.md (source e concept) e log.md.
+
+**Correções de ASR:**
+- **Nomes:** "scelly draw"→Excalidraw; "ábaco"/"Abacai"/"dacos"/"aba coisa"→Abacus; "deep agent"/"DP antes"→DeepAgent; "Daniel Kunman"→Daniel Kahneman; "Sky Scanner"→Skyscanner; "Cloud Flir"/"Cloud FLIR"→Cloudflare; "view"→Vue; "velt"→Svelte; "NextJS"→Next.js; "Go Lang"/"Goeng"→Golang.
+- **Bancos:** "no SQL"→NoSQL; "Mongo DB"→MongoDB; "Reds"→Redis; "mongo dbads"→MongoDB, Redis; "Dynamo DB"→DynamoDB; "uma SKL Postgres"→um SQL, Postgres; "Bancos de Dasl"→Bancos de [dados] NoSQL; "Jason"→JSON.
+- **Código:** "OD um"→O(1); "em memory"→in memory; "constress"→const express; "App.useus cores"/"cores"/"course"→`app.use(cors)`/cors; "Express.jonjason"→`express.json`; "package.jonjon"→package.json; "process P"→process.env; "mongo urrii"/"Mongo URI"→MONGO_URI; "Mongose"/"Mongus"/"mong"/"mongos"/"monge"→Mongoose; "mongus pon esquema"→`mongoose.Schema`; "skema"→Schema; "Short oral"/"short orel"→shortUrl; "short code"→shortCode; "require true"→required true; "ait"/"a weight"/"uma weight"→await; "ponto den"→`.then`; "match handle"→Math.random; "uu ID"→UUID; "short ID"→shortid; "os ódio"→o Zod; "no direct"→o redirect; "hard codeed"/"hard code"→hardcoded/hardcode; "copy perf"→copy path; "dot"→dotenv.
+- **Ferramentas:** "MPM"/"mpm"→npm; "Typeescript"/"Typecript"→TypeScript; "pur"→puro; "monoriple"→monorepo; "git ignore"→.gitignore; "nodeem modules"→node_modules; "Env"→.env; "MKJ/MKG"→mkdir; "docker run D"→`docker run -d`; "porte"→port; "local host"→localhost; "3.000"→3000.
+- **Infra:** "lambda/sverless"/"barra e serviless"→Lambda/serverless; "lambidda"→Lambda; "afli"→WAF; "capt"→captcha; "uma spada"→uma SPA, dá.
+- **Outras:** "em cortadores"/"incutador"→encurtador(es); "incutador GRL"→encurtador de URL; "RL"→URL; "inscre"→insere; "inspiração"→expiração; "algos"→algo; "tererei"→teria; "Hand redirection"→handle redirection; "types"→typos; "shortner"→shortener; "encortar"→encurtar; "Aá"→A IA; "AA"→IA; "ll"→LLM.
+
+**Ambíguos (literais no raw):** "todos os hites"; "meu sistema de minha intuição" (Sistema 1?); "Com a subscription de ó dele"; "10 link na descrição"; "FI do Python" (FastAPI?); "front change"; "Ele acha um pouquinho mais simples"; "Coloqui"; "E ponto do"; "imputar"; "um original e o real"; "É pon"; "W rec"; "Short rail requirement pors"; "depar"; "Fail to short URL"; "url.ai"; "Shorter"; "npm express" (sem `install`).
+
+**Notas:**
+1. **Hub novo:** encurtador-de-url liga as três fontes sobre o caso (processo, decisões de escala, MVP). Não há contradição entre elas; diferem no nível.
+2. **Contra a referência da skill:**
+   - Sem cache (o caso de referência resolve cerca de 95% dos redirects no Redis).
+   - Sem discussão de 301 vs 302.
+   - Geração de ID por `Math.random`/shortid, sem Base62 nem Snowflake.
+   - "1 milhão de requests em 15 s no Lambda" ignora as cotas de concorrência.
+3. **Data provável:** abril ou maio de 2025 ("a gente tá em 2025", GPT-4.1 "acabou de lançar").
+
+## [2026-11-30] ingest | Construindo um mini chatbot com a API da OpenAI e a Vercel AI SDK (Diego Fernandes)
+
+**Fonte:** [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]] (raw: `raw/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes.md`, limpo com text-cleaner a partir da transcrição colada no chat). O vídeo já é em português, então não houve tradução.
+
+**Ruído removido:** marcações `[Música]` (6×), as entidades HTML `&amp;` (viraram `&`) e um `</div>` solto no fim. As quebras de linha da legenda foram desfeitas em parágrafos, com `##` por etapa do tutorial. O diff palavra por palavra (feito contra o original sem esse ruído) deixou só correções de legenda. Na primeira passada, ele pegou três acréscimos meus ("se", "a", "uma"); os três foram revertidos para o literal.
+
+**Skill:** tech-mentor-ai (`references/ai/ai-agent-sdks-2026.md`: Vercel AI SDK como "padrão de fato" para chat/streaming; `agents-orchestration.md`; `llm-product-engineering.md`: streaming e TTFT).
+
+**Criados:** [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], [[wiki/concepts/design-by-copy-and-paste]].
+
+**Tocadas (15 existentes):**
+- **Entities:** vercel-ai-sdk, diego-fernandes, rocketseat, vercel, openai, radix-ui, react.
+- **Concepts:** component-library, time-to-first-token, server-sent-events, system-prompt-arquitetura, rag-tres-etapas, embedding-vectors, busca-semantica, modelo-vs-produto-de-ia.
+- **Também:** index.md (source e concept) e log.md.
+
+**Correções de ASR:**
+- **Vercel e pacotes:** "Versal"/"Person.ai"→Vercel; "versão" (3×, quando se refere à empresa)→Vercel; "PennyAI" (como destino do pagamento)→OpenAI; "pennyai-ed"→`openai-edge`; o primeiro pacote, "openai", virou `ai` (correção contextual: a descrição que vem logo depois é a do pacote `ai`, e a seguinte é a do `openai-edge`); "openai/react"→`ai/react`; "OpenAI Stream"/"Stream Text Response"→`OpenAIStream`/`StreamingTextResponse`.
+- **Next.js e React:** "Wilson Client"→`"use client"`; "cliente de componente(s)"→client component; "roads"→route; "ed"→edge; "ética"→Edge; "porta"→porte; "ou penai underlineko"→`OPENAI_API_KEY`.
+- **shadcn/ui:** "Shaden"/"Chat Shaden UI"/"ChatUI"/"Chat UI"→shadcn/ui; "Command Cake"→cmdk; "Will"→ui; "componentes.json"→components.json; "piano dele de alex/chat-ui/latest"→`pnpm dlx shadcn-ui@latest`; "useStyling"→scroll-area; "ChatContent"→CardContent.
+- **Outras:** "Copyla"→Copilot; "PN"→pnpm; "Slate" (nas opções do create-next-app)→ESLint; "Global CSS"→globals.css; "no futuro" (o rodapé do card)→no footer; "fonte bold"→font-bold; "peixes"→pixels; "aos APIs"→às APIs; "po"→pô.
+
+**Ambíguos (literais no raw):**
+- **Nomes e trechos:** "Jupyter Notebook" (o projeto se chama Jupiter); "PR" (P&R?); "no Cloud"; "Spectrum", "Collection" (componentes do Radix); "designer do Niro" (Paco Coursey; Linear?); "not Packet dependency"; "o dia upload de vídeos".
+- **Configuração:** "X state"; "@/barrelibol"/"componentes, barrelibol" (lib? ui?); "nessa GIF"; "classe screen"; "por dia que eu já criei... queria com um novo e-mail"; "em ponto lua" (.env.local?); "apelar de OpenAI".
+- **Hook e rota:** "sobre a wider"; "sendMessage", "render", "handleInput" (nomes reais em 2023: handleSubmit/handleInputChange); "Avatar aí por todo radix"; "esse radio"; "cachorro, assim"; "Watson na comportamento... dentro da eaina"; "esse de cada verso".
+- **O trecho "Rocketseat"** onde o contexto indica Vercel ("a DX que a Rocketseat traz em tudo que eles produzem", "a Rocketseat não tem nenhum custo em cima") ficou literal, porque trocar a empresa não é correção de grafia. Está sinalizado em Open Questions da source.
+
+**Notas:**
+1. **Data provável:** meados de 2023 (SDK "disponibilizada algumas semanas atrás"; GPT-3.5 Turbo como padrão; Next 13).
+2. **API desatualizada:** `openai-edge`, `OpenAIStream`, `StreamingTextResponse` e `useChat` em `ai/react` foram substituídos por provedores `@ai-sdk/*`, `streamText` e `@ai-sdk/react`. Está registrado na entity vercel-ai-sdk.
+3. **Lacunas do tutorial:** rota `/api/chat` sem autenticação nem rate limit (risco de custo); histórico sem limite de contexto; "não substituível" para system message ignora prompt injection.
+4. **Sem entity shadcn-ui:** a page component-library já tem o alias "shadcn". O modelo de distribuição ficou no concept design-by-copy-and-paste.
+5. **Sem contradição** com páginas existentes da wiki.
+
+## [2026-11-30] ingest | Jev: o modelo que não escreve, só decide (Páscoa Dev)
+
+**Fonte:** [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]] (raw: `raw/jev-saida-tipada-e-confianca-calibrada-pascoa-dev.md`, limpo com text-cleaner a partir da transcrição colada no chat). O vídeo já é em português, então não houve tradução. O diff palavra por palavra contra o original deixou só correções de legenda, o "x" de multiplicação escrito como `×` e inserções entre colchetes (`[como]`, `[2]`, `[1]`, `[vai]`, `[em]` 2×, `[é]` 3×, `[da]` 2×, `[tem]`, `[o]` 2×, `[faz]`, `[vezes]`). Na primeira passada, o diff pegou um "que" duplicado que eu tinha removido e um "a" (= "é") que tinha virado colchete; os dois foram restaurados.
+
+**Skill:** tech-mentor-ai (`references/ai/constrained-decoding.md`: formato garantido por construção também em LLMs; `model-routing-selection.md`; `alignment-training.md`: RLHF).
+
+**Pesquisa externa:** uma WebSearch padrão sobre a calibração do Jev. Os resultados são preprints do arXiv de 2026 e um post do Towards Data Science, sem revisão por pares. Estão citados com URL na source e no concept calibracao-de-probabilidade.
+
+**Criados:** [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]], [[wiki/concepts/calibracao-de-probabilidade]], [[wiki/concepts/tornar-estados-invalidos-irrepresentaveis]].
+
+**Tocadas (15 existentes):**
+- **Entities:** jev, typesafe-ai.
+- **Concepts:** system-one-model, perguntas-tipadas-choice-score-noul, rlcd, zero-erro-de-schema-nao-e-correcao-semantica, saida-estruturada-llm, jev-para-ramificar-llm-para-ler, prompt-injection, alucinacao-llm, bajulacao-llm, paradoxo-de-jevons, sistema-de-tipos, dados-vs-intuicao, roteamento-automatico-de-modelo.
+- **Também:** index.md (source e dois concepts) e log.md.
+
+**Correções de ASR:**
+- **Jev:** "Jeev"/"JVA"/"JV"/"Jev"/"Jeff"/"GEV"/"G"/"J"/"Jave"/"Jav"/"Jever"/"JEV"→Jev; "Java" (1×, onde o contexto é o modelo: "o que que o Java faz")→Jev. "javeiro"/"Java" como linguagem foram mantidos.
+- **LLMs e empresas:** "LMS"/"LM"/"Lelem"/"Elm"/"Elam"→LLM(s); "Llarece"→LLM parece; "TypeSe"/"Typeesfe"/"TypeS"/"TypeSfe"→TypeSafe; "Chat GPT"→ChatGPT; "cloud"/"Cloud"/"Cláudio"→Claude; "o Antropic"→a Anthropic.
+- **Conceitos:** "system um"/"system one"/"System One"/"sistema um"→System 1; "system do"→System 2; "Caneman"→Kahneman; "RR"→RL; "no"/"nul"/"nu"→Noul.
+- **Nomes e linguagens:** "William Stalin Javonds"→William Stanley Jevons; "cotling"/"cotlin"→Kotlin; "escala"→Scala.
+- **IA:** "de A"/"de a" (4×)→IA; "iá"→IA; "IAI Native"→AI Native.
+- **Jargão:** "parte"→parse; "run time"/"runime"→runtime; "thold"→threshold; "AP kis"→API keys; "repole"→repo; "promp"/"prompzinho"→prompt/promptzinho.
+- **Outras:** "tor de cabeça"→dor de cabeça; "foncal"→funcional; "vaientar"→vai aceitar; "deveram"→deveriam; "tm"→têm; "avelhados"→avaliados; "saí da"→saída; "deseninho"→desenhinho; "ambigos"/"ambiguo"→ambíguo(s); "paraa"→para a.
+
+**Ambíguos (literais no raw):**
+- **Números:** "3 a 329 segundos"; "70 mundos"; "402 centavos de dólar"; "009" e "04"; "um ben aqui de 36".
+- **Nomes e saudações:** "MVS", "Maves", "Mova Dev", "vada", "Devis" (variações de "Nova Devs"?); "Lia"/"Laia" (reprodução open source); "o Reb"; "Fable, Astro, GPT" (LLMs de fronteira).
+- **Trechos:** "o N ali" (any?); "o chat aptorne"; "do te mostrando"; "pra gente ter a intenção"; "reinforcement learning assistind nota"; "calibrated a decision"; "se uma pessoa... você vê o rosto"; "o System 1, tipo um".
+
+**Notas:**
+1. **Autoria:** canal "Páscoa Dev". Outra fonte da wiki registra "Vinícius (canal Pascoad)"; provavelmente é o mesmo canal (não confirmado).
+2. **Tensão com a wiki:** a source anterior do Código Fonte TV e as pages do Jev aceitavam a calibração como afirmação do fornecedor. A pesquisa externa mostra resultados mistos: superconfiança num cenário e empate com uma baseline clássica. A ressalva foi registrada em entities/jev e no novo concept calibracao-de-probabilidade.
+3. **Exagero do vídeo:** "LLM devolve texto livre e exige parse/retry" ignora structured outputs e constrained decoding. A vantagem real do Jev é calibração + latência + custo, não o formato.
+4. **Confusão conceitual:** "calibrado ⇒ alucina menos" mistura detectar o erro com reduzi-lo.

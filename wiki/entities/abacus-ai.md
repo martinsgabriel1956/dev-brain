@@ -3,8 +3,8 @@ type: entity
 title: "Abacus.AI"
 aliases: ["Abacus", "Abacus AI"]
 date_created: 2026-07-31
-date_updated: 2026-08-17
-source_count: 6
+date_updated: 2026-11-30
+source_count: 7
 tags: [abacus, model-routing, ai-gateway, ferramenta, cli, agent-farm]
 skill: tech-mentor-ai
 status: stub
@@ -37,6 +37,10 @@ Segundo [[wiki/sources/cqrs-e-event-sourcing-explicado-na-pratica]] (também blo
 
 **Confiança:** bloco de patrocínio explícito — comparação unilateral (não há evidência de que o prompt ao ChatGPT tenha sido otimizado da mesma forma), tratar como demonstração comercial, não benchmark independente.
 
+## Patrocínio no Vídeo do Encurtador de URL
+
+Em [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], a Abacus aparece em três usos: chat com GPT-4.1 para checar opções de persistência; DeepAgent buscando voos num browser isolado ("dentro de um ambiente controlado"), com a ideia de deixar rodando em background; e o editor baseado no VS Code, cujo agente gera o front-end do MVP. O autor diz que é "mais barato que todos os outros concorrentes", afirmação de patrocinador sem comparação.
+
 ## Key Sources
 
 - [[wiki/sources/gestao-de-custo-velocidade-modelos-de-ia-fable-sol]]
@@ -45,3 +49,4 @@ Segundo [[wiki/sources/cqrs-e-event-sourcing-explicado-na-pratica]] (também blo
 - [[wiki/sources/ninguem-mais-revisa-codigo-ia-migracao-review-galego]] — patrocínio: Custom Router roteando entre Fable/GPT 5.6 Sol/Gemini 3.5/Química por dificuldade/velocidade, plugável no Claude Code/OpenCode
 - [[wiki/sources/comandos-basicos-linux-todo-dev-precisa-conhecer-galego]] — patrocínio: agregador de múltiplas IAs (GPT 5.5, Claude Opus 4.8, Fable 5) em subscription única "ZI" por $10/mês, com IDE, Agent Sessions e hospedagem
 - [[wiki/sources/harness-explicado-function-calling-hag-evals]] — patrocínio: CLI própria estilo Claude Code por ~$10/mês, chat com Nano Banana Pro/2 e Opus 4.7 por mais ~$10/mês, e feature "agent swarm" que lança múltiplos agentes em paralelo para tarefas complexas
+- [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: patrocinadora: chat GPT-4.1, DeepAgent, editor com agente

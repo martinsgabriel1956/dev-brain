@@ -3,8 +3,8 @@ type: concept
 title: "Extreme Programming (XP)"
 aliases: ["xp", "programação extrema"]
 date_created: 2026-08-23
-date_updated: 2026-11-05
-source_count: 7
+date_updated: 2026-11-30
+source_count: 8
 tags: [extreme-programming, kent-beck, agile, historia, craftsmanship]
 skill: tech-mentor-testing
 status: stub
@@ -58,6 +58,10 @@ Fonte primária isolada: [[wiki/sources/ixp-industrial-xp-xunitpatterns]] (verbe
 
 O mesmo post diz que essas práticas nascem entre programadores experientes e não ajudam uma equipe novata, o que contrasta com a recomendação de XP para iniciantes registrada acima. A tensão está detalhada na página da fonte.
 
+## Recomendado Como Leitura Para Sênior+
+
+[[wiki/entities/valdemar-neto]] indica o livro de XP como a primeira leitura para quem quer chegar a sênior+: "livro de 160 páginas que vai mudar [a] carreira", que muda a mentalidade de que software precisa ser engessado ([[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]).
+
 ## Key Sources
 
 - [[wiki/sources/c3-martin-fowler]]
@@ -67,3 +71,4 @@ O mesmo post diz que essas práticas nascem entre programadores experientes e n�
 - [[wiki/sources/ixp-industrial-xp-xunitpatterns]] — verbete de glossário do mesmo site, isolando a definição de Industrial XP (IXP) como variante de escala do XP, criada por Joshua Kerievsky
 - [[wiki/sources/agilidade-manifesto-agil-fabio-akita]] — recomenda XP (não Scrum) como ponto de partida para iniciantes; Kent Beck e Ward Cunningham como criadores, no contexto dos 17 signatários do manifesto de 2001
 - [[wiki/sources/agile-a-verdade-por-tras-do-metodo-akita]] — Scrum não inclui as práticas de XP; práticas não ajudariam equipe novata (tensão com a recomendação a iniciantes)
+- [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]: primeira leitura do roadmap sênior+

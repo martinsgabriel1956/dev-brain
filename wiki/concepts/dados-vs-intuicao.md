@@ -3,8 +3,8 @@ type: concept
 title: "Dados vs Intuição"
 aliases: ["data vs intuition", "HiPPO effect", "HIPPO", "experimento vs opinião"]
 date_created: 2026-04-22
-date_updated: 2026-04-22
-source_count: 1
+date_updated: 2026-11-30
+source_count: 3
 tags: [tomada-de-decisão, dados, experimentação, produto, cultura]
 skill: tech-mentor-leadership
 status: stable
@@ -51,6 +51,16 @@ O experimento custava pouco. A decisão sem dados custaria a feature inteira.
 - [[wiki/concepts/principio-da-inversao]] — hábito ruim nº 1: nunca questionar líderes
 - [[wiki/concepts/feature-flags]] — habilita experimentos seguros em produção
 
+## Sistema 1 Propõe, Sistema 2 Corrige
+
+Em [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], a intuição ("Sistema 1", com referência a Kahneman) sugere hashmap. O raciocínio deliberado identifica a falha (memória volátil), e uma pesquisa com IA confirma a escolha antes de implementar.
+
+## Kahneman Aplicado a Modelos de IA
+
+Em [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]], System 1 e System 2 servem para separar modelos que decidem num reflexo (tipo [[wiki/entities/jev]]) de modelos que raciocinam passo a passo (LLMs).
+
 ## Key Sources
 
 - [[wiki/sources/principio-da-inversao-programador]]
+- [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: intuição de hashmap corrigida por raciocínio e pesquisa
+- [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]]: System 1/2 como critério para escolher modelo

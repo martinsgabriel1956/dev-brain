@@ -3,8 +3,8 @@ type: concept
 title: "System Prompt (Arquitetura)"
 aliases: ["system prompt", "prompt escondido", "instrucoes ocultas llm"]
 date_created: 2026-06-02
-date_updated: 2026-09-30
-source_count: 4
+date_updated: 2026-11-30
+source_count: 5
 tags: [system-prompt, harness, context-window, rules, skills, mcp]
 skill: tech-mentor-ai
 status: stable
@@ -71,9 +71,14 @@ response = client.responses.create(
 
 O system prompt é o "coração" do agente segundo [[wiki/sources/versionamento-de-prompts-reprodutibilidade-rollback-metadados-golden-dataset]]: mudar uma palavra altera o comportamento, então cada versão deve ser registrada com modelo e temperatura ([[wiki/concepts/versionamento-de-prompt]]).
 
+## System Message Para Fixar Formato
+
+Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], o problema citado é o usuário pedir "me retorne em Markdown" numa interface que não renderiza Markdown. A solução indicada é fixar o formato no system message, "um comportamento não substituível". Ressalva: prompt injection consegue sobrepor o system prompt, então formato e segurança precisam de validação na saída também.
+
 ## Key Sources
 
 - [[wiki/sources/formacao-ia-devs-aula-01-context-harness-engineering]]
 - [[wiki/sources/formacao-ia-devs-aula-02-rules]]
 - [[wiki/sources/cs50-2026-semana-0-representacao-dados-algoritmos-scratch]] — demo mínima sem harness: `instructions` (system prompt) vs. `input` (user prompt) via Responses API da OpenAI
 - [[wiki/sources/versionamento-de-prompts-reprodutibilidade-rollback-metadados-golden-dataset]] — system prompt como artefato versionado
+- [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: system message para formato; "não substituível" é otimista

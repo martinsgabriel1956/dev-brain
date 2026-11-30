@@ -3,8 +3,8 @@ type: concept
 title: "LLM (Large Language Model)"
 aliases: ["LLM", "large language model", "modelo de linguagem grande"]
 date_created: 2026-10-14
-date_updated: 2026-11-24
-source_count: 4
+date_updated: 2026-11-30
+source_count: 5
 tags: [ia, llm, llm-fundamentals, transformers, probabilistico]
 skill: tech-mentor-ai
 status: draft
@@ -34,9 +34,14 @@ Em [[wiki/sources/frontpush-ia-o-que-voce-deve-saber-de-ia]], [[wiki/entities/na
 
 [[wiki/sources/frontpush-ia-o-que-sao-as-llms]] usa a mesma definição ("modelos gigantescos de Deep Learning baseados em Transformers treinados em enormes volumes de texto") e resume: "ela prevê o próximo token. Só isso. Mas em escala gigantesca. Feito pra 'cuspir' texto". Os quatro pilares do slide são tokens, contexto, attention e parâmetros. A metáfora do "tradutor" entre o deep learning ("o árabe") e as pessoas vale para a interface, não para a arquitetura: o LLM *é* o deep learning, e não uma camada sobre outro modelo. A aula também afirma que o modelo ajusta pesos quando o usuário aponta um erro, o que está errado ([[wiki/concepts/bajulacao-llm]]).
 
+## Modelo Não É o Produto
+
+Comparações populares de "modelos de IA" ([[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]) misturam LLMs (GPT, Llama, DeepSeek) com produtos construídos sobre eles (ChatGPT, Perplexity, Grok no X) e com geradores de imagem (Midjourney). Ver [[wiki/concepts/modelo-vs-produto-de-ia]].
+
 ## Key Sources
 
 - [[wiki/sources/10-conceitos-fundamentais-ia-moderna-bernardo-lobato]]
 - [[wiki/sources/frontpush-ia-o-que-voce-deve-saber-de-ia]]: FrontPUSH, módulo de IA, parte 1: próxima palavra e "não pensa, nem sente"
 - [[wiki/sources/frontpush-ia-o-que-sao-as-llms]]: FrontPUSH, módulo de IA, parte 2: definição, fluxo do prompt à resposta e quatro pilares
 - [[wiki/sources/frontpush-ia-o-que-acontece-no-backstage-da-ia]]: FrontPUSH, módulo de IA, parte 3: o "Jarvis do Homem de Ferro"; abreviações e regionalismos (Sul × Nordeste) como o que a LLM precisa entender
+- [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]: mapa popular de LLMs misturando modelo e produto

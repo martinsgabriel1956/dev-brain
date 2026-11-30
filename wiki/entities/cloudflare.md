@@ -3,8 +3,8 @@ type: entity
 title: "Cloudflare"
 aliases: ["cloudflare"]
 date_created: 2026-09-29
-date_updated: 2026-11-19
-source_count: 3
+date_updated: 2026-11-30
+source_count: 4
 tags: [organizacao, cdn, seguranca, bot-detection]
 skill: tech-mentor-security
 status: stub
@@ -22,8 +22,13 @@ Permite regras de rate limit por características da requisição (caminho da UR
 
 Em [[wiki/sources/frontpush-cache-e-cdn-css-js-inline-incorporado-externo]], o "CDN ou arquivo local" é tratado como escolha entre o seu servidor em São Paulo e uma CDN de bibliotecas. Com o site atrás da Cloudflare (ou Vercel, Netlify), o arquivo local também sai do ponto de presença mais próximo.
 
+## Cloudflare Pages Como Opção de Deploy
+
+Em [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], [[wiki/entities/augusto-galego]] cita Cloudflare R2 e Pages ("eu nunca usei") como alternativa ao S3 para servir o front-end estático do encurtador.
+
 ## Key sources
 
 - [[wiki/sources/historia-do-captcha-do-teste-de-turing-ao-turnstile]]
 - [[wiki/sources/rate-limit-arquitetura-onde-aplicar-estado-compartilhado-bernardo-lobato]] — regras de rate limit na borda
 - [[wiki/sources/frontpush-cache-e-cdn-css-js-inline-incorporado-externo]]: FrontPUSH, otimização aula 02: CDN na frente do site
+- [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: Pages como opção para front-end estático

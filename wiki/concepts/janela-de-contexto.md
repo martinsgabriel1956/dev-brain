@@ -3,8 +3,8 @@ type: concept
 title: "Janela de Contexto"
 aliases: ["context window", "context length", "janela de tokens"]
 date_created: 2026-05-18
-date_updated: 2026-11-24
-source_count: 12
+date_updated: 2026-11-30
+source_count: 13
 tags: [llm, tokens, agentes-ia, llmops]
 skill: tech-mentor-ai
 status: draft
@@ -76,6 +76,10 @@ Janela de 128k tokens não equivale a 128k palavras: a razão tokens/palavra var
 
 [[wiki/sources/frontpush-ia-o-que-sao-as-llms]] define contexto como "toda a informação que a IA consegue 'enxergar' naquele momento" (pilar 2) e explica a perda em chats longos: o contexto "vai aumentando" e é "enxugado". A fala diz que um contexto grande "estoura a quantidade de parâmetros". O limite, porém, é a janela, medida em tokens; os parâmetros são os pesos fixos do modelo, e o próprio slide separa os dois pilares.
 
+## Contexto Longo Como "Característica Marcante" do Claude: Desatualizado
+
+Em [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]], lidar com documentos muito longos aparece como a característica mais marcante do Claude. `[skill: tech-mentor-ai]` Em 2026, o Claude tem 200K tokens (1M em beta), o Gemini 1M a 2M e o Llama 4 Scout 10M. O tamanho do contexto deixou de ser diferencial de um único fornecedor.
+
 ## Key Sources
 
 - [[wiki/sources/fluxo-completo-feature-com-ia-design-doc-worktrees-valdemar-neto]] — meta de 30% e percentuais observados na demonstração
@@ -93,3 +97,4 @@ Janela de 128k tokens não equivale a 128k palavras: a razão tokens/palavra var
 ## Key sources (adição 2026-10-07)
 
 - [[wiki/sources/engenharia-de-contexto-write-select-compress-isolate-felipe-fagundes]] — tese: o problema é o que entra na janela, não o tamanho; janela maior não resolve
+- [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]: contexto longo deixou de ser diferencial de um fornecedor

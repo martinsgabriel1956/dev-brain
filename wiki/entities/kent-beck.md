@@ -3,8 +3,8 @@ type: entity
 title: "Kent Beck"
 aliases: ["kent beck"]
 date_created: 2026-07-09
-date_updated: 2026-09-21
-source_count: 14
+date_updated: 2026-11-30
+source_count: 15
 tags: [autor, tdd, extreme-programming, design-incremental, junit, xunit, yagni]
 skill: tech-mentor-testing
 status: stub
@@ -68,6 +68,10 @@ Em [[wiki/sources/agilidade-manifesto-agil-fabio-akita]], citado como um dos 17 
 
 A citação "invest in the design of the system every day" foi atribuída a Beck na palestra-fonte, mas a obra exata não foi identificada durante aquela ingestão — provavelmente de *Tidy First?*, como sugere a citação equivalente em [[wiki/sources/cognitive-debt-margaret-storey]], a confirmar em ingestão futura que leia o livro diretamente.
 
+## *Extreme Programming* Como Primeira Leitura do Roadmap Sênior+
+
+[[wiki/entities/valdemar-neto]] põe o livro de XP ("160 páginas") como primeira leitura para quem quer sair de sênior para sênior+. O motivo: trata software como processo que muda, e o risco é não conseguir se adaptar. Ele parafraseia uma citação do livro sem lembrar o fim ([[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]).
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -83,3 +87,4 @@ A citação "invest in the design of the system every day" foi atribuída a Beck
 - [[wiki/sources/ia-paradoxo-de-jevons-camada-de-abstracao-futuro-do-programador]] — anedota do pai programador assembly migrando para C; tweet "90% desvalorizado / 10% mil vezes mais valioso"
 - [[wiki/sources/agilidade-manifesto-agil-fabio-akita]] — signatário do manifesto de 2001; criador do XP com Ward Cunningham, recomendado como ponto de partida para iniciantes em vez do Scrum
 - [[wiki/sources/pluggable-behavior-xunitpatterns]] — autor de *Smalltalk Best Practice Patterns* [SBPP], origem do padrão Pluggable Behavior citado (sem definição) em [[wiki/sources/testcase-object-xunitpatterns]]
+- [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]: XP como primeira leitura do roadmap sênior+

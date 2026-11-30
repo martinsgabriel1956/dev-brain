@@ -3,8 +3,8 @@ type: entity
 title: "Meta"
 aliases: ["Facebook", "Meta Platforms"]
 date_created: 2026-07-16
-date_updated: 2026-11-25
-source_count: 17
+date_updated: 2026-11-30
+source_count: 18
 tags: [empresa, demissao, ai-washing, era-agentica, graphql, api-design, ci-cd, deploy]
 skill: tech-mentor-ai
 status: stub
@@ -52,6 +52,10 @@ Em [[wiki/sources/frontpush-google-pagespeed-core-web-vitals-acessibilidade-meta
 
 A 3.4 de *A Philosophy of Software Design* usa o Facebook como exemplo de startup tática: o lema "Mova-se rápido e quebre as coisas" e commits em produção na primeira semana deram autonomia aos engenheiros, mas deixaram a base instável, difícil de entender e com poucos testes e comentários. A empresa trocou o lema por "Mova-se rápido com uma infraestrutura sólida". [[wiki/entities/john-ousterhout]] ressalva que o código deles provavelmente não é pior que a média das startups, só mais visível ([[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]).
 
+## Llama Como Modelo Base
+
+O vídeo [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]] descreve o Llama como "a tecnologia base por trás de muitas ferramentas de IA", não um chatbot para o consumidor, e diz que vários chatbots online são variações dele. Chama o Llama de "código aberto", o que é impreciso: é [[wiki/concepts/open-weight-model|open-weight]] sob a Llama Community License `[skill: tech-mentor-ai]`.
+
 ## Key Sources
 
 - [[wiki/sources/frontpush-conceitos-gerais-react-interface-dinamica-spa-virtual-dom-jsx]]: React aula 03 do FrontPUSH: Facebook como criador do React
@@ -69,6 +73,7 @@ A 3.4 de *A Philosophy of Software Design* usa o Facebook como exemplo de startu
 - [[wiki/sources/big-techs-salarios-vagas-processo-de-aplicacao]] — FANG; rumor de codebase excelente
 - [[wiki/sources/frontpush-google-pagespeed-core-web-vitals-acessibilidade-meta-tags]]: FrontPUSH, otimização aula 05: Open Graph do Facebook
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: Facebook como exemplo de cultura tática ("move fast and break things")
+- [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]: Llama como modelo base; "código aberto" impreciso
 
 ## Facebook como origem do React
 

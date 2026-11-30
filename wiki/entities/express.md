@@ -3,8 +3,8 @@ type: entity
 title: "Express"
 aliases: ["Express.js", "express", "ExpressJS"]
 date_created: 2026-11-16
-date_updated: 2026-11-16
-source_count: 10
+date_updated: 2026-11-30
+source_count: 11
 tags: [nodejs, backend, framework, http, javascript]
 skill: lang-dynamic
 status: stub
@@ -60,6 +60,10 @@ Em [[wiki/sources/jstack-criando-o-servidor-http]]: "o Express não implementa n
 
 Em [[wiki/sources/jstack-criando-a-primeira-rota-da-api]], o 404 imita "aquele formatinho que o Express usa muito": "Cannot GET /asd". O Express gera isso no handler final, com o texto escapado em HTML.
 
+## Servidor de um Encurtador de URL em JS Puro
+
+No MVP de [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], o Express serve `POST /api/shorten` e `GET /:shortUrl` com `cors` e `express.json`. O autor nota que num Lambda com o framework Serverless o Express seria dispensável e que usá-lo é só conveniência local. `res.redirect` responde 302 por padrão `[external, não verificado nesta sessão]`.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-4-back-end-node-express-nunjucks-ecoleta]]: servidor, rotas GET, `express.static` e integração com Nunjucks (Express 4, 2020)
@@ -72,3 +76,4 @@ Em [[wiki/sources/jstack-criando-a-primeira-rota-da-api]], o 404 imita "aquele f
 - [[wiki/sources/nlw-2-diego-fernandes-dia-2-api-rest-node-express-knex-proffy]]: NLW #2, Diego, dia 2: API do Proffy
 - [[wiki/sources/jstack-criando-o-servidor-http]]: Express como framework sobre o http; curso começa sem ele
 - [[wiki/sources/jstack-criando-a-primeira-rota-da-api]]: formato "Cannot GET /" imitado
+- [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: API do encurtador com cors/express.json; dispensável no Lambda

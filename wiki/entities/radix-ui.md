@@ -3,8 +3,8 @@ type: entity
 title: "Radix UI"
 aliases: ["radix", "@radix-ui", "radix primitives"]
 date_created: 2026-06-11
-date_updated: 2026-06-11
-source_count: 1
+date_updated: 2026-11-30
+source_count: 2
 tags: [frontend, component-library, headless, acessibilidade, design]
 skill: tech-mentor-frontend
 status: stable
@@ -39,6 +39,11 @@ Biblioteca CSS-in-JS criada pela mesma equipe. Descontinuada após a aquisição
 - [[wiki/entities/pedro-duarte]] — co-criador
 - [[wiki/concepts/design-engineer]] — Radix é ferramenta frequente em projetos de Design Engineers
 
+## Base do shadcn/ui num Tutorial de Chatbot
+
+Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], o Radix aparece como "componentes não estilizados que trazem funcionamento", instalado automaticamente quando o CLI do shadcn/ui copia um componente ([[wiki/concepts/design-by-copy-and-paste]]).
+
 ## Key Sources
 
 - [[wiki/sources/design-first-vs-code-first-referencias]]
+- [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: instalado por baixo do shadcn/ui

@@ -3,8 +3,8 @@ type: concept
 title: "Critérios de Seleção de Provedor de LLM"
 aliases: ["avaliar provedor openrouter","tabela de provedores"]
 date_created: 2026-09-30
-date_updated: 2026-09-30
-source_count: 1
+date_updated: 2026-11-30
+source_count: 2
 tags: [tech-mentor-ai, openrouter, selecao-de-provedor, trade-off, llm]
 skill: tech-mentor-ai
 status: draft
@@ -28,6 +28,11 @@ Regra do autor: não existe bala de prata; o critério depende do problema. O re
 
 [skill: tech-mentor-ai] Complementos não citados no vídeo: medir com evals próprios (`references/ai/production-evals.md`, LLM benchmarking de providers) e observar P90/P99, não só média.
 
+## Escolha por Objetivo (Visão do Consumidor)
+
+O vídeo [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]] organiza a escolha por objetivo: produtividade (ChatGPT, Gemini), texto longo (Claude), raciocínio técnico (DeepSeek), base para construir (Llama), pesquisa com fonte (Perplexity), tempo real (Grok), imagem (Midjourney). Para quem constrói sistemas, os critérios técnicos (custo, contexto, licença, latência) se aplicam ao modelo, e boa parte das diferenças do vídeo está no produto ([[wiki/concepts/modelo-vs-produto-de-ia]]).
+
 ## Key sources
 
 - [[wiki/sources/openrouter-como-profissional-provedores-quantizacao-retencao-fallback-ronald-hulk]]
+- [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]: escolha por objetivo na visão do consumidor

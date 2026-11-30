@@ -3,8 +3,8 @@ type: concept
 title: "Mentoria Técnica"
 aliases: ["mentoring", "mentorar júniors", "replicar conhecimento"]
 date_created: 2026-04-22
-date_updated: 2026-09-30
-source_count: 12
+date_updated: 2026-11-30
+source_count: 13
 tags: [carreira, mentoria, liderança, júnior, cultura, crescimento]
 skill: tech-mentor-leadership
 status: stable
@@ -89,6 +89,10 @@ Falta de tempo, não má vontade, costuma ser a causa de comentários secos ou p
 
 [[wiki/entities/andre-casciotti]] inclui, no perfil esperado de sênior, ajudar quem está abaixo a subir, não "dando chinelada" mas ensinando, guiando e mostrando o caminho. Ver [[wiki/concepts/subniveis-de-senioridade]].
 
+## Mentoria Informal Como Liderança Técnica Sem Cargo
+
+Em [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]], [[wiki/entities/valdemar-neto]] trata ajudar as pessoas em volta como liderança técnica, mesmo sem título: compartilhar conteúdo, ajudar no setup de IA, revisar bem pull requests. No nível staff, mentorar alguém para liderar um projeto (e deixar o crédito com a pessoa) é o que forma o time. Ver [[wiki/concepts/promocao-prematura-a-tech-lead]].
+
 ## Key Sources
 
 - [[wiki/sources/desenvolvedor-acima-da-media-10-itens]]
@@ -103,3 +107,4 @@ Falta de tempo, não má vontade, costuma ser a causa de comentários secos ou p
 - [[wiki/sources/sobre-ser-gerente-fabio-akita]] — criar sucessor interno como pré-requisito para o sênior assumir novo projeto; ausência disso transforma mentoria em gargalo estrutural
 - [[wiki/sources/como-fazer-perguntas-certas-ciclo-de-2-horas]] — perguntar bem como contrapartida do mentorado
 - [[wiki/sources/como-ser-promovido-dev-jogar-o-jogo-da-carreira-andre-casciotti]]
+- [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]: mentoria informal como liderança sem cargo; deixar o crédito com o mentorado

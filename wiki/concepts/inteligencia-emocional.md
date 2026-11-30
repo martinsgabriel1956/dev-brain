@@ -3,8 +3,8 @@ type: concept
 title: "Inteligência Emocional"
 aliases: ["IE", "EQ", "emotional intelligence", "maturidade emocional"]
 date_created: 2026-05-19
-date_updated: 2026-11-22
-source_count: 5
+date_updated: 2026-11-30
+source_count: 6
 tags: [soft-skills, inteligencia-emocional, carreira, resiliência, liderança]
 skill: tech-mentor-leadership
 status: stable
@@ -62,6 +62,10 @@ Um caso concreto de IE em ação: separar "meu código foi reprovado" de "eu fui
 
 A [[wiki/sources/frontpush-monetizacao-freelancer-profissional-t-shaped-autoconhecimento-vantagens|aula 03 do módulo Monetização e Freelancer]] lista inteligência emocional entre as vantagens do perfil T-shaped: saber "do que você é bom" deixa a pessoa "mais flexível, com menos rigidez", reduz a frustração e permite admitir "eu não sou bom o suficiente nessa área" para delegar.
 
+## IE + Controle de Ego Como Habilidade Mais Subestimada de um Tech Lead
+
+Para [[wiki/entities/valdemar-neto]], a habilidade mais subestimada é a combinação de inteligência emocional com controle de ego. Ela permite desapegar de ser quem resolve tudo, pôr outra pessoa para liderar e mentorá-la. O antipadrão: na crise, a gestão chama o mais experiente, ele resolve e "ninguém aprendeu nada". Também aparece no dev tóxico: dosar a energia, dar feedback claro e investir no resto do time ([[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]). Ver [[wiki/concepts/disagree-and-commit]].
+
 ## Key Sources
 
 - [[wiki/sources/frontpush-monetizacao-freelancer-profissional-t-shaped-autoconhecimento-vantagens]]: T-shaped como autoconhecimento; flexibilidade e delegação
@@ -69,3 +73,4 @@ A [[wiki/sources/frontpush-monetizacao-freelancer-profissional-t-shaped-autoconh
 - [[wiki/sources/soft-skills-carreira-tecnologia-eduarda]]
 - [[wiki/sources/como-nao-ser-humilhado-no-primeiro-code-review]] — não tornar pessoal os comentários de code review
 - [[wiki/sources/marco-bruno-3-dicas-vaga-junior]] — não se defender nem prometer melhoria na hora ao receber feedback de entrevista
+- [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]: IE + controle de ego como habilidade mais subestimada; formar e ficar dispensável

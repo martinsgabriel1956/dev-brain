@@ -3,8 +3,8 @@ type: concept
 title: "Bajulação em LLMs (Sycophancy)"
 aliases: ["sycophancy", "bajulação", "você tem razão", "concordância excessiva do modelo"]
 date_created: 2026-11-24
-date_updated: 2026-11-24
-source_count: 1
+date_updated: 2026-11-30
+source_count: 2
 tags: [llm, sycophancy, alinhamento, rlhf, confiabilidade]
 skill: tech-mentor-ai
 status: stub
@@ -26,6 +26,11 @@ Não é o modelo "aprendendo" com a correção. Na inferência os pesos estão c
 
 Concordar não prova que a correção estava certa. Em código, o "você tem razão" pode vir acompanhado de uma nova [[wiki/concepts/alucinacao-llm|alucinação]]; verifique com teste, não com a resposta do modelo.
 
+## Confiança Aprendida Por Aprovação
+
+Em [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]], a explicação para leigos é que o RLHF ensina o LLM a soar confiante porque as pessoas clicam "aprovo" em respostas confiantes. É a mesma raiz da bajulação, só que na confiança declarada.
+
 ## Key Sources
 
 - [[wiki/sources/frontpush-ia-o-que-sao-as-llms]]: FrontPUSH, módulo de IA, parte 2: o "você tem razão" do ChatGPT lido como ajuste de pesos
+- [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]]: RLHF ensina a soar confiante

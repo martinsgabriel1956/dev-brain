@@ -3,8 +3,8 @@ type: concept
 title: "Microsserviços"
 aliases: ["microsservicos", "microservices", "arquitetura de microsserviços", "decomposição por domínio"]
 date_created: 2026-07-24
-date_updated: 2026-11-03
-source_count: 37
+date_updated: 2026-11-30
+source_count: 38
 tags: [microsservicos, arquitetura, bounded-context, distributed-monolith, circuit-breaker, resiliencia]
 skill: tech-mentor-backend
 status: draft
@@ -134,6 +134,10 @@ Microsserviço com dependência síncrona externa é [[wiki/concepts/monolito-di
 
 Para [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]], microsserviços levaram a [[wiki/concepts/programacao-orientada-a-objetos|POO]] um degrau abaixo: ela pode ser útil dentro de cada serviço, mas não precisa organizar o sistema distribuído. É uma tese sem dados.
 
+## Observabilidade Como Pré-Requisito
+
+Na demo de [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]], uma cadeia de três serviços com falhas e latência aleatórias só é diagnosticável com traces (onde falhou), métricas (quanto) e logs (o quê). Mais serviços significam mais necessidade de instrumentação padronizada ([[wiki/concepts/opentelemetry]]).
+
 ## Key Sources
 
 - [[wiki/sources/microsservicos-historia-soa-esb-bernardo-lobato]] — origem histórica (Peter Rogers 2005, SOA/ESB como contraponto, "Microservices — Java, the Unix Way" 2012), três requisitos práticos (standalone, deploy independente, funcionalidade útil), e o desafio de capacitação de time como diferença entre projetos que dão certo e os que fracassam
@@ -177,3 +181,4 @@ Para [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-loba
 - [[wiki/sources/arquitetura-orientada-a-eventos-luiz-gago-faria-otavio-santana-eduardo-macris]] — EDA preserva a independência de roadmap dos microsserviços; banco compartilhado a destrói ([[wiki/concepts/eda-de-fachada]])
 - [[wiki/sources/load-balancer-como-funciona-algoritmos-health-check-nginx-haproxy]] — exemplo de serviço de pedidos (orders) com 3–50 instâncias atrás de um LB, invisíveis ao cliente
 - [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]] — microsserviços como ponto em que a POO ficou dentro do serviço
+- [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]]: cadeia de serviços só diagnosticável com os três sinais

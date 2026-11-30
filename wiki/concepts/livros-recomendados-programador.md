@@ -3,8 +3,8 @@ type: concept
 title: "Livros Recomendados Para Programador"
 aliases: ["livros de programação", "biblioteca do dev", "clean code vs refactoring"]
 date_created: 2026-07-10
-date_updated: 2026-09-29
-source_count: 7
+date_updated: 2026-11-30
+source_count: 8
 tags: [carreira, aprendizado, recursos, livros]
 skill: tech-mentor-leadership
 status: stub
@@ -46,6 +46,10 @@ O contraste deliberado entre Clean Code (ressalva) e Refactoring (endosso pleno)
 
 [[wiki/sources/o-que-estudar-vale-a-pena-aprender-programar-com-ia]] endossa *Designing Data-Intensive Applications* ([[wiki/entities/martin-kleppmann|Kleppmann]]) como leitura em andamento — a autora nunca havia lido antes desta ingestão, então é recomendação prospectiva, não testada. Confirma o mesmo peso já dado ao livro em [[wiki/concepts/arquitetura-de-software]] ("o livro que separa júnior de sênior" nesse tema): streaming de eventos, multitenancy, joins, shuffling, locks, transações em banco, índices, snapshots — conteúdo voltado a escala de enterprise (a fonte cita Itaú, Mercado Livre, Nubank, iFood como referência de porte). A mesma fonte também recomenda ler o blog de [[wiki/entities/martin-fowler]] continuamente (não um livro único, mas artigos avulsos sobre event-driven architecture, monolitos, microsserviços, divisão de responsabilidade) e o blog **Serverless Land** da AWS para arquiteturas serverless/distribuídas `[external, sem página dedicada nesta ingestão]` — ambos como hábito de estudo contínuo, não itens de uma lista fechada.
 
+## Roadmap Sênior+ de Valdemar Neto
+
+Em [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]], [[wiki/entities/valdemar-neto]] lista para sênior+: *Extreme Programming* ([[wiki/entities/kent-beck]]), *The Staff Engineer's Path*, *O Projeto Fênix*, *Designing Data-Intensive Applications* ([[wiki/entities/martin-kleppmann]], "melhor livro técnico da atualidade") e, para lidar com dev tóxico, *Powerful*. Também cita *Creative Selection* e *The Hard Thing About Hard Things*. A ressalva dele: ler o livro em vez de pedir resumo à IA. É a terceira fonte da wiki endossando DDIA.
+
 ## Key sources
 
 - [[wiki/sources/o-que-estudar-vale-a-pena-aprender-programar-com-ia]] — segunda fonte independente endossando *Designing Data-Intensive Applications*; recomenda também o blog de Martin Fowler e o Serverless Land (AWS) como hábito contínuo de estudo
@@ -55,3 +59,4 @@ O contraste deliberado entre Clean Code (ressalva) e Refactoring (endosso pleno)
 - [[wiki/sources/refatoracao-pragmatic-programmer-martin-fowler-2a-edicao]]
 - [[wiki/sources/busca-binaria-fila-protocolos-atendimento-live-coding]] — *Entendendo Algoritmos* citado e lido ao vivo como material de apoio para ensinar busca binária
 - [[wiki/sources/ordenacao-selection-quicksort-bubble-sort-live-coding]] — capítulos de Selection Sort (com o exemplo de artistas/plays) e Quicksort de *Entendendo Algoritmos* lidos ao vivo, incluindo o quadro ilustrativo de tempos de execução a 10 ops/s
+- [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]: roadmap sênior+: XP, Staff Engineer's Path, Projeto Fênix, DDIA
