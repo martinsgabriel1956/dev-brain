@@ -62,4 +62,15 @@ assert not any("wiki/sources/x" in r["content"] for r in db.search(fake_embed(["
 run()
 assert db.get_conn().execute("select count(*) from documents_fts where documents_fts match 'splice'").fetchone()[0] == 0
 
+# changing the embedding model re-embeds every file once; an unchanged model re-embeds nothing
+calls = []
+real_ingest_file = ingest.ingest_file
+ingest.ingest_file = lambda path, source: calls.append(real_ingest_file(path, source)) or calls[-1]
+run()
+assert calls == [None], calls  # wiki/a.md unchanged, model unchanged
+config.EMBEDDING_MODEL, calls[:] = "outro-modelo", []
+run()
+assert calls == [1], calls  # wiped and re-embedded
+assert db.get_conn().execute("select value from meta where key = 'embedding_model'").fetchone()[0] == "outro-modelo"
+
 print("ok")

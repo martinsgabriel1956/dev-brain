@@ -9,6 +9,7 @@ from starlette.responses import PlainTextResponse
 
 import config
 import db
+import ingest
 import learning
 
 # FastMCP only accepts localhost Host headers by default (DNS rebinding protection);
@@ -41,12 +42,16 @@ def search_wiki(query: str, top_k: int = 5) -> str:
 
 @mcp.tool()
 def get_page(page: str) -> str:
-    """Return a full wiki page (frontmatter + body), e.g. 'imutabilidade', 'concepts/imutabilidade'
-    or a source path returned by search_wiki. Use it to read a concept in full before teaching or quizzing it."""
+    """Return a full page as text: any source search_wiki returns (wiki/... or raw/..., including PDFs and EPUBs)
+    or a wiki shorthand like 'imutabilidade' / 'concepts/imutabilidade'. Use it to read a concept in full
+    before teaching or quizzing it."""
     path = learning.resolve_page(page)
     if path is None:
-        raise ValueError(f"página não encontrada na wiki: {page}")
-    return path.read_text(encoding="utf-8")
+        raise ValueError(f"página não encontrada em wiki/ nem em raw/: {page}")
+    text = ingest.extract_text(path)
+    if not text:
+        raise ValueError(f"{page} não tem texto extraível (ex.: PDF só de imagens, sem OCR)")
+    return text
 
 
 @mcp.tool()

@@ -83,6 +83,9 @@ def main() -> None:
     if args.source in ("raw", "all"):
         roots.append(pathlib.Path(config.RAW_ROOT).resolve())
 
+    if db.ensure_embedding_model(config.EMBEDDING_MODEL):
+        print(f"  embedding model changed to {config.EMBEDDING_MODEL}: re-embedding everything", file=sys.stderr)
+
     changed = unchanged = total_chunks = 0
     for root in roots:
         if not root.exists():  # never prune a whole tree just because it isn't checked out
