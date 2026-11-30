@@ -7,8 +7,9 @@ MCP server que expõe busca RAG (Retrieval-Augmented Generation) sobre a wiki pe
 1. Um script de ingestão lê os arquivos `.md`/`.pdf`/`.epub` de `wiki/` e `raw/`, quebra o texto em chunks, gera embeddings via API da OpenAI e grava tudo num arquivo SQLite (`brain.db`) com a extensão `sqlite-vec`. É incremental: arquivos com o mesmo SHA-256 da última execução são pulados e arquivos apagados do disco saem do banco.
 2. O servidor MCP expõe `search_wiki(query, top_k)`, que embeda a pergunta recebida e faz uma busca por similaridade de cosseno no SQLite (`vec_distance_cosine`), retornando os trechos mais relevantes com a fonte, e `get_page(page)`, que devolve uma página inteira da wiki.
 3. **Learning Engine** (revisão espaçada): cada página de `wiki/concepts/` é um cartão. `record_review(concept, grade)` registra como você se saiu (0–5) e agenda a próxima revisão com SM-2; `next_reviews(limit)` lista o que venceu hoje. Um conceito entra no deck na primeira vez que é revisado. As perguntas são escritas pela LLM do client a partir da página (`get_page`); o servidor só guarda o agendamento.
-4. Quem gera a resposta final em linguagem natural é a LLM do client que chamou a tool (Claude Web, Code, etc.) — o servidor não gera texto, só recupera contexto. É RAG puro, sem geração no lado do servidor.
-5. O endpoint HTTP é protegido por um bearer token (`ORACLE_API_KEY`) — sem ele, todo request recebe 401.
+4. **Tutor:** a metodologia de ensino vive em `instructions.md` e é enviada a todo client no momento da conexão (campo `instructions` do MCP), então Claude, ChatGPT, Codex e Gemini seguem o mesmo método sem cada um ter seu system prompt. Dois prompts MCP iniciam sessões prontas: `revisar` (revisões vencidas) e `estudar(tema)`; no Claude Code aparecem como `/mcp__oracle__revisar` e `/mcp__oracle__estudar`. Editou o `.md`? `sudo systemctl restart oracle`.
+5. Quem gera a resposta final em linguagem natural é a LLM do client que chamou a tool (Claude Web, Code, etc.) — o servidor não gera texto, só recupera contexto. É RAG puro, sem geração no lado do servidor.
+6. O endpoint HTTP é protegido por um bearer token (`ORACLE_API_KEY`) — sem ele, todo request recebe 401.
 
 ## Decisões e motivações
 
@@ -37,8 +38,9 @@ oracle/
   db.py            # SQLite + sqlite-vec: schema, troca atômica de chunks por fonte, busca
   chunking.py      # quebra de texto em chunks com overlap (tiktoken)
   ingest.py        # ingestão incremental: wiki/ e raw/ -> embeddings -> brain.db
+  instructions.md  # metodologia do tutor, enviada aos clients via MCP instructions
   learning.py      # Learning Engine: SM-2, tabela reviews, resolução segura de páginas da wiki
-  server.py        # servidor MCP (FastMCP): search_wiki, get_page, next_reviews, record_review
+  server.py        # servidor MCP (FastMCP): tools search_wiki, get_page, next_reviews, record_review; prompts revisar, estudar
   test_ingest.py   # self-check sem rede: python test_ingest.py
   test_learning.py # self-check sem rede: python test_learning.py
   .env.example     # variáveis necessárias
@@ -261,6 +263,5 @@ Esses arquivos ficam na própria VPS: protegem contra erro e corrupção, não c
 
 ## Próximos passos
 
-- Pedagogia do tutor nas `instructions` do servidor, para todos os clients seguirem a mesma metodologia.
 - Qualidade da busca: headings como contexto dos chunks e FTS5 + vetor (busca híbrida).
 - Se o token único virar um problema (mais de um usuário/client), migrar para um token por client ou OAuth.
