@@ -3,8 +3,8 @@
     python eval_search.py            # hit@1, hit@5 and MRR per mode (vector, keyword, hybrid)
     python eval_search.py -k 10
 
-A question "hits" when a chunk from one of its expected pages shows up in the top k chunks, which is
-what search_wiki hands the client. Read-only on the DB; embeds the questions in one OpenAI call.
+A question "hits" when one of its expected pages is among the top k results. Results are distinct
+pages (best chunk of each), as search_wiki hands them to the client. Read-only on the DB; embeds the questions in one OpenAI call.
 """
 import argparse
 import json
@@ -26,7 +26,7 @@ def embed(texts: list[str]) -> list[list[float]]:
 
 
 def first_hit(sources: list[str], expect: set[str]) -> int | None:
-    """1-based rank of the first chunk from an expected page, None if absent."""
+    """1-based rank of the first expected page, None if absent."""
     return next((i + 1 for i, s in enumerate(sources) if s in expect), None)
 
 
@@ -39,8 +39,8 @@ def load_questions(path: pathlib.Path) -> list[dict]:
 
 
 def top_pages(sources: list[str], n: int = 3) -> list[str]:
-    """First n distinct pages in ranking order (several chunks of one page count once)."""
-    return list(dict.fromkeys(sources))[:n]
+    """First n pages in ranking order (rankings are already one entry per page)."""
+    return sources[:n]
 
 
 PRODUCTION = "produção"  # what search_wiki does by default: hybrid over wiki/ only
@@ -60,10 +60,13 @@ def evaluate(questions: list[dict], embeddings: list[list[float]]) -> tuple[dict
             by_vector, by_keyword = db.rank_vector(emb, POOL), db.rank_keyword(q["q"], POOL)
             wiki = db.fuse(db.rank_vector(emb, POOL, db.WIKI_ONLY), db.rank_keyword(q["q"], POOL, db.WIKI_ONLY))
             ranked = {
-                "vetor": db.sources_of(by_vector),
-                "palavra-chave": db.sources_of(by_keyword),
-                "híbrida c/ raw": db.sources_of(db.fuse(by_vector, by_keyword)[:POOL]),
-                PRODUCTION: db.sources_of(wiki[:POOL]),
+                mode: db.sources_of(db.distinct_pages(ids, POOL))  # one entry per page, like search()
+                for mode, ids in (
+                    ("vetor", by_vector),
+                    ("palavra-chave", by_keyword),
+                    ("híbrida c/ raw", db.fuse(by_vector, by_keyword)),
+                    (PRODUCTION, wiki),
+                )
             }
         for mode, sources in ranked.items():
             ranks[mode].append(first_hit(sources, expect))

@@ -209,6 +209,20 @@ def sources_of(ids: list[int]) -> list[str]:
     return [rows[i] for i in ids]
 
 
+def distinct_pages(ids: list[int], k: int) -> list[int]:
+    """First k ids from k different pages, in ranking order. A long page matching well would
+    otherwise fill several of the k slots; the client can get_page for the rest of it."""
+    seen: set[str] = set()
+    out: list[int] = []
+    for doc_id, source in zip(ids, sources_of(ids)):
+        if source not in seen:
+            seen.add(source)
+            out.append(doc_id)
+            if len(out) == k:
+                break
+    return out
+
+
 # raw/ transcripts duplicate their wiki/sources/ summaries and, being longer and more repetitive,
 # crowded the wiki out of the top results. Measured with eval_search.py: hit@5 88% -> 96% wiki-only.
 WIKI_ONLY = "wiki/"
@@ -220,7 +234,7 @@ def search(embedding: list[float], query: str, k: int = 5, pool: int = 50, prefi
     Only wiki/ by default; prefix='' searches raw/ transcripts too."""
     with read_snapshot() as c:
         by_vector, by_keyword = rank_vector(embedding, pool, prefix), rank_keyword(query, pool, prefix)
-        top = fuse(by_vector, by_keyword)[:k]
+        top = distinct_pages(fuse(by_vector, by_keyword), k)
         rows = {
             r[0]: r for r in c.execute(
                 f"select id, source, content from documents where id in ({','.join('?' * len(top))})", top
