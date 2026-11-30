@@ -3,8 +3,8 @@ type: entity
 title: "Anthropic"
 aliases: ["Anthropic", "Antrópica"]
 date_created: 2026-06-02
-date_updated: 2026-11-24
-source_count: 39
+date_updated: 2026-11-30
+source_count: 40
 tags: [anthropic, claude, llm, harness, mcp, ia-para-devs, custo-de-ia, loop-engineering, claude-tag, slack, memory-layers, prompt-caching]
 skill: tech-mentor-ai
 status: stable
@@ -134,6 +134,10 @@ A documentação do Claude Code é a fonte declarada das dicas em [[wiki/sources
 
 Em [[wiki/sources/frontpush-ia-o-que-sao-as-llms]], "o modelo Mythos lá da Anthropic" aparece como "o novo modelo que saiu", exemplo de que as IAs melhoram a cada versão. [external] Claude Mythos Preview, anunciado em abril de 2026 com acesso restrito (confiança média, sem fetch).
 
+## Claude no Imaginário Popular: Segurança e Textos Longos
+
+O vídeo de divulgação [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]] resume o Claude como foco em segurança e alinhamento, respostas "mais calmas e organizadas" em textos longos e capacidade de processar documentos muito longos. A ressalva `[skill: tech-mentor-ai]`: em 2026 o contexto do Claude (200K, 1M em beta) é menor que o do Gemini (1M a 2M) e o do Llama 4 Scout (10M), e o diferencial técnico que a referência destaca é uso de ferramentas e fluxos agênticos.
+
 ## Key Sources
 
 - [[wiki/sources/code-was-never-the-hard-part-reacao-lucas-montana]] — previsão de Dario Amodei sobre fim do código manual em ~6 meses, e hipótese não verificada de acesso interno antecipado a modelos mais avançados
@@ -186,3 +190,4 @@ Citada em [[wiki/sources/5-modelos-economicos-para-vender-servicos-de-ia-ronald-
 ## Key sources (adição 2026-10-26)
 
 - [[wiki/sources/anthropic-code-review-por-agentes-sete-camadas]] — pipeline interno de revisão: ~30 mil mudanças/dia em setembro, ~90% escritas e revisadas pelo Claude, sete camadas, `REVIEW.md`, classificador de risco e evals de incidentes (números do post lidos de segunda mão). Ver [[wiki/concepts/revisao-em-camadas-queijo-suico]].
+- [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]: Claude visto como seguro, bom em texto longo e documento grande

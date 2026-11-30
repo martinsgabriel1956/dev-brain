@@ -3,8 +3,8 @@ type: concept
 title: "Modelo Open Weight"
 aliases: ["open weight","pesos abertos"]
 date_created: 2026-09-30
-date_updated: 2026-09-30
-source_count: 1
+date_updated: 2026-11-30
+source_count: 2
 tags: [tech-mentor-ai, open-weight, llm, inferencia]
 skill: tech-mentor-ai
 status: stub
@@ -18,6 +18,11 @@ Nota: "open weight" não implica licença permissiva nem código de treino abert
 
 Relacionados: [[wiki/concepts/quantizacao-de-llm]], [[wiki/concepts/pool-de-provedores-llm]], [[wiki/concepts/corrida-preco-qualidade-llm]].
 
+## Llama Chamado de "Código Aberto"
+
+Erro comum em divulgação ([[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]): chamar o Llama de "código aberto". `[skill: tech-mentor-ai]` A licença Llama 4 Community é gratuita até 700M usuários ativos mensais, exige acordo acima disso e a marca "Built with Llama". Para uso irrestrito, a referência indica modelos Apache 2.0 (Gemma 4, Qwen3.5). DeepSeek V3.2 sai sob MIT.
+
 ## Key sources
 
 - [[wiki/sources/openrouter-como-profissional-provedores-quantizacao-retencao-fallback-ronald-hulk]]
+- [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]: Llama chamado de "código aberto"; licença comunitária, não OSI

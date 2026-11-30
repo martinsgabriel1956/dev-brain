@@ -3,8 +3,8 @@ type: entity
 title: "Google"
 aliases: ["Google DeepMind", "Gemini"]
 date_created: 2026-07-03
-date_updated: 2026-11-25
-source_count: 51
+date_updated: 2026-11-30
+source_count: 52
 tags: [google, gemini, llm, storage, organização]
 skill: tech-mentor-ai
 status: stub
@@ -130,6 +130,10 @@ Em [[wiki/sources/aula-bonus-artigo-salarios-invisiveis-galego]], um L6 do Googl
 
 A 3.4 de *A Philosophy of Software Design* cita Google e VMware como empresas que cresceram na mesma época do Facebook com cultura estratégica, com ênfase em código de qualidade e bom design, e que por isso tinham poucas concorrentes na disputa por talento ([[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]], [[wiki/concepts/programacao-tatica-vs-estrategica]]).
 
+## Gemini: Integração com o Ecossistema Como Diferencial
+
+Para o vídeo [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]], o diferencial do Gemini é a integração com Gmail, Docs, Sheets e Search, além de vir embutido no Android, com informação em tempo real via infraestrutura da Google. A multimodalidade também é citada, mas não é exclusividade. O diferencial defensável aí é de distribuição e produto, não de modelo ([[wiki/concepts/modelo-vs-produto-de-ia]]).
+
 ## Key Sources
 
 - [[wiki/sources/mainframe-as-a-service-casas-bahia-sulamerica-kyndryl]] — Google Cloud entre os hyperscalers do imaginário de nuvem
@@ -195,6 +199,7 @@ Em [[wiki/sources/frontpush-propriedade-animation-parte-2-curvas-cubic-bezier-ed
 - [[wiki/sources/frontpush-otimizacao-de-imagens-mobile-desktop-classes-mixin]]: FrontPUSH, otimização aula 04: aviso de tamanho de imagem
 - [[wiki/sources/frontpush-google-pagespeed-core-web-vitals-acessibilidade-meta-tags]]: FrontPUSH, otimização aula 05: notas do PageSpeed e rastreamento
 - [[wiki/sources/aula-bonus-artigo-salarios-invisiveis-galego]] — TC de um L6 no Brasil segundo o Levels.fyi
+- [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]: Gemini integrado a Gmail/Docs/Android e com tempo real
 
 ## Google como empregador: faixa salarial e vagas no Brasil
 

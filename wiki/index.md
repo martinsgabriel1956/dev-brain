@@ -57,6 +57,7 @@ date_updated: 2026-11-30
 | [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]] | Semana 14, vídeo 01 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 11,5 min): `reduce(fn, inicial)` com callback (acumulado, atual, índice, array); `[1..5]` dá 1, 3, 6, 10, 15; sem inicial o primeiro item vira o acumulado; letras viram o nome; `reduceRight` inverte. "Retornam um número" vale só para a demo; `[].reduce` sem inicial lança TypeError; objetos pedem inicial; ordem importa em `-` e `**`; semana 14 inferida |
 | [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]] | Semana 14, vídeo 02 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 10,5 min): `indexOf(valor, início)` dá o índice ou -1 (`[1..5].indexOf(3)` é 2; letras de "Daciuk"); checar com `> -1` porque 0 é índice; `lastIndexOf` procura do fim mas devolve o índice normal; `Array.isArray` porque `typeof []` é `'object'`. `indexOf` usa `===` e não acha `NaN` (`includes` acha); início negativo; legenda cola "2" nos índices |
 | [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]] | Papinho Tech com [[wiki/entities/valdemar-neto\|Valdemar Neto]] ([[wiki/entities/tech-leads-club\|Tech Leads Club]]): liderança técnica é prática, não cargo; quem mais quer ser tech lead é o pleno, e sem referências nem tempo livre a [[wiki/concepts/promocao-prematura-a-tech-lead\|promoção prematura]] vira burnout; IE + controle de ego para formar os outros e virar staff ("impacto entre times"); [[wiki/concepts/disagree-and-commit\|disagree and commit]] por convicção; teste e maturidade de entrega antes de arquitetura; over engineering só contra métricas acordadas; decidir por escrito; IA não conserta fluxo nem cultura (meça antes); pós/MBA de 400h não protege; livros XP, Staff Engineer's Path, Projeto Fênix, DDIA |
+| [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]] | Vídeo de divulgação (canal não identificado): ChatGPT por gerações (GPT-3.5 a GPT-5.2), Gemini pelo ecossistema Google, Claude por segurança e texto longo, DeepSeek por raciocínio e eficiência, Llama como modelo base, [[wiki/entities/perplexity\|Perplexity]] como busca com citações, Grok pelo tempo real via X, Midjourney por imagem. Mistura [[wiki/concepts/modelo-vs-produto-de-ia\|modelo e produto]], chama Llama de "código aberto" e trata como exclusivo o que já é comum (multimodal, contexto longo) |
 | [[wiki/sources/javascript-ninja-arrays-propriedade-length]] | Semana 7, vídeo 02 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 11 min): [[wiki/concepts/array\|array]] como objeto embutido com propriedades e métodos; `length` dá "a quantidade de itens"; array com string, `null`, `true`, objeto e função; percurso de trás para frente com `while` e `qtd = array.length`, de `array[qtd--]` (lê o 5, `undefined`, e pula o 0) até `array[--qtd]` (4 a 0); `array[3].bola` dá "azul"; anuncia métodos. `length` é maior índice + 1, não contagem; `array[-1]` é `undefined` (use `at(-1)`); `null.bola` lança TypeError |
 | [[wiki/sources/javascript-ninja-operador-modulo]] | Semana 7, vídeo 01 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 9 min): o [[wiki/concepts/operadores-aritmeticos-javascript\|operador %]] devolve o resto da divisão (bolas e carros, `5 % 2` é 1); par quando `n % 2 === 0`; pares de 0 a 20 com `while`, com off-by-one (`<= 20`) e um erro ao vivo (incremento antes do teste mostra os ímpares); "você vai errar"; anuncia arrays como "objetos disfarçados". `%` é resto, não módulo (`-13 % 2` dá -1); com fração não é inteiro; `n += 2` dispensa o `%` |
 | [[wiki/sources/javascript-ninja-estrutura-de-repeticao-while]] | Semana 6, vídeo 02 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 9,5 min): primeira [[wiki/concepts/estruturas-de-repeticao-javascript\|estrutura de repetição]]; `while (cond)` converte em booleano e repete "enquanto esse valor for verdadeiro"; contador de 0 a 9; `while (true)` trava o navegador; 0 na condição não entra (`0 == false`); contador descendente com `counter--` no corpo (10 a 1) e na condição (9 a 0); desafio 6 com o mesmo fluxo de fork. O "último retorno" é o valor de conclusão; `> 0` é mais seguro que truthy; `counter--` testa o valor antigo e termina em -1; faltam `do...while`, `break`, `continue` |
@@ -1152,6 +1153,12 @@ date_updated: 2026-11-30
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Os principais modelos de IA e o que diferencia cada um (2026-11-30)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/modelo-vs-produto-de-ia]] | Modelo (pesos) ≠ produto (busca, integrações, memória, tom); comparações populares misturam os dois; "tempo real" é ferramenta do produto, não treino; para construir sistema, escolha o modelo e refaça a camada de produto |
 
 ### Papinho Tech com Valdemar Neto: sênior+ e tech lead (2026-11-30)
 
@@ -4465,6 +4472,12 @@ date_updated: 2026-11-30
 | [[wiki/concepts/ami]] | Imagem/SO da EC2; obrigatória sem launch_template |
 
 ## Entities
+
+### Os principais modelos de IA e o que diferencia cada um (2026-11-30)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/perplexity]] | Busca com IA que cita fontes; produto que orquestra modelos (padrão RAG de busca), não modelo de fundação |
 
 - [[wiki/entities/fernando-daciuk]] — instrutor do curso JavaScript Ninja ("Fernanda Gentil" na legenda)
 - [[wiki/entities/javascript-ninja]] — curso de JavaScript de Fernando Daciuk, era ES5 (não confundir com o Lapa Ninja)

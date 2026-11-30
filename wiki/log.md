@@ -17089,3 +17089,35 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 3. **Sem contradição** com a wiki. Tensão leve: microsserviços em startup aparecem aqui como erro de trade-off, enquanto o corpus dele propõe arquitetura modular como caminho intermediário. É a mesma posição vista de dois lados.
 4. **Imprecisões:** "90, 80% das startups quebram" sem fonte; "a maioria dos investimentos em IA não teve retorno" sem citar a pesquisa; o MEC "permitiu que edtechs dessem pós" simplifica o quadro regulatório; *Powerful* é atribuído a "ele" (a autora é Patty McCord).
 5. **Pré-existente, fora do escopo:** `wiki/entities/kent-beck.md` tem um link quebrado para `ward-cunningham`.
+
+## [2026-11-30] ingest | Os principais modelos de IA e o que diferencia cada um
+
+**Fonte:** [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]] (raw: `raw/principais-modelos-de-ia-e-o-que-diferencia-cada-um.md`, limpo com text-cleaner a partir da transcrição colada no chat). O vídeo já é em português, então não houve tradução. O patrocínio da AVP (curso de investimentos) e o CTA final para outro vídeo ficaram no raw, como fala do autor. O diff palavra por palavra contra o original deixou só correções de legenda e uma inserção, `[passou]` em "o ChatGPT [passou] por múltiplas gerações".
+
+**Skill:** tech-mentor-ai (`references/ai/llm-providers-2026.md`: panorama de modelos de 2026, open-weight e licenças, comparativo por caso de uso).
+
+**Criados:** [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]], [[wiki/concepts/modelo-vs-produto-de-ia]], [[wiki/entities/perplexity]].
+
+**Tocadas (15 existentes):**
+- **Entities:** openai, google, anthropic, deepseek, meta, xai, midjourney.
+- **Concepts:** llm-large-language-model, aprendizado-multimodal, open-weight-model, alucinacao-llm, janela-de-contexto, criterios-de-selecao-de-provedor-llm, rag-como-ferramenta-de-busca, modelo-por-leverage-tarefa.
+- **Também:** index.md (source, concept e entity novos) e log.md.
+
+**Correções de ASR:**
+- **ChatGPT:** "Chat GPT"/"chat GPT"→ChatGPT; "chat deptou"→ChatGPT [passou]; "GPT3"/"GPT4"/"GPT4O"/"GPT5"/"GPT 5.2"→GPT-3/GPT-4/GPT-4o/GPT-5/GPT-5.2; "GPT4 turbo"→GPT-4 Turbo.
+- **Outros nomes:** "Grock"→Grok; "XAI"→xAI; "Deep Seek"/"deep"/"deepic"/"Deep Six"→DeepSeek; "cloud"→Claude; "Antropic"→Anthropic; "Liama"/"lhama"/"Lema"/"lama"→Llama; "meta"→Meta; "Mid Journey"→Midjourney; "AOVP"→AVP.
+- **IA:** "modelos de a"/"projetos de a"/"pesquisa em A"/"sistemas de A"→IA; "geradas por as"→IAs; "IAS"→IAs.
+- **Outras:** "se entregar diretamente ao ecossistema"→se integrar; "auto desempenho"→alto; "promptes"/"promp"→prompts/prompt; "paraa"→para a; "de como ele está integrado"→E como.
+
+**Ambíguos (literais no raw):** "pode interagir mais rápido a novos acontecimentos" (reagir?); "menos corporativo e mais convencional" (conversacional?).
+
+**Notas:**
+1. **Autoria e data:** o canal não se identifica. O GPT-5.2 tratado como "agora" sugere fim de 2025 ou início de 2026.
+2. **Contra a referência de 2026 da skill:**
+   - O contexto longo como marca do Claude está desatualizado (Gemini tem 1M–2M; Llama 4 Scout, 10M).
+   - O Llama é open-weight com licença comunitária, não "código aberto".
+   - O DeepSeek tem pesos abertos (MIT), o que o vídeo não diz.
+   - A OpenAI também tem modelos open-weight (gpt-oss).
+3. **Conceito novo:** modelo-vs-produto-de-ia nasce da principal confusão do vídeo. ChatGPT, Gemini, Claude, Grok e Perplexity são produtos; GPT e Llama são modelos.
+4. **Omissões:** a abertura promete vídeo, mas não cobre Sora, Veo ou Kling; Qwen, Mistral, GLM e Kimi também ficam de fora.
+5. **Sem contradição** com páginas existentes da wiki.
