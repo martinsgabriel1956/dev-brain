@@ -4,7 +4,7 @@ title: "Vercel"
 aliases: ["Vercel"]
 date_created: 2026-07-28
 date_updated: 2026-11-30
-source_count: 9
+source_count: 10
 tags: [tech-mentor-ai, harness, tool-call, deploy, serverless]
 skill: tech-mentor-ai
 status: stub
@@ -32,6 +32,10 @@ Em [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-eco
 
 Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], a [[wiki/entities/vercel-ai-sdk]] é apresentada semanas após o lançamento, com a rota rodando no runtime Edge ("muito mais rápido que o Node", sobretudo no boot). `[external, não verificado nesta sessão]` Mais tarde a Vercel passou a recomendar o runtime Node para a maioria dos casos.
 
+## Next.js 16 e Workflows
+
+A Vercel mantém o [[wiki/entities/nextjs]], cujo modelo de cache foi refeito no 16 com `'use cache'` ([[wiki/concepts/use-cache-nextjs]]). Ela também lançou Workflows (`'use workflow'`), uma alternativa a Trigger.dev e Inngest para jobs longos. Ver [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]].
+
 ## Key Sources
 
 - [[wiki/sources/harness-engineering-voce-e-o-harness-nao-o-modelo]]
@@ -55,3 +59,4 @@ Em [[wiki/sources/frontpush-introducao-hospedagem-de-websites-url-localhost-port
 - [[wiki/sources/frontpush-introducao-hospedagem-de-websites-url-localhost-porta]]: FrontPUSH, hospedagem aula 01: alternativa ao Netlify
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-construir-um-portfolio]]: FrontPUSH, Monetização e Freelancer aula 05: link do deploy no README
 - [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: AI SDK no lançamento; runtime Edge
+- [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]]: Next.js 16 e Vercel Workflows

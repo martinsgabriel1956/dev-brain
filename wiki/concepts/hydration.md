@@ -3,8 +3,8 @@ type: concept
 title: "Hydration"
 aliases: ["hidratação", "hydration mismatch", "arquitetura de ilhas", "islands architecture"]
 date_created: 2026-08-03
-date_updated: 2026-10-14
-source_count: 3
+date_updated: 2026-11-30
+source_count: 4
 tags: [frontend, ssr, hydration, islands-architecture, performance]
 skill: tech-mentor-frontend
 status: stable
@@ -41,3 +41,4 @@ Se só uma fração da página é interativa, hidratar tudo desperdiça JavaScri
 
 ## Key sources (adição 2026-10-14)
 - [[wiki/sources/historia-do-front-end-akita-ep4]] — contexto: SPAs e renderização no cliente ([[wiki/concepts/single-page-application]])
+- [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]]: Server Action devolve payload RSC em streaming com a árvore atualizada (`updateTag`)

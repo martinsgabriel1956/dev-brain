@@ -3,8 +3,8 @@ type: concept
 title: "Cache Stampede"
 aliases: ["cache stampede", "cache stampede prevention", "dog-piling", "thundering herd cache"]
 date_created: 2026-04-23
-date_updated: 2026-09-22
-source_count: 2
+date_updated: 2026-11-30
+source_count: 3
 tags: [cache-stampede, thundering-herd, cache, probabilistic-expiration, request-coalescing]
 skill: tech-mentor-system-design
 status: stable
@@ -122,3 +122,4 @@ async function getStaleWhileRevalidate(key: string) {
 
 - [[wiki/sources/cache-strategies]] — Aprofundamento nas estratégias de cache com exemplos TypeScript completos. Cache-Aside é o padrão default para leituras. Write-Through para consistência forte. Write-Behind para throughput máximo de...
 - [[wiki/sources/conceitos-que-ninguem-ensina]]
+- [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]]: microcache de 1 s no Next 16: o argumento "1 milhão, uma ida ao backend" depende de deduplicar o miss

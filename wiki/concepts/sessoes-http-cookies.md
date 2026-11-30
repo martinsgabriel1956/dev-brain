@@ -4,7 +4,7 @@ title: "Sessões HTTP e Cookies"
 aliases: ["sessão HTTP", "session ID", "cookie de sessão", "sessão stateful"]
 date_created: 2026-07-27
 date_updated: 2026-11-30
-source_count: 12
+source_count: 13
 tags: [sessao, cookie, autenticacao, stateless, http, seguranca]
 skill: tech-mentor-security
 status: draft
@@ -91,3 +91,4 @@ Em [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]], o cookie
 - [[wiki/sources/requisicao-http-anatomia-metodos-headers-body-status-code-middleware]] — `Cookie` como header de sessão entre os metadados da requisição (ver [[wiki/concepts/http-headers]])
 - [[wiki/sources/csrf-cross-site-request-forgery]] — o envio automático de cookies como peça central do CSRF
 - [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: cookie do Better Auth; `credentials: 'include'` em SPA de outra origem
+- [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]]: `'use cache: private'` para ler cookies em escopo cacheado; `cookieStore.set` numa Server Action re-renderiza o dependente

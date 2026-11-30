@@ -17290,3 +17290,33 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 3. **Tensão interna do vídeo:** ele diz que o cookie vai "automaticamente" e depois precisa de `credentials: 'include'`. A source ressalva.
 4. **Imprecisão de ferramenta:** Rolldown é bundler, não "compiler". A ressalva está registrada em concepts/bundler.
 5. **Sem contradição** com páginas existentes. Fica como lacuna o vídeo anterior (backend Better Auth + Bun + Elysia), que não está na wiki.
+
+## [2026-11-30] ingest | Next.js 16: Cache Components, use cache, updateTag e use cache: private (Diego Fernandes)
+
+**Fonte:** [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]] (raw: `raw/nextjs-16-cache-components-use-cache-diego-fernandes.md`, limpo com text-cleaner a partir da transcrição colada no chat). O vídeo já é em português, então não houve tradução. O diff palavra por palavra (sem pontuação nem caixa) contra o original deixou só correções de legenda, junções de identificadores (`getCurrentTime`, `revalidateTag`, `setTimeout`, `cookieStorage` etc.) e as inserções `[que]` 2× e `[é]`. Na primeira passada, o diff pegou um "é" hesitante que tinha sumido ao juntar "on é update current date"; foi restaurado.
+
+**Skill:** tech-mentor-frontend (`references/frontend-framework-deltas-2026.md`: Cache Components, `use cache`, `updateTag`/`revalidateTag`, armadilhas de self-host e de cookies).
+
+**Pesquisa externa:** duas WebSearch padrão na documentação do Next.js: [revalidateTag](https://nextjs.org/docs/app/api-reference/functions/revalidateTag), [updateTag](https://nextjs.org/docs/app/api-reference/functions/updateTag), [Server Actions](https://nextjs.org/docs/app/guides/server-actions), [upgrade v16](https://nextjs.org/docs/app/guides/upgrading/version-16) e [use cache: private](https://nextjs.org/docs/app/api-reference/directives/use-cache-private).
+
+**Criados:** [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]], [[wiki/entities/nextjs]], [[wiki/concepts/use-cache-nextjs]].
+
+**Tocadas (15 existentes):**
+- **Entities:** diego-fernandes, rocketseat, react, vercel.
+- **Concepts:** cache, cache-invalidation, stale-while-revalidate, ttl, cache-stampede, thundering-herd, tolerancia-a-desatualizacao-de-cache, renderizacao-ssr-vs-csr, hydration, sessoes-http-cookies, filas-e-workers.
+- **Também:** index.md (source, entity e concept) e log.md.
+
+**Correções de ASR:**
+- **Canal e Next:** "Rocket City"→Rocketseat; "cash"/"cas"→cache (73×); "Cash Components"→Cache Components; "Cash Life"→cacheLife; "Next Cash"→next/cache; "cash tag"→cacheTag; "hashtag"→cache tag; "unstable cash"→unstable_cache; "ush"→use cache; "Sever Action"→server action; "vem por configurado"→vem pré-configurado; "Dev to"→DevTools; "NextJS"→Next.js.
+- **fetch e HTTP:** "Fatch"/"fat"/"FAT"/"Fat"/"FATET"/"FEAT"→fetch; "HTP"→HTTP; "Axos"→Axios; "Jason"/"jon"→JSON; "jon stringf"→JSON.stringify; "nu"→null; "pon2 ISO string"→ponto toISOString; "constata ait response.jon"→const data = await response.json; "ait"→await.
+- **Arquivos e componentes:** "root ts"→route.ts; "search"→src; "testx"→tsx; "currentdate"→current-date; "oncilick"→onClick; "componente Pie"→componente pai; "fall"→fallback; "pré"→pre; "padings"→padding; "set time out"→setTimeout; "node timers promises"→node:timers/promises; "side bar"→sidebar.
+- **Outros:** "PI"/"PIDCh"→API / API de cache; "local host"/"local de 3.000"→localhost(:)3000; "/p/"→/api/; "Z"→Zed; "Versel"/"versal"/"Versal"→Vercel; "injust"/"injest"/"Inj"→Inngest; "cloudf"→Cloudflare; "liberna"→lib externa; "appí"→app; "sessões"→seções; "pôr"→por; "depercate"→deprecate; "conttrl V"→Ctrl+V; "trouesse"→trouxesse; "identação"→indentação; "vi"→vir; "eh"→éh.
+
+**Ambíguos (literais no raw):** "eu não quero h incarem"; "com Node, com B" (Bun?); "Ah, faltou o aqui"; "vai ser replace"; "outros frameworks do Next"; "Telefonema de telemarketing" (aparte na gravação).
+
+**Notas:**
+1. **Imprecisão sobre o `revalidateTag`:** o vídeo diz que ele "apaga do cache" e que o próximo acesso carrega de novo. A documentação do Next 16 diz que, com `'max'`, é stale-while-revalidate, e que `{ expire: 0 }` bloqueia no dado fresco. A demo provavelmente estava em dev. Registrado na source e em use-cache-nextjs.
+2. **Exagero:** "1 milhão de pessoas, uma ida ao backend por segundo" ignora o stampede na expiração e o cache por instância em self-host. Registrado em cache, cache-stampede e na source.
+3. **Contradição interna:** o vídeo defende tag nomeando a ação, não o recurso, mas a demo e a documentação usam o recurso. Registrado em cache-invalidation.
+4. **Diretivas:** `use cache` e `use workflow` são da Vercel e do Next, não do React. Registrado em react.
+5. **Sem contradição** com páginas existentes. Lacunas: o vídeo anterior sobre cache no Next e o vídeo prometido sobre Vercel Workflows.

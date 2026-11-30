@@ -3,8 +3,8 @@ type: concept
 title: "Tolerância à Desatualização de Cache"
 aliases: ["quanta desatualização aceitar", "staleness tolerance"]
 date_created: 2026-10-06
-date_updated: 2026-10-06
-source_count: 1
+date_updated: 2026-11-30
+source_count: 2
 tags: [cache, consistencia, decisao-arquitetural, ttl]
 skill: tech-mentor-system-design
 status: stub
@@ -22,3 +22,4 @@ Define o [[wiki/concepts/ttl]] e a estratégia de invalidação. Ver [[wiki/conc
 ## Key sources
 
 - [[wiki/sources/introducao-arquitetura-de-software-conceitos-decisoes-kiper-academy]]
+- [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]]: perfis de `cacheLife` por tolerância: preço (s), feed (min), estoque/blog (h)

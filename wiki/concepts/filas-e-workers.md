@@ -3,8 +3,8 @@ type: concept
 title: "Filas e Workers"
 aliases: ["job queue", "background processing", "async workers", "processamento assíncrono"]
 date_created: 2026-07-09
-date_updated: 2026-10-07
-source_count: 13
+date_updated: 2026-11-30
+source_count: 14
 tags: [filas, workers, background-jobs, mensageria, backend, retry, idempotencia]
 skill: tech-mentor-backend
 status: stub
@@ -77,3 +77,4 @@ Após o upload, publica-se mensagem na fila e um worker gera a miniatura; o usu�
 ## Key sources (adição 2026-10-07)
 
 - [[wiki/sources/desafio-sistema-notificacao-system-design-reprova-senior-ana]] — workers por canal (push/e-mail/SMS) atrás de filas por prioridade.
+- [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]]: Vercel Workflows (`'use workflow'`) como alternativa a Trigger.dev/Inngest para jobs em background

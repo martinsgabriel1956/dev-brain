@@ -3,8 +3,8 @@ type: concept
 title: "Ttl"
 aliases: []
 date_created: 2026-09-22
-date_updated: 2026-11-21
-source_count: 5
+date_updated: 2026-11-30
+source_count: 6
 tags: [ttl]
 skill: tech-mentor-backend
 status: stub
@@ -39,3 +39,4 @@ Em [[wiki/sources/frontpush-hostgator-parte-1-plano-turbo-name-servers-registro-
 - [[wiki/sources/cache]]
 - [[wiki/sources/como-estudar-system-design-building-blocks-instagram-simplificado]] — Instagram simplificado: TTL de 5 min no cache da URL da foto de perfil
 - [[wiki/sources/frontpush-hostgator-parte-1-plano-turbo-name-servers-registro-br]]: FrontPUSH, hospedagem aula 04: "algumas horas" de propagação = TTL
+- [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]]: `cacheLife`: perfis seconds/minutes/hours/days/weeks/max; padrão de ~15 min do `use cache`

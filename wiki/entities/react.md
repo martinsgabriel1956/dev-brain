@@ -4,7 +4,7 @@ title: "React"
 aliases: ["ReactJS", "React.js"]
 date_created: 2026-04-22
 date_updated: 2026-11-30
-source_count: 31
+source_count: 32
 tags: [react, frontend, biblioteca, facebook, meta]
 skill: tech-mentor-frontend
 status: stable
@@ -69,6 +69,10 @@ Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], o chat p
 
 O cliente do [[wiki/entities/better-auth|Better Auth]] para React fica em `lib/auth.ts` e traz hooks prontos como `useSession`. Os formulários de login e cadastro usam React Hook Form e Zod. Ver [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]].
 
+## Diretivas: React × Next
+
+`use client` e `use server` fazem parte do modelo de Server Components do React. Já `'use cache'` e `'use workflow'` são diretivas da Vercel e do Next, mesmo que o vídeo apresente todas como "coisas do React". O `<Suspense>` é a fronteira que permite à página renderizar sem esperar o dado lento. Ver [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]] e [[wiki/entities/nextjs]].
+
 ## Key Sources
 
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-conseguir-a-primeira-vaga]]: escolha pela comunidade e pelas vagas
@@ -123,3 +127,4 @@ Em [[wiki/sources/frontpush-hostgator-parte-3-upload-public-html-filezilla-domin
 - [[wiki/sources/frontpush-hostgator-parte-3-upload-public-html-filezilla-dominios-adicionais-autossl]]: FrontPUSH, hospedagem aula 06: "buildar no servidor" (ressalva)
 - [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: `use client` para o useChat
 - [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: cliente do Better Auth em app Vite
+- [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]]: diretivas; Suspense boundary com Cache Components
