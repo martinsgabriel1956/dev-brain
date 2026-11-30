@@ -41,10 +41,11 @@ def load_questions(path: pathlib.Path) -> list[dict]:
 def evaluate(questions: list[dict], embeddings: list[list[float]]) -> dict[str, list[int | None]]:
     ranks: dict[str, list[int | None]] = {"vetor": [], "palavra-chave": [], "híbrida": []}
     for q, emb in zip(questions, embeddings):
-        by_vector, by_keyword = db.rank_vector(emb, POOL), db.rank_keyword(q["q"], POOL)
         expect = set(q["expect"])
-        for mode, ids in (("vetor", by_vector), ("palavra-chave", by_keyword), ("híbrida", db.fuse(by_vector, by_keyword))):
-            ranks[mode].append(first_hit(db.sources_of(ids[:POOL]), expect))
+        with db.read_snapshot():  # same view for ranking and lookup, even while an ingest runs
+            by_vector, by_keyword = db.rank_vector(emb, POOL), db.rank_keyword(q["q"], POOL)
+            for mode, ids in (("vetor", by_vector), ("palavra-chave", by_keyword), ("híbrida", db.fuse(by_vector, by_keyword))):
+                ranks[mode].append(first_hit(db.sources_of(ids[:POOL]), expect))
     return ranks
 
 

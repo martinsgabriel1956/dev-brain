@@ -1,3 +1,4 @@
+import contextlib
 import os
 import re
 import sqlite3
@@ -149,6 +150,20 @@ def _fts_query(text: str) -> str | None:
     return " OR ".join(f'"{t}"' for t in terms) or None
 
 
+@contextlib.contextmanager
+def read_snapshot():
+    """Run several reads against one consistent view of the DB. Search ranks ids and then fetches
+    their rows in separate statements; without a shared snapshot, an ingest committing in between
+    (replacing a file's chunks) leaves ranked ids that no longer exist. WAL keeps the snapshot
+    readable while the writer goes on."""
+    c = get_conn()
+    c.execute("begin")
+    try:
+        yield c
+    finally:
+        c.execute("rollback")  # read-only: nothing to keep
+
+
 def rank_vector(embedding: list[float], pool: int = 50) -> list[int]:
     """Chunk ids, closest embedding first."""
     # ponytail: brute-force vector scan (~90 ms at ~23k chunks, measured); vec0 virtual table past ~200k
@@ -192,13 +207,14 @@ def sources_of(ids: list[int]) -> list[str]:
 def search(embedding: list[float], query: str, k: int = 5, pool: int = 50) -> list[dict]:
     """Hybrid search: vector ranking + BM25 keyword ranking, fused with Reciprocal Rank Fusion.
     Vectors catch paraphrases; keywords catch exact terms (splice, vector_top_k) embeddings blur."""
-    by_vector, by_keyword = rank_vector(embedding, pool), rank_keyword(query, pool)
-    top = fuse(by_vector, by_keyword)[:k]
-    rows = {
-        r[0]: r for r in get_conn().execute(
-            f"select id, source, content from documents where id in ({','.join('?' * len(top))})", top
-        )
-    } if top else {}
+    with read_snapshot() as c:
+        by_vector, by_keyword = rank_vector(embedding, pool), rank_keyword(query, pool)
+        top = fuse(by_vector, by_keyword)[:k]
+        rows = {
+            r[0]: r for r in c.execute(
+                f"select id, source, content from documents where id in ({','.join('?' * len(top))})", top
+            )
+        } if top else {}
     vec, kw = set(by_vector), set(by_keyword)
     return [
         {

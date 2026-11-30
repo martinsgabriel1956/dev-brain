@@ -73,4 +73,32 @@ run()
 assert calls == [1], calls  # wiped and re-embedded
 assert db.get_conn().execute("select value from meta where key = 'embedding_model'").fetchone()[0] == "outro-modelo"
 
+# race with a concurrent ingest: ids ranked, then another process replaces those chunks and commits,
+# then the rows are fetched. Inside one read snapshot the lookup still sees what was ranked.
+import sqlite3  # noqa: E402
+
+def ingest_replaces(ids):
+    other = sqlite3.connect(os.environ["DB_PATH"])  # a second process, like the cron ingest
+    other.execute(f"delete from documents where id in ({','.join('?' * len(ids))})", ids)
+    other.commit()
+    other.close()
+
+ids = db.rank_keyword("gamma")
+assert ids
+try:
+    ingest_replaces(ids)
+    db.sources_of(ids)
+    raise AssertionError("without a snapshot the lookup should miss the deleted ids")
+except KeyError:
+    pass
+
+run()  # re-ingest: wiki/a.md is unchanged by hash, so restore its rows by forcing a new model
+config.EMBEDDING_MODEL = "terceiro-modelo"
+run()
+with db.read_snapshot():
+    ids = db.rank_keyword("gamma")
+    ingest_replaces(ids)
+    assert db.sources_of(ids) == ["wiki/a.md"] * len(ids)
+assert db.rank_keyword("gamma") == []  # after the snapshot, the delete is visible
+
 print("ok")
