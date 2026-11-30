@@ -3,8 +3,8 @@ type: concept
 title: "Sistema de Tipos"
 aliases: ["type system", "tipagem estática", "tipagem dinâmica", "inferência de tipos", "static vs dynamic typing"]
 date_created: 2026-07-09
-date_updated: 2026-11-27
-source_count: 8
+date_updated: 2026-11-30
+source_count: 9
 tags: [cs-fundamentals, linguagens-de-programacao, tipagem, compiladores]
 skill: cs-fundamentals
 status: draft
@@ -65,6 +65,10 @@ Em [[wiki/sources/javascript-ninja-operadores-unarios]], a tipagem fraca aparece
 
 Em [[wiki/sources/javascript-ninja-wrapper-objects]], a conversão automática (`String(52) + 2` concatenar) é atribuída à "tipagem dinâmica". Pela taxonomia desta página, conversão implícita é o eixo da tipagem *fraca*; dinâmica é checar o tipo em tempo de execução. A aula 03 do mesmo curso já dizia "tipagem fraca, dinâmica".
 
+## Tipos Para a Saída de Modelos de IA
+
+Em [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]], o argumento de type safety (String aceita "banana"; um tipo Email não compila com telefone) é levado à saída de modelos: em vez de texto, um valor de um tipo fechado. Ver [[wiki/concepts/tornar-estados-invalidos-irrepresentaveis]].
+
 ## Key sources
 
 - [[wiki/sources/como-criar-uma-linguagem-de-programacao]]
@@ -75,3 +79,4 @@ Em [[wiki/sources/javascript-ninja-wrapper-objects]], a conversão automática (
 - [[wiki/sources/javascript-ninja-operadores-de-igualdade-e-relacionais]]: JavaScript Ninja, aula 03: "tipagem fraca, dinâmica" via '1' == 1
 - [[wiki/sources/javascript-ninja-operadores-unarios]]: JavaScript Ninja, semana 2, vídeo 02: conversão implícita no + e no - unário
 - [[wiki/sources/javascript-ninja-wrapper-objects]]: JavaScript Ninja, semana 10, vídeo 01: conversão atribuída à tipagem dinâmica (é a fraca)
+- [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]]: type safety aplicado à saída de modelos

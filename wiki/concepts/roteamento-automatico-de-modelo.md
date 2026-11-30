@@ -3,8 +3,8 @@ type: concept
 title: "Roteamento Automático de Modelo"
 aliases: ["model routing", "auto-seleção de modelo", "roteador de LLM"]
 date_created: 2026-07-19
-date_updated: 2026-09-29
-source_count: 6
+date_updated: 2026-11-30
+source_count: 7
 tags: [llm, model-routing, prompt-engineering, agregador-de-modelos]
 skill: tech-mentor-ai
 status: draft
@@ -56,6 +56,10 @@ Achado da fonte: essa segregação só reduz custo total se o modelo do worker f
 - [[wiki/concepts/ai-gateway-llm-router]] — infraestrutura de proxy compartilhada entre model routing e rotação de contas free tier
 - [[wiki/concepts/rotacao-de-contas-free-tier]] — mesmo mecanismo de fallback, eixo de decisão diferente (credencial, não modelo)
 
+## Classificador Barato na Camada de Decisão
+
+Em [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]], um modelo de decisão tipado é proposto como guarda e roteador ("classificar, rotear, pontuar, filtrar"), deixando o LLM para a parte criativa. A ideia de usar um classificador leve na frente aparece também na referência de roteamento `[skill: tech-mentor-ai]`.
+
 ## Key Sources
 
 - [[wiki/sources/sistema-produtividade-ia-adapta]]
@@ -64,3 +68,4 @@ Achado da fonte: essa segregação só reduz custo total se o modelo do worker f
 - [[wiki/sources/levelsio-china-guardrails-multi-modelo-opus-5]] — novo eixo de roteamento manual por tolerância a guardrail (Claude para dados sensíveis, modelo permissivo para hobby de baixo risco)
 - [[wiki/sources/agent-waves-custo-modelos-fortes-fracos-kimi]] — roteamento por papel dentro de um pipeline multiagente: modelo forte no coordenador, modelo barato nos workers de implementação
 - [[wiki/sources/avaliacao-de-skills-skill-creator-description-e-benchmark]] — skill + modelo menor como alternativa ao modelo caro (benchmark com/sem skill)
+- [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]]: modelo tipado como roteador/guarda na frente do LLM

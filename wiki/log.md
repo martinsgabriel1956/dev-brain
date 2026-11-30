@@ -17223,3 +17223,38 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 3. **Lacunas do tutorial:** rota `/api/chat` sem autenticação nem rate limit (risco de custo); histórico sem limite de contexto; "não substituível" para system message ignora prompt injection.
 4. **Sem entity shadcn-ui:** a page component-library já tem o alias "shadcn". O modelo de distribuição ficou no concept design-by-copy-and-paste.
 5. **Sem contradição** com páginas existentes da wiki.
+
+## [2026-11-30] ingest | Jev: o modelo que não escreve, só decide (Páscoa Dev)
+
+**Fonte:** [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]] (raw: `raw/jev-saida-tipada-e-confianca-calibrada-pascoa-dev.md`, limpo com text-cleaner a partir da transcrição colada no chat). O vídeo já é em português, então não houve tradução. O diff palavra por palavra contra o original deixou só correções de legenda, o "x" de multiplicação escrito como `×` e inserções entre colchetes (`[como]`, `[2]`, `[1]`, `[vai]`, `[em]` 2×, `[é]` 3×, `[da]` 2×, `[tem]`, `[o]` 2×, `[faz]`, `[vezes]`). Na primeira passada, o diff pegou um "que" duplicado que eu tinha removido e um "a" (= "é") que tinha virado colchete; os dois foram restaurados.
+
+**Skill:** tech-mentor-ai (`references/ai/constrained-decoding.md`: formato garantido por construção também em LLMs; `model-routing-selection.md`; `alignment-training.md`: RLHF).
+
+**Pesquisa externa:** uma WebSearch padrão sobre a calibração do Jev. Os resultados são preprints do arXiv de 2026 e um post do Towards Data Science, sem revisão por pares. Estão citados com URL na source e no concept calibracao-de-probabilidade.
+
+**Criados:** [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]], [[wiki/concepts/calibracao-de-probabilidade]], [[wiki/concepts/tornar-estados-invalidos-irrepresentaveis]].
+
+**Tocadas (15 existentes):**
+- **Entities:** jev, typesafe-ai.
+- **Concepts:** system-one-model, perguntas-tipadas-choice-score-noul, rlcd, zero-erro-de-schema-nao-e-correcao-semantica, saida-estruturada-llm, jev-para-ramificar-llm-para-ler, prompt-injection, alucinacao-llm, bajulacao-llm, paradoxo-de-jevons, sistema-de-tipos, dados-vs-intuicao, roteamento-automatico-de-modelo.
+- **Também:** index.md (source e dois concepts) e log.md.
+
+**Correções de ASR:**
+- **Jev:** "Jeev"/"JVA"/"JV"/"Jev"/"Jeff"/"GEV"/"G"/"J"/"Jave"/"Jav"/"Jever"/"JEV"→Jev; "Java" (1×, onde o contexto é o modelo: "o que que o Java faz")→Jev. "javeiro"/"Java" como linguagem foram mantidos.
+- **LLMs e empresas:** "LMS"/"LM"/"Lelem"/"Elm"/"Elam"→LLM(s); "Llarece"→LLM parece; "TypeSe"/"Typeesfe"/"TypeS"/"TypeSfe"→TypeSafe; "Chat GPT"→ChatGPT; "cloud"/"Cloud"/"Cláudio"→Claude; "o Antropic"→a Anthropic.
+- **Conceitos:** "system um"/"system one"/"System One"/"sistema um"→System 1; "system do"→System 2; "Caneman"→Kahneman; "RR"→RL; "no"/"nul"/"nu"→Noul.
+- **Nomes e linguagens:** "William Stalin Javonds"→William Stanley Jevons; "cotling"/"cotlin"→Kotlin; "escala"→Scala.
+- **IA:** "de A"/"de a" (4×)→IA; "iá"→IA; "IAI Native"→AI Native.
+- **Jargão:** "parte"→parse; "run time"/"runime"→runtime; "thold"→threshold; "AP kis"→API keys; "repole"→repo; "promp"/"prompzinho"→prompt/promptzinho.
+- **Outras:** "tor de cabeça"→dor de cabeça; "foncal"→funcional; "vaientar"→vai aceitar; "deveram"→deveriam; "tm"→têm; "avelhados"→avaliados; "saí da"→saída; "deseninho"→desenhinho; "ambigos"/"ambiguo"→ambíguo(s); "paraa"→para a.
+
+**Ambíguos (literais no raw):**
+- **Números:** "3 a 329 segundos"; "70 mundos"; "402 centavos de dólar"; "009" e "04"; "um ben aqui de 36".
+- **Nomes e saudações:** "MVS", "Maves", "Mova Dev", "vada", "Devis" (variações de "Nova Devs"?); "Lia"/"Laia" (reprodução open source); "o Reb"; "Fable, Astro, GPT" (LLMs de fronteira).
+- **Trechos:** "o N ali" (any?); "o chat aptorne"; "do te mostrando"; "pra gente ter a intenção"; "reinforcement learning assistind nota"; "calibrated a decision"; "se uma pessoa... você vê o rosto"; "o System 1, tipo um".
+
+**Notas:**
+1. **Autoria:** canal "Páscoa Dev". Outra fonte da wiki registra "Vinícius (canal Pascoad)"; provavelmente é o mesmo canal (não confirmado).
+2. **Tensão com a wiki:** a source anterior do Código Fonte TV e as pages do Jev aceitavam a calibração como afirmação do fornecedor. A pesquisa externa mostra resultados mistos: superconfiança num cenário e empate com uma baseline clássica. A ressalva foi registrada em entities/jev e no novo concept calibracao-de-probabilidade.
+3. **Exagero do vídeo:** "LLM devolve texto livre e exige parse/retry" ignora structured outputs e constrained decoding. A vantagem real do Jev é calibração + latência + custo, não o formato.
+4. **Confusão conceitual:** "calibrado ⇒ alucina menos" mistura detectar o erro com reduzi-lo.
