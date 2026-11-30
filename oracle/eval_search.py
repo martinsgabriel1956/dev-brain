@@ -38,15 +38,24 @@ def load_questions(path: pathlib.Path) -> list[dict]:
     return questions
 
 
-def evaluate(questions: list[dict], embeddings: list[list[float]]) -> dict[str, list[int | None]]:
+def top_pages(sources: list[str], n: int = 3) -> list[str]:
+    """First n distinct pages in ranking order (several chunks of one page count once)."""
+    return list(dict.fromkeys(sources))[:n]
+
+
+def evaluate(questions: list[dict], embeddings: list[list[float]]) -> tuple[dict[str, list[int | None]], list[list[str]]]:
+    """Rank of the first expected chunk per mode, plus the top pages of the hybrid ranking per question."""
     ranks: dict[str, list[int | None]] = {"vetor": [], "palavra-chave": [], "híbrida": []}
+    hybrid_top: list[list[str]] = []
     for q, emb in zip(questions, embeddings):
         expect = set(q["expect"])
         with db.read_snapshot():  # same view for ranking and lookup, even while an ingest runs
             by_vector, by_keyword = db.rank_vector(emb, POOL), db.rank_keyword(q["q"], POOL)
             for mode, ids in (("vetor", by_vector), ("palavra-chave", by_keyword), ("híbrida", db.fuse(by_vector, by_keyword))):
-                ranks[mode].append(first_hit(db.sources_of(ids[:POOL]), expect))
-    return ranks
+                sources = db.sources_of(ids[:POOL])
+                ranks[mode].append(first_hit(sources, expect))
+            hybrid_top.append(top_pages(sources))  # sources of the last mode in the loop: híbrida
+    return ranks, hybrid_top
 
 
 def summarize(ranks: list[int | None], k: int) -> str:
@@ -64,7 +73,7 @@ def main() -> None:
     args = parser.parse_args()
 
     questions = load_questions(args.questions)
-    ranks = evaluate(questions, embed([q["q"] for q in questions]))
+    ranks, hybrid_top = evaluate(questions, embed([q["q"] for q in questions]))
 
     kinds = sorted({q["kind"] for q in questions})
     print(f"{len(questions)} perguntas ({', '.join(f'{sum(q['kind'] == k for q in questions)} {k}' for k in kinds)})\n")
@@ -75,11 +84,15 @@ def main() -> None:
             sub = [r for r, q in zip(mode_ranks, questions) if q["kind"] == kind]
             print(f"{'':<14} {kind:<10} {summarize(sub, args.k)}")
 
-    misses = [(q, r) for q, r in zip(questions, ranks["híbrida"]) if r is None or r > args.k]
+    misses = [(q, r, top) for q, r, top in zip(questions, ranks["híbrida"], hybrid_top) if r is None or r > args.k]
     if misses:
-        print(f"\nfalhas da híbrida (fora do top {args.k}):")
-        for q, r in misses:
-            print(f"  [{'posição ' + str(r) if r else 'fora dos ' + str(POOL)}] {q['q']}")
+        # what won instead: a legit page missing from "expect" (fix the eval) or a wrong one (fix the search)?
+        print(f"\nfalhas da híbrida (fora do top {args.k}), com as páginas que ficaram no topo:")
+        for q, r, top in misses:
+            print(f"\n  [{'posição ' + str(r) if r else 'fora dos ' + str(POOL)}] {q['q']}")
+            print(f"    esperado: {', '.join(q['expect'])}")
+            for page in top:
+                print(f"    topo:     {page}")
 
 
 if __name__ == "__main__":
