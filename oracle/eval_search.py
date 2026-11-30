@@ -43,19 +43,31 @@ def top_pages(sources: list[str], n: int = 3) -> list[str]:
     return list(dict.fromkeys(sources))[:n]
 
 
-def evaluate(questions: list[dict], embeddings: list[list[float]]) -> tuple[dict[str, list[int | None]], list[list[str]]]:
-    """Rank of the first expected chunk per mode, plus the top pages of the hybrid ranking per question."""
-    ranks: dict[str, list[int | None]] = {"vetor": [], "palavra-chave": [], "híbrida": []}
-    hybrid_top: list[list[str]] = []
+MODES = ("vetor", "palavra-chave", "híbrida", "híbrida só wiki")
+REPORT_MISSES = ("híbrida", "híbrida só wiki")
+
+
+def evaluate(questions: list[dict], embeddings: list[list[float]]) -> tuple[dict[str, list[int | None]], dict[str, list[list[str]]]]:
+    """Per mode: rank of the first expected chunk and the top pages, for each question.
+    'híbrida só wiki' is the hybrid ranking with raw/ chunks dropped: what a wiki-only index would
+    return, measured without re-ingesting (raw/ transcripts duplicate their wiki/sources/ summaries)."""
+    ranks: dict[str, list[int | None]] = {m: [] for m in MODES}
+    tops: dict[str, list[list[str]]] = {m: [] for m in MODES}
     for q, emb in zip(questions, embeddings):
         expect = set(q["expect"])
         with db.read_snapshot():  # same view for ranking and lookup, even while an ingest runs
             by_vector, by_keyword = db.rank_vector(emb, POOL), db.rank_keyword(q["q"], POOL)
-            for mode, ids in (("vetor", by_vector), ("palavra-chave", by_keyword), ("híbrida", db.fuse(by_vector, by_keyword))):
-                sources = db.sources_of(ids[:POOL])
-                ranks[mode].append(first_hit(sources, expect))
-            hybrid_top.append(top_pages(sources))  # sources of the last mode in the loop: híbrida
-    return ranks, hybrid_top
+            fused = db.sources_of(db.fuse(by_vector, by_keyword))
+            ranked = {
+                "vetor": db.sources_of(by_vector),
+                "palavra-chave": db.sources_of(by_keyword),
+                "híbrida": fused[:POOL],
+                "híbrida só wiki": [s for s in fused if s.startswith("wiki/")][:POOL],
+            }
+        for mode, sources in ranked.items():
+            ranks[mode].append(first_hit(sources, expect))
+            tops[mode].append(top_pages(sources))
+    return ranks, tops
 
 
 def summarize(ranks: list[int | None], k: int) -> str:
@@ -73,27 +85,28 @@ def main() -> None:
     args = parser.parse_args()
 
     questions = load_questions(args.questions)
-    ranks, hybrid_top = evaluate(questions, embed([q["q"] for q in questions]))
+    ranks, tops = evaluate(questions, embed([q["q"] for q in questions]))
 
     kinds = sorted({q["kind"] for q in questions})
     print(f"{len(questions)} perguntas ({', '.join(f'{sum(q['kind'] == k for q in questions)} {k}' for k in kinds)})\n")
-    print(f"{'modo':<14} {'tipo':<10} {'hit@1':>6} {'hit@' + str(args.k):>7} {'MRR':>6}")
+    print(f"{'modo':<16} {'tipo':<10} {'hit@1':>6} {'hit@' + str(args.k):>7} {'MRR':>6}")
     for mode, mode_ranks in ranks.items():
-        print(f"{mode:<14} {'todas':<10} {summarize(mode_ranks, args.k)}")
+        print(f"{mode:<16} {'todas':<10} {summarize(mode_ranks, args.k)}")
         for kind in kinds:
             sub = [r for r, q in zip(mode_ranks, questions) if q["kind"] == kind]
-            print(f"{'':<14} {kind:<10} {summarize(sub, args.k)}")
+            print(f"{'':<16} {kind:<10} {summarize(sub, args.k)}")
 
-    misses = [(q, r, top) for q, r, top in zip(questions, ranks["híbrida"], hybrid_top) if r is None or r > args.k]
-    if misses:
+    for mode in REPORT_MISSES:
+        misses = [(q, r, top) for q, r, top in zip(questions, ranks[mode], tops[mode]) if r is None or r > args.k]
+        if not misses:
+            continue
         # what won instead: a legit page missing from "expect" (fix the eval) or a wrong one (fix the search)?
-        print(f"\nfalhas da híbrida (fora do top {args.k}), com as páginas que ficaram no topo:")
+        print(f"\nfalhas de '{mode}' (fora do top {args.k}), com as páginas que ficaram no topo:")
         for q, r, top in misses:
             print(f"\n  [{'posição ' + str(r) if r else 'fora dos ' + str(POOL)}] {q['q']}")
             print(f"    esperado: {', '.join(q['expect'])}")
             for page in top:
                 print(f"    topo:     {page}")
-
 
 if __name__ == "__main__":
     main()
