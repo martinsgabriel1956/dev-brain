@@ -3,8 +3,8 @@ type: concept
 title: "Hashmap"
 aliases: ["hash map", "hash table", "dicionário", "mapa", "dictionary"]
 date_created: 2026-06-01
-date_updated: 2026-08-27
-source_count: 7
+date_updated: 2026-11-30
+source_count: 8
 tags: [cs-fundamentals, estruturas-de-dados, hashmap, performance, big-o]
 skill: cs-fundamentals
 status: draft
@@ -77,6 +77,10 @@ Um **set** é a mesma estrutura por baixo (hash table), mas guarda só a chave, 
 
 [[wiki/sources/code-was-never-the-hard-part-reacao-lucas-montana]] usa `Map` como exemplo canônico de uma heurística de estudo: saber usar uma estrutura abstrata (nível 1 — "usei Map") não é o mesmo que saber qual implementação concreta a linguagem usa por baixo (nível 2 — "é uma hash table"), nem entender como essa implementação resolve seus próprios problemas internos (nível 3 — "como ela resolve colisão de hash", ver [[wiki/concepts/hashing]]). A fonte argumenta que esse aprofundamento continua justificando prática de LeetCode/estruturas de dados mesmo numa era em que a IA gera a implementação — o conhecimento de nível 2-3 é o que permite avaliar/depurar o código gerado, não só usá-lo.
 
+## Da Intuição Hashmap ao Banco Chave-Valor
+
+Em [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], "chave + valor + acesso rápido" faz a intuição gritar hashmap (O(1), sem varrer uma lista). O problema é que hashmap é *in memory*: reiniciou o servidor, perdeu todas as URLs. Daí a busca por algo "que se assemelhe a um hashmap mas não seja in memory", ou seja, um banco [[wiki/concepts/chave-valor]]. Exemplo didático de [[wiki/concepts/encurtador-de-url]].
+
 ## Key sources
 
 - [[wiki/sources/code-was-never-the-hard-part-reacao-lucas-montana]] — heurística dos três níveis de profundidade (Map → hash table → resolução de colisão de hash)
@@ -86,3 +90,4 @@ Um **set** é a mesma estrutura por baixo (hash table), mas guarda só a chave, 
 - [[wiki/sources/indice-de-banco-de-dados]] — índice hash de banco de dados como aplicação direta de hashmap: match exato O(1), sem suporte a range/ordenação/prefixo
 - [[wiki/sources/resolvendo-3-problemas-classicos-entrevista-coding-dsa]] — hash set para membership check O(1) (Longest Consecutive Sequence) e hash map de frequências como pré-passo de [[wiki/concepts/bucket-sort]] (Top K Frequent Elements); citação de dictionary/hashmap como a estrutura mais usada no dia a dia de programação, mais que árvore binária
 - [[wiki/sources/como-ficar-bom-em-leetcode]] — hash map como padrão que "resolve quase tudo"; entre os primeiros a treinar depois de two pointer
+- [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: hashmap como intuição; persistência leva a chave-valor

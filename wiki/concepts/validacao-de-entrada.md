@@ -3,8 +3,8 @@ type: concept
 title: "Validação de Entrada"
 aliases: ["input validation", "validação de dados", "nunca confie no client"]
 date_created: 2026-07-09
-date_updated: 2026-11-27
-source_count: 15
+date_updated: 2026-11-30
+source_count: 16
 tags: [validacao, seguranca, backend, regra-de-negocio, arquitetura-em-camadas, celebrate, joi, schema-validation]
 skill: tech-mentor-backend
 status: stub
@@ -83,6 +83,10 @@ Os filtros são texto livre: "segunda-feira" não casa com o `week_day` numéric
 
 Em [[wiki/sources/javascript-ninja-typeof]], `subtract` só calcula se `typeof num1 === 'number' && typeof num2 === 'number'`; senão devolve `undefined` ou uma mensagem. É validação de tipo dentro da função ([[wiki/concepts/typeof-javascript|typeof]]). Furo verificado: `NaN` passa, porque `typeof NaN` é `'number'`; `Number.isFinite` fecha `[external]`.
 
+## Zod Para o Encurtador
+
+Em [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], o MVP não valida nada, e o autor diz que num serviço sério usaria Zod ("é crucial que a gente valide os inputs") e um middleware de tratamento de erro. Num encurtador, validar a URL de entrada também é defesa contra abuso (phishing, open redirect).
+
 ## Key sources
 
 - [[wiki/sources/10-conceitos-fundamentais-backend]]
@@ -100,3 +104,4 @@ Em [[wiki/sources/javascript-ninja-typeof]], `subtract` só calcula se `typeof n
 - [[wiki/sources/nlw-2-diego-fernandes-dia-3-formulario-estado-axios-proffy]]: NLW #2, Diego, dia 3: cadastro e WhatsApp sem validação
 - [[wiki/sources/nlw-2-diego-fernandes-dia-5-listagem-filtros-api-favoritos-mobile-proffy]]: NLW #2, Diego, dia 5: filtros em texto livre
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: guarda com typeof em subtract; NaN passa
+- [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: Zod e middleware de erro como o que faltou no MVP

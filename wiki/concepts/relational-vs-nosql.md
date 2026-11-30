@@ -3,8 +3,8 @@ type: concept
 title: "Relacional vs NoSQL"
 aliases: ["sql vs nosql", "relational vs document", "escolha de banco"]
 date_created: 2026-04-22
-date_updated: 2026-11-16
-source_count: 11
+date_updated: 2026-11-30
+source_count: 12
 tags: [banco-de-dados, nosql, postgresql, system-design, trade-offs]
 skill: tech-mentor-system-design
 status: stable
@@ -92,6 +92,10 @@ Em [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]], "SQL é um tipo de
 
 Relacional porque é o que "tu vai estar utilizando [...] nas empresas"; MongoDB daria, mas a aula escolhe SQL. Ver [[wiki/sources/nlw-2-diego-fernandes-dia-2-api-rest-node-express-knex-proffy]].
 
+## Postgres "Não é Escolha Ruim" Para o Encurtador
+
+Em [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], a IA propõe Postgres com uma tabela de duas colunas, mais contagem de acessos e expiração. O autor reconhece que não é escolha ruim, mas prefere NoSQL porque, num projeto tão simples, "a rigidez de um esquema" não traz vantagem. `[skill: tech-mentor-system-design]` A referência do caso aceita PostgreSQL ou Cassandra, com cache Redis resolvendo a maior parte das leituras.
+
 ## Key Sources
 
 
@@ -106,3 +110,4 @@ Relacional porque é o que "tu vai estar utilizando [...] nas empresas"; MongoDB
 - [[wiki/sources/nlw-1-diego-fernandes-dia-2-back-end-express-knex-sqlite-ecoleta]]: SQL por padrão; NoSQL não é mais rápido por definição
 - [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]]: NLW #2, dia 5: "relacional porque relaciona"
 - [[wiki/sources/nlw-2-diego-fernandes-dia-2-api-rest-node-express-knex-proffy]]: NLW #2, Diego, dia 2: relacional por padrão
+- [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: Postgres vs. NoSQL no encurtador; o cache pesa mais

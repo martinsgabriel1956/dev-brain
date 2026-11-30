@@ -3,8 +3,8 @@ type: concept
 title: "NoSQL"
 aliases: ["not only sql", "bancos não relacionais"]
 date_created: 2026-04-22
-date_updated: 2026-10-05
-source_count: 9
+date_updated: 2026-11-30
+source_count: 10
 tags: [banco-de-dados, nosql, mongodb, redis, cassandra, system-design]
 skill: tech-mentor-system-design
 status: stable
@@ -52,6 +52,10 @@ Provas de concurso brasileiras tratam "SGBD NoSQL" como termo formal (em oposiç
 
 "NoSQL" é um guarda-chuva: documentos (MongoDB), colunas largas (Cassandra, Bigtable), chave-valor — ver [[wiki/concepts/dado-semiestruturado]] e [[wiki/concepts/chave-valor]].
 
+## Escolha Por Repertório: MongoDB, Redis, DynamoDB
+
+Em [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], "busca de chave-valor num banco" leva o repertório do autor a NoSQL, com três opções. MongoDB pela simplicidade do MVP; DynamoDB num projeto sério, por escala e experiência. Redis aparece como opção, não como cache.
+
 ## Key Sources
 
 
@@ -64,3 +68,4 @@ Provas de concurso brasileiras tratam "SGBD NoSQL" como termo formal (em oposiç
 - [[wiki/sources/escalar-para-um-milhao-de-usuarios]] — regra prática de quando sair do "SQL por padrão": latência super baixa, esquema flexível (logs/JSON) ou throughput muito alto (armazenar todos os requests); também NoSQL como store externo de sessões/preferências fora dos servidores stateless
 - [[wiki/sources/como-escolher-banco-de-dados-criterios-alem-do-tipo-de-dado]] — arquitetura já nativamente distribuída (sharding por padrão) como motivo de escolha para volume de escrita alto, independente do formato do dado; ver [[wiki/concepts/criterios-de-escolha-de-banco-de-dados]]
 - [[wiki/sources/cqrs-desbalanco-leitura-escrita-banco-de-leitura-eventos]] — NoSQL/JSON como escolha frequente de banco de leitura desnormalizado em CQRS (evita joins; ver [[wiki/concepts/read-model]])
+- [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: MongoDB/Redis/DynamoDB para um encurtador

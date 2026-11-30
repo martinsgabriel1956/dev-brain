@@ -3,8 +3,8 @@ type: entity
 title: "TypeScript"
 aliases: ["TS", "tsc"]
 date_created: 2026-11-16
-date_updated: 2026-11-16
-source_count: 8
+date_updated: 2026-11-30
+source_count: 9
 tags: [linguagem, typescript, javascript, tipagem, microsoft]
 skill: lang-dynamic
 status: stub
@@ -42,6 +42,10 @@ Template `--template typescript` no CRA ("a tipagem auxilia na sua produtividade
 
 `InputHTMLAttributes<HTMLInputElement>` (chamado de "global do Visual Studio Code", mas vem do `lib.dom.d.ts`), `FormEvent`, `Array<{ value: string; label: string }>` e `export interface Teacher` reaproveitada. Ver [[wiki/sources/nlw-2-diego-fernandes-dia-3-formulario-estado-axios-proffy]].
 
+## "Meu Erro Foi Usar JavaScript"
+
+Em [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], [[wiki/entities/augusto-galego]] faz o MVP em JS puro para economizar "uns 10 minutinhos" de configuração e depois atribui o bug "Failed to shorten" (typos, campo com nome errado) à falta de tipagem: "TypeScript teria corrigido esse problema para mim."
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-diego-fernandes-dia-1-ecoleta-api-rest-typescript-react-native]]: definição, função esquecida e IntelliSense, cinco mitos, `@types/express`, `ts-node`, `tsc --init`
@@ -52,3 +56,4 @@ Template `--template typescript` no CRA ("a tipagem auxilia na sua produtividade
 - [[wiki/sources/nlw-2-diego-fernandes-dia-1-react-typescript-mobile-first-proffy]]: NLW #2, Diego, dia 1: template, interface de props e @types
 - [[wiki/sources/nlw-2-diego-fernandes-dia-2-api-rest-node-express-knex-proffy]]: NLW #2, Diego, dia 2: interface, any e as string na API
 - [[wiki/sources/nlw-2-diego-fernandes-dia-3-formulario-estado-axios-proffy]]: NLW #2, Diego, dia 3: HTMLAttributes, FormEvent e interfaces exportadas
+- [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: bug de typo no MVP atribuído à falta de TypeScript

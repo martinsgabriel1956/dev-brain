@@ -3,8 +3,8 @@ type: concept
 title: "AWS Lambda"
 aliases: ["Lambda", "AWS Lambda Function"]
 date_created: 2026-08-04
-date_updated: 2026-11-10
-source_count: 3
+date_updated: 2026-11-30
+source_count: 4
 tags: ["aws", "lambda", "serverless", "faas", "infra", "cloud"]
 skill: tech-mentor-infra
 status: stub
@@ -43,6 +43,10 @@ Numa demonstração com [[wiki/concepts/aws-cdk|AWS CDK]], um Lambda é instanci
 
 Triggers mais comuns: [[wiki/concepts/api-gateway|API Gateway]] (HTTP), [[wiki/concepts/amazon-s3|S3]] (upload), [[wiki/concepts/aws-sqs|SQS]] (filas), EventBridge (schedules). **Provisioned Concurrency** mantém contêineres já quentes, mitigando o cold start descrito acima ao custo de manter capacidade reservada. **Timeout máximo de 15 minutos** é um teto rígido — não é o mesmo número do cold start por inatividade já registrado nesta página (fenômenos distintos: um é limite de duração de execução, o outro é janela de reaproveitamento de contêiner). Regra prática: para tráfego constante e previsível, [[wiki/concepts/ec2|EC2]] costuma sair mais barato que Lambda. Ver [[wiki/sources/15-servicos-essenciais-aws-para-dominar-qualquer-arquitetura]].
 
+## Back-end de Encurtador em Lambda
+
+Em [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], o back-end do encurtador num projeto sério seria Lambda: operação "computacionalmente muito leve", barata por request, com rate limit para "essa conta não estourar". A frase "1 milhão de requests em 15 segundos" (cerca de 66 mil req/s) ignora as cotas de concorrência por região, que precisariam ser aumentadas `[external, não verificado nesta sessão]`.
+
 ## Key Sources
 
 - [[wiki/sources/toolkit-aws-servicos-essenciais-para-aplicacoes-escalaveis]]
@@ -56,3 +60,4 @@ Triggers mais comuns: [[wiki/concepts/api-gateway|API Gateway]] (HTTP), [[wiki/c
 ## Key sources (adição 2026-11-10)
 
 - [[wiki/sources/polling-sse-websocket-comunicacao-em-tempo-real]] — limite de WebSocket em serverless, relativizado pelo API Gateway WebSocket
+- [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: Lambda para o encurtador; o número de escala ignora cotas

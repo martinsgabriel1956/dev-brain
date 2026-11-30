@@ -17153,3 +17153,39 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 3. **Omissões:** sampling, correlação por trace_id, propagação de contexto (`traceparent`) e configuração do Collector, que o autor adia para outro vídeo e para o curso.
 4. **Não verificado:** estágio de maturidade na CNCF (a skill diz "graduated"); status experimental do SDK de logs em Python.
 5. **Pré-existente, fora do escopo:** `concepts/microsservicos.md` tem um link quebrado para `ddd-strategic`.
+
+## [2026-11-30] ingest | Fazendo um encurtador de URL: do brainstorm ao MVP (Augusto Galego)
+
+**Fonte:** [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]] (raw: `raw/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego.md`, limpo com text-cleaner a partir da transcrição colada no chat). O vídeo já é em português, então não houve tradução. O patrocínio da Abacus ficou no raw, como fala do autor.
+
+**Autoria inferida:** a transcrição não traz o nome do autor. Ela foi atribuída a [[wiki/entities/augusto-galego]] porque o domínio de exemplo é `galego.com` e porque a Abacus é patrocinadora recorrente do canal.
+
+**Diff:** o diff palavra por palavra contra o original deixou só correções de legenda, "ponto" escrito como `.` (em `.save` e `cd ..`) e as inserções `[é]` (2×), `[IA]` (5×), `[dados]`, `[e]`, `[que]`, `[o]` e `[á]`. Na primeira passada, o diff pegou cinco "IA" inseridos sem colchete, um "que" que tinha caído, a ordem invertida de "framework Serverless" e um "a" acrescentado; todos foram corrigidos.
+
+**Skill:** tech-mentor-system-design (`references/system-design-cases.md`, seção URL Shortener: requisitos, estimativas, geração de ID, 301 vs 302, cache).
+
+**Criados:** [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], [[wiki/concepts/encurtador-de-url]] (hub que reúne as três fontes da wiki sobre o caso).
+
+**Tocadas (17 existentes):**
+- **Entities:** augusto-galego, abacus-ai, express, typescript, cloudflare.
+- **Concepts:** hashmap, chave-valor, dados-em-memoria-vs-persistencia, nosql, relational-vs-nosql, dynamodb, aws-lambda, amazon-s3, mvp, validacao-de-entrada, snowflake-id, dados-vs-intuicao.
+- **Também:** index.md (source e concept) e log.md.
+
+**Correções de ASR:**
+- **Nomes:** "scelly draw"→Excalidraw; "ábaco"/"Abacai"/"dacos"/"aba coisa"→Abacus; "deep agent"/"DP antes"→DeepAgent; "Daniel Kunman"→Daniel Kahneman; "Sky Scanner"→Skyscanner; "Cloud Flir"/"Cloud FLIR"→Cloudflare; "view"→Vue; "velt"→Svelte; "NextJS"→Next.js; "Go Lang"/"Goeng"→Golang.
+- **Bancos:** "no SQL"→NoSQL; "Mongo DB"→MongoDB; "Reds"→Redis; "mongo dbads"→MongoDB, Redis; "Dynamo DB"→DynamoDB; "uma SKL Postgres"→um SQL, Postgres; "Bancos de Dasl"→Bancos de [dados] NoSQL; "Jason"→JSON.
+- **Código:** "OD um"→O(1); "em memory"→in memory; "constress"→const express; "App.useus cores"/"cores"/"course"→`app.use(cors)`/cors; "Express.jonjason"→`express.json`; "package.jonjon"→package.json; "process P"→process.env; "mongo urrii"/"Mongo URI"→MONGO_URI; "Mongose"/"Mongus"/"mong"/"mongos"/"monge"→Mongoose; "mongus pon esquema"→`mongoose.Schema`; "skema"→Schema; "Short oral"/"short orel"→shortUrl; "short code"→shortCode; "require true"→required true; "ait"/"a weight"/"uma weight"→await; "ponto den"→`.then`; "match handle"→Math.random; "uu ID"→UUID; "short ID"→shortid; "os ódio"→o Zod; "no direct"→o redirect; "hard codeed"/"hard code"→hardcoded/hardcode; "copy perf"→copy path; "dot"→dotenv.
+- **Ferramentas:** "MPM"/"mpm"→npm; "Typeescript"/"Typecript"→TypeScript; "pur"→puro; "monoriple"→monorepo; "git ignore"→.gitignore; "nodeem modules"→node_modules; "Env"→.env; "MKJ/MKG"→mkdir; "docker run D"→`docker run -d`; "porte"→port; "local host"→localhost; "3.000"→3000.
+- **Infra:** "lambda/sverless"/"barra e serviless"→Lambda/serverless; "lambidda"→Lambda; "afli"→WAF; "capt"→captcha; "uma spada"→uma SPA, dá.
+- **Outras:** "em cortadores"/"incutador"→encurtador(es); "incutador GRL"→encurtador de URL; "RL"→URL; "inscre"→insere; "inspiração"→expiração; "algos"→algo; "tererei"→teria; "Hand redirection"→handle redirection; "types"→typos; "shortner"→shortener; "encortar"→encurtar; "Aá"→A IA; "AA"→IA; "ll"→LLM.
+
+**Ambíguos (literais no raw):** "todos os hites"; "meu sistema de minha intuição" (Sistema 1?); "Com a subscription de ó dele"; "10 link na descrição"; "FI do Python" (FastAPI?); "front change"; "Ele acha um pouquinho mais simples"; "Coloqui"; "E ponto do"; "imputar"; "um original e o real"; "É pon"; "W rec"; "Short rail requirement pors"; "depar"; "Fail to short URL"; "url.ai"; "Shorter"; "npm express" (sem `install`).
+
+**Notas:**
+1. **Hub novo:** encurtador-de-url liga as três fontes sobre o caso (processo, decisões de escala, MVP). Não há contradição entre elas; diferem no nível.
+2. **Contra a referência da skill:**
+   - Sem cache (o caso de referência resolve cerca de 95% dos redirects no Redis).
+   - Sem discussão de 301 vs 302.
+   - Geração de ID por `Math.random`/shortid, sem Base62 nem Snowflake.
+   - "1 milhão de requests em 15 s no Lambda" ignora as cotas de concorrência.
+3. **Data provável:** abril ou maio de 2025 ("a gente tá em 2025", GPT-4.1 "acabou de lançar").

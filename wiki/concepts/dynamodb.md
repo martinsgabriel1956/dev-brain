@@ -3,8 +3,8 @@ type: concept
 title: "Amazon DynamoDB"
 aliases: ["DynamoDB", "Dynamo"]
 date_created: 2026-08-04
-date_updated: 2026-11-25
-source_count: 8
+date_updated: 2026-11-30
+source_count: 9
 tags: ["aws", "dynamodb", "nosql", "banco-de-dados", "infra", "cloud"]
 skill: tech-mentor-infra
 status: stub
@@ -52,6 +52,10 @@ Cenário concreto onde DynamoDB supera Postgres: base de dados grande (muito sto
 
 "Dynamo Database" aparece nas vagas do [[wiki/entities/nubank]] e do [[wiki/entities/itau]] lidas em [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]], com prioridade média na demo. No Nubank pode ser leitura errada de [[wiki/concepts/datomic]]; não verificado.
 
+## DynamoDB Como Caminho de Escala do Encurtador
+
+Para [[wiki/entities/augusto-galego]] ([[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]), escalar o encurtador "a 1 trilhão de usuários" é trocar MongoDB por DynamoDB, que "vai escalar o quanto você quiser", junto com Lambda. Ele diz ser "muito fã do Dynamo". A ressalva: com acesso só por chave e IDs aleatórios a distribuição entre partições é boa, mas a latência de redirect ainda pede cache.
+
 ## Key Sources
 
 - [[wiki/sources/dynamodb]] — DynamoDB: NoSQL serverless AWS com escala ilimitada. Single-Table Design: todos os tipos de entidade em uma tabela, acesso por PK+SK patterns. GSI (Global Secondary Index) permite queries por outras...
@@ -62,3 +66,4 @@ Cenário concreto onde DynamoDB supera Postgres: base de dados grande (muito sto
 - [[wiki/sources/como-escolher-banco-de-dados-criterios-alem-do-tipo-de-dado]] — modelo de cobrança WCU/RCU por KB de payload, e cenário de storage alto + transação baixa onde DynamoDB compensa mais que Postgres
 - [[wiki/sources/teorema-cap-decisao-de-arquitetura-quando-a-comunicacao-falha-bernardo-lobato]] — consistência configurável por operação como exemplo de CAP por comportamento (citado a partir da skill, não do vídeo)
 - [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]] — Dynamo Database em vagas de Nubank e Itaú
+- [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: troca Mongo→Dynamo como plano de escala
