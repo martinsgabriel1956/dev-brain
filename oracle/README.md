@@ -5,7 +5,7 @@ MCP server que expõe busca RAG (Retrieval-Augmented Generation) sobre a wiki pe
 ## Como funciona
 
 1. Um script de ingestão lê os arquivos `.md`/`.pdf`/`.epub` de `wiki/` e `raw/`, quebra o texto em chunks por seção (cada chunk começa com `Título (aliases) > Seção > Subseção`, para continuar dizendo do que trata depois de recortado; seções que são só listas de links, como `Key Sources`, ficam de fora), gera embeddings via API da OpenAI e grava tudo num arquivo SQLite (`brain.db`) com a extensão `sqlite-vec`. É incremental: arquivos com o mesmo SHA-256 da última execução são pulados e arquivos apagados do disco saem do banco.
-2. O servidor MCP expõe `search_wiki(query, top_k)`, uma busca **híbrida**: ranking vetorial (similaridade de cosseno, `vec_distance_cosine`) + ranking por palavra-chave (FTS5/BM25, sem diferenciar acento e caixa), fundidos com Reciprocal Rank Fusion. Vetores pegam paráfrases; palavras-chave pegam termos exatos (`splice`, nomes de API) que o embedding dilui. Cada trecho volta com a fonte e por qual caminho foi encontrado; e `get_page(page)`, que devolve o texto inteiro de qualquer fonte que a busca retorna (`wiki/...` ou `raw/...`, inclusive PDF e EPUB).
+2. O servidor MCP expõe `search_wiki(query, top_k, include_raw)`, uma busca **híbrida**: ranking vetorial (similaridade de cosseno, `vec_distance_cosine`) + ranking por palavra-chave (FTS5/BM25, sem diferenciar acento e caixa), fundidos com Reciprocal Rank Fusion. Vetores pegam paráfrases; palavras-chave pegam termos exatos (`splice`, nomes de API) que o embedding dilui. Busca **só em `wiki/`** por padrão; `include_raw=True` inclui as transcrições de `raw/` (para citação literal, ou quando a wiki não cobre o tema). Cada trecho volta com a fonte e por qual caminho foi encontrado; e `get_page(page)`, que devolve o texto inteiro de qualquer fonte que a busca retorna (`wiki/...` ou `raw/...`, inclusive PDF e EPUB).
 3. **Learning Engine** (revisão espaçada): cada página de `wiki/concepts/` é um cartão. `record_review(concept, grade)` registra como você se saiu (0–5) e agenda a próxima revisão com SM-2; `next_reviews(limit)` lista o que venceu hoje. Um conceito entra no deck na primeira vez que é revisado. Só a primeira revisão do dia conta: uma segunda chamada no mesmo dia (retry do client, modelo repetindo a tool) não mexe no agendamento. Cada revisão contada fica em `review_log`, só de inserção, que é o histórico da sua evolução. "Dia" é o do fuso do servidor (`TZ` na unit do systemd). As perguntas são escritas pela LLM do client a partir da página (`get_page`); o servidor só guarda o agendamento.
 4. **Tutor:** a metodologia de ensino vive em `instructions.md` e é enviada a todo client no momento da conexão (campo `instructions` do MCP), então Claude, ChatGPT, Codex e Gemini seguem o mesmo método sem cada um ter seu system prompt. Dois prompts MCP iniciam sessões prontas: `revisar` (revisões vencidas) e `estudar(tema)`; no Claude Code aparecem como `/mcp__oracle__revisar` e `/mcp__oracle__estudar`. Editou o `.md`? `sudo systemctl restart oracle`.
 5. Quem gera a resposta final em linguagem natural é a LLM do client que chamou a tool (Claude Web, Code, etc.) — o servidor não gera texto, só recupera contexto. É RAG puro, sem geração no lado do servidor.
@@ -19,6 +19,7 @@ MCP server que expõe busca RAG (Retrieval-Augmented Generation) sobre a wiki pe
 | **Transporte HTTP** (`streamable-http`), não stdio | stdio só funciona para processos locais. Para Web e outras superfícies remotas acessarem o mesmo server, é necessário um endpoint HTTP público. |
 | **Python** | Ecossistema de RAG/embeddings mais maduro que Node para esse tipo de pipeline (SDK oficial do MCP, `sqlite-vec`, `tiktoken`), e o projeto é greenfield — sem legado a considerar. |
 | **SQLite + `sqlite-vec`** num arquivo local da VPS (antes: Turso) | Servidor e banco na mesma máquina: sem rede entre eles, sem fornecedor extra, sem token de banco. Busca por força bruta leva milissegundos no volume de uma wiki pessoal (~dezenas de milhares de chunks); índice ANN seria otimização prematura. WAL permite o ingest escrever enquanto o servidor lê. |
+| **Busca só na wiki por padrão**, `raw/` sob demanda | Cada transcrição de `raw/` tem um resumo em `wiki/sources/`: o mesmo conteúdo indexado duas vezes, e a versão bruta (mais longa e repetitiva) tomava o topo das páginas curadas. Medido com `eval_search.py`: hit@5 de 88% para 96% e MRR de 0,68 para 0,75 só com a wiki. `raw/` continua indexado (para `include_raw`) e legível pelo `get_page`. |
 | **Busca híbrida (vetor + FTS5) com RRF**, não só vetorial | Busca puramente vetorial devolvia listas de backlinks que citavam o termo em vez da página que o explica, com similaridade ~0.5. FTS5 já vem no SQLite (zero dependência), e RRF funde rankings sem precisar calibrar escalas de score diferentes. |
 | **OpenAI `text-embedding-3-small`** para embeddings, em vez de Voyage AI (recomendação oficial da Anthropic) | A Anthropic não tem modelo de embedding próprio — recomenda Voyage AI como parceira. Optou-se por manter o custo mínimo: `text-embedding-3-small` custa ~$0.02/1M tokens, e o volume de conteúdo pessoal (milhares de artigos) gira em torno de centavos de dólar no total. |
 | **Ingestão na VPS via cron, sem CI** | A VPS dá `git pull` periodicamente e roda `ingest.py`. Como o ingest é incremental, cada execução só paga embeddings dos arquivos que mudaram. |
@@ -267,7 +268,7 @@ Esses arquivos ficam na própria VPS: protegem contra erro e corrupção, não c
 
 ## Avaliar a busca
 
-`eval_search.py` roda as perguntas de `eval_questions.jsonl` contra o `brain.db` real e compara três modos: só vetor, só palavra-chave e híbrida (o que o `search_wiki` usa). Uma pergunta acerta quando algum chunk de uma página esperada aparece entre os k primeiros, que é o que o client recebe. Na VPS (como `voce`):
+`eval_search.py` roda as perguntas de `eval_questions.jsonl` contra o `brain.db` real e compara quatro modos: só vetor, só palavra-chave e híbrida, os três sobre `wiki/` + `raw/`, e **`produção`**: exatamente a chamada que o `search_wiki` faz por padrão (híbrida só em `wiki/`). Os números de `produção` são os que o usuário recebe. Uma pergunta acerta quando algum chunk de uma página esperada aparece entre os k primeiros, que é o que o client recebe. Na VPS (como `voce`):
 
 ```bash
 sudo -u oracle sh -c 'cd /srv/oracle/dev-brain/oracle && .venv/bin/python eval_search.py'
@@ -276,16 +277,18 @@ sudo -u oracle sh -c 'cd /srv/oracle/dev-brain/oracle && .venv/bin/python eval_s
 Só lê o banco; o custo é uma chamada de embedding para todas as perguntas (frações de centavo). Saída:
 
 ```
-modo           tipo        hit@1   hit@5    MRR
-vetor          todas         ...
-palavra-chave  todas         ...
-híbrida        todas         ...
-falhas da híbrida (fora do top 5): ...
+modo             tipo        hit@1   hit@5    MRR
+vetor            todas         ...
+palavra-chave    todas         ...
+híbrida c/ raw   todas         ...
+produção         todas         ...
+falhas de 'produção' (fora do top 5), com as páginas que ficaram no topo: ...
 ```
 
 - **hit@1 / hit@5:** fração das perguntas com a página certa em 1º / entre os 5 primeiros chunks.
 - **MRR:** média de 1/posição do primeiro acerto (1.0 = sempre em 1º; acerto em 2º vale 0.5).
 - Se a híbrida não ganhar dos dois modos isolados, a fusão está atrapalhando. Se as falhas forem páginas certas em posições 6–15, aí um reranking começa a valer a pena.
+- Para cada falha aparecem as 3 páginas do topo. Se uma delas também responde à pergunta, o problema é o gabarito (adicione a página ao `expect`), não a busca.
 
 **Adicionar perguntas:** uma linha por pergunta em `eval_questions.jsonl`:
 

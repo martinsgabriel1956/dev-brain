@@ -25,14 +25,16 @@ openai_client = OpenAI(api_key=config.OPENAI_API_KEY)
 
 
 @mcp.tool()
-def search_wiki(query: str, top_k: int = 5) -> str:
+def search_wiki(query: str, top_k: int = 5, include_raw: bool = False) -> str:
     """Search the personal dev-brain wiki (semantic + keyword) and return the most relevant excerpts with their sources.
-    Each excerpt starts with 'Page title > Section'; use get_page on the source to read the whole page."""
+    Each excerpt starts with 'Page title > Section'; use get_page on the source to read the whole page.
+    include_raw=True also searches the raw transcripts the wiki was built from: use it for verbatim quotes
+    or when the wiki has nothing on the topic."""
     embedding = openai_client.embeddings.create(
         model=config.EMBEDDING_MODEL, input=query
     ).data[0].embedding
 
-    matches = db.search(embedding, query, k=top_k)
+    matches = db.search(embedding, query, k=top_k, prefix="" if include_raw else db.WIKI_ONLY)
     if not matches:
         return "Nenhum resultado encontrado na wiki para essa consulta."
 

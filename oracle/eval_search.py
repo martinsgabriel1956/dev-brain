@@ -43,26 +43,27 @@ def top_pages(sources: list[str], n: int = 3) -> list[str]:
     return list(dict.fromkeys(sources))[:n]
 
 
-MODES = ("vetor", "palavra-chave", "híbrida", "híbrida só wiki")
-REPORT_MISSES = ("híbrida", "híbrida só wiki")
+PRODUCTION = "produção"  # what search_wiki does by default: hybrid over wiki/ only
+MODES = ("vetor", "palavra-chave", "híbrida c/ raw", PRODUCTION)
+REPORT_MISSES = (PRODUCTION,)
 
 
 def evaluate(questions: list[dict], embeddings: list[list[float]]) -> tuple[dict[str, list[int | None]], dict[str, list[list[str]]]]:
     """Per mode: rank of the first expected chunk and the top pages, for each question.
-    'híbrida só wiki' is the hybrid ranking with raw/ chunks dropped: what a wiki-only index would
-    return, measured without re-ingesting (raw/ transcripts duplicate their wiki/sources/ summaries)."""
+    The first three rank over everything (wiki/ + raw/) for comparison; PRODUCTION is the exact call
+    search_wiki makes, so its numbers are the ones users get."""
     ranks: dict[str, list[int | None]] = {m: [] for m in MODES}
     tops: dict[str, list[list[str]]] = {m: [] for m in MODES}
     for q, emb in zip(questions, embeddings):
         expect = set(q["expect"])
         with db.read_snapshot():  # same view for ranking and lookup, even while an ingest runs
             by_vector, by_keyword = db.rank_vector(emb, POOL), db.rank_keyword(q["q"], POOL)
-            fused = db.sources_of(db.fuse(by_vector, by_keyword))
+            wiki = db.fuse(db.rank_vector(emb, POOL, db.WIKI_ONLY), db.rank_keyword(q["q"], POOL, db.WIKI_ONLY))
             ranked = {
                 "vetor": db.sources_of(by_vector),
                 "palavra-chave": db.sources_of(by_keyword),
-                "híbrida": fused[:POOL],
-                "híbrida só wiki": [s for s in fused if s.startswith("wiki/")][:POOL],
+                "híbrida c/ raw": db.sources_of(db.fuse(by_vector, by_keyword)[:POOL]),
+                PRODUCTION: db.sources_of(wiki[:POOL]),
             }
         for mode, sources in ranked.items():
             ranks[mode].append(first_hit(sources, expect))

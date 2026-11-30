@@ -164,23 +164,28 @@ def read_snapshot():
         c.execute("rollback")  # read-only: nothing to keep
 
 
-def rank_vector(embedding: list[float], pool: int = 50) -> list[int]:
-    """Chunk ids, closest embedding first."""
+def rank_vector(embedding: list[float], pool: int = 50, prefix: str = "") -> list[int]:
+    """Chunk ids, closest embedding first, among sources starting with `prefix` ('' = all)."""
     # ponytail: brute-force vector scan (~90 ms at ~23k chunks, measured); vec0 virtual table past ~200k
     return [
         r[0] for r in get_conn().execute(
-            "select id from documents order by vec_distance_cosine(embedding, ?) limit ?",
-            [sqlite_vec.serialize_float32(embedding), pool],
+            "select id from documents where source like ? || '%' order by vec_distance_cosine(embedding, ?) limit ?",
+            [prefix, sqlite_vec.serialize_float32(embedding), pool],
         )
     ]
 
 
-def rank_keyword(query: str, pool: int = 50) -> list[int]:
-    """Chunk ids, best BM25 first."""
+def rank_keyword(query: str, pool: int = 50, prefix: str = "") -> list[int]:
+    """Chunk ids, best BM25 first, among sources starting with `prefix` ('' = all)."""
     fts = _fts_query(query)
     return [
         r[0] for r in get_conn().execute(
-            "select rowid from documents_fts where documents_fts match ? order by rank limit ?", [fts, pool]
+            """
+            select documents_fts.rowid from documents_fts join documents on documents.id = documents_fts.rowid
+            where documents_fts match ? and documents.source like ? || '%'
+            order by documents_fts.rank limit ?
+            """,
+            [fts, prefix, pool],
         )
     ] if fts else []
 
@@ -204,11 +209,17 @@ def sources_of(ids: list[int]) -> list[str]:
     return [rows[i] for i in ids]
 
 
-def search(embedding: list[float], query: str, k: int = 5, pool: int = 50) -> list[dict]:
+# raw/ transcripts duplicate their wiki/sources/ summaries and, being longer and more repetitive,
+# crowded the wiki out of the top results. Measured with eval_search.py: hit@5 88% -> 96% wiki-only.
+WIKI_ONLY = "wiki/"
+
+
+def search(embedding: list[float], query: str, k: int = 5, pool: int = 50, prefix: str = WIKI_ONLY) -> list[dict]:
     """Hybrid search: vector ranking + BM25 keyword ranking, fused with Reciprocal Rank Fusion.
-    Vectors catch paraphrases; keywords catch exact terms (splice, vector_top_k) embeddings blur."""
+    Vectors catch paraphrases; keywords catch exact terms (splice, vector_top_k) embeddings blur.
+    Only wiki/ by default; prefix='' searches raw/ transcripts too."""
     with read_snapshot() as c:
-        by_vector, by_keyword = rank_vector(embedding, pool), rank_keyword(query, pool)
+        by_vector, by_keyword = rank_vector(embedding, pool, prefix), rank_keyword(query, pool, prefix)
         top = fuse(by_vector, by_keyword)[:k]
         rows = {
             r[0]: r for r in c.execute(
