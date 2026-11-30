@@ -1,0 +1,26 @@
+{"q": "como garantir que reenviar a mesma requisição de pagamento não cobre o cliente duas vezes?", "expect": ["wiki/concepts/idempotencia.md"], "kind": "parafrase"}
+{"q": "ataque em que o domínio passa a apontar para outro IP entre a checagem e a conexão", "expect": ["wiki/concepts/dns-rebinding.md"], "kind": "parafrase"}
+{"q": "separar o modelo de escrita do modelo de leitura de uma aplicação", "expect": ["wiki/concepts/cqrs.md"], "kind": "parafrase"}
+{"q": "guardar a sequência de fatos que aconteceram em vez de só o estado atual", "expect": ["wiki/concepts/event-sourcing.md"], "kind": "parafrase"}
+{"q": "como impedir que um cliente faça requisições demais na minha API?", "expect": ["wiki/concepts/rate-limiting.md", "wiki/sources/rate-limit-arquitetura-onde-aplicar-estado-compartilhado-bernardo-lobato.md", "wiki/sources/rate-limit-estrategias-fixed-sliding-token-leaky-bernardo-lobato.md"], "kind": "parafrase"}
+{"q": "parar de chamar um serviço que está falhando para não derrubar quem depende dele", "expect": ["wiki/concepts/circuit-breaker.md"], "kind": "parafrase"}
+{"q": "quando a rede particiona, tenho que escolher entre consistência e disponibilidade", "expect": ["wiki/concepts/cap-theorem.md"], "kind": "parafrase"}
+{"q": "rever o mesmo assunto em intervalos de dias cada vez maiores para não esquecer", "expect": ["wiki/concepts/spaced-repetition.md"], "kind": "parafrase"}
+{"q": "log distribuído que mantém os eventos mesmo depois de consumidos", "expect": ["wiki/concepts/kafka.md"], "kind": "parafrase"}
+{"q": "usuário consegue executar comandos no banco digitando no campo de login", "expect": ["wiki/concepts/sql-injection.md"], "kind": "parafrase"}
+{"q": "publicar um evento de forma confiável junto com a transação do banco, sem two-phase commit", "expect": ["wiki/concepts/outbox-pattern.md"], "kind": "parafrase"}
+{"q": "trocando o número na URL eu vejo os dados de outro usuário", "expect": ["wiki/concepts/idor.md"], "kind": "parafrase"}
+{"q": "site malicioso usa o cookie do usuário logado para fazer ações em nome dele", "expect": ["wiki/concepts/csrf.md"], "kind": "parafrase"}
+{"q": "injetar script que roda no navegador de outras pessoas que abrem a página", "expect": ["wiki/concepts/xss.md"], "kind": "parafrase"}
+{"q": "dividir os dados em vários bancos para escalar horizontalmente", "expect": ["wiki/concepts/sharding.md"], "kind": "parafrase"}
+{"q": "por que estudar com esforço e atrito faz a gente lembrar por mais tempo?", "expect": ["wiki/concepts/dificuldade-desejavel.md", "wiki/concepts/aprendizado-por-luta.md"], "kind": "parafrase"}
+{"q": "como o banco deixa leituras e escritas concorrentes acontecerem sem uma bloquear a outra?", "expect": ["wiki/concepts/mvcc.md"], "kind": "parafrase"}
+{"q": "não construir funcionalidade achando que talvez vá precisar um dia", "expect": ["wiki/concepts/yagni.md"], "kind": "parafrase"}
+{"q": "o navegador bloqueia quando o front chama uma API em outro domínio", "expect": ["wiki/concepts/cors.md"], "kind": "parafrase"}
+{"q": "distribuir o tráfego entre várias instâncias do mesmo serviço", "expect": ["wiki/concepts/load-balancer.md"], "kind": "parafrase"}
+{"q": "o servidor me avisa chamando uma URL minha quando termina de processar", "expect": ["wiki/concepts/webhook.md"], "kind": "parafrase"}
+{"q": "splice em JavaScript", "expect": ["wiki/sources/javascript-ninja-arrays-slice-e-splice.md", "wiki/concepts/metodos-de-array-javascript.md"], "kind": "termo"}
+{"q": "reduceRight", "expect": ["wiki/sources/javascript-ninja-arrays-reduce-e-reduceright.md", "wiki/concepts/metodos-de-array-javascript.md"], "kind": "termo"}
+{"q": "idempotency key", "expect": ["wiki/concepts/idempotencia.md"], "kind": "termo"}
+{"q": "JWT stateless", "expect": ["wiki/concepts/jwt.md"], "kind": "termo"}
+{"q": "MVCC", "expect": ["wiki/concepts/mvcc.md"], "kind": "termo"}
