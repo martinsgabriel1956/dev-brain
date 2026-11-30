@@ -11,7 +11,7 @@ from pypdf import PdfReader
 
 import config
 import db
-from chunking import chunk_text
+from chunking import chunk_markdown
 
 openai_client = OpenAI(api_key=config.OPENAI_API_KEY)
 
@@ -46,12 +46,12 @@ def extract_text(path: pathlib.Path) -> str:
 
 def ingest_file(path: pathlib.Path, source: str) -> int | None:
     """Returns chunks written, or None when the file is unchanged since the last ingest."""
-    sha256 = hashlib.sha256(path.read_bytes()).hexdigest()
+    sha256 = hashlib.sha256(f"chunking-v{config.CHUNKING_VERSION}\n".encode() + path.read_bytes()).hexdigest()
     if db.source_hash(source) == sha256:
         return None
 
     text = extract_text(path)
-    chunks = chunk_text(text) if text else []
+    chunks = chunk_markdown(text, path.stem) if text else []
     embeddings = embed_batch(chunks) if chunks else []
     db.replace_source(source, sha256, chunks, embeddings)
     return len(chunks)

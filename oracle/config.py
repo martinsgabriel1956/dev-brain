@@ -17,6 +17,8 @@ EMBEDDING_DIMENSIONS = 1536
 
 CHUNK_SIZE_TOKENS = 500
 CHUNK_OVERLAP_TOKENS = 50
+# Bump when chunking changes: it is part of the file hash, so every file gets re-ingested once.
+CHUNKING_VERSION = 2
 # OpenAI caps a request at 300k tokens: 256 chunks x 500 tokens stays well under it
 EMBEDDING_BATCH_SIZE = 256
 

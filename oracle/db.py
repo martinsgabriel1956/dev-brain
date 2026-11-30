@@ -1,4 +1,5 @@
 import os
+import re
 import sqlite3
 
 import sqlite_vec
@@ -13,6 +14,18 @@ create table if not exists documents (
     embedding blob not null  -- float32[EMBEDDING_DIMENSIONS], via sqlite_vec.serialize_float32
 );
 create index if not exists documents_source_idx on documents (source);
+
+-- keyword index over the same chunks (external content: text is stored once, in documents).
+-- Triggers keep it in sync, so replace_source/prune need no FTS code of their own.
+create virtual table if not exists documents_fts using fts5(
+    content, content='documents', content_rowid='id', tokenize='unicode61 remove_diacritics 2'
+);
+create trigger if not exists documents_fts_insert after insert on documents begin
+    insert into documents_fts(rowid, content) values (new.id, new.content);
+end;
+create trigger if not exists documents_fts_delete after delete on documents begin
+    insert into documents_fts(documents_fts, rowid, content) values ('delete', old.id, old.content);
+end;
 
 -- one row per ingested file; lets ingest skip unchanged files and prune deleted ones
 create table if not exists sources (
@@ -47,7 +60,13 @@ def get_conn() -> sqlite3.Connection:
         _conn.enable_load_extension(False)
         # WAL: the server keeps reading while the ingest cron writes
         _conn.execute("pragma journal_mode=wal")
+        has_fts = _conn.execute("select 1 from sqlite_master where name = 'documents_fts'").fetchone()
         _conn.executescript(SCHEMA)
+        if not has_fts:
+            # DB created before FTS existed: index the chunks already there, or the delete
+            # trigger would later try to remove rows the index never had
+            _conn.execute("insert into documents_fts(documents_fts) values ('rebuild')")
+            _conn.commit()
     return _conn
 
 
@@ -83,15 +102,47 @@ def prune(prefix: str, keep: set[str]) -> list[str]:
     return gone
 
 
-def match_documents(embedding: list[float], match_count: int = 5) -> list[dict]:
-    # ponytail: brute-force scan (~ms for ~20k chunks); switch to a vec0 virtual table past ~200k chunks
-    rows = get_conn().execute(
-        """
-        select source, content, 1 - vec_distance_cosine(embedding, ?) as similarity
-        from documents
-        order by similarity desc
-        limit ?
-        """,
-        [sqlite_vec.serialize_float32(embedding), match_count],
-    ).fetchall()
-    return [{"source": r[0], "content": r[1], "similarity": r[2]} for r in rows]
+def _fts_query(text: str) -> str | None:
+    """Natural-language query -> FTS5 OR of quoted terms (quoting neutralizes FTS syntax like AND/NEAR/*)."""
+    terms = [t for t in re.findall(r"\w+", text) if len(t) > 1][:20]
+    return " OR ".join(f'"{t}"' for t in terms) or None
+
+
+def search(embedding: list[float], query: str, k: int = 5, pool: int = 50) -> list[dict]:
+    """Hybrid search: vector ranking + BM25 keyword ranking, fused with Reciprocal Rank Fusion.
+    Vectors catch paraphrases; keywords catch exact terms (splice, vector_top_k) embeddings blur."""
+    c = get_conn()
+    # ponytail: brute-force vector scan (~90 ms at ~23k chunks, measured); vec0 virtual table past ~200k
+    by_vector = [
+        r[0] for r in c.execute(
+            "select id from documents order by vec_distance_cosine(embedding, ?) limit ?",
+            [sqlite_vec.serialize_float32(embedding), pool],
+        )
+    ]
+    fts = _fts_query(query)
+    by_keyword = [
+        r[0] for r in c.execute(
+            "select rowid from documents_fts where documents_fts match ? order by rank limit ?", [fts, pool]
+        )
+    ] if fts else []
+
+    score: dict[int, float] = {}
+    for ranking in (by_vector, by_keyword):
+        for position, doc_id in enumerate(ranking):
+            score[doc_id] = score.get(doc_id, 0.0) + 1 / (60 + position + 1)  # RRF, k=60
+    top = sorted(score, key=score.get, reverse=True)[:k]
+
+    rows = {
+        r[0]: r for r in c.execute(
+            f"select id, source, content from documents where id in ({','.join('?' * len(top))})", top
+        )
+    } if top else {}
+    vec, kw = set(by_vector), set(by_keyword)
+    return [
+        {
+            "source": rows[i][1],
+            "content": rows[i][2],
+            "match": "vetor + palavra-chave" if i in vec and i in kw else "vetor" if i in vec else "palavra-chave",
+        }
+        for i in top
+    ]

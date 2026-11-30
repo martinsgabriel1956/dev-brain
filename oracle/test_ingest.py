@@ -31,23 +31,35 @@ def run():
     ingest.main()
 
 
-(wiki / "a.md").write_text("alpha page")
-(wiki / "b.md").write_text("beta page")
+(wiki / "a.md").write_text("alpha page, conteúdo de teste")
+(wiki / "b.md").write_text("beta page, conteúdo de teste")
 (wiki / "index.md").write_text("gamma — excluded")
 run()
 assert db.source_hash("wiki/a.md") and db.source_hash("wiki/b.md")
 assert db.source_hash("wiki/index.md") is None
 
-hit = db.match_documents(fake_embed(["beta"])[0], 1)[0]
-assert hit["source"] == "wiki/b.md" and hit["similarity"] > 0.9, hit
+hit = db.search(fake_embed(["beta"])[0], "beta", 1)[0]
+assert hit["source"] == "wiki/b.md" and hit["match"] == "vetor + palavra-chave", hit
 
 assert ingest.ingest_file(wiki / "a.md", "wiki/a.md") is None  # unchanged -> skipped
 
-(wiki / "a.md").write_text("gamma page")  # changed -> re-embedded
+(wiki / "a.md").write_text("gamma page, conteúdo de teste")  # changed -> re-embedded
 (wiki / "b.md").unlink()  # deleted -> pruned
 run()
-assert db.match_documents(fake_embed(["gamma"])[0], 1)[0]["source"] == "wiki/a.md"
+assert db.search(fake_embed(["gamma"])[0], "gamma", 1)[0]["source"] == "wiki/a.md"
 assert db.source_hash("wiki/b.md") is None
 assert db.get_conn().execute("select count(*) from documents").fetchone()[0] == 1
+
+# keyword search finds an exact term the (useless here) vector misses; FTS stays in sync on delete
+(wiki / "c.md").write_text("---\ntitle: \"Arrays\"\naliases: [\"vetores\"]\n---\n# Arrays\n\n## Métodos\n\nO splice muta o array.\n\n## Key Sources\n\n- [[wiki/sources/x]]\n")
+run()
+hit = db.search(fake_embed(["nada"])[0], "como funciona o splice?", 1)[0]
+assert hit["source"] == "wiki/c.md" and "palavra-chave" in hit["match"], hit
+assert hit["content"].startswith("Arrays (vetores) > Métodos\n\n"), hit["content"]  # heading context
+assert db.search(fake_embed(["nada"])[0], "Spliçe", 1)[0]["source"] == "wiki/c.md"  # accents/case folded
+assert not any("wiki/sources/x" in r["content"] for r in db.search(fake_embed(["nada"])[0], "sources", 10))
+(wiki / "c.md").unlink()
+run()
+assert db.get_conn().execute("select count(*) from documents_fts where documents_fts match 'splice'").fetchone()[0] == 0
 
 print("ok")
