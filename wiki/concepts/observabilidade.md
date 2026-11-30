@@ -3,8 +3,8 @@ type: concept
 title: "Observabilidade"
 aliases: ["observabilidade", "observability", "três pilares", "metrics logs traces"]
 date_created: 2026-04-22
-date_updated: 2026-11-11
-source_count: 20
+date_updated: 2026-11-30
+source_count: 21
 tags: [observabilidade, metricas, logs, traces, prometheus, sre, infraestrutura]
 skill: tech-mentor-system-design
 status: stable
@@ -171,6 +171,10 @@ A entrada de agentes de IA na pipeline adiciona uma pergunta específica aos tr�
 
 [[wiki/entities/bernardo-lobato]] nomeia o debug como o primeiro desafio da [[wiki/concepts/comunicacao-assincrona]]: sem passo a passo linear, é preciso depurar vários sistemas sem saber a ordem do problema. Ferramentas de rastreabilidade ([[wiki/concepts/distributed-tracing]]) endereçam isso; o autor adia o detalhe para o tema de observabilidade.
 
+## Instrumentação vs. Telemetria (Fabrício Veronez)
+
+Para uma introdução ([[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]]): observabilidade é a visão completa da aplicação e do ambiente para antecipar problemas e reduzir o tempo médio de recuperação. **Instrumentação** é expor os dados (código, SDK, agente) e **telemetria** é coletá-los e enviá-los. O [[wiki/concepts/opentelemetry]] padroniza as duas etapas, e o [[wiki/concepts/opentelemetry-collector|Collector]] é o ponto que esta página já recomendava não pular.
+
 ## Key Sources
 
 - [[wiki/sources/o-que-estudar-vale-a-pena-aprender-programar-com-ia]] — declaração de intenção editorial: métricas relevantes, configuração e confiabilidade de alertas, disaster recovery, observabilidade em sistemas distribuídos e logs estruturados anunciados como próximo tema de estudo/conteúdo — sem claim técnico novo, plano futuro
@@ -201,3 +205,4 @@ A entrada de agentes de IA na pipeline adiciona uma pergunta específica aos tr�
 
 - [[wiki/sources/decisoes-de-arquitetura-tradeoffs-e-contexto-bernardo-lobato]] — observabilidade como *pré-requisito* do diagnóstico: OpenTelemetry/Jaeger/Zipkin, APM, Prometheus/Grafana e `EXPLAIN` para localizar o problema antes de qualquer migração; não usar todas as ferramentas ao mesmo tempo.
 - [[wiki/sources/load-balancer-como-funciona-algoritmos-health-check-nginx-haproxy]] — recomendação de logs e alertas para avisar quando LB/aplicação detectar queda, complementando o health check
+- [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]]: definição introdutória; instrumentação vs. telemetria

@@ -17121,3 +17121,35 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 3. **Conceito novo:** modelo-vs-produto-de-ia nasce da principal confusão do vídeo. ChatGPT, Gemini, Claude, Grok e Perplexity são produtos; GPT e Llama são modelos.
 4. **Omissões:** a abertura promete vídeo, mas não cobre Sora, Veo ou Kling; Qwen, Mistral, GLM e Kimi também ficam de fora.
 5. **Sem contradição** com páginas existentes da wiki.
+
+## [2026-11-30] ingest | OpenTelemetry: o padrão de instrumentação e telemetria (Fabrício Veronez)
+
+**Fonte:** [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]] (raw: `raw/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez.md`, limpo com text-cleaner a partir da transcrição colada no chat). O vídeo já é em português, então não houve tradução. Os CTAs (inscrição, sininho, Formação DevOps Pro) ficaram no raw, como fala do autor. O diff palavra por palavra contra o original deixou só correções de legenda e as inserções `[a]`, `[o]`, `[de]`, `[C]`, `[Jaeger]` (2×) e `[mais]`. Na primeira passada, o diff pegou três ajustes de forma: "[a]s"→"às", "vi[e]r"→"vier", "[mais d]e"→"[mais] de".
+
+**Skill:** tech-mentor-infra (`references/observability/opentelemetry-deep.md`: sinais, SDK, auto-instrumentação, Collector, sampling, correlação, stack Grafana).
+
+**Criados:** [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]], [[wiki/concepts/opentelemetry-collector]].
+
+**Reescrito:** [[wiki/concepts/opentelemetry]]. Era um stub de lint com o aviso "precisa de fonte dedicada"; virou `draft`. As citações anteriores e o Key sources foram preservados.
+
+**Tocadas (10 existentes, além da reescrita):**
+- **Entities:** fabricio-veronez, opentelemetry, prometheus, grafana-labs.
+- **Concepts:** observabilidade, distributed-tracing, auto-instrumentation, logging-estruturado, vendor-lock-in-cloud, microsservicos.
+- **Também:** index.md (source e dois concepts) e log.md.
+
+**Correções de ASR:**
+- **OpenTelemetry:** "Open Telemetry"/"Open Telemet"/"Open Telemity"/"Open Telemit"/"Open Telem"/"openem"/"openemetry"/"o telemetry"→OpenTelemetry.
+- **Nomes:** "Fabrício Veronês"→Veronez (o autor se apresenta pelo nome, e isso confirma a identificação que antes era inferida na entity); "Evops"/"do Evops Pro"→DevOps Pro.
+- **Ferramentas:** "prometeus"/"Prometeus"→Prometheus; "Zabic"→Zabbix; "DataD"→Datadog; "Elastic Steack"→Elastic Stack; "Dana Trace"/"Dyrace"→Dynatrace; "Lock"/"Grafana Lock"→Loki/Grafana Loki; "Eeger"/"Eager"→Jaeger; "noer search"→no Jaeger, Search; "grafal"→Grafana; "Cubernetes"/"Cubernets"/"Cubernet"→Kubernetes.
+- **Jargão:** "SDCAD"/"SD"→SDK(s); "Open Sece"→open source; "C#ARP"→C#; "semantic conversions"→semantic conventions; "expansãos"→spans; "end point"/"endp"→endpoint; "endpace"→endpoint de trace; "Dnet"→.NET; "CCD"→CI/CD.
+- **Comandos e endereços:** "docker compose up D"→`docker compose up -d`; "app.p"→`app.py`; "local host"→localhost; "8.000"/"3.000"→8000/3000.
+- **Outras:** "log 3"→log e trace; "t objetivo"→têm [o] objetivo [de]; "est"→estar; "virar aqui em Explore"→vier.
+
+**Ambíguos (literais no raw):** "implementações de em automações"; "entendeu momento"; "por utilizar"; "app A, app, app" e "app, app" (letras dos apps engolidas); "exibir lá suas informações" (expor?); "se datgorta" (Datadog?); "#RUME".
+
+**Notas:**
+1. **Sobreposição:** é o quarto material da wiki sobre OTel (ver distributed-tracing, otel-sdk, otel-collector-sampling e as duas palestras com Grafana). Este é o mais introdutório. O que ele traz de novo é a separação instrumentação × telemetria e uma demo mínima em Docker Compose.
+2. **Imprecisões frente à referência:** "a melhor forma de instrumentar é via código" ignora a auto-instrumentação zero-code; as semantic conventions não são "principalmente de trace".
+3. **Omissões:** sampling, correlação por trace_id, propagação de contexto (`traceparent`) e configuração do Collector, que o autor adia para outro vídeo e para o curso.
+4. **Não verificado:** estágio de maturidade na CNCF (a skill diz "graduated"); status experimental do SDK de logs em Python.
+5. **Pré-existente, fora do escopo:** `concepts/microsservicos.md` tem um link quebrado para `ddd-strategic`.

@@ -3,8 +3,8 @@ type: concept
 title: "Vendor Lock-in em Cloud"
 aliases: ["vendor lock-in", "lock-in de nuvem", "aprisionamento a provedor"]
 date_created: 2026-08-04
-date_updated: 2026-11-03
-source_count: 5
+date_updated: 2026-11-30
+source_count: 6
 tags: ["vendor-lock-in", "aws", "cloud", "arquitetura", "infra", "custo"]
 skill: tech-mentor-infra
 status: stub
@@ -45,6 +45,10 @@ Contratar [[wiki/concepts/mainframe-as-a-service]] troca dependência de hardwar
 
 Fonte sobre compute em nuvem: rodar em serviço proprietário prende ao provedor. O autor coloca [[wiki/concepts/kubernetes]] como a saída mais portátil, por ser padrão entre provedores, e [[wiki/concepts/conteinerizacao|contêineres]] como atenuante intermediário ("não vai ser um mistério" migrar). A afirmação de que Kubernetes "não tem" lock-in é exagero: ver [[wiki/concepts/kubernetes]].
 
+## Variante: Lock-in de Ferramenta de Observabilidade
+
+Sem padrão, cada backend de observabilidade (Prometheus, Zabbix, Datadog, Elastic) exige SDK e formato próprios, e trocar de ferramenta "muitas vezes até inviabiliza". Com [[wiki/concepts/opentelemetry]] e o [[wiki/concepts/opentelemetry-collector|Collector]], a troca vira configuração de exportador ([[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]]).
+
 ## Key Sources
 
 - [[wiki/sources/mainframe-as-a-service-casas-bahia-sulamerica-kyndryl]] — MaaS troca dependência de hardware por dependência de provedor (inferência; não discutido)
@@ -52,3 +56,4 @@ Fonte sobre compute em nuvem: rodar em serviço proprietário prende ao provedor
 - [[wiki/sources/rotacao-de-contas-free-tier-llm-router-hostinger]] — lock-in de ferramenta de IA a um único provider de modelo, contornado via AI Gateway
 - [[wiki/sources/openrouter-como-profissional-provedores-quantizacao-retencao-fallback-ronald-hulk]] — open weight + agregador reduz dependência de um único fornecedor de modelo
 - [[wiki/sources/utilizar-ou-nao-kubernetes-fluxo-de-decisao-cloud]] — lock-in de serviços proprietários vs. portabilidade de Kubernetes e contêineres
+- [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]]: lock-in de observabilidade e a saída via OTLP + Collector
