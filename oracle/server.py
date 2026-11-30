@@ -25,7 +25,7 @@ openai_client = OpenAI(api_key=config.OPENAI_API_KEY)
 
 
 @mcp.tool()
-def search_wiki(query: str, top_k: int = 5, include_raw: bool = False) -> str:
+def search_wiki(query: str, top_k: int = config.SEARCH_TOP_K, include_raw: bool = False) -> str:
     """Search the personal dev-brain wiki (semantic + keyword) and return the most relevant excerpts with their sources.
     Each excerpt starts with 'Page title > Section'; use get_page on the source to read the whole page.
     include_raw=True also searches the raw transcripts the wiki was built from: use it for verbatim quotes

@@ -1,7 +1,7 @@
 """Measures search quality on eval_questions.jsonl against the real brain.db.
 
-    python eval_search.py            # hit@1, hit@5 and MRR per mode (vector, keyword, hybrid)
-    python eval_search.py -k 10
+    python eval_search.py            # hit@1, hit@k and MRR per mode; k defaults to search_wiki's top_k
+    python eval_search.py -k 5
 
 A question "hits" when one of its expected pages is among the top k results. Results are distinct
 pages (best chunk of each), as search_wiki hands them to the client. Read-only on the DB; embeds the questions in one OpenAI call.
@@ -84,7 +84,7 @@ def summarize(ranks: list[int | None], k: int) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("-k", type=int, default=5, help="top-k chunks counted as a hit (default 5, like search_wiki)")
+    parser.add_argument("-k", type=int, default=config.SEARCH_TOP_K, help="top-k results counted as a hit (default: search_wiki's)")
     parser.add_argument("--questions", type=pathlib.Path, default=HERE / "eval_questions.jsonl")
     args = parser.parse_args()
 
