@@ -4,7 +4,7 @@ title: "Métodos de array em JavaScript (forEach, map, filter, reduce...)"
 aliases: ["forEach", "map", "filter", "reduce", "find", "some", "every", "métodos de array", "array methods", "pop", "push"]
 date_created: 2026-11-16
 date_updated: 2026-11-30
-source_count: 12
+source_count: 14
 tags: [javascript, array, foreach, map, filter, reduce, callback, imutabilidade]
 skill: lang-dynamic
 status: stub
@@ -86,6 +86,14 @@ Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], os primeiros mé
 
 Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], `map` ("exatamente como o método forEach", mas devolve o array novo) e `filter` (só os itens em que a função dá true), e o encadeamento `map(item => item + 10).filter(item => item > 13)`, que dá `[14, 15]`. `[external]` `map` sem `return` dá `undefined` em cada posição; `['1', '2', '3'].map(parseInt)` dá `[1, NaN, NaN]` (verificado).
 
+## No JavaScript Ninja, semana 14, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], `reduce` (callback com acumulado, atual, índice e array; valor inicial opcional) soma `[1..5]` em 15 e concatena letras num nome; `reduceRight` faz o mesmo da direita para a esquerda. `[external]` `[].reduce(fn)` sem inicial lança `TypeError`, e com objetos o inicial evita `'[object Object]3'` (verificado).
+
+## No JavaScript Ninja, semana 14, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], os primeiros métodos de busca do curso, que recebem um valor em vez de função: `indexOf(valor, início)` (primeira ocorrência ou -1), `lastIndexOf` (procura do fim, devolve o índice normal) e `Array.isArray`, que é do construtor. `[external]` `indexOf` usa `===` e não acha `NaN`; `includes` acha (verificado).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-arrays-e-iteracoes-foreach-map-javascript]]: FrontPUSH, JavaScript aula 07: forEach, map e a diferença entre os dois
@@ -100,3 +108,5 @@ Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], `map` ("exatamente com
 - [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice e splice; splice(1) × splice(1, undefined); toSpliced
 - [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: forEach, every e some; curto-circuito e array vazio
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: map, filter e encadeamento; map(parseInt)
+- [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: reduce e reduceRight; acumulador e valor inicial
+- [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: indexOf, lastIndexOf e Array.isArray

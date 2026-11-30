@@ -4,7 +4,7 @@ title: "Fernando Daciuk"
 aliases: ["Daciuk", "da2k"]
 date_created: 2026-11-24
 date_updated: 2026-11-30
-source_count: 40
+source_count: 42
 tags: [pessoa, instrutor, javascript, educacao]
 skill: lang-dynamic
 status: stub
@@ -152,6 +152,14 @@ Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], `forEach`, `ever
 
 Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], `map`, `filter` e o encadeamento dos dois; fecha a semana com o desafio da semana 13.
 
+## Semana 14, vídeo 01
+
+Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], depois da revisão do desafio da semana 13, apresenta `reduce` passo a passo (acumulado + atual) e `reduceRight` com o nome invertido.
+
+## Semana 14, vídeo 02
+
+Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], `indexOf` e `lastIndexOf` com as letras do próprio sobrenome, e `Array.isArray` como a resposta ao `typeof` que diz `'object'` para array.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis com `var` e os tipos de dados
@@ -194,3 +202,5 @@ Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], `map`, `filter` e o en
 - [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: semana 13, vídeo 02: slice e splice
 - [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: semana 13, vídeo 03: forEach, every e some
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: semana 13, vídeo 04: map e filter; desafio da semana 13
+- [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: semana 14, vídeo 01: reduce e reduceRight
+- [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: semana 14, vídeo 02: indexOf, lastIndexOf e isArray

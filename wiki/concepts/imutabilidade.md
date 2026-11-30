@@ -4,7 +4,7 @@ title: "Imutabilidade"
 aliases: ["immutability", "dados imutáveis", "readonly"]
 date_created: 2026-04-25
 date_updated: 2026-11-30
-source_count: 19
+source_count: 20
 tags: [imutabilidade, software-design, estado, clean-code, programacao-funcional, datomic, event-sourcing, strings, encoding]
 skill: tech-mentor-backend
 status: stable
@@ -134,6 +134,10 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o `push` é 
 
 Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], `reverse` e `sort` mudam o array no lugar, e `join` não. `[external]` Para ordenar sem mutar: `toSorted` e `toReversed` (ES2023, verificado no Node 22), ou `[...arr].sort()`.
 
+## No JavaScript Ninja, semana 14, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: "ele também não modifica o array principal"; `reduce` e `reduceRight` só devolvem o valor reduzido (verificado).
+
 ## Key sources (adição 2026-10-06)
 
 - [[wiki/sources/estado-global-stateless-side-effects-reprodutibilidade-galego]] — config carregada uma vez e exposta read-only: [[wiki/concepts/estado-global-inofensivo]].
@@ -152,3 +156,4 @@ Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], `reverse` e `sort
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: concat devolve array novo; cópia rasa
 - [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice copia; splice muta; toSpliced
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: map e filter não mutam
+- [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: reduce não muta o array

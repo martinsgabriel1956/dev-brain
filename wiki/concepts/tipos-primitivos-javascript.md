@@ -3,8 +3,8 @@ type: concept
 title: "Tipos Primitivos em JavaScript"
 aliases: ["8 tipos de javascript", "typeof javascript", "primitive types javascript", "Object.prototype.toString"]
 date_created: 2026-07-10
-date_updated: 2026-11-27
-source_count: 22
+date_updated: 2026-11-30
+source_count: 23
 tags: [javascript, tipagem, type-checking, fundamentos]
 skill: lang-dynamic
 status: draft
@@ -129,6 +129,10 @@ Em [[wiki/sources/javascript-ninja-typeof]], o [[wiki/concepts/typeof-javascript
 
 Em [[wiki/sources/javascript-ninja-criacao-de-objetos]], o contraste com objeto: a string "Fernando" é "um valor literal, eu não consigo modificá-lo". `[external]` `name[0] = 'X'` não muda nada, e `toUpperCase()` devolve outra string (verificado) ([[wiki/concepts/valor-e-referencia-javascript]]).
 
+## No JavaScript Ninja, semana 14, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: o `typeof` "consegue verificar o tipo de valores primitivos [...] sem problema nenhum", mas não distingue objetos de arrays.
+
 ## Key sources
 
 - [[wiki/sources/8-tipos-de-javascript]]
@@ -153,3 +157,4 @@ Em [[wiki/sources/javascript-ninja-criacao-de-objetos]], o contraste com objeto:
 - [[wiki/sources/javascript-ninja-wrapper-objects]]: JavaScript Ninja, semana 10, vídeo 01: primitivo sem propriedades; wrapper explica o length
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: typeof confiável só para primitivos
 - [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: string imutável × objeto mutável
+- [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: typeof serve para primitivos

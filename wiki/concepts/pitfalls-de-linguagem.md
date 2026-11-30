@@ -4,7 +4,7 @@ title: "Pitfalls de Linguagem"
 aliases: ["language pitfalls", "armadilhas de linguagem", "gotchas", "bad parts"]
 date_created: 2026-04-22
 date_updated: 2026-11-30
-source_count: 23
+source_count: 25
 tags: [javascript, typescript, linguagem, qualidade, anti-pattern]
 skill: tech-mentor-leadership
 status: stable
@@ -147,6 +147,14 @@ Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], a aula mostra os
 
 Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], a aula diz que "o map vai receber o retorno do filter", o contrário do que acontece (a cadeia roda da esquerda para a direita). `[external]` `['1', '2', '3'].map(parseInt)` dá `[1, NaN, NaN]`, e `map(i => { i + 1 })` dá só `undefined` (verificado).
 
+## No JavaScript Ninja, semana 14, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], o valor inicial é apresentado como opcional. `[external]` Sem ele, `[].reduce(fn)` lança `TypeError`, `[7].reduce(fn)` nem chama o callback e, com objetos, o primeiro acumulado é o próprio objeto (`'[object Object]3'`) (verificado).
+
+## No JavaScript Ninja, semana 14, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: `typeof []` é `'object'`; `indexOf` devolve 0 (falsy) quando acha no primeiro índice; `indexOf(NaN)` nunca acha. `[external]` Use `Array.isArray`, `> -1` ou `includes` (verificado).
+
 ## Key Sources
 
 - [[wiki/sources/principio-da-inversao-programador]]
@@ -172,3 +180,5 @@ Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], a aula diz que "o map 
 - [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice × splice; splice(1, undefined) não remove
 - [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: every e some param cedo; every vazio é true
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: ordem da cadeia; map(parseInt); map sem return
+- [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: reduce sem valor inicial
+- [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: typeof [], indexOf 0 e NaN

@@ -4,7 +4,7 @@ title: "Operadores aritméticos em JavaScript"
 aliases: ["operadores aritméticos", "operador de resto", "módulo %", "operadores JavaScript", "coerção com +"]
 date_created: 2026-11-16
 date_updated: 2026-11-30
-source_count: 11
+source_count: 12
 tags: [javascript, operadores, aritmetica, coercao, number]
 skill: lang-dynamic
 status: stub
@@ -64,6 +64,10 @@ Em [[wiki/sources/javascript-ninja-saltos]], o `%` filtra dentro do `for`: `if (
 
 Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], `%` volta como predicado: `some(item => item % 2 === 0)` dá true porque "o 2 é" divisível por 2 (verificado; roda só para o 1 e o 2).
 
+## No JavaScript Ninja, semana 14, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], a aula diz que `reduceRight` só faria diferença com operação como a exponenciação. `[external]` Vale para qualquer operação não associativa: subtração em `[1, 2, 3, 4]` dá -8 com `reduce` e -2 com `reduceRight`; `**` em `[2, 3, 5]` dá 32768 e 15625 (verificado).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-variaveis-tipos-de-dados-operadores-javascript]]: FrontPUSH, JavaScript aula 02: as cinco operações aritméticas
@@ -77,3 +81,4 @@ Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], `%` volta como p
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: + sobrecarregado × - numérico; {} + [] vira string
 - [[wiki/sources/javascript-ninja-saltos]]: JavaScript Ninja, semana 11, vídeo 02: i % 2 com continue para os ímpares
 - [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: % 2 === 0 dentro do some
+- [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: reduce × reduceRight com - e **
