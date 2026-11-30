@@ -4,7 +4,7 @@ title: "Protótipos e cadeia de protótipos (JavaScript)"
 aliases: ["prototype", "Object.prototype", "cadeia de protótipos", "encadeamento de protótipos", "prototype chain", "herança prototípica", "prototypal inheritance", "Object.create", "__proto__", "Object.getPrototypeOf", "hasOwnProperty", "shadowing", "herança pai e filho"]
 date_created: 2026-11-27
 date_updated: 2026-11-30
-source_count: 4
+source_count: 5
 tags: [javascript, objetos, prototipo, heranca, object-create]
 skill: lang-dynamic
 status: stub
@@ -57,9 +57,14 @@ Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], 
 
 Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], "uma implementação diferente em cada tipo de objeto": o `toString` de um array junta os itens, o de um objeto dá `[object Object]`. `[external]` É *shadowing* na cadeia: `Array.prototype` tem `toString` próprio (`hasOwnProperty('toString')` é `true`, verificado), que esconde o de `Object.prototype`; `Object.prototype.toString.call([])` dá `[object Array]`.
 
+## No JavaScript Ninja, semana 15, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-o-objeto-this]], o construtor com `new` aparece sem o `prototype`. `[external]` O `new` liga a instância a `Construtor.prototype`, que é onde os métodos compartilhados devem ficar ([[wiki/concepts/funcao-construtora-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: Object.create sem argumento, Object.prototype, encadeamento de protótipos
 - [[wiki/sources/javascript-ninja-object-create]]: JavaScript Ninja, semana 12, vídeo 02: Object.create(obj), pai × filho, cadeia de três, toString herdado, hasOwnProperty
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: isPrototypeOf em qualquer elo; "protótipo é sempre o principal" é erro
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: Array.prototype.toString esconde o de Object.prototype
+- [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: new sem prototype (a aula não mostra a ligação)

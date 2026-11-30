@@ -3,8 +3,8 @@ type: concept
 title: "window e BOM (Browser Object Model)"
 aliases: ["window", "BOM", "Browser Object Model", "objeto global do navegador", "location", "globalThis"]
 date_created: 2026-11-16
-date_updated: 2026-11-16
-source_count: 2
+date_updated: 2026-11-30
+source_count: 4
 tags: [javascript, navegador, window, bom, location, dom, web-apis]
 skill: lang-dynamic
 status: stub
@@ -42,7 +42,17 @@ Em [[wiki/sources/frontpush-dom-parte-1-arvore-de-elementos-queryselector]], [[w
 
 Em [[wiki/sources/frontpush-dom-parte-3-eventos-addeventlistener-target-keydown]], `resize` e `keydown` só funcionam no `window`: "quando não tem nada, ele está referenciando o objeto principal e maior de todos, que é o window" (o `addEventListener` sem prefixo é `window.addEventListener`).
 
+## window.name e o global do navegador (JavaScript Ninja, semana 15, vídeo 01)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser]], [[wiki/entities/fernando-daciuk|Fernando Daciuk]] usa uma variável global chamada `name` para mostrar dois scripts dividindo o global. `[external]` Num script clássico, `var name` no topo não cria variável nova: escreve em `window.name`, o nome da aba, que converte para string e persiste entre recarregamentos da mesma página ([MDN](https://developer.mozilla.org/en-US/docs/Web/API/Window/name)). Por isso o valor antigo continuou aparecendo depois de apagado. Outros nomes que já existem em `window` (`status`, `top`, `location`) dão surpresas parecidas.
+
+## O objeto global e o this (JavaScript Ninja, semana 15, vídeo 02)
+
+Em [[wiki/sources/javascript-ninja-o-objeto-this]], "tudo aquilo que eu consigo acessar sem uma referência [a] qualquer tipo de objeto vem basicamente desse objeto global", inclusive o construtor `Array`. `this` numa função solta é o `window` (`myFunction() === window`), fora do modo estrito ([[wiki/concepts/this-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-dom-parte-1-arvore-de-elementos-queryselector]]: FrontPUSH, JavaScript aula 08: window, location e document
 - [[wiki/sources/frontpush-dom-parte-3-eventos-addeventlistener-target-keydown]]: FrontPUSH, JavaScript aula 10: resize e keydown no window
+- [[wiki/sources/javascript-ninja-js-no-browser]]: JavaScript Ninja, semana 15, vídeo 01: var name no topo escreve em window.name, que sobrevive ao reload
+- [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: this de função solta é window; Array e o resto pendurados nele

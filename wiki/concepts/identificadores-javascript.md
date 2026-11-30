@@ -3,8 +3,8 @@ type: concept
 title: "Identificadores e palavras reservadas em JavaScript"
 aliases: ["identificador", "identifier", "nome de variável", "palavras reservadas", "reserved words", "palavras-chave JavaScript", "keywords"]
 date_created: 2026-11-24
-date_updated: 2026-11-24
-source_count: 1
+date_updated: 2026-11-30
+source_count: 2
 tags: [javascript, identificadores, palavras-reservadas, naming, unicode, estrutura-lexica, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -40,6 +40,11 @@ Como **nome de propriedade**, reservadas valem desde o ES5: `obj.class`, `{ defa
 
 Em [[wiki/sources/javascript-ninja-estrutura-lexica]], identificadores "nada mais são do que nomes"; começam com letra, `_` ou `$` e depois aceitam dígitos. `var π = 3.14` funciona, "mas você não deve utilizar", pelo bem dos "próximos desenvolvedores". As palavras reservadas ficam num link para a MDN; a lista da aula (da era ES5, com `enum`, `implements`, `protected` como "futuras") mudou desde então. "Qualquer caractere Unicode" é exagero: emoji não vale.
 
+## No JavaScript Ninja, semana 15, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-arguments]], "nunca utilize o nome arguments, ou qualquer nome explícito de JavaScript" e "não utiliza os mesmos nomes de métodos e propriedades do JS". `[external]` `arguments` e `eval` não são palavras reservadas: fora do modo estrito, usá-los como nome funciona e só esconde o objeto; em modo estrito, é `SyntaxError` (verificado no Node 22) ([[wiki/concepts/arguments-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-estrutura-lexica]]: JavaScript Ninja, semana 2, vídeo 03: regras de identificador, Unicode e palavras reservadas
+- [[wiki/sources/javascript-ninja-objeto-arguments]]: JavaScript Ninja, semana 15, vídeo 03: não nomear parâmetro como arguments nem com nomes da linguagem
