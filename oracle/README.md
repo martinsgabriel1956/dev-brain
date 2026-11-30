@@ -54,7 +54,7 @@ cp .env.example .env              # preencha OPENAI_API_KEY e ORACLE_API_KEY
 
 ## Deploy na VPS (Ubuntu 24.04)
 
-Convenções abaixo: `<IP>` é o IP da VPS, `<DOMINIO>` é o host público (um subdomínio seu com registro A apontando para `<IP>`, ou `<IP>.sslip.io` se não tiver domínio), `voce` é o seu usuário de login.
+Convenções abaixo: `<IP>` é o IP da VPS, `<DOMINIO>` é o host público (um subdomínio seu com registro A apontando para `<IP>`, ou `<IP>.sslip.io` se não tiver domínio), `voce` é o seu usuário de login (marcador: troque pelo nome que quiser, ex.: `gabriel`).
 
 ### 1. Usuário de login e SSH só por chave
 
@@ -173,21 +173,38 @@ O Caddy emite e renova o certificado sozinho. Se falhar, quase sempre é DNS ain
 
 ### 8. Ingestão automática (cron)
 
+Antes de agendar, rode o comando na mão; se falhar aqui, falharia calado no cron:
+
 ```bash
-sudo -u oracle crontab -e
+sudo -u oracle bash -c 'cd /srv/oracle/dev-brain && git pull -q --ff-only && cd oracle && .venv/bin/python ingest.py'
 ```
 
-```
-*/15 * * * * cd /srv/oracle/dev-brain && git pull -q --ff-only && cd oracle && .venv/bin/python ingest.py >> /srv/oracle/ingest.log 2>&1
+Depois grave o crontab do `oracle` (substitui o crontab inteiro dele, que só tem este job):
+
+```bash
+sudo crontab -u oracle - <<'EOF'
+*/15 * * * * flock -n /srv/oracle/ingest.lock sh -c 'cd /srv/oracle/dev-brain && git pull -q --ff-only && cd oracle && .venv/bin/python ingest.py' >> /srv/oracle/ingest.log 2>&1
+EOF
+sudo crontab -u oracle -l   # confere
 ```
 
-O servidor lê o banco ao vivo: conteúdo novo aparece na busca sem reiniciar nada.
+- `flock -n`: se a execução anterior ainda estiver rodando (ingest grande), esta é pulada em vez de embedar os mesmos arquivos em paralelo. O kernel solta a trava quando o processo termina, mesmo se cair; o arquivo `ingest.lock` continuar existindo é normal.
+- `sh -c '...'`: faz o redirecionamento cobrir o `git pull` também; sem isso, erros do pull iriam para o e-mail do cron (inexistente) e sumiriam.
+- `git pull --ff-only`: só avança a `main`; nunca cria merge na VPS.
+
+O servidor lê o banco ao vivo: conteúdo novo aparece na busca sem reiniciar nada. Para acompanhar (o log é do `oracle`, por isso o `sudo`):
+
+```bash
+sudo tail -f /srv/oracle/ingest.log
+```
 
 ### 9. Conectar os clients
 
 ```bash
-claude mcp add --transport http oracle https://<DOMINIO>/mcp --header "Authorization: Bearer <ORACLE_API_KEY>"
+claude mcp add --scope user --transport http oracle https://<DOMINIO>/mcp --header "Authorization: Bearer <ORACLE_API_KEY>"
 ```
+
+Sem `--scope user` o registro vale só para a pasta onde o comando rodou, e um registro local tem prioridade sobre o de usuário: ao trocar o token, a pasta com o registro antigo continuaria usando o token velho.
 
 Clients que não deixam configurar header fixo (ex.: conectores custom de algumas interfaces web) precisam de OAuth — ver trade-offs acima.
 
