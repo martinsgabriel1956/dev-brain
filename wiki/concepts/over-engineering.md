@@ -3,8 +3,8 @@ type: concept
 title: "Over-Engineering"
 aliases: ["overengineering", "verde neném", "engenharia excessiva", "gold plating"]
 date_created: 2026-06-09
-date_updated: 2026-11-03
-source_count: 21
+date_updated: 2026-11-30
+source_count: 22
 tags: [design, qualidade, anti-pattern, aprendizado, design-patterns, dora, under-engineering]
 skill: tech-mentor-leadership
 status: stable
@@ -128,6 +128,10 @@ Caso de dados: colocar cinco tecnologias de armazenamento numa loja pequena; ver
 
 **Nota sobre "verde neném":** o termo vem só do raw de [[wiki/sources/aprender-antes-de-aplicar-fundamentos-e-otimizacao-prematura]] e foi removido das páginas da wiki em 2026-11-03. Inferência minha, não confirmada: é erro de legenda automática para "over engineering", já que a transcrição desta fonte produziu formas parecidas ("o verde nire", "ver engineer", "vem dinheiro"). Fica só como alias, para quem buscar a grafia do raw.
 
+## Métricas Acordadas Como Critério (Papinho Tech)
+
+[[wiki/entities/valdemar-neto]]: só dá para dizer que algo é over engineering contra métricas acordadas pelo time (performance de um endpoint nomeado, complexidade, por exemplo "no máximo cinco services chamando"). Dentro delas, não é. O antiexemplo clássico é a startup de 2 a 3 devs com microsserviços, 70–80% do tempo em infraestrutura e sem logs, "mas um dia vamos ter 1 milhão de usuários". Ele também nomeia o oposto, under engineering, e trata o ex-Google que cria 30 microsserviços em um mês como sênior que não sabe fazer trade-off ([[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]).
+
 ## Key Sources
 - [[wiki/sources/o-que-faz-um-engenheiro-de-ia-ser-bom-ronald-hulk]] — complexidade adicionada para satisfazer o ego/currículo vs. resolver o problema de negócio ([[wiki/concepts/competencias-do-engenheiro-de-ia]])
 
@@ -156,3 +160,4 @@ Caso de dados: colocar cinco tecnologias de armazenamento numa loja pequena; ver
 ## Key sources (adição 2026-10-09)
 
 - [[wiki/sources/cqrs-quando-faz-sentido-cqs-bernardo-lobato]] — CQRS em CRUD simples/baixo volume é complexidade sem benefício: "complexidade do sistema por si só não justifica"; critério: o problema concreto compensa o custo? Ver [[wiki/concepts/assimetria-leitura-escrita]]
+- [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]: over engineering só contra métricas acordadas; startup com microsserviços e sem log

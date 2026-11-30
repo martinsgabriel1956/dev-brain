@@ -1,6 +1,6 @@
 ---
 type: index
-date_updated: 2026-11-25
+date_updated: 2026-11-30
 ---
 
 
@@ -56,6 +56,7 @@ date_updated: 2026-11-25
 | [[wiki/sources/javascript-ninja-arrays-map-e-filter]] | Semana 13, vídeo 04 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 10,5 min): `map` (array novo com o retorno da função; `item + 1`, `{ index, item }`), o mesmo com `forEach` + `push`, `filter` (`> 2` dá 3 a 5) e o encadeamento `map(+10).filter(> 13)`, que dá 14 e 15. "O map recebe o retorno do filter" está invertido; `map(parseInt)` e objeto em arrow function pegam; confirma a semana 13 |
 | [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]] | Semana 14, vídeo 01 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 11,5 min): `reduce(fn, inicial)` com callback (acumulado, atual, índice, array); `[1..5]` dá 1, 3, 6, 10, 15; sem inicial o primeiro item vira o acumulado; letras viram o nome; `reduceRight` inverte. "Retornam um número" vale só para a demo; `[].reduce` sem inicial lança TypeError; objetos pedem inicial; ordem importa em `-` e `**`; semana 14 inferida |
 | [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]] | Semana 14, vídeo 02 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 10,5 min): `indexOf(valor, início)` dá o índice ou -1 (`[1..5].indexOf(3)` é 2; letras de "Daciuk"); checar com `> -1` porque 0 é índice; `lastIndexOf` procura do fim mas devolve o índice normal; `Array.isArray` porque `typeof []` é `'object'`. `indexOf` usa `===` e não acha `NaN` (`includes` acha); início negativo; legenda cola "2" nos índices |
+| [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]] | Papinho Tech com [[wiki/entities/valdemar-neto\|Valdemar Neto]] ([[wiki/entities/tech-leads-club\|Tech Leads Club]]): liderança técnica é prática, não cargo; quem mais quer ser tech lead é o pleno, e sem referências nem tempo livre a [[wiki/concepts/promocao-prematura-a-tech-lead\|promoção prematura]] vira burnout; IE + controle de ego para formar os outros e virar staff ("impacto entre times"); [[wiki/concepts/disagree-and-commit\|disagree and commit]] por convicção; teste e maturidade de entrega antes de arquitetura; over engineering só contra métricas acordadas; decidir por escrito; IA não conserta fluxo nem cultura (meça antes); pós/MBA de 400h não protege; livros XP, Staff Engineer's Path, Projeto Fênix, DDIA |
 | [[wiki/sources/javascript-ninja-arrays-propriedade-length]] | Semana 7, vídeo 02 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 11 min): [[wiki/concepts/array\|array]] como objeto embutido com propriedades e métodos; `length` dá "a quantidade de itens"; array com string, `null`, `true`, objeto e função; percurso de trás para frente com `while` e `qtd = array.length`, de `array[qtd--]` (lê o 5, `undefined`, e pula o 0) até `array[--qtd]` (4 a 0); `array[3].bola` dá "azul"; anuncia métodos. `length` é maior índice + 1, não contagem; `array[-1]` é `undefined` (use `at(-1)`); `null.bola` lança TypeError |
 | [[wiki/sources/javascript-ninja-operador-modulo]] | Semana 7, vídeo 01 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 9 min): o [[wiki/concepts/operadores-aritmeticos-javascript\|operador %]] devolve o resto da divisão (bolas e carros, `5 % 2` é 1); par quando `n % 2 === 0`; pares de 0 a 20 com `while`, com off-by-one (`<= 20`) e um erro ao vivo (incremento antes do teste mostra os ímpares); "você vai errar"; anuncia arrays como "objetos disfarçados". `%` é resto, não módulo (`-13 % 2` dá -1); com fração não é inteiro; `n += 2` dispensa o `%` |
 | [[wiki/sources/javascript-ninja-estrutura-de-repeticao-while]] | Semana 6, vídeo 02 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 9,5 min): primeira [[wiki/concepts/estruturas-de-repeticao-javascript\|estrutura de repetição]]; `while (cond)` converte em booleano e repete "enquanto esse valor for verdadeiro"; contador de 0 a 9; `while (true)` trava o navegador; 0 na condição não entra (`0 == false`); contador descendente com `counter--` no corpo (10 a 1) e na condição (9 a 0); desafio 6 com o mesmo fluxo de fork. O "último retorno" é o valor de conclusão; `> 0` é mais seguro que truthy; `counter--` testa o valor antigo e termina em -1; faltam `do...while`, `break`, `continue` |
@@ -1151,6 +1152,13 @@ date_updated: 2026-11-25
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Papinho Tech com Valdemar Neto: sênior+ e tech lead (2026-11-30)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/promocao-prematura-a-tech-lead]] | Pleno de "peito inflado" recebe o chapéu numa empresa sem plano de carreira; sinais de risco: nenhum tech lead de referência e 100% do tempo já ocupado; promoção como cenoura salarial; alternativa: liderança técnica sem cargo |
+| [[wiki/concepts/disagree-and-commit]] | Discordar abertamente e, decidido, executar sem sabotar; condição: comprometer-se por entender o porquê, não por insegurança (caso do time desfeito na Atlassian); decisão entre duas opções ruins |
 
 ### JavaScript Ninja, semana 12, vídeos 01 a 03: criação de objetos, Object.create e métodos de objeto (2026-11-27)
 

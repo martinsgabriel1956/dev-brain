@@ -3,8 +3,8 @@ type: concept
 title: "RFC — Request for Comments"
 aliases: ["RFC", "Request for Comments"]
 date_created: 2026-05-17
-date_updated: 2026-09-22
-source_count: 4
+date_updated: 2026-11-30
+source_count: 5
 tags: [rfc, documentação, processo, arquitetura, ia, source-of-truth]
 skill: tech-mentor-system-design
 status: draft
@@ -26,9 +26,14 @@ Uma variante discutida na mesma fonte é a **especificação agnóstica à lingu
 
 Fora do contexto de processo organizacional documentado acima, "RFC" também é o nome dado aos documentos de especificação técnica publicados pela IETF — ex.: RFC 3629, que define o padrão [[utf-8]]. É o mesmo termo, sentido completamente diferente: aqui não há coleta de objeções nem decisão em aberto, é uma especificação normativa e estável que implementações devem seguir. [[wiki/sources/algoritmo-decode-utf8-com-tdd]] usa "RFC" exclusivamente nesse segundo sentido, ao implementar um decoder UTF-8 diretamente a partir da tabela de codificação definida na RFC 3629. Sinalizado aqui para não confundir os dois usos ao pesquisar "RFC" na wiki.
 
+## Página Compartilhada Antes da Reunião (Papinho Tech)
+
+[[wiki/entities/valdemar-neto]], citando *The Staff Engineer's Path*: com um bom processo (pesquisar opções, compartilhar com o mínimo de viés, coletar feedback), "a decisão vai acontecer quase naturalmente". O antipadrão é soltar a ideia numa reunião de 10 minutos e desistir no primeiro "não". Escrever também protegia quem, como ele na Austrália, não era nativo no inglês da reunião, e com IA o experimento que acompanha a página custa pouco ([[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]).
+
 ## Key Sources
 
 - [[wiki/sources/request-for-comments]] — fonte dedicada ao mecanismo RFC em si: propor mudanças grandes demais para decidir em silêncio (breaking changes, migrações)
 - [[wiki/sources/trd-technical-requirements-document]]
 - [[wiki/sources/rfcs-grill-me-e-o-risco-da-preguica-no-vibe-coding]] — RFC como source of truth anti-alucinação para IA; inversão de tempo 80/20 planejamento/execução; especificações agnósticas à linguagem
 - [[wiki/sources/algoritmo-decode-utf8-com-tdd]] — uso homônimo do termo: RFC como especificação técnica IETF (RFC 3629 / UTF-8), não processo de proposta
+- [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]: decidir por escrito antes da reunião; proteção para não nativos

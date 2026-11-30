@@ -3,8 +3,8 @@ type: concept
 title: "IA como Amplificador (sem julgamento)"
 aliases: ["ia amplificador", "ai as amplifier", "amplificador sem julgamento"]
 date_created: 2026-08-10
-date_updated: 2026-10-08
-source_count: 13
+date_updated: 2026-11-30
+source_count: 14
 tags: [ia-produtividade, seniority, codigo-legado, code-review, julgamento]
 skill: tech-mentor-leadership
 status: draft
@@ -72,6 +72,10 @@ O diferencial deixa de ser "escrever rápido" e passa a ser **julgar o que foi g
 
 No [[wiki/entities/california-dmv]] a IA varreu o código numa fração do tempo, mas a pergunta certa e a verificação continuaram humanas.
 
+## Piscina de Ondas e Fluxo do Time
+
+Duas formulações de [[wiki/entities/valdemar-neto]] ([[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]). (1) Analogia da piscina de ondas: para quem já surfava no mar, potencializa muito; quem aprendeu só na piscina vai ao mar e não tem timing, porque lá a onda é aleatória. (2) Organização: a IA resolve escrever código, não complexidade organizacional. Num fluxo PM → Scrum Master → dev → QA → infra, ou com deploy mensal e medo de release, mais código piora. Antes de adotar, meça a frequência de entrega e onde está o gargalo ([[wiki/concepts/teoria-das-restricoes-goldratt]]).
+
 ## Key Sources
 
 - [[wiki/sources/cinema-e-programacao-diretor-de-ia-carreira-lucas-badico]] — tensão entre julgamento (portável) e acesso à ferramenta (não portável) como dois componentes distintos do ganho amplificado
@@ -91,3 +95,4 @@ No [[wiki/entities/california-dmv]] a IA varreu o código numa fração do tempo
 ## Key sources (adição 2026-10-08)
 
 - [[wiki/sources/por-que-programadores-tem-os-melhores-prompts-ia-amplia-distancia-balta]] — Balta reforça a tese: a IA "não virou o jogo, ampliou a distância" — quem sabe pouco fica mais rápido na direção errada ([[wiki/concepts/especialista-leva-vantagem-com-ia]], [[wiki/concepts/zonas-de-desconhecimento]]).
+- [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]: piscina de ondas; IA não resolve fluxo nem cultura

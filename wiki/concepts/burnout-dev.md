@@ -3,8 +3,8 @@ type: concept
 title: "Burnout em Desenvolvimento"
 aliases: ["burnout", "esgotamento profissional", "developer burnout"]
 date_created: 2026-05-18
-date_updated: 2026-10-07
-source_count: 6
+date_updated: 2026-11-30
+source_count: 7
 tags: [burnout, saude-mental, produtividade, comportamento, carreira]
 skill: tech-mentor-ai
 status: draft
@@ -57,6 +57,10 @@ Dado da Faros AI em [[wiki/sources/paradoxo-da-aceleracao-ia-produtividade-metri
 
 [[wiki/sources/code-was-never-the-hard-part-reacao-lucas-montana]] propõe um mecanismo causal específico: empresas não precisam medir diretamente "produtividade com IA" — basta dobrar o número de tickets exigidos de um dev e cruzar isso com OKRs de negócio. O resultado prático não é visibilidade sobre ganho de eficiência, é intensificação do trabalho disfarçada de métrica — a mesma dinâmica de fundo do [[wiki/concepts/paradoxo-da-aceleracao]] registrado nesta página, agora com o mecanismo de avaliação explicitado.
 
+## Burnout Como Desfecho de Promoção Prematura a Tech Lead
+
+[[wiki/entities/valdemar-neto]] descreve o pleno que vira tech lead numa empresa sem plano de carreira, mantém todo o trabalho técnico e acumula liderança: "burnout, trauma de 'nunca mais quero isso aqui'". O sinal de risco é já estar com 100% do tempo ocupado antes da promoção ([[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]). Ver [[wiki/concepts/promocao-prematura-a-tech-lead]].
+
 ## Key Sources
 
 - [[wiki/sources/code-was-never-the-hard-part-reacao-lucas-montana]] — throughput de tickets dobrado via IA cruzado com OKR como mecanismo de intensificação de trabalho, não de medição
@@ -68,3 +72,4 @@ Dado da Faros AI em [[wiki/sources/paradoxo-da-aceleracao-ia-produtividade-metri
 ## Key sources (adição 2026-10-07)
 
 - [[wiki/sources/como-trabalhar-com-projeto-caotico-sem-surtar-andre-casciotti]] — estresse como [[wiki/concepts/risco-ocupacional-do-dev]]; três mantras individuais (foco no alcance, melhor possível no tempo, organização) para reconhecer e lidar com ansiedade/frustração
+- [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]: burnout de tech lead promovido cedo; 100% do tempo já ocupado como sinal
