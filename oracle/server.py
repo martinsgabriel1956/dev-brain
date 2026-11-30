@@ -7,6 +7,7 @@ from starlette.responses import PlainTextResponse
 
 import config
 import db
+import learning
 
 # FastMCP only accepts localhost Host headers by default (DNS rebinding protection);
 # behind Caddy the Host is the public name, so it has to be allowed explicitly.
@@ -34,6 +35,31 @@ def search_wiki(query: str, top_k: int = 5) -> str:
         for m in matches
     ]
     return "\n\n---\n\n".join(parts)
+
+
+@mcp.tool()
+def get_page(page: str) -> str:
+    """Return a full wiki page (frontmatter + body), e.g. 'imutabilidade', 'concepts/imutabilidade'
+    or a source path returned by search_wiki. Use it to read a concept in full before teaching or quizzing it."""
+    path = learning.resolve_page(page)
+    if path is None:
+        raise ValueError(f"página não encontrada na wiki: {page}")
+    return path.read_text(encoding="utf-8")
+
+
+@mcp.tool()
+def next_reviews(limit: int = 5) -> dict:
+    """Concepts due for spaced-repetition review today (oldest first), plus deck size and next due date.
+    For each one: get_page it, quiz the user with questions you write from the page, then record_review."""
+    return learning.next_reviews(limit)
+
+
+@mcp.tool()
+def record_review(concept: str, grade: int) -> dict:
+    """Record how well the user recalled a wiki/concepts/ page and schedule its next review (SM-2).
+    grade: 5 perfect, 4 correct after hesitation, 3 correct with difficulty, 2 wrong but familiar once
+    shown, 1 wrong, 0 blank. A concept not yet in the deck is added. Returns the next due date."""
+    return learning.record_review(concept, grade)
 
 
 class BearerAuthMiddleware(BaseHTTPMiddleware):

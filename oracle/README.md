@@ -5,9 +5,10 @@ MCP server que expõe busca RAG (Retrieval-Augmented Generation) sobre a wiki pe
 ## Como funciona
 
 1. Um script de ingestão lê os arquivos `.md`/`.pdf`/`.epub` de `wiki/` e `raw/`, quebra o texto em chunks, gera embeddings via API da OpenAI e grava tudo num arquivo SQLite (`brain.db`) com a extensão `sqlite-vec`. É incremental: arquivos com o mesmo SHA-256 da última execução são pulados e arquivos apagados do disco saem do banco.
-2. O servidor MCP expõe uma única tool, `search_wiki(query, top_k)`, que embeda a pergunta recebida e faz uma busca por similaridade de cosseno no SQLite (`vec_distance_cosine`), retornando os trechos mais relevantes com a fonte.
-3. Quem gera a resposta final em linguagem natural é a LLM do client que chamou a tool (Claude Web, Code, etc.) — o servidor não gera texto, só recupera contexto. É RAG puro, sem geração no lado do servidor.
-4. O endpoint HTTP é protegido por um bearer token (`ORACLE_API_KEY`) — sem ele, todo request recebe 401.
+2. O servidor MCP expõe `search_wiki(query, top_k)`, que embeda a pergunta recebida e faz uma busca por similaridade de cosseno no SQLite (`vec_distance_cosine`), retornando os trechos mais relevantes com a fonte, e `get_page(page)`, que devolve uma página inteira da wiki.
+3. **Learning Engine** (revisão espaçada): cada página de `wiki/concepts/` é um cartão. `record_review(concept, grade)` registra como você se saiu (0–5) e agenda a próxima revisão com SM-2; `next_reviews(limit)` lista o que venceu hoje. Um conceito entra no deck na primeira vez que é revisado. As perguntas são escritas pela LLM do client a partir da página (`get_page`); o servidor só guarda o agendamento.
+4. Quem gera a resposta final em linguagem natural é a LLM do client que chamou a tool (Claude Web, Code, etc.) — o servidor não gera texto, só recupera contexto. É RAG puro, sem geração no lado do servidor.
+5. O endpoint HTTP é protegido por um bearer token (`ORACLE_API_KEY`) — sem ele, todo request recebe 401.
 
 ## Decisões e motivações
 
@@ -36,8 +37,10 @@ oracle/
   db.py            # SQLite + sqlite-vec: schema, troca atômica de chunks por fonte, busca
   chunking.py      # quebra de texto em chunks com overlap (tiktoken)
   ingest.py        # ingestão incremental: wiki/ e raw/ -> embeddings -> brain.db
-  server.py        # servidor MCP (FastMCP), tool search_wiki, transporte HTTP
+  learning.py      # Learning Engine: SM-2, tabela reviews, resolução segura de páginas da wiki
+  server.py        # servidor MCP (FastMCP): search_wiki, get_page, next_reviews, record_review
   test_ingest.py   # self-check sem rede: python test_ingest.py
+  test_learning.py # self-check sem rede: python test_learning.py
   .env.example     # variáveis necessárias
 ```
 
@@ -220,7 +223,36 @@ Mudou `pyproject.toml`: rode `sudo -u oracle /srv/oracle/dev-brain/oracle/.venv/
 
 ### Backup
 
-Hoje o `brain.db` é 100% regenerável a partir do repo (basta rodar `ingest.py`), então o backup semanal do painel da Hostinger basta. Quando o banco guardar estado próprio (ex.: histórico de revisões), adicione um cron com `sqlite3 /srv/oracle/brain.db ".backup ..."` copiando para fora da VPS.
+O `brain.db` tem duas naturezas:
+
+- `documents` e `sources`: **derivadas** do repo. Perdeu? Rode `ingest.py` e elas voltam.
+- `reviews`: **seu histórico de estudo**. Não existe em nenhum outro lugar, então precisa de backup.
+
+Por isso o backup copia só a tabela `reviews`, um dump SQL de poucos KB. Instale o CLI do SQLite (como `voce`):
+
+```bash
+sudo apt install -y sqlite3
+```
+
+E regrave o crontab do `oracle` com o job de backup ao lado do de ingest (substitui o crontab inteiro):
+
+```bash
+sudo crontab -u oracle - <<'EOF'
+*/15 * * * * flock -n /srv/oracle/ingest.lock sh -c 'cd /srv/oracle/dev-brain && git pull -q --ff-only && cd oracle && .venv/bin/python ingest.py' >> /srv/oracle/ingest.log 2>&1
+0 3 * * * mkdir -p /srv/oracle/backups && sqlite3 /srv/oracle/brain.db ".dump reviews" | gzip > /srv/oracle/backups/reviews-$(date +\%F).sql.gz && find /srv/oracle/backups -name 'reviews-*.sql.gz' -mtime +30 -delete
+EOF
+```
+
+Roda todo dia às 3h (UTC) e guarda 30 dias. O `\%` é obrigatório: no crontab, `%` sem barra vira quebra de linha.
+
+Para restaurar (como `oracle`, com o serviço parado: `sudo systemctl stop oracle`):
+
+```bash
+sqlite3 /srv/oracle/brain.db "drop table reviews"
+zcat /srv/oracle/backups/reviews-AAAA-MM-DD.sql.gz | sqlite3 /srv/oracle/brain.db
+```
+
+Esses arquivos ficam na própria VPS: protegem contra erro e corrupção, não contra perder a máquina. Para isso conta o backup do painel da Hostinger; se quiser uma cópia fora dela, puxe `/srv/oracle/backups/` periodicamente para outro lugar.
 
 ## Custo estimado
 
@@ -229,5 +261,6 @@ Hoje o `brain.db` é 100% regenerável a partir do repo (basta rodar `ingest.py`
 
 ## Próximos passos
 
-- Learning Engine: tabela `reviews` + tools `next_reviews`/`record_review`, usando `wiki/concepts/` como cartões.
+- Pedagogia do tutor nas `instructions` do servidor, para todos os clients seguirem a mesma metodologia.
+- Qualidade da busca: headings como contexto dos chunks e FTS5 + vetor (busca híbrida).
 - Se o token único virar um problema (mais de um usuário/client), migrar para um token por client ou OAuth.
