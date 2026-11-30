@@ -4,7 +4,7 @@ title: "String"
 aliases: ["string", "cadeia de caracteres", "string internals", "strings imutáveis"]
 date_created: 2026-06-10
 date_updated: 2026-11-30
-source_count: 13
+source_count: 14
 tags: [strings, encoding, cs-fundamentals, imutabilidade, charset, utf-8, decode]
 skill: cs-fundamentals
 status: stable
@@ -114,6 +114,10 @@ Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], `array.join(separ
 
 Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], o `toString` do array devolve "uma nova string com os valores do array", separados por vírgula e sem colchetes, e o de um objeto comum dá `[object Object]`. `[external]` É ele que roda em `` `${arr}` `` e `arr + ''`; `[] + []` dá `''` (verificado).
 
+## No JavaScript Ninja, semana 13, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], o `slice` de array. `[external]` String tem o mesmo `slice` (`'abcdef'.slice(1, -1)` dá `'bcde'`), mas não tem `splice`, porque string é imutável (verificado).
+
 ## Key Sources
 
 - [[wiki/sources/como-strings-realmente-funcionam]]
@@ -129,3 +133,4 @@ Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], o `to
 - [[wiki/sources/javascript-ninja-wrapper-objects]]: JavaScript Ninja, semana 10, vídeo 01: length via wrapper String; String() como conversor
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: join gera string; sort compara por UTF-16
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: toString de array e de objeto; conversão implícita
+- [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: String.prototype.slice existe, splice não

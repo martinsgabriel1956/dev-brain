@@ -4,7 +4,7 @@ title: "Efeito Colateral"
 aliases: ["side effect", "efeitos colaterais", "funções puras"]
 date_created: 2026-04-25
 date_updated: 2026-11-30
-source_count: 8
+source_count: 9
 tags: [efeito-colateral, software-design, clean-code, funcional]
 skill: tech-mentor-backend
 status: stub
@@ -49,6 +49,10 @@ Sistemas úteis precisam de efeitos (persistir dados, enviar notificações, faz
 
 Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], o mesmo critério do vídeo anterior: `toString` e `concat` "não modificou o array principal", enquanto `push`, `pop`, `unshift` e `shift` mudam o original. A comparação ao vivo é `push(5)` contra `concat(6)`.
 
+## No JavaScript Ninja, semana 13, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], o par mais confundível: `slice` "não modifica o array principal" e `splice` "modifica o array principal". A aula pede "muito cuidado ao utilizar os dois".
+
 ## Key sources
 
 - [[wiki/sources/acoplamento-abstracao-estado]]
@@ -80,3 +84,4 @@ Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], o critério vai p
 - [[wiki/sources/javascript-ninja-metodos-de-objeto]]: JavaScript Ninja, semana 3, vídeo 02: aniversario com efeito × nomeCompleto puro
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: reverse e sort com efeito × join sem
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: concat sem efeito × push, unshift e shift com
+- [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice sem efeito × splice com

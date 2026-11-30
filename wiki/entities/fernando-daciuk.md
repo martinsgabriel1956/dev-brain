@@ -4,7 +4,7 @@ title: "Fernando Daciuk"
 aliases: ["Daciuk", "da2k"]
 date_created: 2026-11-24
 date_updated: 2026-11-30
-source_count: 37
+source_count: 38
 tags: [pessoa, instrutor, javascript, educacao]
 skill: lang-dynamic
 status: stub
@@ -140,6 +140,10 @@ Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], `join`, `reverse`
 
 Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], depois da revisão do desafio da semana 12: `toString`, `concat`, `unshift` e `shift`, com a dica de memória "push está empurrando para dentro do array".
 
+## Semana 13, vídeo 02
+
+Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], `slice` e `splice`, com o aviso "muito cuidado ao utilizar os dois [...] fazer bastante exercício".
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis com `var` e os tipos de dados
@@ -179,3 +183,4 @@ Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], depoi
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: semana 12, vídeo 03: Object.keys, isPrototypeOf, JSON, push e pop
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: semana 12, vídeo 04: join, reverse e sort; desafio da semana 12
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: semana 13, vídeo 01: toString, concat, unshift e shift
+- [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: semana 13, vídeo 02: slice e splice

@@ -4,7 +4,7 @@ title: "JavaScript"
 aliases: ["JS", "Javascript"]
 date_created: 2026-11-16
 date_updated: 2026-11-30
-source_count: 60
+source_count: 61
 tags: [linguagem, javascript, ecmascript, frontend, backend, web]
 skill: lang-dynamic
 status: stub
@@ -197,6 +197,10 @@ Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], `Array.prototype.
 
 Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], `Array.prototype.toString`, `concat`, `unshift` e `shift`.
 
+## No JavaScript Ninja, semana 13, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], `Array.prototype.slice` e `Array.prototype.splice`.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, módulo de JavaScript, aula 01: o que é JS e o que é ES6+
@@ -259,3 +263,4 @@ Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], `Arra
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: métodos de objeto e JSON
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: join, reverse e sort
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: toString, concat, unshift e shift
+- [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice e splice

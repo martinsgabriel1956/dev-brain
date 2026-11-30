@@ -4,7 +4,7 @@ title: "Pitfalls de Linguagem"
 aliases: ["language pitfalls", "armadilhas de linguagem", "gotchas", "bad parts"]
 date_created: 2026-04-22
 date_updated: 2026-11-30
-source_count: 20
+source_count: 21
 tags: [javascript, typescript, linguagem, qualidade, anti-pattern]
 skill: tech-mentor-leadership
 status: stable
@@ -135,6 +135,10 @@ Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], duas armadilhas d
 
 Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], duas surpresas que a aula não mostra. `concat` espalha um nível dos arrays passados (dez itens, não seis, com `[1..5].concat([6,7,8,9])`), mas não os seguintes. E o `toString` do array apaga `null` e `undefined` e achata subarrays no texto: `String([1,[2,[3]],null,undefined])` dá `'1,2,3,,'` (verificado).
 
+## No JavaScript Ninja, semana 13, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], dois nomes que diferem por uma letra e fazem o oposto (`slice` copia, `splice` muta). `[external]` Dentro do `splice`, `splice(1)` remove até o fim, mas `splice(1, undefined)` não remove nada; `splice` devolve sempre um array, mesmo com um item removido (verificado).
+
 ## Key Sources
 
 - [[wiki/sources/principio-da-inversao-programador]]
@@ -157,3 +161,4 @@ Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], duas 
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: array esparso, retorno do push, perdas do JSON
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: sort muta e compara como string
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: concat espalha um nível; toString apaga null e achata
+- [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice × splice; splice(1, undefined) não remove

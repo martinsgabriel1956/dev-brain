@@ -16885,3 +16885,37 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 2. **Semana 13 inferida:** a aula abre "após fazer a revisão do desafio da semana 12" e o vídeo 04 fechou a semana 12. A pasta de transcrições agora tem `02 - slice e splice`, `03 - forEach, every, some` e `04 - map, filter` pendentes, o que corrige o "era a última transcrição pendente" do ingest anterior.
 3. **Imprecisão:** "o concat não quebra o multidimensional" vale só a partir do segundo nível; os arrays passados como argumento são espalhados.
 4. **Omissões:** `concat` é cópia rasa; `toString` do array é o `join()`; `shift` e `unshift` são O(n) pela especificação.
+
+## [2026-11-30] ingest | Arrays: slice e splice (JavaScript Ninja, semana 13, vídeo 02)
+
+**Fonte:** [[wiki/sources/javascript-ninja-arrays-slice-e-splice]] (raw: `raw/javascript-ninja-arrays-slice-e-splice.md`, limpo com text-cleaner de `02 - slice e splice.srt`). O vídeo já é em português, então não houve tradução. O diff palavra por palavra contra o SRT deixou só correções de legenda e uma inserção, `[a]` em "adicionar a letra [a]", deduzida do resultado da demo.
+
+**Skill:** lang-dynamic (`⚠️` não há arquivo de referência para métodos de array; precisões `[external]` pela MDN e pela especificação, sem fetch). Reproduzido no Node 22.23.5, todas as demos batem:
+- **slice:** em `[1,2,3,4,5]`, `slice()` e `slice(0)` copiam (`slice() === x` é false), `slice(2)` dá `[3,4,5]`, `slice(0,2)` dá `[1,2]`, `slice(1,4)` dá `[2,3,4]`, `slice(-2)` dá `[4,5]`, `slice(2,1)` dá `[]`, `slice(-3,-1)` dá `[3,4]`, `slice(1,99)` dá `[2,3,4,5]`. O original fica intacto. Cópia rasa: `[o].slice()[0] === o`.
+- **splice:** `splice(3)` devolve `[4,5]` e deixa `[1,2,3]`. Em `[1..7]`, `splice(1,3)` devolve `[2,3,4]` e deixa `[1,5,6,7]`; `splice(1,0,'a')` devolve `[]`; `splice(2,0,'b','c','d')` deixa `[1,'a','b','c','d',5,6,7]`; `splice(1,4,2,3,4)` devolve `['a','b','c','d']` e deixa 1 a 7.
+- **Armadilhas:** `splice(1, undefined)` devolve `[]` e o array segue com 5; `splice()` devolve `[]`; `splice(0)` esvazia; `splice(-2)` dá `[4,5]`; `splice(1,2,'x')` devolve 2 itens e deixa `[1,'x',4,5]`.
+- **Sem mutação e strings:** `toSpliced(1,2)` dá `[1,4,5]` com o original intacto. `'abcdef'.slice(1,-1)` dá `'bcde'`; `typeof ''.splice` é `'undefined'`.
+
+**Criado:** [[wiki/sources/javascript-ninja-arrays-slice-e-splice]].
+
+**Tocadas (11 existentes):**
+- **Concepts:** array, metodos-de-array-javascript, efeito-colateral, imutabilidade, valor-e-referencia-javascript, pitfalls-de-linguagem, string.
+- **Entities:** fernando-daciuk, javascript-ninja (bullet do vídeo 02 na seção "Semana 13"), javascript.
+- **Sources:** javascript-ninja-arrays-tostring-concat-unshift-shift (o "Próximo" agora aponta para esta source).
+- **Também:** index.md (linha da source) e log.md.
+
+**Correções de ASR:**
+- **Abertura:** "e já vi escrito que"→JavaScript Ninja; "da Silva"→Daciuk; "quem te"→que você.
+- **array:** "Harry" (várias)/"Rei"/"rei" (várias)/"a raiz"/"da rede"→do array/"tio Rei"→o array/"ao rei"→o array/"não errei"→no array; "Harry Potter"/"Harry ponto"→array.
+- **slice:** "de slides" (2×)/"do mestre slides eles slides"→o método slice? O slice/"Isaias"/"Islã" (2×)/"Potter lá se"/"Potter isolar esse"/"White"/"metro visuais"/"visuais" (2×)/"Harry Potter Harry Harry Potter e os livros"→array.slice, array, array.slice e os livros.
+- **splice:** "isso explica"/"explica que"/"Suplicy" (2×)/"Harry Potter mais"/"visuais" (1×, no "meu método splice")/"um metro isso pois"→o método splice/"a Rei ponto os pais"/"pai dele"→splice, ele/"pois"→o splice/"espaço se"/"Harry Potter aos pais"/"esporte".
+- **Índices:** "21"→índice 1; "22"→índice 2; "23"→índice 3; "24"→índice 4; "25" (2×)/"20"/"SI"/"2 0"→índice; "inicio"/"incio"/"início" (várias)/"vídeo"→índice.
+- **Outras:** "com Kate" (2×)→concat; "metro"→método; "Harry ponto lei"→array.length; "entornar"→retornar; "muito ficou"→modificou; "trecho"→três (no "remover três"); "doar"→do a; "ou"→o (2×, "o 2, o 3 e o 4"); "vc"→você; "estar"→está; "e"→é (1×).
+
+**Ambíguos (literais no raw):** "Ele vai muito olhar pra gente"; "o índice 1: 0, 1, 1, 2"; "anterior, no vídeo anterior"; "E se ele quiser"; "se ele não retorna"; "7"; "eu mostro, 0, 1, 2, 2"; "ele vai estourar"; "eu vou me pegar"; "desde o primeiro"; "se usa o array.slice, eu posso usá-la"; "e os livros"; "tocar um valor inválido"; "a do dois"; "Eu quero que ele pegou"; "Ele vai entrar na reunião, porque isso"; "Ele retorna para um trecho do arranjo"; "onde subir array"; "o pezinho que fica ali em si pela diferença"; "eu cara remover"; "o índice e onde"; "15"; "aquele teria do array"; "não vai ter mais do 4, 5"; "Vou te chamar de novo aqui"; "mais músicas" (2×); "o cara morreu dois ou três"; "quanto os elementos"; "dois e três ou quatro"; "um, 5 ou 6"; "removeu o meu array"; "do, com muito cuidado"; "dá pra gente"; "ele vai ver daqui a pouco"; "Ele pode mais"; "venceu" (2×); "da e que se ao passar"; "daquele instante"; "removido o filme"; "como se fosse o filme"; "Criou um esse cara"; "já coloquei o anel com o Paul Calder"; "ele ficar depois do a"; "pelo não remover"; "Eu tenho para eu voltar ao meu a retificar"; "do 2 e 3 do 4. Você tem 4 isso pra tirar"; "Ele vai remover que esse é um índice zero"; "sei que ele vai fazer"; "como você aqui funciona"; "na sala"; "de nós vamos ver".
+
+**Notas:**
+1. **Sem conceito novo:** slice e splice entram em metodos-de-array-javascript; mutação já tem efeito-colateral e imutabilidade. Intervalo semiaberto fica como precisão na source (não há página própria).
+2. **Imprecisão:** "ele vai estourar" ao passar o índice do último no `slice`; não estoura, o fim só é exclusivo.
+3. **Omissões:** `slice` é cópia rasa; `splice(1, undefined)` ≠ `splice(1)`; `splice` sempre devolve array; `toSpliced` (ES2023); strings não têm `splice`.
+4. **ASR pesada nos índices:** a legenda trocou "índice" por números ("21", "22", "23"); a leitura foi conferida contra as demos reproduzidas.

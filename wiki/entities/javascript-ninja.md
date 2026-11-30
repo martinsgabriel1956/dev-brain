@@ -4,7 +4,7 @@ title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
 date_updated: 2026-11-30
-source_count: 37
+source_count: 38
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -101,6 +101,7 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 ## Semana 13
 
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: vídeo 01, depois da revisão do desafio da semana 12 (a semana 13 é inferida). `toString` (o `join()` sem separador), `concat` (array novo, não muta, não achata o multidimensional), `unshift` e `shift` (mutam no começo). Anuncia mais métodos de array; o arquivo seguinte é `02 - slice e splice`.
+- [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: vídeo 02, `slice` (pedaço num array novo, fim exclusivo, negativos, `slice(2, 1)` vazio) e `splice` (remove, insere e substitui no próprio array; devolve os removidos). Anuncia mais métodos de array; o arquivo seguinte é `03 - forEach, every, some`.
 
 ## Key sources
 
@@ -142,3 +143,4 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: semana 12, vídeo 03: Object.keys, isPrototypeOf, JSON, push e pop
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: semana 12, vídeo 04: join, reverse e sort
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: semana 13, vídeo 01: toString, concat, unshift e shift
+- [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: semana 13, vídeo 02: slice e splice

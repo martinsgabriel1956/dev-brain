@@ -55,7 +55,7 @@ Primeiro vídeo da semana 13 do [[wiki/entities/javascript-ninja|JavaScript Ninj
 - "O unshift, ele vai adicionar um item no início do array. [...] Ele vai retornar também o length do array."
 - "O array.shift [...] vai remover o primeiro item do array" e devolve "aquele item removido".
 - "Eu sei que os nomes [...] não são tão simples [de] guardar." O `push` "está empurrando para dentro do array um valor"; o `unshift` "faz o contrário do shift".
-- **Próximo:** "mais algumas propriedades, mais alguns métodos de array". Na pasta, o arquivo seguinte é `02 - slice e splice.srt` (ainda não ingerido).
+- **Próximo:** "mais algumas propriedades, mais alguns métodos de array". O seguinte é [[wiki/sources/javascript-ninja-arrays-slice-e-splice]].
 
 ## Precisões e tensões com a wiki
 
