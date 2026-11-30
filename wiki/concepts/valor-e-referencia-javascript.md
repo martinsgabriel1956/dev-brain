@@ -4,7 +4,7 @@ title: "Valor e referência em JavaScript"
 aliases: ["passagem por referência", "manipulado por referência", "call by sharing", "cópia de objeto", "referência de objeto", "cópia rasa", "shallow copy", "deep copy", "structuredClone"]
 date_created: 2026-11-27
 date_updated: 2026-11-30
-source_count: 4
+source_count: 6
 tags: [javascript, objetos, referencia, mutabilidade, copia, igualdade]
 skill: lang-dynamic
 status: stub
@@ -49,9 +49,19 @@ Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], 
 
 Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], `reverse` e `sort` mudam o array e devolvem o mesmo array (`arr.sort() === arr`, verificado). Assim, `const b = a.sort()` não cria cópia: `a` e `b` apontam para o mesmo array ordenado. `[external]` Para ter uma cópia, use `toSorted` ou `[...a].sort()`.
 
+## No JavaScript Ninja, semana 13, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], `concat` devolve outro array (`c === b` é `false`), mas `[external]` copia só as referências dos itens: `[o].concat([])[0] === o` dá `true` (verificado). Mudar um objeto interno aparece nos dois arrays.
+
+## No JavaScript Ninja, semana 13, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], `slice()` sem argumento devolve outro array (`x.slice() === x` é `false`), mas `[external]` a cópia é rasa: `[o].slice()[0] === o` dá `true` (verificado).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: objetos manipulados por referência; obj === obj2 falso, objCopy === obj verdadeiro
 - [[wiki/sources/javascript-ninja-object-create]]: JavaScript Ninja, semana 12, vídeo 02: Object.create não copia; o protótipo é uma referência
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: JSON ida e volta como cópia
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: sort devolve o mesmo array, não uma cópia
+- [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: concat é cópia rasa
+- [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice() como cópia rasa

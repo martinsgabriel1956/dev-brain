@@ -4,7 +4,7 @@ title: "Array"
 aliases: ["vetor", "lista indexada", "indexed array"]
 date_created: 2026-06-01
 date_updated: 2026-11-30
-source_count: 31
+source_count: 35
 tags: [cs-fundamentals, estruturas-de-dados, array, performance, big-o]
 skill: cs-fundamentals
 status: draft
@@ -145,6 +145,22 @@ Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], 
 
 Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], `join`, `reverse` e `sort` separados pelo efeito colateral: `join` devolve uma string e deixa o array intacto, `reverse` e `sort` mudam o original ("modificou o array principal"). `[external]` Os dois devolvem o próprio array (`arr.sort() === arr`, verificado); `toSorted` e `toReversed` (ES2023) devolvem cópia.
 
+## No JavaScript Ninja, semana 13, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], o curso volta a dizer que arrays são "objetos disfarçados" e mostra `toString` (igual ao `join()`, sem colchetes, não muta), `concat` (array novo, o original intacto), `unshift` (adiciona no começo, devolve o `length`) e `shift` (remove o primeiro, devolve o item). `[external]` O `concat` espalha os arrays passados como argumento, mas só um nível: `[6].concat([7],[[12,13]])` dá `[6,7,[12,13]]` (verificado); para achatar, `flat()`.
+
+## No JavaScript Ninja, semana 13, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], `slice(início, fim)` devolve um pedaço num array novo (o fim não entra, negativo conta do fim) e `splice(início, quantos, ...itens)` remove e insere no próprio array, devolvendo os removidos. Todas as demos da aula batem no Node 22.
+
+## No JavaScript Ninja, semana 13, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], `forEach` percorre o array com uma função (item, índice, array), e `every`/`some` testam se todos ou algum item passam num predicado. `[external]` `forEach` pula buracos e não visita itens adicionados durante a volta (verificado).
+
+## No JavaScript Ninja, semana 13, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], `map` devolve um array novo do mesmo tamanho e `filter` um array só com os itens que passam; o original fica intacto. `[external]` `map` mantém buracos e `filter` os remove (verificado).
+
 ## Key sources
 
 - [[wiki/sources/estruturas-de-dados-pratica-array-hashmap-fila-pilha-arvore]]
@@ -178,3 +194,7 @@ Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], `join`, `reverse`
 - [[wiki/sources/javascript-ninja-saltos]]: JavaScript Ninja, semana 11, vídeo 02: for com length e break; sem break no forEach
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: atribuição por índice cria buracos; push e pop
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: join não muta; reverse e sort mutam
+- [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: toString, concat (não mutam); unshift e shift (mutam)
+- [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice (não muta, fim exclusivo) × splice (muta, devolve removidos)
+- [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: forEach, every e some
+- [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: map e filter; buracos

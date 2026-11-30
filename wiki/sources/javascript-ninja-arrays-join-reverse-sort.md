@@ -48,6 +48,7 @@ Quarto e último vídeo da semana 12 do [[wiki/entities/javascript-ninja|JavaScr
 ### Desafio da semana 12
 
 - "O desafio da semana 12 já está lançado. [...] Essa semana teve bastante coisa nova." Dúvidas por e-mail ou nos comentários.
+- **Próximo:** a semana 13 abre com mais métodos de array: [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]].
 
 ## Precisões e tensões com a wiki
 

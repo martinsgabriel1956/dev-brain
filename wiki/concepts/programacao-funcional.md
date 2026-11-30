@@ -3,8 +3,8 @@ type: concept
 title: "Programação Funcional"
 aliases: ["functional programming", "FP", "paradigma funcional"]
 date_created: 2026-05-31
-date_updated: 2026-11-26
-source_count: 10
+date_updated: 2026-11-30
+source_count: 12
 tags: [programacao-funcional, imutabilidade, efeitos-colaterais, clojure, scala, paradigma]
 skill: tech-mentor-backend
 status: stable
@@ -78,6 +78,14 @@ O [[nubank]] escolheu [[clojure]] (Lisp funcional sobre JVM) como linguagem prin
 
 [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]] lembra as raízes no cálculo lambda e em Lisp, e cita lambdas e streams em Java como influência funcional sobre linguagens tradicionalmente associadas à [[wiki/concepts/programacao-orientada-a-objetos|POO]]. Segundo o autor, conhecer FP valia pouco profissionalmente nas décadas de 1990 e 2000, comparado a dominar POO.
 
+## No JavaScript Ninja, semana 13, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], o `forEach` é apresentado como o `for` "de uma forma mais funcional", e `every` como "um predicado do array". `[external]` O `forEach` só existe para efeito colateral (devolve `undefined`); o estilo funcional de verdade começa com `every`/`some` e, no vídeo seguinte, `map` e `filter`.
+
+## No JavaScript Ninja, semana 13, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], `map` transforma e `filter` seleciona sem mudar o original, e os dois se encadeiam. `[external]` A cadeia percorre o array uma vez por método; `flatMap`, `reduce` ou os iteradores do ES2025 fazem numa volta (verificado).
+
 ## Key Sources
 
 - [[wiki/sources/nubank-clojure-datomic-event-sourcing]]
@@ -117,3 +125,5 @@ Em [[wiki/sources/javascript-ninja-escopo-de-funcoes]], o curso promete "bastant
 - [[wiki/sources/javascript-ninja-programacao-funcional-parte-2]]: JavaScript Ninja, semana 8, vídeo 03: retorno de funções e currying como poder funcional
 - [[wiki/sources/javascript-ninja-programacao-funcional-parte-3]]: JavaScript Ninja, semana 8, vídeo 04: função como parâmetro; fecho da série
 - [[wiki/sources/javascript-ninja-escopo-de-funcoes]]: JavaScript Ninja, semana 9, vídeo 01: mais programação funcional prometida para as próximas aulas
+- [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: forEach "mais funcional"; every como predicado
+- [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: map, filter e encadeamento

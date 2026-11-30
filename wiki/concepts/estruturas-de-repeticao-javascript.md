@@ -3,8 +3,8 @@ type: concept
 title: "Estruturas de repetição em JavaScript (for, while, for...of, forEach)"
 aliases: ["loop", "loops", "for", "while", "do...while", "for...of", "for...in", "forEach", "loop infinito", "off-by-one", "iteração"]
 date_created: 2026-11-16
-date_updated: 2026-11-27
-source_count: 9
+date_updated: 2026-11-30
+source_count: 11
 tags: [javascript, loops, for, while, iteracao, array, controle-de-fluxo]
 skill: lang-dynamic
 status: stub
@@ -85,6 +85,14 @@ Em [[wiki/sources/javascript-ninja-lacos-loops]], o `do...while` entra no curso 
 
 Em [[wiki/sources/javascript-ninja-saltos]], os saltos dentro do laço: `if (i === 5) break` para o `for` em 4 e cai na instrução seguinte; `if (i === 5) continue` pula só o 5. Com `i % 2 === 0` e `continue`, só os ímpares. O `break` serve para "não precisa testar todos" num array grande. A aula não avisa que, no `while`, um `continue` antes do incremento trava o laço (verificado). Detalhe em [[wiki/concepts/break-e-continue-javascript|break e continue]].
 
+## No JavaScript Ninja, semana 13, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], `forEach` como substituto "mais elegante" do `for (var i = 0; i < array.length; i++)`, com o aviso de que "o for, ele é mais rápido". `[external]` `forEach` não aceita `break`; só um `throw` interrompe (verificado). Para sair no meio, `for...of` com `break`, ou `some`/`every`, que param sozinhos.
+
+## No JavaScript Ninja, semana 13, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], o mesmo array de objetos feito de dois jeitos: `map` devolvendo `{ index, item }`, ou `forEach` com um array vazio e `push` em cada volta (verificado: mesmo resultado). Regra da aula: `forEach` para fazer algo com cada item, `map` para gerar um array.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-arrays-e-loops-for-while-javascript]]: FrontPUSH, JavaScript aula 06: for, while, loop infinito ao vivo, i < length
@@ -96,3 +104,5 @@ Em [[wiki/sources/javascript-ninja-saltos]], os saltos dentro do laço: `if (i =
 - [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]]: JavaScript Ninja, semana 7, vídeo 03: for com inicialização, condição e expressão final; duas variáveis
 - [[wiki/sources/javascript-ninja-lacos-loops]]: JavaScript Ninja, semana 11, vídeo 01: do...while × while, revisão do for, for...in em objeto
 - [[wiki/sources/javascript-ninja-saltos]]: JavaScript Ninja, semana 11, vídeo 02: break e continue no for; ímpares com continue
+- [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: forEach × for; sem break no forEach
+- [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: map × forEach com push

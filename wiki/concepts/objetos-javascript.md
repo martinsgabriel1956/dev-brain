@@ -3,8 +3,8 @@ type: concept
 title: "Objetos em JavaScript (literal, this e protótipo)"
 aliases: ["objeto", "object literal", "objeto literal", "this", "protótipo", "prototype chain", "cadeia de protótipos", "method shorthand", "autoboxing"]
 date_created: 2026-11-16
-date_updated: 2026-11-27
-source_count: 30
+date_updated: 2026-11-30
+source_count: 31
 tags: [javascript, objetos, this, prototipo, metodos, es6]
 skill: lang-dynamic
 status: stub
@@ -149,6 +149,10 @@ Em [[wiki/sources/javascript-ninja-object-create]], `Object.create(obj)` cria um
 
 Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], dois métodos de objeto: `Object.keys(obj)` devolve as chaves num array (e `.length` conta), e `isPrototypeOf` testa a herança ([[wiki/concepts/prototipos-javascript]]). Depois, `JSON.stringify` e `JSON.parse` ([[wiki/concepts/json]]). `[external]` `Object.keys` e `JSON.stringify` só veem as propriedades próprias (verificado).
 
+## No JavaScript Ninja, semana 13, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], arrays como "objetos disfarçados": os índices são propriedades "implícitas", e `length`, `push` e `toString` são propriedades e métodos do objeto. O `toString` de um objeto comum dá `[object Object]`.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-objetos-javascript-atributos-metodos-this]]: FrontPUSH, JavaScript aula 05: literal, ponto, this, method shorthand, mutação, "filho de outro objeto"
@@ -181,3 +185,4 @@ Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], 
 - [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: mutáveis e por referência; literal, new Object e Object.create; Object.prototype
 - [[wiki/sources/javascript-ninja-object-create]]: JavaScript Ninja, semana 12, vídeo 02: Object.create; próprias × herdadas
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: Object.keys, isPrototypeOf, JSON
+- [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: array como objeto; toString de objeto

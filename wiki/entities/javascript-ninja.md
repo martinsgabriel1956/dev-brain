@@ -4,7 +4,7 @@ title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
 date_updated: 2026-11-30
-source_count: 36
+source_count: 40
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -98,6 +98,13 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: vídeo 03, `Object.keys` e `isPrototypeOf`; `JSON.stringify` e `JSON.parse`; depois arrays: índice com buracos, `push` e `pop`. Anuncia mais arrays para o vídeo seguinte.
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: vídeo 04, `join` (separador, não muta), `reverse` e `sort` (mutam o array). Fecha com o desafio da semana 12.
 
+## Semana 13
+
+- [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: vídeo 01, depois da revisão do desafio da semana 12 (a semana 13 se confirma no fecho do vídeo 04). `toString` (o `join()` sem separador), `concat` (array novo, não muta, não achata o multidimensional), `unshift` e `shift` (mutam no começo). Anuncia mais métodos de array; o arquivo seguinte é `02 - slice e splice`.
+- [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: vídeo 02, `slice` (pedaço num array novo, fim exclusivo, negativos, `slice(2, 1)` vazio) e `splice` (remove, insere e substitui no próprio array; devolve os removidos). Anuncia mais métodos de array; o arquivo seguinte é `03 - forEach, every, some`.
+- [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: vídeo 03, `forEach` (item, índice, array; o `for` "mais funcional", mas mais lento), `every` (todos passam) e `some` (algum passa). Anuncia mais métodos; o arquivo seguinte é `04 - map, filter`.
+- [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: vídeo 04, `map` (array novo com o retorno da função) e `filter` (só os que passam), encadeados em `map(...).filter(...)`. Fecha com o desafio da semana 13.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -137,3 +144,7 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-object-create]]: semana 12, vídeo 02: Object.create, herança, hasOwnProperty
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: semana 12, vídeo 03: Object.keys, isPrototypeOf, JSON, push e pop
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: semana 12, vídeo 04: join, reverse e sort
+- [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: semana 13, vídeo 01: toString, concat, unshift e shift
+- [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: semana 13, vídeo 02: slice e splice
+- [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: semana 13, vídeo 03: forEach, every e some
+- [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: semana 13, vídeo 04: map, filter e encadeamento

@@ -16849,3 +16849,148 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 3. **Omissão:** `reverse` e `sort` devolvem o mesmo array, não uma cópia. A aula não mostra `toSorted` e `toReversed` (ES2023).
 4. **"Reverse faz o inverso" do `join`:** o inverso de `join` é `split`.
 5. **Semana 12 confirmada** pelo fecho ("o desafio da semana 12 já está lançado"). Era a última transcrição pendente da pasta.
+
+## [2026-11-30] ingest | Arrays: toString, concat, unshift e shift (JavaScript Ninja, semana 13, vídeo 01)
+
+**Fonte:** [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]] (raw: `raw/javascript-ninja-arrays-tostring-concat-unshift-shift.md`, limpo com text-cleaner de `01 - Arrays - toString, concat, unshift e shift.srt`). O vídeo já é em português, então não houve tradução. O diff palavra por palavra contra o SRT deixou só correções de legenda; nenhuma inserção entre colchetes.
+
+**Skill:** lang-dynamic (`⚠️` não há arquivo de referência para métodos de array; precisões `[external]` pela MDN e pela especificação, sem fetch). Reproduzido no Node 22.23.5:
+- **toString:** `[1,2,3].toString()` dá `'1,2,3'`, `typeof` é `'string'` e é igual a `join()`. `({a:1}).toString()` dá `[object Object]`. Trocar o `join` de um array muda o `toString`. `Array.prototype.hasOwnProperty('toString')` é true; `Object.prototype.toString.call([])` dá `[object Array]`. `String([1,[2,[3]],null,undefined])` dá `'1,2,3,,'`; `[] + []` dá `''`.
+- **join:** `join('-')`, `join(' - ')` e `join('')` dão `1-2-3`, `1 - 2 - 3` e `123`.
+- **concat:** `[1..5].concat(6)` devolve outro array e deixa o original. `concat([6,7,8,9],[10,11,12])` dá 1 a 12. `[6].concat([7,8,9],[[12,13],[13,14]])` dá `[6,7,8,9,[12,13],[13,14]]`. Cópia rasa: `[o].concat([])[0] === o`. Array-like só se espalha com `Symbol.isConcatSpreadable`. `a.concat(b).flat()` e `[...a, ...b]` como alternativas.
+- **unshift e shift:** `push` devolve 3, `unshift(0)` devolve 4, `shift()` devolve 0, `pop()` devolve 3. `[1].unshift(-2,-1)` deixa `[-2,-1,1]`. `[].shift()` e `[].pop()` dão `undefined`.
+
+**Criado:** [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]].
+
+**Tocadas (15 existentes):**
+- **Concepts:** array, metodos-de-array-javascript, efeito-colateral, imutabilidade, string, prototipos-javascript, objetos-javascript, valor-e-referencia-javascript, pitfalls-de-linguagem, pilha, fila.
+- **Entities:** fernando-daciuk, javascript-ninja (nova seção "Semana 13"), javascript.
+- **Sources:** javascript-ninja-arrays-join-reverse-sort (link para o próximo vídeo).
+- **Também:** index.md (linha da source) e log.md.
+
+**Correções de ASR:**
+- **Nomes:** "da Silva"→Daciuk.
+- **array:** "Harry" (várias)/"Rei"/"rei" (várias)/"uma rede"/"a rede"/"uma Rei"/"outra Rei"/"a raiz"→os arrays/"artigo"/"da GNR"→do array/"encerrei"→no array/"reis multi dimensionais"→arrays multidimensionais; "um dois três"→1, 2, 3.
+- **array ponto:** "Harry Potter"/"Harry ponto"/"Rei ponto"/"Harry Potter do"/"O rei do"→array.
+- **toString e string:** "The West Wing"/"tio West Wing"/"estilingue"/"este fim"/"útil"/"útil fim"/"visto"/"de substituir"/"time feminino Harry"→toString (no array); "esse fim"/"estilingue"→string; "Object Objeto"→object Object.
+- **concat:** "como Catch"/"com Kate" (várias)/"com Cat"/"como cache"/"eu com Kate"/"Kate"; "metro como Catch Pong"→método concat. Bom.
+- **unshift e shift:** "metro Shift" (4×)/"Shift q"/"Harry Shift"/"Rei ponto and shift"/"chip"→unshift; "chips" (2×)/"chip tile"→shift, ele.
+- **push, pop, join, length:** "pois" (várias)/"patch"→push; "Pope"→pop; "jogo" (2×)/"John"→join; "Lei n"/"lei"/"a lei"/"link"→length.
+- **Outras:** "metro"→método; "parar por trás"→separar por traço; "ir parar por esse passo atrás"→separar por espaço traço; "vai ser para"→vai separar; "vir"→ver; "coloco"→colocou; "seu uso"→se eu uso; "vocês"→o 6; "tornou"/"entornar"→retornou/retornar; "não seja"→ou seja; "tio Rei"→o array; "colocá lo ao menos um"→colocar o -1; "mas alguns"→mais alguns.
+
+**Ambíguos (literais no raw):** "Ele está enganando ele"; "objetos inumeráveis"; "as que são criadas em 0, 1, 2"; "E você e os kits"; "Então você está"; "o criar variáveis"; "E o array usar isso como"; "eu adiciona"; "A gente viu que o objeto não estava escrito que o objeto"; "o conceito object Object"; "historinha"; "um novo, um novo, e uma nova string"; "Se eu utilizar um método sem parâmetros" (o `join`); "cada tendência array"; "É assim que você tira do toString"; "cada tipo de objeto escrito que está"; "ele converte no mais tem o array"; "ele pego convertido"; "em uma beleza"; "um array 7, 1, 2, 3, 4"; "Ele não simplesmente modifica"; "com simplesmente com"; "com cara de bobo"; "possui 6, 7, 8, 9"; "quantos ainda eu quiser"; "é array só"; "vence um array"; "tentar tirar array inteiro dentro do 6"; "com um, ele não vai quebrar"; "com um parâmetro"; "concat del universo"; "retorna o array do meu array"; "que eu coloquei quitado"; "Ora"; "vai de samba"; "Os números estão bastante simples"; "do array Talk"; "o que tenho lá"; "adicionem ali"; "e então olhar aquele item removido"; "os mais alguns métodos"; "preciso desses métodos"; "o antigo tio shift"; "do shift, que até fica"; "A remoção está removendo do começo".
+
+**Notas:**
+1. **Sem conceito novo:** os métodos entram em metodos-de-array-javascript; mutação já tem efeito-colateral e imutabilidade; pilha e fila ganham o uso com arrays JS.
+2. **Semana 13 inferida:** a aula abre "após fazer a revisão do desafio da semana 12" e o vídeo 04 fechou a semana 12. A pasta de transcrições agora tem `02 - slice e splice`, `03 - forEach, every, some` e `04 - map, filter` pendentes, o que corrige o "era a última transcrição pendente" do ingest anterior.
+3. **Imprecisão:** "o concat não quebra o multidimensional" vale só a partir do segundo nível; os arrays passados como argumento são espalhados.
+4. **Omissões:** `concat` é cópia rasa; `toString` do array é o `join()`; `shift` e `unshift` são O(n) pela especificação.
+
+## [2026-11-30] ingest | Arrays: slice e splice (JavaScript Ninja, semana 13, vídeo 02)
+
+**Fonte:** [[wiki/sources/javascript-ninja-arrays-slice-e-splice]] (raw: `raw/javascript-ninja-arrays-slice-e-splice.md`, limpo com text-cleaner de `02 - slice e splice.srt`). O vídeo já é em português, então não houve tradução. O diff palavra por palavra contra o SRT deixou só correções de legenda e uma inserção, `[a]` em "adicionar a letra [a]", deduzida do resultado da demo.
+
+**Skill:** lang-dynamic (`⚠️` não há arquivo de referência para métodos de array; precisões `[external]` pela MDN e pela especificação, sem fetch). Reproduzido no Node 22.23.5, todas as demos batem:
+- **slice:** em `[1,2,3,4,5]`, `slice()` e `slice(0)` copiam (`slice() === x` é false), `slice(2)` dá `[3,4,5]`, `slice(0,2)` dá `[1,2]`, `slice(1,4)` dá `[2,3,4]`, `slice(-2)` dá `[4,5]`, `slice(2,1)` dá `[]`, `slice(-3,-1)` dá `[3,4]`, `slice(1,99)` dá `[2,3,4,5]`. O original fica intacto. Cópia rasa: `[o].slice()[0] === o`.
+- **splice:** `splice(3)` devolve `[4,5]` e deixa `[1,2,3]`. Em `[1..7]`, `splice(1,3)` devolve `[2,3,4]` e deixa `[1,5,6,7]`; `splice(1,0,'a')` devolve `[]`; `splice(2,0,'b','c','d')` deixa `[1,'a','b','c','d',5,6,7]`; `splice(1,4,2,3,4)` devolve `['a','b','c','d']` e deixa 1 a 7.
+- **Armadilhas:** `splice(1, undefined)` devolve `[]` e o array segue com 5; `splice()` devolve `[]`; `splice(0)` esvazia; `splice(-2)` dá `[4,5]`; `splice(1,2,'x')` devolve 2 itens e deixa `[1,'x',4,5]`.
+- **Sem mutação e strings:** `toSpliced(1,2)` dá `[1,4,5]` com o original intacto. `'abcdef'.slice(1,-1)` dá `'bcde'`; `typeof ''.splice` é `'undefined'`.
+
+**Criado:** [[wiki/sources/javascript-ninja-arrays-slice-e-splice]].
+
+**Tocadas (11 existentes):**
+- **Concepts:** array, metodos-de-array-javascript, efeito-colateral, imutabilidade, valor-e-referencia-javascript, pitfalls-de-linguagem, string.
+- **Entities:** fernando-daciuk, javascript-ninja (bullet do vídeo 02 na seção "Semana 13"), javascript.
+- **Sources:** javascript-ninja-arrays-tostring-concat-unshift-shift (o "Próximo" agora aponta para esta source).
+- **Também:** index.md (linha da source) e log.md.
+
+**Correções de ASR:**
+- **Abertura:** "e já vi escrito que"→JavaScript Ninja; "da Silva"→Daciuk; "quem te"→que você.
+- **array:** "Harry" (várias)/"Rei"/"rei" (várias)/"a raiz"/"da rede"→do array/"tio Rei"→o array/"ao rei"→o array/"não errei"→no array; "Harry Potter"/"Harry ponto"→array.
+- **slice:** "de slides" (2×)/"do mestre slides eles slides"→o método slice? O slice/"Isaias"/"Islã" (2×)/"Potter lá se"/"Potter isolar esse"/"White"/"metro visuais"/"visuais" (2×)/"Harry Potter Harry Harry Potter e os livros"→array.slice, array, array.slice e os livros.
+- **splice:** "isso explica"/"explica que"/"Suplicy" (2×)/"Harry Potter mais"/"visuais" (1×, no "meu método splice")/"um metro isso pois"→o método splice/"a Rei ponto os pais"/"pai dele"→splice, ele/"pois"→o splice/"espaço se"/"Harry Potter aos pais"/"esporte".
+- **Índices:** "21"→índice 1; "22"→índice 2; "23"→índice 3; "24"→índice 4; "25" (2×)/"20"/"SI"/"2 0"→índice; "inicio"/"incio"/"início" (várias)/"vídeo"→índice.
+- **Outras:** "com Kate" (2×)→concat; "metro"→método; "Harry ponto lei"→array.length; "entornar"→retornar; "muito ficou"→modificou; "trecho"→três (no "remover três"); "doar"→do a; "ou"→o (2×, "o 2, o 3 e o 4"); "vc"→você; "estar"→está; "e"→é (1×).
+
+**Ambíguos (literais no raw):** "Ele vai muito olhar pra gente"; "o índice 1: 0, 1, 1, 2"; "anterior, no vídeo anterior"; "E se ele quiser"; "se ele não retorna"; "7"; "eu mostro, 0, 1, 2, 2"; "ele vai estourar"; "eu vou me pegar"; "desde o primeiro"; "se usa o array.slice, eu posso usá-la"; "e os livros"; "tocar um valor inválido"; "a do dois"; "Eu quero que ele pegou"; "Ele vai entrar na reunião, porque isso"; "Ele retorna para um trecho do arranjo"; "onde subir array"; "o pezinho que fica ali em si pela diferença"; "eu cara remover"; "o índice e onde"; "15"; "aquele teria do array"; "não vai ter mais do 4, 5"; "Vou te chamar de novo aqui"; "mais músicas" (2×); "o cara morreu dois ou três"; "quanto os elementos"; "dois e três ou quatro"; "um, 5 ou 6"; "removeu o meu array"; "do, com muito cuidado"; "dá pra gente"; "ele vai ver daqui a pouco"; "Ele pode mais"; "venceu" (2×); "da e que se ao passar"; "daquele instante"; "removido o filme"; "como se fosse o filme"; "Criou um esse cara"; "já coloquei o anel com o Paul Calder"; "ele ficar depois do a"; "pelo não remover"; "Eu tenho para eu voltar ao meu a retificar"; "do 2 e 3 do 4. Você tem 4 isso pra tirar"; "Ele vai remover que esse é um índice zero"; "sei que ele vai fazer"; "como você aqui funciona"; "na sala"; "de nós vamos ver".
+
+**Notas:**
+1. **Sem conceito novo:** slice e splice entram em metodos-de-array-javascript; mutação já tem efeito-colateral e imutabilidade. Intervalo semiaberto fica como precisão na source (não há página própria).
+2. **Imprecisão:** "ele vai estourar" ao passar o índice do último no `slice`; não estoura, o fim só é exclusivo.
+3. **Omissões:** `slice` é cópia rasa; `splice(1, undefined)` ≠ `splice(1)`; `splice` sempre devolve array; `toSpliced` (ES2023); strings não têm `splice`.
+4. **ASR pesada nos índices:** a legenda trocou "índice" por números ("21", "22", "23"); a leitura foi conferida contra as demos reproduzidas.
+
+## [2026-11-30] ingest | Arrays: forEach, every e some (JavaScript Ninja, semana 13, vídeo 03)
+
+**Fonte:** [[wiki/sources/javascript-ninja-arrays-foreach-every-some]] (raw: `raw/javascript-ninja-arrays-foreach-every-some.md`, limpo com text-cleaner de `03 - forEach, every, some.srt`). O vídeo já é em português, então não houve tradução. O diff palavra por palavra contra o SRT deixou só correções de legenda e quatro inserções: `[a]` ("aplicado [a] cada item"), `[sum]` (nome da variável, deduzido de "o sangue"), `[ou]` em "true [ou] falso" (3×), `[every]` (2×: "array.[every]" e "o que o método [every] faz").
+
+**Skill:** lang-dynamic (`⚠️` não há arquivo de referência para métodos de array; precisões `[external]` pela MDN e pela especificação, sem fetch). Reproduzido no Node 22.23.5:
+- **forEach:** o callback recebe (item, índice, array). Soma de 1 a 8 dá 36; de 1 a 7, 28. `forEach` devolve `undefined`. `[1, , 3]` visita 1 e 3. Um `push(9)` durante a volta não é visitado. Só `throw` interrompe.
+- **every:** em 1 a 7, `every(i => i < 5)` dá false e o callback roda para 1, 2, 3, 4 e 5. `every(i => i < 8)` dá true em 1 a 7 e false em 1 a 8.
+- **some:** `some(i => i % 2 === 0)` dá true e roda para 1 e 2.
+- **Bordas:** `[].every(() => false)` dá true; `[].some(() => true)` dá false. `[1,2,3].every(i => i)` dá true, `[1,0,3].every(i => i)` dá false, `[0,'',null].some(i => i)` dá false.
+- **Não medido:** a performance de `for` × `forEach`.
+
+**Criado:** [[wiki/sources/javascript-ninja-arrays-foreach-every-some]].
+
+**Tocadas (13 existentes):**
+- **Concepts:** metodos-de-array-javascript, array, callback-javascript, funcao-de-ordem-superior, programacao-funcional, estruturas-de-repeticao-javascript, truthy-e-falsy, pitfalls-de-linguagem, operadores-aritmeticos-javascript.
+- **Entities:** fernando-daciuk, javascript-ninja (bullet do vídeo 03 na seção "Semana 13"), javascript.
+- **Sources:** javascript-ninja-arrays-slice-e-splice (o "Próximo" agora aponta para esta source).
+- **Também:** index.md (linha da source) e log.md.
+
+**Correções de ASR:**
+- **Nomes:** "da Silva"→Daciuk.
+- **array:** "Harry" (várias)/"Rei"/"rei"/"uma rede"/"r"/"Sr."/"é rei"→e array (no `console.log`)/"deixarei" (2×)→do array/"deixarei salto"→do array são/"é rei foi tudo"→do array for true; "Harry a lei"→array.length.
+- **forEach:** "fork it"; "foi" (no "o método forEach")/"site" (2×)/"foco" (2×)/"fato"/"metro foi"/"um metro foi"; "Harry Potter e"→array.forEach.
+- **for:** "foi" (2×, a estrutura e "for i")/"Ford" (3×)/"Ford Ka"→for, que/"fora"→for, i/"ou foi te"→o for, ele.
+- **every:** "é bom"/"metro erra"/"web" (2×)/"metro" (1×)/"ébola e"/"Estado"; "Harry Potter"→array.[every].
+- **some:** "que são"→some/"são" (2×, nas comparações finais).
+- **true:** "tudo" (3× com [ou], 1× "true pra você")/"TRU" (2×)/"pra tu"/"trouxe"→true, se.
+- **console.log:** "conselho ponto logo"/"contou logo"/"console e ponto logo"/"a consola e ponto logo"/"conselho Fotolog"/"console apontou logo"/"console ponto logo"/"de um console. Contudo alguém que dentre"→dou um console.log aqui dentro.
+- **Outras:** "fonte"→função; "paramos"/"passo separamos o"→parâmetros/passa os parâmetros; "sangue"→sum; "tornar" (2×)→retornar; "detesta"→testa; "22"/"23"/"24"→índice 2 a 4; "início"/"inicio"→índice; "e"→é (1×); "é"→e (1×); "estava"→está; "porque"→por que (1×); "metros"→métodos.
+
+**Ambíguos (literais no raw):** "Bom, mas não foi"; "o método de ler"; "Ver como é que é isso"; "um fã de array.forEach"; "que se eu der"; "se ele é um console.log"; "Eu chamar que meu código"; "Segundo, o 2. O terceiro, 13"; "Então era só"; "do que você utilizar o que" (2×); "é mais"; "que você é chamada"; "array Warren"; "eu, o próprio array"; "Como fica o teu código, conforme só"; "Como ficou, foi muito mais elegante"; "O te levar um pouco mais rápido"; "e você vai..."; "Também está previsto ficar com o carro mais rápido"; "eles estão só fazendo"; "Do tipo que"; "aquele mesmo valor"; "não sei o que você quer"; "que não vai ter nenhum"; "para, vai fazer nada"; "Vai mostrar aqui"; "console.log noção"; "Deixarei soma"; "Pra sua mente, é o que eu quero é"; "um método muito bom"; "ele vai entender sempre"; "Ele mesmo array tinha"; "vou passar por uma variável"; "Ele acha essa função"; "ele vai fazer"; "vão ver aqui"; "Acreditar que"; "como se viu"; "para retornar todos os itens que tem no centro"; "o item, itens"; "que o é que 8"; "indivisíveis. 2"; "humanos do que"; "ou seja, outro"; "Ok, ele vai retornar falso"; "o método que ele faz"; "no estado"; "São uma variável chamada"; "São uma fantochada"; "2, 0, está"; "console.log são"; "o mundo visível"; "O resto é dividido"; "Como você precisa".
+
+**Notas:**
+1. **Sem conceito novo:** os três métodos entram em metodos-de-array-javascript; callback, função de ordem superior e estruturas de repetição já têm página.
+2. **Inconsistência da demo:** o array é anunciado como 1 a 8, mas a soma 28 e os resultados do `every` só batem com 1 a 7.
+3. **Imprecisão:** "ele já achou o 6, o 7"; o `every` para no 5. `some` também para cedo.
+4. **Omissões:** `[].every` é true e `[].some` é false; o retorno é lido como truthy; `forEach` não tem `break`, devolve `undefined` e pula buracos.
+5. **Performance:** "o for é mais rápido" não foi medido; a diferença nos motores atuais depende do caso. A aula promete mostrar a medição mais à frente.
+
+## [2026-11-30] ingest | Arrays: map e filter (JavaScript Ninja, semana 13, vídeo 04)
+
+**Fonte:** [[wiki/sources/javascript-ninja-arrays-map-e-filter]] (raw: `raw/javascript-ninja-arrays-map-e-filter.md`, limpo com text-cleaner de `04 - map, filter.srt`). O vídeo já é em português, então não houve tradução. O diff palavra por palavra contra o SRT deixou só correções de legenda e uma inserção, `[no]` em "que ele criou [no] map". Na primeira passada o diff pegou um "é" a mais e um "com" faltando; os dois foram corrigidos.
+
+**Skill:** lang-dynamic (`⚠️` não há arquivo de referência para métodos de array; precisões `[external]` pela MDN e pela especificação, sem fetch). Reproduzido no Node 22.23.5, as demos batem:
+- **map:** em `[1..5]`, `map(item => item)` copia (`=== a` é false, conteúdo igual). `map(i => i + 1)` dá `[2..6]` com o original intacto. `map((item, index) => ({ index, item }))` é igual a `forEach` com `push`.
+- **filter e cadeia:** `filter(i => i > 2)` dá `[3, 4, 5]`. `map(+10).filter(> 20)` dá `[]`; `map(+10).filter(> 13)` dá `[14, 15]`. `flatMap`, `reduce` e `values().map().filter().toArray()` (iterator helpers) também dão `[14, 15]`.
+- **Armadilhas:** `map(i => { i + 1 })` e `map(i => { index: i })` dão só `undefined`. `['1','2','3'].map(parseInt)` dá `[1, NaN, NaN]`; com `map(Number)`, `[1, 2, 3]`.
+- **Buracos e cópia:** `[1, , 3].map` mantém o buraco e `filter` o remove. `filter(Boolean)` tira falsy. A cópia é rasa.
+
+**Criado:** [[wiki/sources/javascript-ninja-arrays-map-e-filter]].
+
+**Tocadas (16 existentes):**
+- **Concepts:** metodos-de-array-javascript, array, funcao-de-ordem-superior, programacao-funcional, callback-javascript, imutabilidade, estruturas-de-repeticao-javascript, arrow-functions, truthy-e-falsy, pitfalls-de-linguagem.
+- **Entities:** fernando-daciuk, javascript-ninja (bullet do vídeo 04; a semana 13 deixa de ser "inferida"), javascript.
+- **Sources:** javascript-ninja-arrays-foreach-every-some (o "Próximo" aponta para esta source). Nas sources dos vídeos 01, 02 e 03, a precisão "Semana 13 é inferida" virou "Semana 13 confirmada".
+- **Também:** index.md (linha da source; tirado "semana 13 inferida" das linhas dos vídeos 01 a 03) e log.md.
+
+**Correções de ASR:**
+- **Abertura:** "Ora"→Olá; "os jovens ninja"→JavaScript Ninja; "da Silva"→Daciuk.
+- **array:** "Harry" (várias)/"Rei"/"rei" (várias)/"a Rei"/"uma Rei"/"Tio Rei" (2×)/"Ultra Rei"→outro array/"na rede"→no array/"Warren"→array.
+- **map:** "MAP"/"meta"/"Mac" (várias)/"MEP" (3×)/"BAD"/"Imp"→[no] map; "Harry ponto Mac"→array.map; "Mac Rei ponto Mac"→map, array.map.
+- **forEach:** "foi te"/"foi" (4×)/"foguete"/"forte" (2×)/"fait"/"como foi"→com o forEach.
+- **Encadear:** "um cadeado" (2×)→encadear; "cadê"→encadeia; "Cade"→encadeei.
+- **Função:** "fonte"/"foto"/"faixa"→função; "fantástico"/"fantochada"→function.
+- **Outras:** "web Same"→every, some; "fora"→for; "hit" (2×)→item; "indico"→índice; "em que se"→index, que; "indique"→index; "ID informar"→item for maior; "seu item informar"→se o item for maior; "metro" (3×)→método; "tornar"→retornar (1×); "Rei ponto pois"→array.push; "item Index é"→item, index e; "pontuou logo"/"consolo um ponto logo"/"apontou logo"→console.log; "D é um"→dê um; "isso"→issue; "email"→e-mail.
+
+**Ambíguos (literais no raw):** "que é agora nós vamos"; "como você na prática"; "pegar ou criar"; "Segue o método"; "como os outros métodos que o faz"; "Mas exatamente"; "e mesmo o array final, e você pode"; "só para você ver o arquivo aqui"; "o item, o array" (o índice caiu); "vai estourar o item"; "Fiz o item, mas vi que não existe"; "ele vai se tornar um array"; "aio modificado"; "Vocês chamam aqui"; "que ele queria" (2×); "como o clássico"; "Ele pegou só dois"; "4, 1, 5; 5, 6"; "Entrou aqui primeiro"; "ele não modificar"; "pode se tornar o item"; "eu posso entrar qualquer coisa"; "tem sido trocado pelo índice"; "aquele que ele entrou em um objeto"; "o endereço dele"; "o item roubo"; "um item 2, 22, tem 3 x 3, tem 4 x 0"; "Você não precisa utilizar... Qualquer diferença"; "passar um valor pra ele"; "no mínimo vai receber o Winning"; "Estava só"; "Então Rui"; "esperar pela Rui"; "Encerrei"; "gerando uma barreira"; "essa a implementação"; "vai criar um filtro aqui e outro filtro"; "e disse que sou mais que 2"; "do 13 pra cima"; "é que eu queria uma function"; "detonar"; "colocar o item"; "O que eu posso gerar um novo, novo item"; "Ai guerra aqui"; "esse amigo aqui"; "tolhe"; "internet"; "Principalmente esse"; "traga só ele do 11 e 15"; "Que só"; "pelo filtro junto"; "espero que mandou mal, não está cabeça agora"; "a Apple o map"; "14 ou 15"; "ele já disse que o cliente"; "é o único valor"; "já está no rabo"; "Você pode baixá-la"; "Gente, teve" e "Gente, vai focar"; "mandou e-mail"; "no seu reconhecimento".
+
+**Notas:**
+1. **Sem conceito novo:** map e filter já estavam na tabela de metodos-de-array-javascript; o encadeamento entra em funcao-de-ordem-superior e programacao-funcional (não há página de *method chaining*).
+2. **Semana 13 confirmada** pelo fecho ("o desafio da semana 13 já está lançado"). Era a última transcrição pendente da pasta `Javascript Ninja`.
+3. **Erro de fala:** "o map vai receber o retorno do filter"; é o contrário, e a própria aula corrige na frase seguinte.
+4. **Omissões:** `map` sem `return`, objeto literal em arrow function, `map(parseInt)`, buracos e o custo de duas voltas.
+5. **"Fantochada" = function:** neste vídeo o contexto (`array.map(function...)`) deixa claro. No raw do vídeo 03 ("São uma fantochada") ficou literal, e a Open Question de lá continua válida.

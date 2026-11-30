@@ -3,8 +3,8 @@ type: concept
 title: "Callback (JavaScript)"
 aliases: ["callback", "função de callback", "callback hell", "error-first callback"]
 date_created: 2026-11-16
-date_updated: 2026-11-25
-source_count: 17
+date_updated: 2026-11-30
+source_count: 19
 tags: [javascript, nodejs, assincrono, funcoes, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -78,6 +78,14 @@ Em [[wiki/sources/javascript-ninja-programacao-funcional-parte-2]], o fecho anun
 
 Em [[wiki/sources/javascript-ninja-programacao-funcional-parte-3]], `function showFunction(fn) { return fn(); }` recebe a função "como um parâmetro normal" e a invoca. Dois formatos: criar a função antes e passá-la pelo nome, "sem invocar", ou passar "direto aqui no parâmetro" uma anônima. A aula não usa a palavra callback. `[external]` `showFunction(fn())` passa o resultado e estoura com `TypeError: fn is not a function` (verificado no Node 22). Ver [[wiki/concepts/funcao-de-ordem-superior]].
 
+## No JavaScript Ninja, semana 13, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], o callback do `forEach` recebe "o item do array", "o índice" e "o próprio array", e os parâmetros não usados podem ficar de fora ("JavaScript [...] vai simplesmente ignorar os outros"). No `every` e no `some`, o retorno do callback decide o resultado e é lido como truthy (verificado).
+
+## No JavaScript Ninja, semana 13, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], o callback de `map` e `filter` recebe "os mesmos parâmetros" do `forEach` (item, índice, array). No `map`, o retorno vira o item novo; no `filter`, decide se o item fica.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-5-banco-de-dados-sqlite-cadastro-pesquisa-ecoleta]]: callbacks do sqlite3 (run/all), error-first, referência x execução, `this` x arrow
@@ -97,3 +105,5 @@ Em [[wiki/sources/javascript-ninja-programacao-funcional-parte-3]], `function sh
 - [[wiki/sources/javascript-ninja-a-importancia-de-nomear-funcoes]]: JavaScript Ninja, semana 8, vídeo 01: callbacks anônimos saem sem nome no stack trace
 - [[wiki/sources/javascript-ninja-programacao-funcional-parte-2]]: JavaScript Ninja, semana 8, vídeo 03: anuncia função como parâmetro
 - [[wiki/sources/javascript-ninja-programacao-funcional-parte-3]]: JavaScript Ninja, semana 8, vídeo 04: showFunction(fn); passar pelo nome ou anônima direto
+- [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: callback de forEach, every e some
+- [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: retorno do callback em map e filter
