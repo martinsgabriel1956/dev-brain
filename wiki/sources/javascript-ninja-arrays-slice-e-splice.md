@@ -46,7 +46,7 @@ Segundo vídeo da semana 13 do [[wiki/entities/javascript-ninja|JavaScript Ninja
 - Mais parâmetros: "ele vai adicionar itens a partir daquele [índice]". `splice(1, 0, 'a')` "não deu retorno nada, porque não removeu nada", e "ele joga os outros pra frente". `splice(2, 0, 'b', 'c', 'd')` deixa "um, a, b, c e d, cinco, seis, sete".
 - Substituir: `splice(1, 4, 2, 3, 4)` remove a, b, c e d e põe 2, 3 e 4 no lugar; "retornou o array com os itens removidos".
 - "Muito cuidado ao utilizar os dois. [...] Vai fazer bastante exercício com os dois para treinar bem."
-- **Próximo:** "mais alguns métodos do array". Na pasta, o arquivo seguinte é `03 - forEach, every, some.srt` (ainda não ingerido).
+- **Próximo:** "mais alguns métodos do array". O seguinte é [[wiki/sources/javascript-ninja-arrays-foreach-every-some]].
 
 ## Precisões e tensões com a wiki
 

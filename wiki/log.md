@@ -16919,3 +16919,42 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 2. **Imprecisão:** "ele vai estourar" ao passar o índice do último no `slice`; não estoura, o fim só é exclusivo.
 3. **Omissões:** `slice` é cópia rasa; `splice(1, undefined)` ≠ `splice(1)`; `splice` sempre devolve array; `toSpliced` (ES2023); strings não têm `splice`.
 4. **ASR pesada nos índices:** a legenda trocou "índice" por números ("21", "22", "23"); a leitura foi conferida contra as demos reproduzidas.
+
+## [2026-11-30] ingest | Arrays: forEach, every e some (JavaScript Ninja, semana 13, vídeo 03)
+
+**Fonte:** [[wiki/sources/javascript-ninja-arrays-foreach-every-some]] (raw: `raw/javascript-ninja-arrays-foreach-every-some.md`, limpo com text-cleaner de `03 - forEach, every, some.srt`). O vídeo já é em português, então não houve tradução. O diff palavra por palavra contra o SRT deixou só correções de legenda e quatro inserções: `[a]` ("aplicado [a] cada item"), `[sum]` (nome da variável, deduzido de "o sangue"), `[ou]` em "true [ou] falso" (3×), `[every]` (2×: "array.[every]" e "o que o método [every] faz").
+
+**Skill:** lang-dynamic (`⚠️` não há arquivo de referência para métodos de array; precisões `[external]` pela MDN e pela especificação, sem fetch). Reproduzido no Node 22.23.5:
+- **forEach:** o callback recebe (item, índice, array). Soma de 1 a 8 dá 36; de 1 a 7, 28. `forEach` devolve `undefined`. `[1, , 3]` visita 1 e 3. Um `push(9)` durante a volta não é visitado. Só `throw` interrompe.
+- **every:** em 1 a 7, `every(i => i < 5)` dá false e o callback roda para 1, 2, 3, 4 e 5. `every(i => i < 8)` dá true em 1 a 7 e false em 1 a 8.
+- **some:** `some(i => i % 2 === 0)` dá true e roda para 1 e 2.
+- **Bordas:** `[].every(() => false)` dá true; `[].some(() => true)` dá false. `[1,2,3].every(i => i)` dá true, `[1,0,3].every(i => i)` dá false, `[0,'',null].some(i => i)` dá false.
+- **Não medido:** a performance de `for` × `forEach`.
+
+**Criado:** [[wiki/sources/javascript-ninja-arrays-foreach-every-some]].
+
+**Tocadas (13 existentes):**
+- **Concepts:** metodos-de-array-javascript, array, callback-javascript, funcao-de-ordem-superior, programacao-funcional, estruturas-de-repeticao-javascript, truthy-e-falsy, pitfalls-de-linguagem, operadores-aritmeticos-javascript.
+- **Entities:** fernando-daciuk, javascript-ninja (bullet do vídeo 03 na seção "Semana 13"), javascript.
+- **Sources:** javascript-ninja-arrays-slice-e-splice (o "Próximo" agora aponta para esta source).
+- **Também:** index.md (linha da source) e log.md.
+
+**Correções de ASR:**
+- **Nomes:** "da Silva"→Daciuk.
+- **array:** "Harry" (várias)/"Rei"/"rei"/"uma rede"/"r"/"Sr."/"é rei"→e array (no `console.log`)/"deixarei" (2×)→do array/"deixarei salto"→do array são/"é rei foi tudo"→do array for true; "Harry a lei"→array.length.
+- **forEach:** "fork it"; "foi" (no "o método forEach")/"site" (2×)/"foco" (2×)/"fato"/"metro foi"/"um metro foi"; "Harry Potter e"→array.forEach.
+- **for:** "foi" (2×, a estrutura e "for i")/"Ford" (3×)/"Ford Ka"→for, que/"fora"→for, i/"ou foi te"→o for, ele.
+- **every:** "é bom"/"metro erra"/"web" (2×)/"metro" (1×)/"ébola e"/"Estado"; "Harry Potter"→array.[every].
+- **some:** "que são"→some/"são" (2×, nas comparações finais).
+- **true:** "tudo" (3× com [ou], 1× "true pra você")/"TRU" (2×)/"pra tu"/"trouxe"→true, se.
+- **console.log:** "conselho ponto logo"/"contou logo"/"console e ponto logo"/"a consola e ponto logo"/"conselho Fotolog"/"console apontou logo"/"console ponto logo"/"de um console. Contudo alguém que dentre"→dou um console.log aqui dentro.
+- **Outras:** "fonte"→função; "paramos"/"passo separamos o"→parâmetros/passa os parâmetros; "sangue"→sum; "tornar" (2×)→retornar; "detesta"→testa; "22"/"23"/"24"→índice 2 a 4; "início"/"inicio"→índice; "e"→é (1×); "é"→e (1×); "estava"→está; "porque"→por que (1×); "metros"→métodos.
+
+**Ambíguos (literais no raw):** "Bom, mas não foi"; "o método de ler"; "Ver como é que é isso"; "um fã de array.forEach"; "que se eu der"; "se ele é um console.log"; "Eu chamar que meu código"; "Segundo, o 2. O terceiro, 13"; "Então era só"; "do que você utilizar o que" (2×); "é mais"; "que você é chamada"; "array Warren"; "eu, o próprio array"; "Como fica o teu código, conforme só"; "Como ficou, foi muito mais elegante"; "O te levar um pouco mais rápido"; "e você vai..."; "Também está previsto ficar com o carro mais rápido"; "eles estão só fazendo"; "Do tipo que"; "aquele mesmo valor"; "não sei o que você quer"; "que não vai ter nenhum"; "para, vai fazer nada"; "Vai mostrar aqui"; "console.log noção"; "Deixarei soma"; "Pra sua mente, é o que eu quero é"; "um método muito bom"; "ele vai entender sempre"; "Ele mesmo array tinha"; "vou passar por uma variável"; "Ele acha essa função"; "ele vai fazer"; "vão ver aqui"; "Acreditar que"; "como se viu"; "para retornar todos os itens que tem no centro"; "o item, itens"; "que o é que 8"; "indivisíveis. 2"; "humanos do que"; "ou seja, outro"; "Ok, ele vai retornar falso"; "o método que ele faz"; "no estado"; "São uma variável chamada"; "São uma fantochada"; "2, 0, está"; "console.log são"; "o mundo visível"; "O resto é dividido"; "Como você precisa".
+
+**Notas:**
+1. **Sem conceito novo:** os três métodos entram em metodos-de-array-javascript; callback, função de ordem superior e estruturas de repetição já têm página.
+2. **Inconsistência da demo:** o array é anunciado como 1 a 8, mas a soma 28 e os resultados do `every` só batem com 1 a 7.
+3. **Imprecisão:** "ele já achou o 6, o 7"; o `every` para no 5. `some` também para cedo.
+4. **Omissões:** `[].every` é true e `[].some` é false; o retorno é lido como truthy; `forEach` não tem `break`, devolve `undefined` e pula buracos.
+5. **Performance:** "o for é mais rápido" não foi medido; a diferença nos motores atuais depende do caso. A aula promete mostrar a medição mais à frente.

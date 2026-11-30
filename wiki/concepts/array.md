@@ -4,7 +4,7 @@ title: "Array"
 aliases: ["vetor", "lista indexada", "indexed array"]
 date_created: 2026-06-01
 date_updated: 2026-11-30
-source_count: 33
+source_count: 34
 tags: [cs-fundamentals, estruturas-de-dados, array, performance, big-o]
 skill: cs-fundamentals
 status: draft
@@ -153,6 +153,10 @@ Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], o cur
 
 Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], `slice(início, fim)` devolve um pedaço num array novo (o fim não entra, negativo conta do fim) e `splice(início, quantos, ...itens)` remove e insere no próprio array, devolvendo os removidos. Todas as demos da aula batem no Node 22.
 
+## No JavaScript Ninja, semana 13, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], `forEach` percorre o array com uma função (item, índice, array), e `every`/`some` testam se todos ou algum item passam num predicado. `[external]` `forEach` pula buracos e não visita itens adicionados durante a volta (verificado).
+
 ## Key sources
 
 - [[wiki/sources/estruturas-de-dados-pratica-array-hashmap-fila-pilha-arvore]]
@@ -188,3 +192,4 @@ Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], `slice(início, fim)
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: join não muta; reverse e sort mutam
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: toString, concat (não mutam); unshift e shift (mutam)
 - [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice (não muta, fim exclusivo) × splice (muta, devolve removidos)
+- [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: forEach, every e some

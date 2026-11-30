@@ -4,7 +4,7 @@ title: "Métodos de array em JavaScript (forEach, map, filter, reduce...)"
 aliases: ["forEach", "map", "filter", "reduce", "find", "some", "every", "métodos de array", "array methods", "pop", "push"]
 date_created: 2026-11-16
 date_updated: 2026-11-30
-source_count: 10
+source_count: 11
 tags: [javascript, array, foreach, map, filter, reduce, callback, imutabilidade]
 skill: lang-dynamic
 status: stub
@@ -78,6 +78,10 @@ Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], `toSt
 
 Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], `slice` e `splice`: "a diferença [...] não é somente o pezinho". `slice(1, 4)` em `[1..5]` dá `[2, 3, 4]`; `splice(1, 3)` remove três a partir do índice 1; `splice(1, 0, 'a')` insere sem remover; `splice(1, 4, 2, 3, 4)` substitui. `[external]` `splice(1, undefined)` não remove nada, ao contrário de `splice(1)` (verificado); `toSpliced` (ES2023) é a versão sem mutação.
 
+## No JavaScript Ninja, semana 13, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], os primeiros métodos com callback do curso: `forEach` (item, índice, array; "para substituir o for"), `every` ("um predicado do array", true se todos passam) e `some` (true se pelo menos um passa). `[external]` `every` e `some` param no primeiro resultado que decide (verificado: `every(i => i < 5)` roda até o 5); com array vazio, `every` dá `true` e `some` dá `false`.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-arrays-e-iteracoes-foreach-map-javascript]]: FrontPUSH, JavaScript aula 07: forEach, map e a diferença entre os dois
@@ -90,3 +94,4 @@ Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], `slice` e `splice`: 
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: join, reverse e sort; comparador e toSorted
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: toString, concat, unshift e shift; o que cada um devolve
 - [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice e splice; splice(1) × splice(1, undefined); toSpliced
+- [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: forEach, every e some; curto-circuito e array vazio
