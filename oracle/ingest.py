@@ -1,4 +1,5 @@
 import argparse
+import hashlib
 import pathlib
 import sys
 
@@ -16,8 +17,12 @@ openai_client = OpenAI(api_key=config.OPENAI_API_KEY)
 
 
 def embed_batch(texts: list[str]) -> list[list[float]]:
-    response = openai_client.embeddings.create(model=config.EMBEDDING_MODEL, input=texts)
-    return [item.embedding for item in response.data]
+    embeddings = []
+    for i in range(0, len(texts), config.EMBEDDING_BATCH_SIZE):
+        batch = texts[i : i + config.EMBEDDING_BATCH_SIZE]
+        response = openai_client.embeddings.create(model=config.EMBEDDING_MODEL, input=batch)
+        embeddings += [item.embedding for item in response.data]
+    return embeddings
 
 
 def extract_epub_text(path: pathlib.Path) -> str:
@@ -39,25 +44,17 @@ def extract_text(path: pathlib.Path) -> str:
     return path.read_text(encoding="utf-8", errors="ignore").strip()
 
 
-def ingest_file(path: pathlib.Path, root: pathlib.Path) -> int:
+def ingest_file(path: pathlib.Path, source: str) -> int | None:
+    """Returns chunks written, or None when the file is unchanged since the last ingest."""
+    sha256 = hashlib.sha256(path.read_bytes()).hexdigest()
+    if db.source_hash(source) == sha256:
+        return None
+
     text = extract_text(path)
-    if not text:
-        return 0
-
-    source = str(path.relative_to(root.parent))
-    chunks = chunk_text(text)
-    if not chunks:
-        return 0
-
-    embeddings = embed_batch(chunks)
-
-    db.delete_by_source(source)
-    rows = [
-        {"source": source, "content": chunk, "embedding": embedding}
-        for chunk, embedding in zip(chunks, embeddings)
-    ]
-    db.insert_chunks(rows)
-    return len(rows)
+    chunks = chunk_text(text) if text else []
+    embeddings = embed_batch(chunks) if chunks else []
+    db.replace_source(source, sha256, chunks, embeddings)
+    return len(chunks)
 
 
 def iter_source_files(root: pathlib.Path):
@@ -86,17 +83,26 @@ def main() -> None:
     if args.source in ("raw", "all"):
         roots.append(pathlib.Path(config.RAW_ROOT).resolve())
 
-    total_files = 0
-    total_chunks = 0
+    changed = unchanged = total_chunks = 0
     for root in roots:
+        if not root.exists():  # never prune a whole tree just because it isn't checked out
+            print(f"  {root}: not found, skipped", file=sys.stderr)
+            continue
+        seen = set()
         for path in iter_source_files(root):
-            n = ingest_file(path, root)
-            if n:
-                print(f"  {path.relative_to(root.parent)}: {n} chunks", file=sys.stderr)
-            total_files += 1
+            source = str(path.relative_to(root.parent))
+            seen.add(source)
+            n = ingest_file(path, source)
+            if n is None:
+                unchanged += 1
+                continue
+            print(f"  {source}: {n} chunks", file=sys.stderr)
+            changed += 1
             total_chunks += n
+        for source in db.prune(f"{root.name}/", seen):
+            print(f"  {source}: removed", file=sys.stderr)
 
-    print(f"Ingested {total_files} files, {total_chunks} chunks total.")
+    print(f"Ingested {changed} changed files ({total_chunks} chunks), skipped {unchanged} unchanged.")
 
 
 if __name__ == "__main__":

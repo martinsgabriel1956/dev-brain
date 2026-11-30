@@ -1,51 +1,84 @@
-import json
+import os
+import sqlite3
 
-import libsql_client
+import sqlite_vec
 
 import config
 
-_client: libsql_client.Client | None = None
+SCHEMA = """
+create table if not exists documents (
+    id integer primary key,
+    source text not null,
+    content text not null,
+    embedding blob not null  -- float32[EMBEDDING_DIMENSIONS], via sqlite_vec.serialize_float32
+);
+create index if not exists documents_source_idx on documents (source);
+
+-- one row per ingested file; lets ingest skip unchanged files and prune deleted ones
+create table if not exists sources (
+    source text primary key,
+    sha256 text not null
+);
+"""
+
+_conn: sqlite3.Connection | None = None
 
 
-def get_client() -> libsql_client.Client:
-    global _client
-    if _client is None:
-        _client = libsql_client.create_client_sync(
-            url=config.TURSO_DATABASE_URL, auth_token=config.TURSO_AUTH_TOKEN
+def get_conn() -> sqlite3.Connection:
+    global _conn
+    if _conn is None:
+        os.makedirs(os.path.dirname(os.path.abspath(config.DB_PATH)), exist_ok=True)
+        _conn = sqlite3.connect(config.DB_PATH, check_same_thread=False)
+        _conn.enable_load_extension(True)
+        sqlite_vec.load(_conn)
+        _conn.enable_load_extension(False)
+        # WAL: the server keeps reading while the ingest cron writes
+        _conn.execute("pragma journal_mode=wal")
+        _conn.executescript(SCHEMA)
+    return _conn
+
+
+def source_hash(source: str) -> str | None:
+    row = get_conn().execute("select sha256 from sources where source = ?", [source]).fetchone()
+    return row[0] if row else None
+
+
+def replace_source(source: str, sha256: str, chunks: list[str], embeddings: list[list[float]]) -> None:
+    """Swap all chunks of a source atomically: a search never sees it half-ingested."""
+    with get_conn() as c:
+        c.execute("delete from documents where source = ?", [source])
+        c.executemany(
+            "insert into documents (source, content, embedding) values (?, ?, ?)",
+            [(source, ch, sqlite_vec.serialize_float32(e)) for ch, e in zip(chunks, embeddings)],
         )
-    return _client
-
-
-def delete_by_source(source: str) -> None:
-    get_client().execute("DELETE FROM documents WHERE source = ?", [source])
-
-
-def insert_chunks(rows: list[dict]) -> None:
-    if not rows:
-        return
-    stmts = [
-        (
-            "INSERT INTO documents (source, content, embedding) VALUES (?, ?, vector32(?))",
-            [row["source"], row["content"], json.dumps(row["embedding"])],
+        c.execute(
+            "insert into sources (source, sha256) values (?, ?) "
+            "on conflict(source) do update set sha256 = excluded.sha256",
+            [source, sha256],
         )
-        for row in rows
-    ]
-    get_client().batch(stmts)
+
+
+def prune(prefix: str, keep: set[str]) -> list[str]:
+    """Delete sources under `prefix` (e.g. 'wiki/') whose file no longer exists."""
+    c = get_conn()
+    known = [r[0] for r in c.execute("select source from sources where source like ? || '%'", [prefix])]
+    gone = [s for s in known if s not in keep]
+    with c:
+        for s in gone:
+            c.execute("delete from documents where source = ?", [s])
+            c.execute("delete from sources where source = ?", [s])
+    return gone
 
 
 def match_documents(embedding: list[float], match_count: int = 5) -> list[dict]:
-    vec = json.dumps(embedding)
-    rs = get_client().execute(
+    # ponytail: brute-force scan (~ms for ~20k chunks); switch to a vec0 virtual table past ~200k chunks
+    rows = get_conn().execute(
         """
-        SELECT d.source, d.content,
-               1 - vector_distance_cos(d.embedding, vector32(?)) AS similarity
-        FROM vector_top_k('documents_embedding_idx', vector32(?), ?) AS t
-        JOIN documents AS d ON d.rowid = t.id
-        ORDER BY similarity DESC
+        select source, content, 1 - vec_distance_cosine(embedding, ?) as similarity
+        from documents
+        order by similarity desc
+        limit ?
         """,
-        [vec, vec, match_count],
-    )
-    return [
-        {"source": row[0], "content": row[1], "similarity": row[2]}
-        for row in rs.rows
-    ]
+        [sqlite_vec.serialize_float32(embedding), match_count],
+    ).fetchall()
+    return [{"source": r[0], "content": r[1], "similarity": r[2]} for r in rows]

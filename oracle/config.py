@@ -5,15 +5,18 @@ from dotenv import load_dotenv
 load_dotenv()
 
 OPENAI_API_KEY = os.environ["OPENAI_API_KEY"]
-TURSO_DATABASE_URL = os.environ["TURSO_DATABASE_URL"]
-TURSO_AUTH_TOKEN = os.environ["TURSO_AUTH_TOKEN"]
 ORACLE_API_KEY = os.environ["ORACLE_API_KEY"]
+
+DB_PATH = os.environ.get("DB_PATH") or os.path.join(os.path.dirname(__file__), "brain.db")
+PORT = int(os.environ.get("PORT") or 8000)
 
 EMBEDDING_MODEL = "text-embedding-3-small"
 EMBEDDING_DIMENSIONS = 1536
 
 CHUNK_SIZE_TOKENS = 500
 CHUNK_OVERLAP_TOKENS = 50
+# OpenAI caps a request at 300k tokens: 256 chunks x 500 tokens stays well under it
+EMBEDDING_BATCH_SIZE = 256
 
 # Meta/navigation files with no standalone knowledge content — excluded from ingestion.
 EXCLUDED_FILENAMES = {"log.md", "index.md"}

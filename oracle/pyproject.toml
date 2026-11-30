@@ -6,7 +6,7 @@ requires-python = ">=3.11"
 dependencies = [
     "mcp>=1.2.0,<2",
     "openai>=1.50.0",
-    "libsql-client>=0.3.1",
+    "sqlite-vec>=0.1.6",
     "uvicorn>=0.30.0",
     "python-dotenv>=1.0.1",
     "tiktoken>=0.8.0",
@@ -14,3 +14,7 @@ dependencies = [
     "ebooklib>=0.18",
     "beautifulsoup4>=4.12.0",
 ]
+
+# app, not a library: `pip install .` only installs the dependencies; code runs from this folder
+[tool.setuptools]
+py-modules = []
