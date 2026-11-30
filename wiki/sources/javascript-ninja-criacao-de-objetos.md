@@ -3,7 +3,7 @@ type: source
 title: "Criação de objetos: mutabilidade, referência e Object.prototype (JavaScript Ninja, semana 12, vídeo 01)"
 aliases: ["JavaScript Ninja criação de objetos", "JS Ninja objetos por referência", "01 - Criação de objetos"]
 date_created: 2026-11-27
-date_updated: 2026-11-27
+date_updated: 2026-11-30
 source_count: 0
 tags: [javascript, objetos, mutabilidade, referencia, delete, new-object, object-create, prototype, cadeia-de-prototipos]
 skill: lang-dynamic
@@ -19,7 +19,7 @@ date_ingested: 2026-11-27
 
 ## TL;DR
 
-Primeiro vídeo da semana 12 (inferida) do [[wiki/entities/javascript-ninja|JavaScript Ninja]] (cerca de 11 min), de [[wiki/entities/fernando-daciuk|Fernando Daciuk]], depois da revisão do desafio. Abre a fase "um pouco mais avançada" de [[wiki/concepts/objetos-javascript|objetos]]: "é bastante mesmo".
+Primeiro vídeo da semana 12 do [[wiki/entities/javascript-ninja|JavaScript Ninja]] (cerca de 11 min), de [[wiki/entities/fernando-daciuk|Fernando Daciuk]], depois da revisão do desafio. Abre a fase "um pouco mais avançada" de [[wiki/concepts/objetos-javascript|objetos]]: "é bastante mesmo".
 
 - **Mutáveis:** dá para mudar o valor de uma propriedade, apagá-la com `delete` e criá-la de novo; uma string "Fernando", não ([[wiki/concepts/imutabilidade]], [[wiki/concepts/tipos-primitivos-javascript]]).
 - **Manipulados por referência:** dois literais iguais (`obj` e `obj2`) dão `false` na comparação, "dois objetos diferentes criados na memória"; `objCopy = obj` dá `true`, e mudar `objCopy.prop1` muda `obj` ([[wiki/concepts/valor-e-referencia-javascript]], [[wiki/concepts/igualdade-javascript]]).
@@ -93,7 +93,7 @@ Primeiro vídeo da semana 12 (inferida) do [[wiki/entities/javascript-ninja|Java
 
 ## Open Questions
 
-- **A semana.** A fala diz só "revisão da aula do Desafio Semanal". Semana 12 inferida pela ordem (a semana 11 fechou com os saltos) e por ser um novo `01` na pasta de transcrições (média).
+- **A semana.** A fala diz só "revisão da aula do Desafio Semanal". Semana 12 inferida pela ordem (a semana 11 fechou com os saltos) e por ser um novo `01` na pasta de transcrições. **Resolvida:** o fecho de [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]] diz "o desafio da semana 12 já está lançado".
 - **"Para o filme"** (3×): aparece em `delete para o filme`, "o valor era para o filme" e, perto, "chamar para o arquivo novamente". Provavelmente `obj.prop1` ou o valor `'prop1'` (baixa). Literal no raw.
 - **"O meu objeto um ponto que"**: talvez `obj.prop1` (média). **"objeto copy ponto prop1 máquina"**: "máquina" ilegível.
 - **"Quando viu usual objetos"**: provavelmente "quando viu [wrapper] objects", o vídeo da semana 10 (média). **"um objeto que uniu objetos Gone ou Object"**: algo como "com new Object" (baixa).

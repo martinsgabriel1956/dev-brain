@@ -3,8 +3,8 @@ type: concept
 title: "String"
 aliases: ["string", "cadeia de caracteres", "string internals", "strings imutáveis"]
 date_created: 2026-06-10
-date_updated: 2026-11-27
-source_count: 11
+date_updated: 2026-11-30
+source_count: 12
 tags: [strings, encoding, cs-fundamentals, imutabilidade, charset, utf-8, decode]
 skill: cs-fundamentals
 status: stable
@@ -106,6 +106,10 @@ Em [[wiki/sources/javascript-ninja-truthy-e-falsy]], a string vazia é falsy e q
 
 Em [[wiki/sources/javascript-ninja-wrapper-objects]], `name.length` em `'Daciuk'` dá 6 por meio do wrapper `String`, "um envoltório" descartado depois do uso ([[wiki/concepts/wrapper-objects-javascript]]). `String(10)` converte número em string; `String(52) + 2` concatena e dá `'522'`.
 
+## No JavaScript Ninja, semana 12, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], `array.join(separador)` devolve uma string com os itens, e o separador padrão é a vírgula. `[external]` `arr.join()` é igual a `String(arr)`, e o caminho inverso é `split` (verificado). A ordem padrão do `sort` compara strings por unidade UTF-16, então maiúsculas e acentos saem fora da ordem alfabética ([[wiki/concepts/sort-nativo-das-linguagens]]).
+
 ## Key Sources
 
 - [[wiki/sources/como-strings-realmente-funcionam]]
@@ -119,3 +123,4 @@ Em [[wiki/sources/javascript-ninja-wrapper-objects]], `name.length` em `'Daciuk'
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: JavaScript Ninja, aula 01: aspas simples ou duplas, sem diferença
 - [[wiki/sources/javascript-ninja-truthy-e-falsy]]: JavaScript Ninja, semana 4, vídeo 01: '' falsy, '0' truthy
 - [[wiki/sources/javascript-ninja-wrapper-objects]]: JavaScript Ninja, semana 10, vídeo 01: length via wrapper String; String() como conversor
+- [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: join gera string; sort compara por UTF-16

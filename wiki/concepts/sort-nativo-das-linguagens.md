@@ -3,8 +3,8 @@ type: concept
 title: "Sort Nativo das Linguagens"
 aliases: ["sort nativo", "built-in sort", "Array.prototype.sort", "list.sort"]
 date_created: 2026-09-29
-date_updated: 2026-09-29
-source_count: 1
+date_updated: 2026-11-30
+source_count: 2
 tags: [cs-fundamentals, algoritmos, sorting, javascript, python, timsort, performance]
 skill: cs-fundamentals
 status: draft
@@ -26,6 +26,11 @@ Para a maioria dos casos (até milhões de itens) o sort nativo já é O(n log n
 
 Relacionados: [[wiki/concepts/big-o]], [[wiki/concepts/algoritmos-de-busca]] (busca binária exige lista ordenada).
 
+## No JavaScript Ninja, semana 12, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], [[wiki/entities/fernando-daciuk|Fernando Daciuk]] apresenta `array.sort()` como "ordem alfabética" e avisa que ele muda o array original. A armadilha de cima aparece verificada no Node 22: `[10, 9, 1, 100].sort()` dá `[1, 10, 100, 9]`, e `['banana', 'Zebra', 'água'].sort()` dá `['Zebra', 'banana', 'água']`. Com `localeCompare(b, 'pt-BR')`, o resultado é `['água', 'banana', 'Zebra']`. `[external]` O `sort` é estável desde o ES2019 (verificado), e `toSorted` (ES2023) ordena uma cópia.
+
 ## Key sources
 
 - [[wiki/sources/ordenacao-selection-quicksort-bubble-sort-live-coding]] — pergunta de abertura: qual algoritmo está por trás de `.sort` e até onde é eficiente (resposta não fornecida pela fonte)
+- [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: sort sem comparador não é alfabético; muta o array

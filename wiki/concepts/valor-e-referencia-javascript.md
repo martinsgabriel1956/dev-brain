@@ -3,8 +3,8 @@ type: concept
 title: "Valor e referência em JavaScript"
 aliases: ["passagem por referência", "manipulado por referência", "call by sharing", "cópia de objeto", "referência de objeto", "cópia rasa", "shallow copy", "deep copy", "structuredClone"]
 date_created: 2026-11-27
-date_updated: 2026-11-27
-source_count: 3
+date_updated: 2026-11-30
+source_count: 4
 tags: [javascript, objetos, referencia, mutabilidade, copia, igualdade]
 skill: lang-dynamic
 status: stub
@@ -45,8 +45,13 @@ Em [[wiki/sources/javascript-ninja-object-create]], "o Object.create [...] cria 
 
 Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], `JSON.parse(JSON.stringify(obj))` devolve outro objeto (`=== obj` é falso, verificado). `[external]` Serve de cópia profunda só para dados JSON; `structuredClone` cobre `Date`, `Map` e ciclos ([[wiki/concepts/json]]).
 
+## No JavaScript Ninja, semana 12, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], `reverse` e `sort` mudam o array e devolvem o mesmo array (`arr.sort() === arr`, verificado). Assim, `const b = a.sort()` não cria cópia: `a` e `b` apontam para o mesmo array ordenado. `[external]` Para ter uma cópia, use `toSorted` ou `[...a].sort()`.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: objetos manipulados por referência; obj === obj2 falso, objCopy === obj verdadeiro
 - [[wiki/sources/javascript-ninja-object-create]]: JavaScript Ninja, semana 12, vídeo 02: Object.create não copia; o protótipo é uma referência
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: JSON ida e volta como cópia
+- [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: sort devolve o mesmo array, não uma cópia

@@ -3,8 +3,8 @@ type: concept
 title: "Algoritmos de Ordenação"
 aliases: ["sorting algorithms", "sorting", "ordenação"]
 date_created: 2026-07-09
-date_updated: 2026-09-29
-source_count: 6
+date_updated: 2026-11-30
+source_count: 7
 tags: [cs-fundamentals, algoritmos, sorting, big-o, bubble-sort, insertion-sort, selection-sort, merge-sort, quicksort, heapsort]
 skill: cs-fundamentals
 status: draft
@@ -98,6 +98,10 @@ Quando o valor de ordenação tem teto conhecido (ex.: frequência de um element
 - [[wiki/concepts/bucket-sort]] — alternativa não-comparativa quando o domínio de valores tem teto conhecido
 - [[wiki/concepts/hashmap]] — hash set como alternativa a ordenar quando o objetivo é só membership check, não ordem
 
+## No JavaScript Ninja, semana 12, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], o `sort` nativo do JavaScript aparece pelo lado de quem usa: ordena e muda o array no lugar. A aula não fala de algoritmo nem de complexidade ([[wiki/concepts/sort-nativo-das-linguagens]]).
+
 ## Key sources
 
 - [[wiki/sources/9-algoritmos-que-todo-programador-deveria-saber]]
@@ -106,3 +110,4 @@ Quando o valor de ordenação tem teto conhecido (ex.: frequência de um element
 - [[wiki/sources/algoritmos-de-ordenacao-bubble-insertion-selection-merge-quicksort-heapsort]] — Selection Sort (novo); mecanismo de partição do Quicksort (pivô, causa do pior caso); construção do Max Heap no Heapsort
 - [[wiki/sources/como-calcular-complexidade-de-algoritmos-big-o-em-3-passos]] — segundo exemplo concreto do custo escondido de `sort()`: uma solução mais curta com `sort()` (O(n log n)) é comparada lado a lado com uma alternativa de dois loops lineares (O(n)) que resolve o mesmo problema mais rápido
 - [[wiki/sources/ordenacao-selection-quicksort-bubble-sort-live-coding]] — Selection Sort via lista-nova do livro (O(n) por seleção × n), Bubble Sort com melhor caso O(n) na variante otimizada, Quicksort como recursão com caso base `len < 2` e O(n log n) = n por nível × log n níveis; eficiência atrelada à [[wiki/concepts/escolha-de-pivo]]; pergunta de abertura sobre qual algoritmo o `sort` nativo usa (ver [[wiki/concepts/sort-nativo-das-linguagens]])
+- [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: sort nativo em uso, sem algoritmo

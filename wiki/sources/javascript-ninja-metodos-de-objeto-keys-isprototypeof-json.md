@@ -3,7 +3,7 @@ type: source
 title: "Object.keys, isPrototypeOf, JSON e push/pop (JavaScript Ninja, semana 12, vídeo 03)"
 aliases: ["JavaScript Ninja Object.keys", "JS Ninja isPrototypeOf", "JS Ninja JSON.stringify e JSON.parse", "JS Ninja push e pop", "03 - Métodos de objeto"]
 date_created: 2026-11-27
-date_updated: 2026-11-27
+date_updated: 2026-11-30
 source_count: 0
 tags: [javascript, objetos, object-keys, isprototypeof, json, json-stringify, json-parse, array, push, pop, sparse-array]
 skill: lang-dynamic
@@ -19,13 +19,13 @@ date_ingested: 2026-11-27
 
 ## TL;DR
 
-Terceiro vídeo da semana 12 (inferida) do [[wiki/entities/javascript-ninja|JavaScript Ninja]] (cerca de 13 min), de [[wiki/entities/fernando-daciuk|Fernando Daciuk]], depois de [[wiki/sources/javascript-ninja-object-create|Object.create]]. Usa os mesmos `obj`, `obj2` e `obj3` e depois passa para arrays.
+Terceiro vídeo da semana 12 do [[wiki/entities/javascript-ninja|JavaScript Ninja]] (cerca de 13 min), de [[wiki/entities/fernando-daciuk|Fernando Daciuk]], depois de [[wiki/sources/javascript-ninja-object-create|Object.create]]. Usa os mesmos `obj`, `obj2` e `obj3` e depois passa para arrays.
 
 - **`Object.keys(obj)`** devolve um array com as propriedades; `Object.keys(obj).length` conta quantas são ([[wiki/concepts/objetos-javascript]]).
 - **`isPrototypeOf`:** `obj.isPrototypeOf(obj2)` e `obj.isPrototypeOf(obj3)` dão verdadeiro, "essa herança de protótipos [...] continuou funcionando"; `obj3.isPrototypeOf(obj2)`, falso. Com `obj4 = Object.create(obj3)`, `obj3.isPrototypeOf(obj4)` é verdadeiro ([[wiki/concepts/prototipos-javascript]]).
 - **JSON:** `JSON.stringify(obj)` vira "uma string" no "padrão JSON"; `JSON.parse` "transforma string em um objeto novamente". Aponta a especificação no site do JSON ([[wiki/concepts/json]]).
 - **Arrays:** atribuir `arr[12] = 12` num array de três itens cria "espaços em branco"; `push` coloca no fim, `pop` remove do fim e devolve o item removido ([[wiki/concepts/array]], [[wiki/concepts/metodos-de-array-javascript]]).
-- **Próximo:** "ainda mais algumas coisas" sobre arrays.
+- **Próximo:** "ainda mais algumas coisas" sobre arrays: [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]].
 
 ## Key Claims
 

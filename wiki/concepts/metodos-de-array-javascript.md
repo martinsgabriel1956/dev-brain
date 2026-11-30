@@ -3,8 +3,8 @@ type: concept
 title: "Métodos de array em JavaScript (forEach, map, filter, reduce...)"
 aliases: ["forEach", "map", "filter", "reduce", "find", "some", "every", "métodos de array", "array methods", "pop", "push"]
 date_created: 2026-11-16
-date_updated: 2026-11-27
-source_count: 7
+date_updated: 2026-11-30
+source_count: 8
 tags: [javascript, array, foreach, map, filter, reduce, callback, imutabilidade]
 skill: lang-dynamic
 status: stub
@@ -66,6 +66,10 @@ Em [[wiki/sources/javascript-ninja-programacao-funcional-parte-3]], o curso most
 
 Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], `push` "coloca no final" e `pop` "remove do final" e "vai retornar o item que ele está removendo" (`var last = array.pop()`). `[external]` `push` devolve o novo `length`, não o array (verificado), e `pop` num array vazio dá `undefined`; os dois mutam no lugar.
 
+## No JavaScript Ninja, semana 12, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], `join(separador)` (vírgula por padrão), `reverse` e `sort`. A aula avisa que os dois últimos "têm efeito colateral". `[external]` O `sort` sem comparador compara strings por unidade UTF-16: `[10, 9, 1, 100].sort()` dá `[1, 10, 100, 9]` (verificado). Números pedem `(a, b) => a - b`, e texto em português pede `localeCompare(b, 'pt-BR')`. As versões sem mutação são `toSorted` e `toReversed` (ES2023, verificado no Node 22).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-arrays-e-iteracoes-foreach-map-javascript]]: FrontPUSH, JavaScript aula 07: forEach, map e a diferença entre os dois
@@ -75,3 +79,4 @@ Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], 
 - [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]]: JavaScript Ninja, semana 7, vídeo 03: push adiciona no fim e devolve o length
 - [[wiki/sources/javascript-ninja-programacao-funcional-parte-3]]: JavaScript Ninja, semana 8, vídeo 04: função como parâmetro antes de map/filter
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: push e pop; o que cada um devolve
+- [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: join, reverse e sort; comparador e toSorted

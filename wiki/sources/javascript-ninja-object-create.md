@@ -3,7 +3,7 @@ type: source
 title: "Object.create, herança e hasOwnProperty (JavaScript Ninja, semana 12, vídeo 02)"
 aliases: ["JavaScript Ninja Object.create", "JS Ninja herança de objetos", "JS Ninja hasOwnProperty", "02 - Criação de objetos - Object.create"]
 date_created: 2026-11-27
-date_updated: 2026-11-27
+date_updated: 2026-11-30
 source_count: 0
 tags: [javascript, objetos, object-create, prototype, heranca, cadeia-de-prototipos, for-in, hasownproperty, shadowing]
 skill: lang-dynamic
@@ -19,7 +19,7 @@ date_ingested: 2026-11-27
 
 ## TL;DR
 
-Segundo vídeo da semana 12 (inferida) do [[wiki/entities/javascript-ninja|JavaScript Ninja]] (cerca de 10,5 min), de [[wiki/entities/fernando-daciuk|Fernando Daciuk]], continuação de [[wiki/sources/javascript-ninja-criacao-de-objetos|criação de objetos]]. Mostra na prática a herança que o vídeo anterior só nomeou ([[wiki/concepts/prototipos-javascript]]).
+Segundo vídeo da semana 12 do [[wiki/entities/javascript-ninja|JavaScript Ninja]] (cerca de 10,5 min), de [[wiki/entities/fernando-daciuk|Fernando Daciuk]], continuação de [[wiki/sources/javascript-ninja-criacao-de-objetos|criação de objetos]]. Mostra na prática a herança que o vídeo anterior só nomeou ([[wiki/concepts/prototipos-javascript]]).
 
 - **`Object.create(obj)`** devolve um objeto que aparece vazio, mas `obj2.x` dá 1: "o objeto 2 herdou valores do objeto", e "não é uma referência para o objeto".
 - **Pai muda, filho vê; filho muda, pai não.** `obj.x = 2` aparece em `obj2.x`; `obj2.x = 3` não muda `obj.x` ([[wiki/concepts/valor-e-referencia-javascript]]).

@@ -16811,3 +16811,41 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 **Ambíguos (literais no raw):** "já que nós estava"; "que os objetos que se faz mover a praticá-la"; "três, objetos dois, o bicho e o melhor"; "no meu mundo"; "eu posso, não posso consultar ele"; "Como ele responde"; "que o produtor faz"; "objeto de dois, objetos três"; "que era do objeto 1"; "ele vai retornar aqui"; "o objeto 3 do objeto quando o protótipo do objeto obj2 é do objeto ponto Prototype do obj"; "do objeto do jogo"; "do objeto 2 7"; "protótipos de objeto ou um protótipo de objeto 2"; "Vamos retornar true"; "eu acabei no objeto 4"; "ele vai lá o 2"; "duas, dois métodos aquele objeto"; "ainda tem gente"; "que pode isso significar um objeto"; "no formato de isso é o que eu digo"; "no trecho"; "JSON são mais"; "não podem ser baixadas"; "um quadro externo"; "ele chamou esta terra"; "eu via ator novamente"; "Esta,"; "Até agora"; "converte no Ti"; "que ele quer"; "mais facilmente"; "Com a gente for ver"; "que ele possui"/"não possui"; "Ele pode apreciar"; "tipo, tipo nu"; "um objeto todo o país e passar com tudo"; "participar para tudo normal"; "Eu, mas título"; "parecer Peru bruto"; "justificar"; "faz frio"; "numa noite"; "HTTP 2 pontos barra barra de um ponto olho e sou um ponto fora do baralho. São dois pontos JS"; "tudo o que ele precisa para você queria que tudo o que ele transforma para este vídeo"; "Mas os caras só recapitular"; "olha que eu chamar o array, era o que acontece"; "isso aquilo"; "aqui no ano arrebentar"; "achar uma hora 11"; "ele vai dizer que eu 11 e até falei isso"; "Tal seja"; "com isso alguns espaços"; "se você morre aqui, eu não aqui"; "ele aqui, é chamar o array"; "adicionado ao 12 13"; "pela forma que eu adiciona"; "ele removeu o dono"; "eu vou querer que arroz"; "mostrei os meus três itens"; "você consegue estar"; "em que ele vai fazer"; "Push, ele retorna array"; "Estamos na marra"; "Você leu"; "outro comigo, a comida"; "vai ser entregue a"; "coisa positiva"; "no próximo vídeo sobre".
 
 **Notas:** (1) **Sem conceito novo:** métodos de objeto entram em objetos-javascript e prototipos-javascript; JSON e push/pop já tinham página. (2) **Erro conceitual:** "o protótipo é sempre o objeto principal"; o protótipo é o elo direto, e `isPrototypeOf` vale para qualquer elo. (3) **Omissão:** `Object.keys` e `JSON.stringify` não veem as herdadas, o que conflita com "todas as propriedades" no mesmo vídeo que veio depois do `for...in` com herdadas. (4) **"Itens undefined"** são buracos (array esparso), não valores `undefined`. (5) **Retorno do `push`** é o `length`. (6) **Título enganoso:** o arquivo se chama "Métodos de objeto", mas o último terço é sobre arrays; o próximo (`04 - Arrays - Métodos.srt`) segue nisso.
+
+## [2026-11-30] ingest | Métodos de array: join, reverse e sort (JavaScript Ninja, semana 12, vídeo 04)
+
+**Fonte:** [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]] (raw: `raw/javascript-ninja-arrays-join-reverse-sort.md`, limpo com text-cleaner de `04 - Arrays - Métodos.srt`). O vídeo já é em português, então não houve tradução. O diff palavra por palavra contra o SRT deixou só correções de legenda e uma inserção, `[que]`. O `[join]` em "array.[join]" marca uma palavra que a legenda perdeu.
+
+**Skill:** lang-dynamic (`⚠️` não há arquivo de referência para métodos de array; precisões `[external]` pela MDN e pela especificação, sem fetch). Reproduzido no Node 22.23.5:
+- **join:** `join()` dá `'arroz,feijão,lasanha'`, `join(' ')` dá `'arroz feijão lasanha'`, e `typeof` é `'string'`. O array fica intacto e `String(arr) === arr.join()`. `[1,[2,3],null,undefined,{}].join('-')` dá `'1-2,3---[object Object]'`, e `'a,b,c'.split(',')` volta ao array.
+- **reverse:** `arr.reverse() === arr` é true e o array fica `['lasanha', 'feijão', 'arroz']`.
+- **sort, ordem:** depois de `push('ervilha')`, o `sort` dá `['arroz', 'ervilha', 'feijão', 'lasanha']`, e `sort() === arr` é true.
+- **sort, armadilhas:** `[10, 9, 1, 100].sort()` dá `[1, 10, 100, 9]` (com `(a, b) => a - b`, dá `[1, 9, 10, 100]`). `['banana', 'Zebra', 'água'].sort()` dá `['Zebra', 'banana', 'água']`, e com `localeCompare(b, 'pt-BR')`, `['água', 'banana', 'Zebra']`. `[3, undefined, 1, , 2].sort()` dá `[1, 2, 3, undefined, <1 empty item>]`.
+- **Sem mutação e estabilidade:** `toSorted` e `toReversed` não mutam. O `sort` é estável.
+
+**Criado:** [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]].
+
+**Tocadas (13 existentes):**
+- **Concepts:** array, metodos-de-array-javascript, sort-nativo-das-linguagens, algoritmos-de-ordenacao, efeito-colateral, imutabilidade, string, valor-e-referencia-javascript, pitfalls-de-linguagem.
+- **Entities:** fernando-daciuk, javascript-ninja (bullet do vídeo 04; a semana 12 deixa de ser "inferida"), javascript.
+- **Sources:** javascript-ninja-metodos-de-objeto-keys-isprototypeof-json (próximo vídeo). As sources dos vídeos 01 a 03 perderam o "(inferida)", e a Open Question "A semana" do vídeo 01 ficou resolvida.
+- **Também:** index.md (linha da source) e log.md.
+
+**Correções de ASR:**
+- **Nomes:** "Lá"→Olá; "da Silva"→Daciuk.
+- **array:** "Rei"/"REI"/"rei" (várias)/"Harry" (várias)/"Harry Potter" (no "Tenho array ordenado")/"a raiz".
+- **join:** "em" (o método)→join; "Rei ponto"→array.[join]; "Yoani"→o join; "Harry Potter II" (2×)→array.join.
+- **console.log:** "consola Fotolog"/"consolo logo".
+- **reverse:** "Harry Potter Wives"/"Harry para ver se"/"Harry ponto livres"→array.reverse; "rei vê se"→reverse; "rei vai nu Rei"→reverse no array.
+- **sort:** "sorte" (várias)→sort; "Harry Potter sorte"/"Harry ponto sorte"/"Harry sorte"→array.sort.
+- **push e ervilha:** "Harry pois Roncalli ilha"→array.push ervilha; "vida"→ervilha.
+- **Outras:** "muito ficou"/"muito ficar"→modificou/modificar; "vender"→inverter; "Dilma Rousseff"→e o arroz; "estourar meu bolso ou"→mostrar meu almoço; "estão"/"estado"→está; "e"→é (3×); "é"→e (1×); "mais"→mas; "seu"→ser (2×); "mandei"→mande.
+
+**Ambíguos (literais no raw):** "o meu método, array"; "historinha"; "os meus métodos, array"; "se tinha"; "um metro no ponto de Oeiras"; "retornar da console.log"; "meu almoço pois será"; "Pretende colocar um ponto final"; "o console, apontou"; "Tudo isto em só"; "Então tinha aceita"; "e, beleza"; "transformar em uma beleza"; "faz o inverso"; "o array doce, o doce"; "a lasanha 7"; "vai fazer uma lasanha. Quero ficar em primeiro"; "Ele tinha array"; "o método só sort"; "bem na padaria alfabética"; "ele vai ver que o array..."; "eu usei vc"; "Livro inverteu"; "ordinário"; "e alfabético arretado"; "deixa morre aqui"; "Ervilhas deveria"; "Ser chamado de ponto sort"; "Eu me arrependo de sort"; "Da história"; "Uma semana, essa semana"; "Eu vou comprar"; "seu público mesmo".
+
+**Notas:**
+1. **Sem conceito novo:** os métodos entram em metodos-de-array-javascript, e o tema da mutação já tem efeito-colateral e imutabilidade.
+2. **Imprecisão:** o `sort` padrão não é "ordem alfabética"; ele compara strings por unidade UTF-16. Números e acentos quebram a ordem esperada.
+3. **Omissão:** `reverse` e `sort` devolvem o mesmo array, não uma cópia. A aula não mostra `toSorted` e `toReversed` (ES2023).
+4. **"Reverse faz o inverso" do `join`:** o inverso de `join` é `split`.
+5. **Semana 12 confirmada** pelo fecho ("o desafio da semana 12 já está lançado"). Era a última transcrição pendente da pasta.
