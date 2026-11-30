@@ -4,7 +4,7 @@ title: "Pitfalls de Linguagem"
 aliases: ["language pitfalls", "armadilhas de linguagem", "gotchas", "bad parts"]
 date_created: 2026-04-22
 date_updated: 2026-11-30
-source_count: 19
+source_count: 20
 tags: [javascript, typescript, linguagem, qualidade, anti-pattern]
 skill: tech-mentor-leadership
 status: stable
@@ -131,6 +131,10 @@ Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], 
 
 Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], duas armadilhas do `sort`. Primeiro, ele muda o original e devolve o mesmo array. Segundo, sem comparador ele não é alfabético nem numérico: `[10, 9, 1, 100].sort()` dá `[1, 10, 100, 9]`, e `'Zebra'` vem antes de `'banana'` (verificado).
 
+## No JavaScript Ninja, semana 13, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], duas surpresas que a aula não mostra. `concat` espalha um nível dos arrays passados (dez itens, não seis, com `[1..5].concat([6,7,8,9])`), mas não os seguintes. E o `toString` do array apaga `null` e `undefined` e achata subarrays no texto: `String([1,[2,[3]],null,undefined])` dá `'1,2,3,,'` (verificado).
+
 ## Key Sources
 
 - [[wiki/sources/principio-da-inversao-programador]]
@@ -152,3 +156,4 @@ Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], duas armadilhas d
 - [[wiki/sources/javascript-ninja-object-create]]: JavaScript Ninja, semana 12, vídeo 02: for...in com herdadas; hasOwnProperty em objeto sem protótipo
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: array esparso, retorno do push, perdas do JSON
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: sort muta e compara como string
+- [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: concat espalha um nível; toString apaga null e achata

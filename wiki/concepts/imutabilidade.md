@@ -4,7 +4,7 @@ title: "Imutabilidade"
 aliases: ["immutability", "dados imutáveis", "readonly"]
 date_created: 2026-04-25
 date_updated: 2026-11-30
-source_count: 16
+source_count: 17
 tags: [imutabilidade, software-design, estado, clean-code, programacao-funcional, datomic, event-sourcing, strings, encoding]
 skill: tech-mentor-backend
 status: stable
@@ -92,6 +92,10 @@ Em [[wiki/sources/frontpush-arrays-e-iteracoes-foreach-map-javascript]], `map` e
 
 Em [[wiki/sources/javascript-ninja-criacao-de-objetos]], a mutabilidade vira definição: objetos "podem mudar" (valor, `delete`, recriar), uma string "Fernando" não. `[external]` A aula usa `var`; com `const` o objeto continua mutável, e só `Object.freeze` o trava (raso). Mudar `objCopy` muda `obj` porque é a mesma referência ([[wiki/concepts/valor-e-referencia-javascript]]).
 
+## No JavaScript Ninja, semana 13, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], `concat` "gera um novo array pra você [...] sem modificar o array principal", a alternativa ao `push` quando o original deve ficar intacto. `[external]` A cópia é rasa: os objetos dentro do array novo são os mesmos (verificado) ([[wiki/concepts/valor-e-referencia-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/acoplamento-abstracao-estado]]
@@ -137,3 +141,4 @@ Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], `reverse` e `sort
 - [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]]: JavaScript Ninja, semana 7, vídeo 03: push muta; reescrever cria outro array
 - [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: objetos mutáveis × string imutável; mutação pela referência copiada
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: sort e reverse mutam; toSorted e toReversed não
+- [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: concat devolve array novo; cópia rasa

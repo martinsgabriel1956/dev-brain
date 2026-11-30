@@ -16849,3 +16849,39 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 3. **Omissão:** `reverse` e `sort` devolvem o mesmo array, não uma cópia. A aula não mostra `toSorted` e `toReversed` (ES2023).
 4. **"Reverse faz o inverso" do `join`:** o inverso de `join` é `split`.
 5. **Semana 12 confirmada** pelo fecho ("o desafio da semana 12 já está lançado"). Era a última transcrição pendente da pasta.
+
+## [2026-11-30] ingest | Arrays: toString, concat, unshift e shift (JavaScript Ninja, semana 13, vídeo 01)
+
+**Fonte:** [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]] (raw: `raw/javascript-ninja-arrays-tostring-concat-unshift-shift.md`, limpo com text-cleaner de `01 - Arrays - toString, concat, unshift e shift.srt`). O vídeo já é em português, então não houve tradução. O diff palavra por palavra contra o SRT deixou só correções de legenda; nenhuma inserção entre colchetes.
+
+**Skill:** lang-dynamic (`⚠️` não há arquivo de referência para métodos de array; precisões `[external]` pela MDN e pela especificação, sem fetch). Reproduzido no Node 22.23.5:
+- **toString:** `[1,2,3].toString()` dá `'1,2,3'`, `typeof` é `'string'` e é igual a `join()`. `({a:1}).toString()` dá `[object Object]`. Trocar o `join` de um array muda o `toString`. `Array.prototype.hasOwnProperty('toString')` é true; `Object.prototype.toString.call([])` dá `[object Array]`. `String([1,[2,[3]],null,undefined])` dá `'1,2,3,,'`; `[] + []` dá `''`.
+- **join:** `join('-')`, `join(' - ')` e `join('')` dão `1-2-3`, `1 - 2 - 3` e `123`.
+- **concat:** `[1..5].concat(6)` devolve outro array e deixa o original. `concat([6,7,8,9],[10,11,12])` dá 1 a 12. `[6].concat([7,8,9],[[12,13],[13,14]])` dá `[6,7,8,9,[12,13],[13,14]]`. Cópia rasa: `[o].concat([])[0] === o`. Array-like só se espalha com `Symbol.isConcatSpreadable`. `a.concat(b).flat()` e `[...a, ...b]` como alternativas.
+- **unshift e shift:** `push` devolve 3, `unshift(0)` devolve 4, `shift()` devolve 0, `pop()` devolve 3. `[1].unshift(-2,-1)` deixa `[-2,-1,1]`. `[].shift()` e `[].pop()` dão `undefined`.
+
+**Criado:** [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]].
+
+**Tocadas (15 existentes):**
+- **Concepts:** array, metodos-de-array-javascript, efeito-colateral, imutabilidade, string, prototipos-javascript, objetos-javascript, valor-e-referencia-javascript, pitfalls-de-linguagem, pilha, fila.
+- **Entities:** fernando-daciuk, javascript-ninja (nova seção "Semana 13"), javascript.
+- **Sources:** javascript-ninja-arrays-join-reverse-sort (link para o próximo vídeo).
+- **Também:** index.md (linha da source) e log.md.
+
+**Correções de ASR:**
+- **Nomes:** "da Silva"→Daciuk.
+- **array:** "Harry" (várias)/"Rei"/"rei" (várias)/"uma rede"/"a rede"/"uma Rei"/"outra Rei"/"a raiz"→os arrays/"artigo"/"da GNR"→do array/"encerrei"→no array/"reis multi dimensionais"→arrays multidimensionais; "um dois três"→1, 2, 3.
+- **array ponto:** "Harry Potter"/"Harry ponto"/"Rei ponto"/"Harry Potter do"/"O rei do"→array.
+- **toString e string:** "The West Wing"/"tio West Wing"/"estilingue"/"este fim"/"útil"/"útil fim"/"visto"/"de substituir"/"time feminino Harry"→toString (no array); "esse fim"/"estilingue"→string; "Object Objeto"→object Object.
+- **concat:** "como Catch"/"com Kate" (várias)/"com Cat"/"como cache"/"eu com Kate"/"Kate"; "metro como Catch Pong"→método concat. Bom.
+- **unshift e shift:** "metro Shift" (4×)/"Shift q"/"Harry Shift"/"Rei ponto and shift"/"chip"→unshift; "chips" (2×)/"chip tile"→shift, ele.
+- **push, pop, join, length:** "pois" (várias)/"patch"→push; "Pope"→pop; "jogo" (2×)/"John"→join; "Lei n"/"lei"/"a lei"/"link"→length.
+- **Outras:** "metro"→método; "parar por trás"→separar por traço; "ir parar por esse passo atrás"→separar por espaço traço; "vai ser para"→vai separar; "vir"→ver; "coloco"→colocou; "seu uso"→se eu uso; "vocês"→o 6; "tornou"/"entornar"→retornou/retornar; "não seja"→ou seja; "tio Rei"→o array; "colocá lo ao menos um"→colocar o -1; "mas alguns"→mais alguns.
+
+**Ambíguos (literais no raw):** "Ele está enganando ele"; "objetos inumeráveis"; "as que são criadas em 0, 1, 2"; "E você e os kits"; "Então você está"; "o criar variáveis"; "E o array usar isso como"; "eu adiciona"; "A gente viu que o objeto não estava escrito que o objeto"; "o conceito object Object"; "historinha"; "um novo, um novo, e uma nova string"; "Se eu utilizar um método sem parâmetros" (o `join`); "cada tendência array"; "É assim que você tira do toString"; "cada tipo de objeto escrito que está"; "ele converte no mais tem o array"; "ele pego convertido"; "em uma beleza"; "um array 7, 1, 2, 3, 4"; "Ele não simplesmente modifica"; "com simplesmente com"; "com cara de bobo"; "possui 6, 7, 8, 9"; "quantos ainda eu quiser"; "é array só"; "vence um array"; "tentar tirar array inteiro dentro do 6"; "com um, ele não vai quebrar"; "com um parâmetro"; "concat del universo"; "retorna o array do meu array"; "que eu coloquei quitado"; "Ora"; "vai de samba"; "Os números estão bastante simples"; "do array Talk"; "o que tenho lá"; "adicionem ali"; "e então olhar aquele item removido"; "os mais alguns métodos"; "preciso desses métodos"; "o antigo tio shift"; "do shift, que até fica"; "A remoção está removendo do começo".
+
+**Notas:**
+1. **Sem conceito novo:** os métodos entram em metodos-de-array-javascript; mutação já tem efeito-colateral e imutabilidade; pilha e fila ganham o uso com arrays JS.
+2. **Semana 13 inferida:** a aula abre "após fazer a revisão do desafio da semana 12" e o vídeo 04 fechou a semana 12. A pasta de transcrições agora tem `02 - slice e splice`, `03 - forEach, every, some` e `04 - map, filter` pendentes, o que corrige o "era a última transcrição pendente" do ingest anterior.
+3. **Imprecisão:** "o concat não quebra o multidimensional" vale só a partir do segundo nível; os arrays passados como argumento são espalhados.
+4. **Omissões:** `concat` é cópia rasa; `toString` do array é o `join()`; `shift` e `unshift` são O(n) pela especificação.

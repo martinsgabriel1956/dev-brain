@@ -4,7 +4,7 @@ title: "String"
 aliases: ["string", "cadeia de caracteres", "string internals", "strings imutáveis"]
 date_created: 2026-06-10
 date_updated: 2026-11-30
-source_count: 12
+source_count: 13
 tags: [strings, encoding, cs-fundamentals, imutabilidade, charset, utf-8, decode]
 skill: cs-fundamentals
 status: stable
@@ -110,6 +110,10 @@ Em [[wiki/sources/javascript-ninja-wrapper-objects]], `name.length` em `'Daciuk'
 
 Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], `array.join(separador)` devolve uma string com os itens, e o separador padrão é a vírgula. `[external]` `arr.join()` é igual a `String(arr)`, e o caminho inverso é `split` (verificado). A ordem padrão do `sort` compara strings por unidade UTF-16, então maiúsculas e acentos saem fora da ordem alfabética ([[wiki/concepts/sort-nativo-das-linguagens]]).
 
+## No JavaScript Ninja, semana 13, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], o `toString` do array devolve "uma nova string com os valores do array", separados por vírgula e sem colchetes, e o de um objeto comum dá `[object Object]`. `[external]` É ele que roda em `` `${arr}` `` e `arr + ''`; `[] + []` dá `''` (verificado).
+
 ## Key Sources
 
 - [[wiki/sources/como-strings-realmente-funcionam]]
@@ -124,3 +128,4 @@ Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], `array.join(separ
 - [[wiki/sources/javascript-ninja-truthy-e-falsy]]: JavaScript Ninja, semana 4, vídeo 01: '' falsy, '0' truthy
 - [[wiki/sources/javascript-ninja-wrapper-objects]]: JavaScript Ninja, semana 10, vídeo 01: length via wrapper String; String() como conversor
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: join gera string; sort compara por UTF-16
+- [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: toString de array e de objeto; conversão implícita

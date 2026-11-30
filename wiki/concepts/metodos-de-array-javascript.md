@@ -4,7 +4,7 @@ title: "Métodos de array em JavaScript (forEach, map, filter, reduce...)"
 aliases: ["forEach", "map", "filter", "reduce", "find", "some", "every", "métodos de array", "array methods", "pop", "push"]
 date_created: 2026-11-16
 date_updated: 2026-11-30
-source_count: 8
+source_count: 9
 tags: [javascript, array, foreach, map, filter, reduce, callback, imutabilidade]
 skill: lang-dynamic
 status: stub
@@ -70,6 +70,10 @@ Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], 
 
 Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], `join(separador)` (vírgula por padrão), `reverse` e `sort`. A aula avisa que os dois últimos "têm efeito colateral". `[external]` O `sort` sem comparador compara strings por unidade UTF-16: `[10, 9, 1, 100].sort()` dá `[1, 10, 100, 9]` (verificado). Números pedem `(a, b) => a - b`, e texto em português pede `localeCompare(b, 'pt-BR')`. As versões sem mutação são `toSorted` e `toReversed` (ES2023, verificado no Node 22).
 
+## No JavaScript Ninja, semana 13, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], `toString` (o `join()` sem separador), `concat`, `unshift` e `shift`. Resumo da aula: `push` no fim, `unshift` no começo, `pop` tira do fim, `shift` do começo. `[external]` `unshift` devolve o novo `length` e aceita vários itens (`[1].unshift(-2, -1)` deixa `[-2, -1, 1]`, verificado); `shift` devolve o removido. `concat` faz cópia rasa e espalha um nível dos arrays passados; o equivalente moderno é `[...a, ...b]`.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-arrays-e-iteracoes-foreach-map-javascript]]: FrontPUSH, JavaScript aula 07: forEach, map e a diferença entre os dois
@@ -80,3 +84,4 @@ Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], `join(separador)`
 - [[wiki/sources/javascript-ninja-programacao-funcional-parte-3]]: JavaScript Ninja, semana 8, vídeo 04: função como parâmetro antes de map/filter
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: push e pop; o que cada um devolve
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: join, reverse e sort; comparador e toSorted
+- [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: toString, concat, unshift e shift; o que cada um devolve

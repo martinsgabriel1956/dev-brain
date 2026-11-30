@@ -4,7 +4,7 @@ title: "Array"
 aliases: ["vetor", "lista indexada", "indexed array"]
 date_created: 2026-06-01
 date_updated: 2026-11-30
-source_count: 31
+source_count: 32
 tags: [cs-fundamentals, estruturas-de-dados, array, performance, big-o]
 skill: cs-fundamentals
 status: draft
@@ -145,6 +145,10 @@ Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], 
 
 Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], `join`, `reverse` e `sort` separados pelo efeito colateral: `join` devolve uma string e deixa o array intacto, `reverse` e `sort` mudam o original ("modificou o array principal"). `[external]` Os dois devolvem o próprio array (`arr.sort() === arr`, verificado); `toSorted` e `toReversed` (ES2023) devolvem cópia.
 
+## No JavaScript Ninja, semana 13, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], o curso volta a dizer que arrays são "objetos disfarçados" e mostra `toString` (igual ao `join()`, sem colchetes, não muta), `concat` (array novo, o original intacto), `unshift` (adiciona no começo, devolve o `length`) e `shift` (remove o primeiro, devolve o item). `[external]` O `concat` espalha os arrays passados como argumento, mas só um nível: `[6].concat([7],[[12,13]])` dá `[6,7,[12,13]]` (verificado); para achatar, `flat()`.
+
 ## Key sources
 
 - [[wiki/sources/estruturas-de-dados-pratica-array-hashmap-fila-pilha-arvore]]
@@ -178,3 +182,4 @@ Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], `join`, `reverse`
 - [[wiki/sources/javascript-ninja-saltos]]: JavaScript Ninja, semana 11, vídeo 02: for com length e break; sem break no forEach
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: atribuição por índice cria buracos; push e pop
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: join não muta; reverse e sort mutam
+- [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: toString, concat (não mutam); unshift e shift (mutam)

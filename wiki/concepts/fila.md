@@ -3,8 +3,8 @@ type: concept
 title: "Fila (Queue)"
 aliases: ["queue", "FIFO", "fila de dados"]
 date_created: 2026-06-01
-date_updated: 2026-10-07
-source_count: 8
+date_updated: 2026-11-30
+source_count: 9
 tags: [cs-fundamentals, estruturas-de-dados, fila, queue, fifo]
 skill: cs-fundamentals
 status: draft
@@ -62,6 +62,10 @@ Fila como armazenamento para trabalho que pode acontecer depois; cuidado com men
 
 No RabbitMQ a fila FIFO fica atrás de uma exchange, que decide o roteamento ([[wiki/concepts/modelo-mental-rabbitmq]]); mensagem sem ack volta à fila ([[wiki/concepts/ack-de-mensagem]]). [[wiki/sources/rabbitmq-como-funciona-producer-exchange-fila-consumer-simulador]]
 
+## No JavaScript Ninja, semana 13, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], `push` (fim) com `shift` (começo) dá a fila FIFO sobre um array JavaScript. `[external]` O `shift` move todos os índices (O(n) pela especificação); para filas grandes, um array circular ou dois índices evita esse custo.
+
 ## Key sources
 
 
@@ -77,3 +81,4 @@ No RabbitMQ a fila FIFO fica atrás de uma exchange, que decide o roteamento ([[
 ## Key sources (adição 2026-10-07)
 
 - [[wiki/sources/desafio-sistema-notificacao-system-design-reprova-senior-ana]] — isolamento de prioridade por fila/tópico separado em vez de lógica no consumidor.
+- [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: push + shift como fila; custo O(n) do shift
