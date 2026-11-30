@@ -4,8 +4,8 @@ MCP server que expõe busca RAG (Retrieval-Augmented Generation) sobre a wiki pe
 
 ## Como funciona
 
-1. Localmente, um script de ingestão lê os arquivos `.md` de `wiki/` e `raw/`, quebra o texto em chunks, gera embeddings via API da OpenAI e grava tudo em uma tabela vetorial no Turso (libSQL).
-2. O servidor MCP expõe uma única tool, `search_wiki(query, top_k)`, que embeda a pergunta recebida e faz uma busca por similaridade de cosseno no Turso (via `vector_top_k`), retornando os trechos mais relevantes com a fonte.
+1. Um script de ingestão lê os arquivos `.md`/`.pdf`/`.epub` de `wiki/` e `raw/`, quebra o texto em chunks, gera embeddings via API da OpenAI e grava tudo num arquivo SQLite (`brain.db`) com a extensão `sqlite-vec`. É incremental: arquivos com o mesmo SHA-256 da última execução são pulados e arquivos apagados do disco saem do banco.
+2. O servidor MCP expõe uma única tool, `search_wiki(query, top_k)`, que embeda a pergunta recebida e faz uma busca por similaridade de cosseno no SQLite (`vec_distance_cosine`), retornando os trechos mais relevantes com a fonte.
 3. Quem gera a resposta final em linguagem natural é a LLM do client que chamou a tool (Claude Web, Code, etc.) — o servidor não gera texto, só recupera contexto. É RAG puro, sem geração no lado do servidor.
 4. O endpoint HTTP é protegido por um bearer token (`ORACLE_API_KEY`) — sem ele, todo request recebe 401.
 
@@ -15,11 +15,11 @@ MCP server que expõe busca RAG (Retrieval-Augmented Generation) sobre a wiki pe
 |---|---|
 | **Arquitetura: MCP server central** (em vez de conectar Claudes entre si) | Não existe comunicação Claude-para-Claude nativa entre superfícies diferentes (Web, Mobile, Code, Cowork). Um MCP server centraliza a lógica e o estado numa única fonte de verdade; cada client se conecta a ele de forma independente. |
 | **Transporte HTTP** (`streamable-http`), não stdio | stdio só funciona para processos locais. Para Web e outras superfícies remotas acessarem o mesmo server, é necessário um endpoint HTTP público. |
-| **Python** | Ecossistema de RAG/embeddings mais maduro que Node para esse tipo de pipeline (SDK oficial do MCP, `libsql-client`, `tiktoken`), e o projeto é greenfield — sem legado a considerar. |
-| **Turso (libSQL) com vetor nativo** como banco | libSQL tem tipo `F32_BLOB` e índice `vector_top_k` (ANN) embutidos — dispensa um vector DB dedicado (Qdrant, Pinecone) ou um Postgres gerenciado só para pgvector. Tier free do Turso cobre confortavelmente o volume de uma wiki pessoal. |
+| **Python** | Ecossistema de RAG/embeddings mais maduro que Node para esse tipo de pipeline (SDK oficial do MCP, `sqlite-vec`, `tiktoken`), e o projeto é greenfield — sem legado a considerar. |
+| **SQLite + `sqlite-vec`** num arquivo local da VPS (antes: Turso) | Servidor e banco na mesma máquina: sem rede entre eles, sem fornecedor extra, sem token de banco. Busca por força bruta leva milissegundos no volume de uma wiki pessoal (~dezenas de milhares de chunks); índice ANN seria otimização prematura. WAL permite o ingest escrever enquanto o servidor lê. |
 | **OpenAI `text-embedding-3-small`** para embeddings, em vez de Voyage AI (recomendação oficial da Anthropic) | A Anthropic não tem modelo de embedding próprio — recomenda Voyage AI como parceira. Optou-se por manter o custo mínimo: `text-embedding-3-small` custa ~$0.02/1M tokens, e o volume de conteúdo pessoal (milhares de artigos) gira em torno de centavos de dólar no total. |
-| **Ingestão local, sem CI** | Como o Turso já é um banco remoto, o script de ingestão local escreve direto nele — não há necessidade de esperar um push/CI para os dados "chegarem" ao banco. Simplifica o fluxo: roda-se `ingest.py` sob demanda após adicionar conteúdo novo. |
-| **Deploy no Railway (plano Hobby, $5/mês)** | Alternativa ao Fly.io (que não tem mais tier gratuito permanente). O Hobby plan já inclui $5 de crédito de uso, suficiente para um servidor leve e majoritariamente ocioso como esse. |
+| **Ingestão na VPS via cron, sem CI** | A VPS dá `git pull` periodicamente e roda `ingest.py`. Como o ingest é incremental, cada execução só paga embeddings dos arquivos que mudaram. |
+| **VPS (Hostinger KVM 1) com systemd + Caddy** (antes: Railway) | Custo fixo e máquina própria. systemd mantém o processo vivo; Caddy faz HTTPS automático (Let's Encrypt) e é o único exposto à internet — o servidor Python escuta só em `127.0.0.1`. Sem Docker: um processo Python não precisa de container numa máquina dedicada. |
 | **Auth via bearer token estático**, não OAuth | Uso pessoal, um único "client" (você, em diferentes superfícies). Um token fixo comparado no header já corta acesso não autorizado ao endpoint público; OAuth completo seria complexidade sem benefício aqui. |
 | **RAG puro (sem geração no servidor)** | O servidor só recupera e retorna contexto relevante; a resposta em linguagem natural é responsabilidade da LLM que chamou a tool. Mantém o server simples e desacoplado de qual modelo está consultando. |
 
@@ -32,71 +32,182 @@ MCP server que expõe busca RAG (Retrieval-Augmented Generation) sobre a wiki pe
 
 ```
 oracle/
-  config.py       # variáveis de ambiente e parâmetros (modelo de embedding, chunking)
-  db.py           # client Supabase: insert, delete, busca por similaridade
-  chunking.py     # quebra de texto em chunks com overlap (tiktoken)
-  ingest.py       # script de ingestão: wiki/ e raw/ -> embeddings -> Supabase
-  server.py       # servidor MCP (FastMCP), tool search_wiki, transporte HTTP
-  schema.sql      # schema Postgres/pgvector + função match_documents
-  Dockerfile      # imagem para deploy (Railway/Fly.io)
-  .env.example    # variáveis necessárias
+  config.py        # variáveis de ambiente e parâmetros (banco, porta, embedding, chunking)
+  db.py            # SQLite + sqlite-vec: schema, troca atômica de chunks por fonte, busca
+  chunking.py      # quebra de texto em chunks com overlap (tiktoken)
+  ingest.py        # ingestão incremental: wiki/ e raw/ -> embeddings -> brain.db
+  server.py        # servidor MCP (FastMCP), tool search_wiki, transporte HTTP
+  test_ingest.py   # self-check sem rede: python test_ingest.py
+  .env.example     # variáveis necessárias
 ```
 
-## Setup
-
-### 1. Banco de dados
-
-Crie um banco no Turso (`turso db create oracle`) e rode o conteúdo de `schema.sql` nele (`turso db shell oracle < schema.sql`) para criar a tabela `documents` com a coluna vetorial e o índice `vector_top_k`.
-
-### 2. Variáveis de ambiente
+## Rodar localmente
 
 ```bash
-cp .env.example .env
+python3 -m venv .venv && .venv/bin/pip install .
+cp .env.example .env              # preencha OPENAI_API_KEY e ORACLE_API_KEY
+.venv/bin/python ingest.py --source wiki   # ou raw / all
+.venv/bin/python server.py                 # 127.0.0.1:8000 (mude com PORT=...)
 ```
 
-Preencha:
+`ORACLE_API_KEY` é um token que você escolhe: `openssl rand -hex 32`.
 
-- `OPENAI_API_KEY` — chave da API da OpenAI, usada para gerar embeddings.
-- `TURSO_DATABASE_URL` — URL do banco (`turso db show oracle --url`).
-- `TURSO_AUTH_TOKEN` — token de acesso ao banco (`turso db tokens create oracle`).
-- `ORACLE_API_KEY` — token que você escolhe, usado para autenticar as chamadas ao endpoint MCP.
+## Deploy na VPS (Ubuntu 24.04)
 
-### 3. Instalar dependências
+Convenções abaixo: `<IP>` é o IP da VPS, `<DOMINIO>` é o host público (um subdomínio seu com registro A apontando para `<IP>`, ou `<IP>.sslip.io` se não tiver domínio), `voce` é o seu usuário de login.
+
+### 1. Usuário de login e SSH só por chave
 
 ```bash
-python3 -m venv .venv && source .venv/bin/activate
-pip install .
+ssh root@<IP>
+adduser voce && usermod -aG sudo voce
+rsync --archive --chown=voce:voce ~/.ssh /home/voce   # copia a chave autorizada do root
 ```
 
-### 4. Ingerir conteúdo
+Abra **outro terminal** e confirme que `ssh voce@<IP>` + `sudo -v` funcionam antes de seguir. Depois:
 
 ```bash
-python ingest.py --source all   # ou --source wiki / --source raw
+sudo tee /etc/ssh/sshd_config.d/00-hardening.conf <<'EOF'
+PasswordAuthentication no
+PermitRootLogin no
+EOF
+sudo sshd -t && sudo systemctl restart ssh
 ```
 
-Reingerir um arquivo já processado apaga os chunks antigos daquela fonte antes de gravar os novos — seguro rodar quantas vezes quiser.
+O prefixo `00-` importa: o sshd usa o **primeiro** valor que encontra, e imagens de VPS costumam trazer um `50-cloud-init.conf` com `PasswordAuthentication yes`.
 
-### 5. Rodar o servidor
+### 2. Firewall e atualizações
 
 ```bash
-python server.py
+sudo ufw allow OpenSSH && sudo ufw allow 80,443/tcp && sudo ufw enable
+sudo apt update && sudo apt upgrade -y
+systemctl status unattended-upgrades   # já vem ativo no Ubuntu: patches de segurança automáticos
 ```
 
-Sobe em `0.0.0.0:8000` com transporte `streamable-http`.
+A porta 8000 **não** é liberada: só o Caddy fala com o servidor Python.
 
-## Deploy
+### 3. Usuário do serviço e código
 
-O `Dockerfile` está pronto para build e deploy no Railway (plano Hobby) ou Render. Configure as mesmas variáveis de ambiente do `.env` como secrets da plataforma escolhida.
+O app roda com um usuário de sistema sem login e sem sudo — se o processo for comprometido, o estrago fica preso nele.
 
-No client MCP (Claude Desktop/Code/Web), aponte para a URL pública do servidor e envie o header `Authorization: Bearer <ORACLE_API_KEY>`.
+```bash
+sudo apt install -y git python3-venv
+sudo adduser --system --group --home /srv/oracle oracle
+sudo -u oracle bash          # daqui até o passo 5, tudo roda como "oracle"
+cd ~                         # /srv/oracle
+mkdir -m 700 .ssh && ssh-keygen -t ed25519 -N "" -f .ssh/id_ed25519
+cat .ssh/id_ed25519.pub
+```
+
+Cole a chave pública em **GitHub → repo → Settings → Deploy keys** (sem marcar "write access"). Ela só lê este repo.
+
+```bash
+git clone git@github.com:<usuario>/dev-brain.git ~/dev-brain   # aceite o fingerprint do GitHub
+cd ~/dev-brain/oracle
+python3 -m venv .venv && .venv/bin/pip install .
+```
+
+### 4. Segredos
+
+Ainda como `oracle`, em `~/dev-brain/oracle`:
+
+```bash
+umask 077   # o arquivo nasce legível só pelo dono
+cat > .env <<'EOF'
+OPENAI_API_KEY=...
+ORACLE_API_KEY=...
+DB_PATH=/srv/oracle/brain.db
+EOF
+```
+
+O `.env` é ignorado pelo git; o banco fica fora do repo para o `git pull` nunca tocar nele.
+
+### 5. Primeira ingestão
+
+```bash
+.venv/bin/python ingest.py
+exit   # volta para o seu usuário
+```
+
+A primeira vez embeda tudo (custa menos de US$ 1); as próximas só o que mudou.
+
+### 6. Serviço (systemd)
+
+```bash
+sudo tee /etc/systemd/system/oracle.service <<'EOF'
+[Unit]
+Description=Oracle MCP server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=oracle
+WorkingDirectory=/srv/oracle/dev-brain/oracle
+ExecStart=/srv/oracle/dev-brain/oracle/.venv/bin/python server.py
+Restart=on-failure
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target
+EOF
+sudo systemctl daemon-reload && sudo systemctl enable --now oracle
+curl -i -X POST http://127.0.0.1:8000/mcp     # esperado: 401
+journalctl -u oracle -f                         # logs
+```
+
+### 7. HTTPS (Caddy)
+
+```bash
+sudo apt install -y caddy
+echo '<DOMINIO> {
+    reverse_proxy 127.0.0.1:8000
+}' | sudo tee /etc/caddy/Caddyfile
+sudo systemctl reload caddy
+curl -i -X POST https://<DOMINIO>/mcp           # esperado: 401, agora com TLS
+```
+
+O Caddy emite e renova o certificado sozinho. Se falhar, quase sempre é DNS ainda não propagado ou porta 80 fechada.
+
+### 8. Ingestão automática (cron)
+
+```bash
+sudo -u oracle crontab -e
+```
+
+```
+*/15 * * * * cd /srv/oracle/dev-brain && git pull -q --ff-only && cd oracle && .venv/bin/python ingest.py >> /srv/oracle/ingest.log 2>&1
+```
+
+O servidor lê o banco ao vivo: conteúdo novo aparece na busca sem reiniciar nada.
+
+### 9. Conectar os clients
+
+```bash
+claude mcp add --transport http oracle https://<DOMINIO>/mcp --header "Authorization: Bearer <ORACLE_API_KEY>"
+```
+
+Clients que não deixam configurar header fixo (ex.: conectores custom de algumas interfaces web) precisam de OAuth — ver trade-offs acima.
+
+### Atualizar o código
+
+O cron só atualiza conteúdo. Mudou algum `.py`:
+
+```bash
+sudo systemctl restart oracle
+```
+
+Mudou `pyproject.toml`: rode `sudo -u oracle /srv/oracle/dev-brain/oracle/.venv/bin/pip install /srv/oracle/dev-brain/oracle` antes do restart.
+
+### Backup
+
+Hoje o `brain.db` é 100% regenerável a partir do repo (basta rodar `ingest.py`), então o backup semanal do painel da Hostinger basta. Quando o banco guardar estado próprio (ex.: histórico de revisões), adicione um cron com `sqlite3 /srv/oracle/brain.db ".backup ..."` copiando para fora da VPS.
 
 ## Custo estimado
 
-- **Embeddings (OpenAI):** ~$0.02 por 1M tokens — para milhares de artigos pessoais, o total fica na casa de centavos de dólar.
-- **Banco (Turso):** grátis no tier free (500 bancos, 9GB de storage e 1B de reads/mês — bem acima do necessário para uma wiki pessoal).
-- **Hosting (Railway Hobby):** $5/mês fixo, cobrindo o uso esperado de um servidor leve e majoritariamente ocioso.
+- **Embeddings (OpenAI):** ~$0.02 por 1M tokens. A carga inicial fica abaixo de US$ 1; depois, centavos.
+- **VPS (Hostinger KVM 1):** valor fixo do plano. Banco e HTTPS não custam nada à parte.
 
 ## Próximos passos
 
-- Avaliar suporte a MCP no app mobile quando/se disponível.
-- Se o token único virar um problema (mais de um usuário/client), migrar para um token por client.
+- Learning Engine: tabela `reviews` + tools `next_reviews`/`record_review`, usando `wiki/concepts/` como cartões.
+- Se o token único virar um problema (mais de um usuário/client), migrar para um token por client ou OAuth.
