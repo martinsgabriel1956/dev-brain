@@ -6,18 +6,24 @@ import config
 import db
 
 WIKI = pathlib.Path(config.WIKI_ROOT).resolve()
+RAW = pathlib.Path(config.RAW_ROOT).resolve()
 CONCEPTS = WIKI / "concepts"
 
 
 def resolve_page(ref: str) -> pathlib.Path | None:
-    """'imutabilidade', 'concepts/imutabilidade' or 'wiki/concepts/imutabilidade.md' -> file inside wiki/, else None."""
-    ref = ref.strip().removeprefix("wiki/").removesuffix(".md")
-    candidates = [WIKI / f"{ref}.md"] if "/" in ref else [CONCEPTS / f"{ref}.md", WIKI / f"{ref}.md"]
-    for path in candidates:
-        path = path.resolve()
-        # is_relative_to blocks '../' escapes: tool input comes from an LLM, not from us
-        if path.is_relative_to(WIKI) and path.is_file():
-            return path
+    """Any source search_wiki returns ('wiki/...', 'raw/...pdf') or a wiki shorthand
+    ('imutabilidade', 'concepts/imutabilidade') -> the file, or None if it is not inside wiki/ or raw/."""
+    ref = ref.strip()
+    top, _, rest = ref.partition("/")
+    base, rel = (WIKI if top == "wiki" else RAW, rest) if top in ("wiki", "raw") and rest else (WIKI, ref)
+    names = [rel] if pathlib.PurePath(rel).suffix in config.INGESTIBLE_EXTENSIONS else [f"{rel}.md"]
+    dirs = [CONCEPTS, WIKI] if base == WIKI and "/" not in rel else [base]
+    for d in dirs:
+        for name in names:
+            path = (d / name).resolve()
+            # is_relative_to blocks '../' and symlink escapes: tool input comes from an LLM, not from us
+            if path.is_relative_to(base) and path.suffix in config.INGESTIBLE_EXTENSIONS and path.is_file():
+                return path
     return None
 
 
@@ -42,10 +48,23 @@ def record_review(concept: str, grade: int, today: datetime.date | None = None) 
     slug = path.stem
     today = today or datetime.date.today()
     c = db.get_conn()
-    row = c.execute("select reps, interval_days, ease from reviews where concept = ?", [slug]).fetchone()
-    reps, interval, ease = sm2(*(row or (0, 0, 2.5)), grade)
+    row = c.execute(
+        "select reps, interval_days, ease, due, last_grade, last_reviewed from reviews where concept = ?", [slug]
+    ).fetchone()
+    if row and row[5] == today.isoformat():
+        # SM-2 counts the first review of the day. A second call (client retry, model repeating the
+        # tool call, re-test after seeing the answer) must not push the interval forward again.
+        return {
+            "concept": slug, "due": row[3], "interval_days": row[1], "ease": round(row[2], 2), "reps": row[0],
+            "already_reviewed_today": True, "grade_kept": row[4],
+        }
+    reps, interval, ease = sm2(*(row[:3] if row else (0, 0, 2.5)), grade)
     due = (today + datetime.timedelta(days=interval)).isoformat()
     with c:
+        c.execute(
+            "insert into review_log (concept, grade, reviewed_on, interval_days, ease, due) values (?, ?, ?, ?, ?, ?)",
+            [slug, grade, today.isoformat(), interval, ease, due],
+        )
         c.execute(
             """
             insert into reviews (concept, due, interval_days, ease, reps, last_grade, last_reviewed)

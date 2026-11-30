@@ -5,8 +5,8 @@ MCP server que expõe busca RAG (Retrieval-Augmented Generation) sobre a wiki pe
 ## Como funciona
 
 1. Um script de ingestão lê os arquivos `.md`/`.pdf`/`.epub` de `wiki/` e `raw/`, quebra o texto em chunks por seção (cada chunk começa com `Título (aliases) > Seção > Subseção`, para continuar dizendo do que trata depois de recortado; seções que são só listas de links, como `Key Sources`, ficam de fora), gera embeddings via API da OpenAI e grava tudo num arquivo SQLite (`brain.db`) com a extensão `sqlite-vec`. É incremental: arquivos com o mesmo SHA-256 da última execução são pulados e arquivos apagados do disco saem do banco.
-2. O servidor MCP expõe `search_wiki(query, top_k)`, uma busca **híbrida**: ranking vetorial (similaridade de cosseno, `vec_distance_cosine`) + ranking por palavra-chave (FTS5/BM25, sem diferenciar acento e caixa), fundidos com Reciprocal Rank Fusion. Vetores pegam paráfrases; palavras-chave pegam termos exatos (`splice`, nomes de API) que o embedding dilui. Cada trecho volta com a fonte e por qual caminho foi encontrado; e `get_page(page)`, que devolve uma página inteira da wiki.
-3. **Learning Engine** (revisão espaçada): cada página de `wiki/concepts/` é um cartão. `record_review(concept, grade)` registra como você se saiu (0–5) e agenda a próxima revisão com SM-2; `next_reviews(limit)` lista o que venceu hoje. Um conceito entra no deck na primeira vez que é revisado. As perguntas são escritas pela LLM do client a partir da página (`get_page`); o servidor só guarda o agendamento.
+2. O servidor MCP expõe `search_wiki(query, top_k)`, uma busca **híbrida**: ranking vetorial (similaridade de cosseno, `vec_distance_cosine`) + ranking por palavra-chave (FTS5/BM25, sem diferenciar acento e caixa), fundidos com Reciprocal Rank Fusion. Vetores pegam paráfrases; palavras-chave pegam termos exatos (`splice`, nomes de API) que o embedding dilui. Cada trecho volta com a fonte e por qual caminho foi encontrado; e `get_page(page)`, que devolve o texto inteiro de qualquer fonte que a busca retorna (`wiki/...` ou `raw/...`, inclusive PDF e EPUB).
+3. **Learning Engine** (revisão espaçada): cada página de `wiki/concepts/` é um cartão. `record_review(concept, grade)` registra como você se saiu (0–5) e agenda a próxima revisão com SM-2; `next_reviews(limit)` lista o que venceu hoje. Um conceito entra no deck na primeira vez que é revisado. Só a primeira revisão do dia conta: uma segunda chamada no mesmo dia (retry do client, modelo repetindo a tool) não mexe no agendamento. Cada revisão contada fica em `review_log`, só de inserção, que é o histórico da sua evolução. "Dia" é o do fuso do servidor (`TZ` na unit do systemd). As perguntas são escritas pela LLM do client a partir da página (`get_page`); o servidor só guarda o agendamento.
 4. **Tutor:** a metodologia de ensino vive em `instructions.md` e é enviada a todo client no momento da conexão (campo `instructions` do MCP), então Claude, ChatGPT, Codex e Gemini seguem o mesmo método sem cada um ter seu system prompt. Dois prompts MCP iniciam sessões prontas: `revisar` (revisões vencidas) e `estudar(tema)`; no Claude Code aparecem como `/mcp__oracle__revisar` e `/mcp__oracle__estudar`. Editou o `.md`? `sudo systemctl restart oracle`.
 5. Quem gera a resposta final em linguagem natural é a LLM do client que chamou a tool (Claude Web, Code, etc.) — o servidor não gera texto, só recupera contexto. É RAG puro, sem geração no lado do servidor.
 6. O endpoint HTTP é protegido por um bearer token (`ORACLE_API_KEY`) — sem ele, todo request recebe 401.
@@ -40,7 +40,7 @@ oracle/
   chunking.py      # quebra de texto em chunks com overlap (tiktoken)
   ingest.py        # ingestão incremental: wiki/ e raw/ -> embeddings -> brain.db
   instructions.md  # metodologia do tutor, enviada aos clients via MCP instructions
-  learning.py      # Learning Engine: SM-2, tabela reviews, resolução segura de páginas da wiki
+  learning.py      # Learning Engine: SM-2, reviews + review_log, resolução segura de páginas (wiki/ e raw/)
   server.py        # servidor MCP (FastMCP): tools search_wiki, get_page, next_reviews, record_review; prompts revisar, estudar
   test_ingest.py   # self-check sem rede: python test_ingest.py
   test_learning.py # self-check sem rede: python test_learning.py
@@ -155,6 +155,8 @@ WorkingDirectory=/srv/oracle/dev-brain/oracle
 ExecStart=/srv/oracle/dev-brain/oracle/.venv/bin/python server.py
 Restart=on-failure
 NoNewPrivileges=true
+# "today" for spaced repetition: without this the VPS clock (UTC) rolls the day over at 21h in Brasília
+Environment=TZ=America/Sao_Paulo
 
 [Install]
 WantedBy=multi-user.target
@@ -216,6 +218,8 @@ Clients que não deixam configurar header fixo (ex.: conectores custom de alguma
 
 ### Atualizar o código
 
+Trocou `EMBEDDING_MODEL` em `config.py`? Não precisa fazer nada além do deploy: o banco guarda qual modelo gerou os vetores, e o ingest seguinte apaga os antigos e reprocessa tudo (vetores de modelos diferentes não são comparáveis).
+
 Mudou o jeito de quebrar chunks? Aumente `CHUNKING_VERSION` em `config.py`: a versão entra no hash dos arquivos, então o próximo ingest reprocessa tudo uma vez (alguns minutos e centavos de embedding; o `flock` do cron evita execuções sobrepostas enquanto isso).
 
 O cron só atualiza conteúdo. Mudou algum `.py`:
@@ -231,9 +235,9 @@ Mudou `pyproject.toml`: rode `sudo -u oracle /srv/oracle/dev-brain/oracle/.venv/
 O `brain.db` tem duas naturezas:
 
 - `documents` e `sources`: **derivadas** do repo. Perdeu? Rode `ingest.py` e elas voltam.
-- `reviews`: **seu histórico de estudo**. Não existe em nenhum outro lugar, então precisa de backup.
+- `reviews` e `review_log`: **seu histórico de estudo**. Não existem em nenhum outro lugar, então precisam de backup.
 
-Por isso o backup copia só a tabela `reviews`, um dump SQL de poucos KB. Instale o CLI do SQLite (como `voce`):
+Por isso o backup copia só essas duas tabelas (`.dump 'review%'`), um dump SQL de poucos KB. Instale o CLI do SQLite (como `voce`):
 
 ```bash
 sudo apt install -y sqlite3
@@ -244,16 +248,16 @@ E regrave o crontab do `oracle` com o job de backup ao lado do de ingest (substi
 ```bash
 sudo crontab -u oracle - <<'EOF'
 */15 * * * * flock -n /srv/oracle/ingest.lock sh -c 'cd /srv/oracle/dev-brain && git pull -q --ff-only && cd oracle && .venv/bin/python ingest.py' >> /srv/oracle/ingest.log 2>&1
-0 3 * * * mkdir -p /srv/oracle/backups && sqlite3 /srv/oracle/brain.db ".dump reviews" | gzip > /srv/oracle/backups/reviews-$(date +\%F).sql.gz && find /srv/oracle/backups -name 'reviews-*.sql.gz' -mtime +30 -delete
+0 3 * * * mkdir -p /srv/oracle/backups && sqlite3 /srv/oracle/brain.db ".dump 'review\%'" | gzip > /srv/oracle/backups/reviews-$(date +\%F).sql.gz && find /srv/oracle/backups -name 'reviews-*.sql.gz' -mtime +30 -delete
 EOF
 ```
 
-Roda todo dia às 3h (UTC) e guarda 30 dias. O `\%` é obrigatório: no crontab, `%` sem barra vira quebra de linha.
+Roda todo dia às 3h (UTC) e guarda 30 dias. Os dois `\%` são obrigatórios: no crontab, `%` sem barra vira quebra de linha. Fora do crontab (rodando na mão), use `%` normal.
 
 Para restaurar (como `oracle`, com o serviço parado: `sudo systemctl stop oracle`):
 
 ```bash
-sqlite3 /srv/oracle/brain.db "drop table reviews"
+sqlite3 /srv/oracle/brain.db "drop table reviews; drop table review_log"
 zcat /srv/oracle/backups/reviews-AAAA-MM-DD.sql.gz | sqlite3 /srv/oracle/brain.db
 ```
 

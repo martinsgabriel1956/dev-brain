@@ -45,6 +45,27 @@ create table if not exists reviews (
     last_reviewed text not null
 );
 create index if not exists reviews_due_idx on reviews (due);
+
+-- append-only: one row per counted review (reviews only keeps the current schedule).
+-- Same backup rule as reviews. Feeds progress views and a future switch to FSRS.
+create table if not exists review_log (
+    id integer primary key,
+    concept text not null,
+    grade integer not null,
+    reviewed_on text not null,       -- ISO date, in the server's local time zone (TZ)
+    interval_days real not null,     -- schedule that resulted from this review
+    ease real not null,
+    due text not null,
+    logged_at text not null default (datetime('now'))  -- UTC
+);
+create index if not exists review_log_concept_idx on review_log (concept, reviewed_on);
+-- reviews recorded before review_log existed: keep their last result as the first history row
+insert into review_log (concept, grade, reviewed_on, interval_days, ease, due)
+    select concept, last_grade, last_reviewed, interval_days, ease, due from reviews
+    where concept not in (select concept from review_log);
+
+-- embedding model the stored vectors came from (see ingest.check_embedding_model)
+create table if not exists meta (key text primary key, value text not null);
 """
 
 _conn: sqlite3.Connection | None = None
@@ -68,6 +89,26 @@ def get_conn() -> sqlite3.Connection:
             _conn.execute("insert into documents_fts(documents_fts) values ('rebuild')")
             _conn.commit()
     return _conn
+
+
+def ensure_embedding_model(model: str) -> bool:
+    """Vectors from different models are not comparable (and may differ in size). If the configured
+    model changed, drop every chunk so the ingest re-embeds all files. Returns True when it wiped.
+    A DB without a record (created before this check) is assumed to match the current model."""
+    c = get_conn()
+    row = c.execute("select value from meta where key = 'embedding_model'").fetchone()
+    if row and row[0] == model:
+        return False
+    with c:
+        if row:
+            c.execute("delete from documents")  # FTS follows via trigger
+            c.execute("delete from sources")
+        c.execute(
+            "insert into meta (key, value) values ('embedding_model', ?) "
+            "on conflict(key) do update set value = excluded.value",
+            [model],
+        )
+    return bool(row)
 
 
 def source_hash(source: str) -> str | None:

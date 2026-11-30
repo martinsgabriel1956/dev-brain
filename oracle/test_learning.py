@@ -7,6 +7,7 @@ import tempfile
 tmp = pathlib.Path(tempfile.mkdtemp())
 os.environ.update(OPENAI_API_KEY="x", ORACLE_API_KEY="x", DB_PATH=str(tmp / "test.db"))
 
+import db  # noqa: E402
 import learning  # noqa: E402
 
 wiki = tmp / "wiki"
@@ -16,7 +17,12 @@ wiki = tmp / "wiki"
 (wiki / "concepts" / "closure.md").write_text("# Closure")
 (wiki / "entities" / "fernando-daciuk.md").write_text("# Fernando")
 (tmp / "secret.md").write_text("fora da wiki")
-learning.WIKI, learning.CONCEPTS = wiki.resolve(), (wiki / "concepts").resolve()
+raw = tmp / "raw"
+raw.mkdir()
+(raw / "transcricao.md").write_text("# Transcrição")
+(raw / "livro.epub").write_text("x")
+(raw / "notas.txt").write_text("extensão não ingerida")
+learning.WIKI, learning.RAW, learning.CONCEPTS = wiki.resolve(), raw.resolve(), (wiki / "concepts").resolve()
 
 # SM-2: 1 -> 6 -> interval*ease days while recalled; a miss resets to 1 day and lowers ease
 assert learning.sm2(0, 0, 2.5, 5) == (1, 1, 2.6)
@@ -34,9 +40,16 @@ assert learning.resolve_page("entities/fernando-daciuk").name == "fernando-daciu
 assert learning.resolve_page("../secret") is None
 assert learning.resolve_page("concepts/../../secret") is None
 assert learning.resolve_page("nao-existe") is None
+# raw/ sources, as search_wiki returns them, with or without .md; still no escapes or other extensions
+assert learning.resolve_page("raw/transcricao.md").name == "transcricao.md"
+assert learning.resolve_page("raw/transcricao").name == "transcricao.md"
+assert learning.resolve_page("raw/livro.epub").name == "livro.epub"
+assert learning.resolve_page("raw/notas.txt") is None
+assert learning.resolve_page("raw/../secret") is None
+assert learning.resolve_page("raw/../wiki/concepts/closure") is None  # raw/ refs stay inside raw/
 
 day0 = datetime.date(2026, 12, 1)
-for bad in [("fernando-daciuk", 4), ("nao-existe", 4), ("imutabilidade", 6)]:
+for bad in [("fernando-daciuk", 4), ("nao-existe", 4), ("imutabilidade", 6), ("raw/transcricao", 4)]:
     try:
         learning.record_review(*bad, today=day0)
         raise AssertionError(f"should reject {bad}")
@@ -53,6 +66,17 @@ assert nxt["deck_size"] == 2
 
 # recalled again next day -> 6 days out
 assert learning.record_review("imutabilidade", 5, today=datetime.date(2026, 12, 2))["due"] == "2026-12-08"
+
+# a second call the same day (retry / repeated tool call) changes nothing and is not logged
+again = learning.record_review("imutabilidade", 1, today=datetime.date(2026, 12, 2))
+assert again["already_reviewed_today"] and again["due"] == "2026-12-08" and again["grade_kept"] == 5, again
+
+log = db.get_conn().execute("select concept, grade, reviewed_on, due from review_log order by id").fetchall()
+assert log == [
+    ("imutabilidade", 5, "2026-12-01", "2026-12-02"),
+    ("closure", 2, "2026-12-01", "2026-12-02"),
+    ("imutabilidade", 5, "2026-12-02", "2026-12-08"),
+], log
 
 (wiki / "concepts" / "closure.md").unlink()  # page deleted -> not served for review
 assert learning.next_reviews(today=datetime.date(2026, 12, 3))["due"] == []
