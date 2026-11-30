@@ -3,8 +3,8 @@ type: entity
 title: "React"
 aliases: ["ReactJS", "React.js"]
 date_created: 2026-04-22
-date_updated: 2026-11-22
-source_count: 29
+date_updated: 2026-11-30
+source_count: 30
 tags: [react, frontend, biblioteca, facebook, meta]
 skill: tech-mentor-frontend
 status: stable
@@ -61,6 +61,10 @@ Em [[wiki/sources/frontpush-desestruturacao-objetos-arrays-mousemove]], o [[wiki
 
 Na [[wiki/sources/frontpush-monetizacao-freelancer-como-conseguir-a-primeira-vaga|aula 04 do módulo Monetização e Freelancer]], [[wiki/entities/nasser|Násser]] recomenda React entre os três frameworks de SPA pela comunidade (bugs corrigidos mais rápido, mais conteúdo) e pelo volume de vagas, e lembra que no código "você continua escrevendo em JavaScript". Cita Webpack na introdução; o Create React App foi descontinuado em 2025 `[external]`.
 
+## Client Component Para Hooks de Chat
+
+Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], o chat precisa ser client component (`"use client"`) porque usa o hook `useChat` e tem interação. A página continua server component, no modelo de React Server Components do Next 13.
+
 ## Key Sources
 
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-conseguir-a-primeira-vaga]]: escolha pela comunidade e pelas vagas
@@ -113,3 +117,4 @@ Em [[wiki/sources/frontpush-hostgator-parte-3-upload-public-html-filezilla-domin
 - [[wiki/sources/frontpush-jsx-webpack-babel-react-createelement-create-react-app]]: FrontPUSH, React aula 06: React.createElement × JSX no REPL do Babel; inicial maiúscula
 - [[wiki/sources/frontpush-website-estatico-vs-aplicacao-web-php-apache-xampp-react]]: FrontPUSH, hospedagem aula 03: React como "aplicação web" (ressalvas)
 - [[wiki/sources/frontpush-hostgator-parte-3-upload-public-html-filezilla-dominios-adicionais-autossl]]: FrontPUSH, hospedagem aula 06: "buildar no servidor" (ressalva)
+- [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: `use client` para o useChat

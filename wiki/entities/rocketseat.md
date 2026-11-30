@@ -3,8 +3,8 @@ type: entity
 title: "Rocketseat"
 aliases: ["Rocket Seat", "Rocket City"]
 date_created: 2026-11-13
-date_updated: 2026-11-24
-source_count: 28
+date_updated: 2026-11-30
+source_count: 29
 tags: [empresa, educacao, programacao, branding]
 skill: ux-ui-mentor
 status: stub
@@ -92,6 +92,10 @@ Desafios pós-evento com Notion de requisitos, layout no Figma e links para cont
 
 Na [[wiki/sources/frontpush-dashboards-wireframes-e-fluxos|aula 07 do módulo de dashboards]], [[wiki/entities/nasser|Násser]] diz ter tirado o nome "trilhas" (sequência de cursos sugerida) da Rocketseat para a tela de cursos do DashClass.
 
+## IA Para Nomear Aulas (Jupiter)
+
+Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], [[wiki/entities/diego-fernandes]] conta que dar nome aos vídeos ao subir aulas era "um dos trabalhos mais repetitivos" da Rocketseat. O uploader interno Jupiter passou a gerar o título acentuado e corrigido a partir do slug do arquivo.
+
 ## Key Sources
 
 - [[wiki/sources/elementos-de-composicao-ambiencia-background-branding-empty-screens]]
@@ -122,3 +126,4 @@ Na [[wiki/sources/frontpush-dashboards-wireframes-e-fluxos|aula 07 do módulo de
 - [[wiki/sources/nlw-2-diego-fernandes-dia-5-listagem-filtros-api-favoritos-mobile-proffy]]: NLW #2, Diego, dia 5: desafios da versão 2.0
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-construir-um-portfolio]]: FrontPUSH, Monetização e Freelancer aula 05: Rocketshoes do GoStack Bootcamp como README de exemplo; Jonas Milan, UI designer na Rocketseat
 - [[wiki/sources/frontpush-dashboards-wireframes-e-fluxos]]: FrontPUSH, dashboards aula 07: nome "trilhas"
+- [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: Jupiter gera títulos de aula a partir do slug com IA

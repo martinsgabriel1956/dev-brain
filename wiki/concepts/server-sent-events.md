@@ -3,8 +3,8 @@ type: concept
 title: "Server-Sent Events (SSE)"
 aliases: ["sse", "event stream", "text/event-stream"]
 date_created: 2026-07-03
-date_updated: 2026-11-10
-source_count: 5
+date_updated: 2026-11-30
+source_count: 6
 tags: [sse, realtime, http, redis, backend, tempo-real]
 skill: tech-mentor-backend
 status: stable
@@ -114,6 +114,10 @@ Ao chegar uma mensagem no canal `match_id_1`, o servidor consulta o mapa e escre
 - **SSE**: notificações, feeds, dashboards, LLM streaming — cliente só recebe.
 - **WebSocket**: chat, jogos, colaboração — cliente também precisa enviar dados com baixa latência.
 
+## Streaming de LLM Escondido Pela SDK
+
+Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], a [[wiki/entities/vercel-ai-sdk]] encapsula o stream HTTP da resposta da OpenAI (`OpenAIStream` + `StreamingTextResponse` no servidor, `useChat` no cliente). O dev não lida com o protocolo.
+
 ## Key Sources
 
 - [[wiki/sources/server-sent-events-sse-tempo-real]]
@@ -130,3 +134,4 @@ A fonte também afirma que o SSE "funciona atrás de CDN, load balancer e proxy 
 ## Key sources (adição 2026-11-10)
 
 - [[wiki/sources/polling-sse-websocket-comunicacao-em-tempo-real]] — ChatGPT/LLM streaming como SSE; ressalvas de proxy e do limite de 6 conexões
+- [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: stream de resposta de LLM encapsulado pela AI SDK

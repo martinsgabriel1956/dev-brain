@@ -3,8 +3,8 @@ type: entity
 title: "Diego Fernandes"
 aliases: ["Diego", "Diego Fernandes Rocketseat"]
 date_created: 2026-11-16
-date_updated: 2026-11-16
-source_count: 13
+date_updated: 2026-11-30
+source_count: 14
 tags: [pessoa, educador, rocketseat, nodejs, react, react-native, typescript]
 skill: lang-dynamic
 status: stub
@@ -62,6 +62,10 @@ Dia 4 da trilha na NLW #2: interface do app Proffy, "eu me empolgo muito desenvo
 
 Dia 5 da trilha na NLW #2: fecha o app com API e favoritos e entrega a versão 2.0 como desafio. Ver [[wiki/sources/nlw-2-diego-fernandes-dia-5-listagem-filtros-api-favoritos-mobile-proffy]].
 
+## Chatbot com Vercel AI SDK e IA no Produto
+
+Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], Diego defende que o valor da IA para devs está em features de produto, não em escrever código ("chatbot é 5%, 10%"). Mostra o Jupiter, uploader de vídeos da Rocketseat que gera títulos a partir do slug, e constrói um chatbot em Next.js com shadcn/ui ([[wiki/concepts/design-by-copy-and-paste]]) e a [[wiki/entities/vercel-ai-sdk]].
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-diego-fernandes-dia-1-ecoleta-api-rest-typescript-react-native]]: dia 1, API REST, TypeScript, React e React Native
@@ -77,3 +81,4 @@ Dia 5 da trilha na NLW #2: fecha o app com API e favoritos e entrega a versão 2
 - [[wiki/sources/nlw-2-diego-fernandes-dia-3-formulario-estado-axios-proffy]]: NLW #2, Diego, dia 3: NLW #2, dia 3: estado e conexão com a API
 - [[wiki/sources/nlw-2-diego-fernandes-dia-4-mobile-react-native-expo-navegacao-proffy]]: NLW #2, Diego, dia 4: NLW #2, dia 4: app mobile
 - [[wiki/sources/nlw-2-diego-fernandes-dia-5-listagem-filtros-api-favoritos-mobile-proffy]]: NLW #2, Diego, dia 5: NLW #2, dia 5: fim do app
+- [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: chatbot com Vercel AI SDK; IA como feature de produto; Jupiter

@@ -3,8 +3,8 @@ type: concept
 title: "Busca Semântica"
 aliases: ["semantic search", "dense retrieval", "busca vetorial"]
 date_created: 2026-09-29
-date_updated: 2026-10-14
-source_count: 3
+date_updated: 2026-11-30
+source_count: 4
 tags: [rag, busca-semantica, embeddings, retrieval, dense-retrieval]
 skill: tech-mentor-ai
 status: draft
@@ -26,10 +26,15 @@ Busca que se preocupa com **significado**, não com palavras exatas. Chunks são
 - Depende de [[wiki/concepts/chunking]]: a qualidade do corte define o que pode ser encontrado.
 - A "memória semântica" de assistentes (lembrar preferências entre sessões) depende do mesmo princípio de entender significado; ver [[wiki/concepts/memoria-de-longo-prazo-ia]].
 
+## Citada Como Próximo Passo do Chatbot
+
+Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], busca semântica entra na lista de conceitos para um chatbot sobre o conteúdo da plataforma (vídeo ou blog).
+
 ## Key sources
 
 - [[wiki/sources/rag-busca-hibrida-semantica-e-textual-ronald-hulk]] — mecânica (pergunta → embedding → comparação) e limite com palavras-chave isoladas
 - [[wiki/sources/rag-spring-ai-microagente-recomendacao-michele-brito]] — recuperação semântica (não exata como SQL) via embedding da query + topK + filtro: [[wiki/concepts/recuperacao-com-filtro-de-metadados]]
+- [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: busca semântica para chatbot sobre conteúdo próprio
 
 ## Adição (2026-10-14)
 

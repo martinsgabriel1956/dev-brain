@@ -3,8 +3,8 @@ type: concept
 title: "Component Library"
 aliases: ["biblioteca de componentes", "UI library", "shadcn", "radix ui", "headless ui"]
 date_created: 2026-06-11
-date_updated: 2026-06-11
-source_count: 1
+date_updated: 2026-11-30
+source_count: 2
 tags: [frontend, design, componentes, ux, code-first]
 skill: tech-mentor-frontend
 status: stable
@@ -54,6 +54,11 @@ Componentes de library são construídos de forma isolada, sem o contexto da apl
 - [[wiki/concepts/design-engineer]] — Design Engineers usam libraries mas mantêm visão coesa via referências
 - [[wiki/concepts/design-first]] — alternativa que define a coerência visual antes de escolher componentes
 
+## Design by Copy & Paste (shadcn/ui)
+
+O shadcn/ui não é dependência: o CLI copia o código para `components/ui` e registra em `components.json`. O usuário customiza direto no arquivo. Ver [[wiki/concepts/design-by-copy-and-paste]] e [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]].
+
 ## Key Sources
 
 - [[wiki/sources/design-first-vs-code-first-referencias]]
+- [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: shadcn/ui como cópia, não dependência

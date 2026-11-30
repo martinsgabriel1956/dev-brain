@@ -3,8 +3,8 @@ type: concept
 title: "Time to First Token (TTFT)"
 aliases: ["TTFT", "tempo para o primeiro token"]
 date_created: 2026-09-15
-date_updated: 2026-10-09
-source_count: 3
+date_updated: 2026-11-30
+source_count: 4
 tags: [ttft, latencia, llm-observability, custo-de-ia, tech-mentor-ai]
 skill: tech-mentor-ai
 status: stub
@@ -26,8 +26,13 @@ Um cache hit reduz o TTFT diretamente: se o prefixo do prompt (system prompt, fe
 
 Em [[wiki/concepts/speech-to-speech]], latência e custo/min decidem a viabilidade de atendimento por bot ([[wiki/sources/google-nao-esta-perdendo-corrida-ia-memory-caching-gemini-live]]).
 
+## Streaming Como Experiência (Tutorial de Chatbot)
+
+Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], `stream: true` serve para "dar uma experiência para o usuário não ter que ficar esperando", e a resposta aparece aos poucos como no ChatGPT. É o argumento do TTFT para leigos: a latência percebida cai mesmo que a total não mude.
+
 ## Key Sources
 
 - [[wiki/sources/llmops-observabilidade]]
 - [[wiki/sources/prompt-caching-kv-cache-engenharia-de-contexto-ronald-hulk]]
 - [[wiki/sources/google-nao-esta-perdendo-corrida-ia-memory-caching-gemini-live]] — latência/custo em voz
+- [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: stream: true para o usuário não esperar

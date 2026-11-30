@@ -3,8 +3,8 @@ type: concept
 title: "RAG em três etapas (recuperar, aumentar, gerar)"
 aliases: ["retrieve augment generate", "pipeline RAG de três etapas", "RAG"]
 date_created: 2026-10-06
-date_updated: 2026-10-06
-source_count: 1
+date_updated: 2026-11-30
+source_count: 2
 tags: [rag, retrieval, prompt, llm, pipeline]
 skill: tech-mentor-ai
 status: draft
@@ -24,6 +24,11 @@ Antes das três etapas existe a fase offline de [[wiki/concepts/indexacao-vetori
 
 Padrão "recuperar, então gerar" de [[wiki/entities/danqi-chen]] (2017); termo RAG de [[wiki/entities/patrick-lewis]] (2020), segundo a fonte (datas **[external, não verificado]**).
 
+## Prometido Como Continuação do Chatbot
+
+Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], responder com base no conteúdo da plataforma "envolve vários conceitos: trabalhar com banco de dados, vetores, busca semântica, embeddings". É o pipeline de RAG, deixado para um próximo vídeo.
+
 ## Key Sources
 
 - [[wiki/sources/rag-spring-ai-microagente-recomendacao-michele-brito]] — três etapas com implementação em Spring AI e uso dentro de um [[wiki/concepts/microagente]]
+- [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: RAG como próximo passo do chatbot simples

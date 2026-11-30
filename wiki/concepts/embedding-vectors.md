@@ -3,8 +3,8 @@ type: concept
 title: "Embedding Vectors"
 aliases: ["embeddings de token", "word embeddings", "token embeddings", "matriz de embeddings"]
 date_created: 2026-09-18
-date_updated: 2026-10-14
-source_count: 5
+date_updated: 2026-11-30
+source_count: 6
 tags: [embeddings, llm-fundamentals, tokenizacao, transformers, self-attention]
 skill: tech-mentor-ai
 status: stable
@@ -42,12 +42,17 @@ Um embedding vector representa a média de **todos** os usos do token no corpus 
 
 Nota: o vídeo trata a conversão texto→IDs numéricos de tokens, mas não aprofunda embeddings; ver [[wiki/concepts/tokenizacao]] para o passo anterior. [[wiki/sources/10-conceitos-fundamentais-ia-moderna-bernardo-lobato]]
 
+## Citado Como Pré-Requisito de Chatbot Sobre Conteúdo Próprio
+
+Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], embeddings e vetores aparecem na lista do que falta para o chatbot responder com base no conteúdo da plataforma.
+
 ## Key Sources
 
 - [[wiki/sources/self-attention-mecanismo-transformers]] — explicação didática de como a matriz de embeddings é treinada e por que sozinha não resolve ambiguidade contextual; cita demonstrações do Hugging Face e do TensorFlow Embedding Projector
 - [[wiki/sources/rag-busca-hibrida-semantica-e-textual-ronald-hulk]] — no uso em RAG, chunk e pergunta viram embeddings e são comparados por [[wiki/concepts/similaridade-de-cosseno]] ([[wiki/concepts/busca-semantica]])
 - [[wiki/sources/rag-spring-ai-microagente-recomendacao-michele-brito]] — uso de embeddings de documento/consulta (modelos OpenAI/Gemini) para busca por similaridade num [[wiki/concepts/vector-store]]; distinto do embedding de token desta página
 - [[wiki/sources/10-conceitos-fundamentais-ia-moderna-bernardo-lobato]] — contexto: tokens → IDs; embeddings não aprofundados
+- [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: embeddings como próximo passo do chatbot
 
 ## Adição (2026-10-14)
 

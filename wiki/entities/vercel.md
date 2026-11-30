@@ -3,8 +3,8 @@ type: entity
 title: "Vercel"
 aliases: ["Vercel"]
 date_created: 2026-07-28
-date_updated: 2026-11-23
-source_count: 8
+date_updated: 2026-11-30
+source_count: 9
 tags: [tech-mentor-ai, harness, tool-call, deploy, serverless]
 skill: tech-mentor-ai
 status: stub
@@ -28,6 +28,10 @@ Plataforma de deploy amplamente usada por devs, especialmente com IA. Já entida
 
 Em [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-ecoleta]], "a antiga ZEIT" aparece como alternativa ao Netlify para o front-end React.
 
+## Vercel AI SDK e Runtime Edge (2023)
+
+Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], a [[wiki/entities/vercel-ai-sdk]] é apresentada semanas após o lançamento, com a rota rodando no runtime Edge ("muito mais rápido que o Node", sobretudo no boot). `[external, não verificado nesta sessão]` Mais tarde a Vercel passou a recomendar o runtime Node para a maioria dos casos.
+
 ## Key Sources
 
 - [[wiki/sources/harness-engineering-voce-e-o-harness-nao-o-modelo]]
@@ -50,3 +54,4 @@ Em [[wiki/sources/frontpush-introducao-hospedagem-de-websites-url-localhost-port
 - [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-ecoleta]]: deploy do front-end (ex-ZEIT)
 - [[wiki/sources/frontpush-introducao-hospedagem-de-websites-url-localhost-porta]]: FrontPUSH, hospedagem aula 01: alternativa ao Netlify
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-construir-um-portfolio]]: FrontPUSH, Monetização e Freelancer aula 05: link do deploy no README
+- [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: AI SDK no lançamento; runtime Edge

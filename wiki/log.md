@@ -17189,3 +17189,37 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
    - Geração de ID por `Math.random`/shortid, sem Base62 nem Snowflake.
    - "1 milhão de requests em 15 s no Lambda" ignora as cotas de concorrência.
 3. **Data provável:** abril ou maio de 2025 ("a gente tá em 2025", GPT-4.1 "acabou de lançar").
+
+## [2026-11-30] ingest | Construindo um mini chatbot com a API da OpenAI e a Vercel AI SDK (Diego Fernandes)
+
+**Fonte:** [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]] (raw: `raw/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes.md`, limpo com text-cleaner a partir da transcrição colada no chat). O vídeo já é em português, então não houve tradução.
+
+**Ruído removido:** marcações `[Música]` (6×), as entidades HTML `&amp;` (viraram `&`) e um `</div>` solto no fim. As quebras de linha da legenda foram desfeitas em parágrafos, com `##` por etapa do tutorial. O diff palavra por palavra (feito contra o original sem esse ruído) deixou só correções de legenda. Na primeira passada, ele pegou três acréscimos meus ("se", "a", "uma"); os três foram revertidos para o literal.
+
+**Skill:** tech-mentor-ai (`references/ai/ai-agent-sdks-2026.md`: Vercel AI SDK como "padrão de fato" para chat/streaming; `agents-orchestration.md`; `llm-product-engineering.md`: streaming e TTFT).
+
+**Criados:** [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], [[wiki/concepts/design-by-copy-and-paste]].
+
+**Tocadas (15 existentes):**
+- **Entities:** vercel-ai-sdk, diego-fernandes, rocketseat, vercel, openai, radix-ui, react.
+- **Concepts:** component-library, time-to-first-token, server-sent-events, system-prompt-arquitetura, rag-tres-etapas, embedding-vectors, busca-semantica, modelo-vs-produto-de-ia.
+- **Também:** index.md (source e concept) e log.md.
+
+**Correções de ASR:**
+- **Vercel e pacotes:** "Versal"/"Person.ai"→Vercel; "versão" (3×, quando se refere à empresa)→Vercel; "PennyAI" (como destino do pagamento)→OpenAI; "pennyai-ed"→`openai-edge`; o primeiro pacote, "openai", virou `ai` (correção contextual: a descrição que vem logo depois é a do pacote `ai`, e a seguinte é a do `openai-edge`); "openai/react"→`ai/react`; "OpenAI Stream"/"Stream Text Response"→`OpenAIStream`/`StreamingTextResponse`.
+- **Next.js e React:** "Wilson Client"→`"use client"`; "cliente de componente(s)"→client component; "roads"→route; "ed"→edge; "ética"→Edge; "porta"→porte; "ou penai underlineko"→`OPENAI_API_KEY`.
+- **shadcn/ui:** "Shaden"/"Chat Shaden UI"/"ChatUI"/"Chat UI"→shadcn/ui; "Command Cake"→cmdk; "Will"→ui; "componentes.json"→components.json; "piano dele de alex/chat-ui/latest"→`pnpm dlx shadcn-ui@latest`; "useStyling"→scroll-area; "ChatContent"→CardContent.
+- **Outras:** "Copyla"→Copilot; "PN"→pnpm; "Slate" (nas opções do create-next-app)→ESLint; "Global CSS"→globals.css; "no futuro" (o rodapé do card)→no footer; "fonte bold"→font-bold; "peixes"→pixels; "aos APIs"→às APIs; "po"→pô.
+
+**Ambíguos (literais no raw):**
+- **Nomes e trechos:** "Jupyter Notebook" (o projeto se chama Jupiter); "PR" (P&R?); "no Cloud"; "Spectrum", "Collection" (componentes do Radix); "designer do Niro" (Paco Coursey; Linear?); "not Packet dependency"; "o dia upload de vídeos".
+- **Configuração:** "X state"; "@/barrelibol"/"componentes, barrelibol" (lib? ui?); "nessa GIF"; "classe screen"; "por dia que eu já criei... queria com um novo e-mail"; "em ponto lua" (.env.local?); "apelar de OpenAI".
+- **Hook e rota:** "sobre a wider"; "sendMessage", "render", "handleInput" (nomes reais em 2023: handleSubmit/handleInputChange); "Avatar aí por todo radix"; "esse radio"; "cachorro, assim"; "Watson na comportamento... dentro da eaina"; "esse de cada verso".
+- **O trecho "Rocketseat"** onde o contexto indica Vercel ("a DX que a Rocketseat traz em tudo que eles produzem", "a Rocketseat não tem nenhum custo em cima") ficou literal, porque trocar a empresa não é correção de grafia. Está sinalizado em Open Questions da source.
+
+**Notas:**
+1. **Data provável:** meados de 2023 (SDK "disponibilizada algumas semanas atrás"; GPT-3.5 Turbo como padrão; Next 13).
+2. **API desatualizada:** `openai-edge`, `OpenAIStream`, `StreamingTextResponse` e `useChat` em `ai/react` foram substituídos por provedores `@ai-sdk/*`, `streamText` e `@ai-sdk/react`. Está registrado na entity vercel-ai-sdk.
+3. **Lacunas do tutorial:** rota `/api/chat` sem autenticação nem rate limit (risco de custo); histórico sem limite de contexto; "não substituível" para system message ignora prompt injection.
+4. **Sem entity shadcn-ui:** a page component-library já tem o alias "shadcn". O modelo de distribuição ficou no concept design-by-copy-and-paste.
+5. **Sem contradição** com páginas existentes da wiki.

@@ -4,7 +4,7 @@ title: "Modelo vs. Produto de IA"
 aliases: ["modelo vs produto", "modelo de fundação vs assistente", "ChatGPT não é um modelo", "camada de produto sobre o modelo"]
 date_created: 2026-11-30
 date_updated: 2026-11-30
-source_count: 1
+source_count: 2
 tags: [ia-generativa, llm, produto, selecao-de-modelo]
 skill: tech-mentor-ai
 status: stub
@@ -31,6 +31,11 @@ O Midjourney fica num quarto eixo: modalidade de saída (imagem), não texto.
 
 `[skill: tech-mentor-ai]` Em 2026 os modelos de fronteira ficaram a cerca de 3 pontos percentuais uns dos outros em SWE-Bench (78–81%), o que desloca a diferenciação percebida para a camada de produto e para a escolha por caso de uso.
 
+## IA Como Feature de Produto (Diego Fernandes)
+
+Visão complementar em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: o valor para quem constrói software está em embutir o modelo em features do produto, como o título de vídeo gerado a partir do slug, e não só em chatbots. A camada de produto é onde o dev agrega.
+
 ## Key Sources
 
 - [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]: oito "modelos" que misturam produto, modelo base e orquestrador de busca.
+- [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: IA como feature embutida no produto, não só chatbot
