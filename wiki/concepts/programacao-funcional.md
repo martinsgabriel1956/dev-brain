@@ -4,7 +4,7 @@ title: "Programação Funcional"
 aliases: ["functional programming", "FP", "paradigma funcional"]
 date_created: 2026-05-31
 date_updated: 2026-11-30
-source_count: 12
+source_count: 13
 tags: [programacao-funcional, imutabilidade, efeitos-colaterais, clojure, scala, paradigma]
 skill: tech-mentor-backend
 status: stable
@@ -114,6 +114,10 @@ Em [[wiki/sources/javascript-ninja-programacao-funcional-parte-3]], fecho da sé
 
 Em [[wiki/sources/javascript-ninja-escopo-de-funcoes]], o curso promete "bastante coisa funcional" nas próximas aulas e desafios, depois da dificuldade com o desafio 8, e segue com escopo de funções.
 
+## No JavaScript Ninja, semana 14, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], `reduce` fecha o trio `map`/`filter`/`reduce`: reduz o array "a um único item" sem alterá-lo, e `reduceRight` faz a mesma dobra da direita para a esquerda.
+
 ## Key sources (adição 2026-10-06)
 
 - [[wiki/sources/estado-global-stateless-side-effects-reprodutibilidade-galego]] — o vídeo cita a tração de FP (funções autocontidas, sem side effects) e traços de FP em Python/TypeScript; ver [[wiki/concepts/dependencia-externa-oculta]].
@@ -127,3 +131,4 @@ Em [[wiki/sources/javascript-ninja-escopo-de-funcoes]], o curso promete "bastant
 - [[wiki/sources/javascript-ninja-escopo-de-funcoes]]: JavaScript Ninja, semana 9, vídeo 01: mais programação funcional prometida para as próximas aulas
 - [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: forEach "mais funcional"; every como predicado
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: map, filter e encadeamento
+- [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: reduce e reduceRight

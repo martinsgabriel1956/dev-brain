@@ -55,6 +55,7 @@ Quarto e último vídeo da semana 13 do [[wiki/entities/javascript-ninja|JavaScr
 ### Desafio da semana 13
 
 - "O desafio da semana 13 já está lançado." "Teve bastante coisa nova [...] vai focar bastante nos exercícios da semana 13 ali, pra pegar bem essa parte dos métodos do array." Dúvidas por e-mail ou abrindo uma issue.
+- **Próximo:** a semana 14 começa com [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]].
 
 ## Precisões e tensões com a wiki
 

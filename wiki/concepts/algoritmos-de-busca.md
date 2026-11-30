@@ -3,8 +3,8 @@ type: concept
 title: "Algoritmos de Busca"
 aliases: ["searching algorithms", "search", "busca", "linear search", "binary search"]
 date_created: 2026-07-09
-date_updated: 2026-09-29
-source_count: 9
+date_updated: 2026-11-30
+source_count: 10
 tags: [cs-fundamentals, algoritmos, searching, big-o, linear-search, binary-search, two-pointer, logaritmo]
 skill: cs-fundamentals
 status: draft
@@ -76,6 +76,10 @@ Binary Search só é possível porque alguém pagou o custo de ordenar os dados 
 - [[wiki/concepts/two-pointer]] — técnica usada na implementação real de binary search (evita recriação recursiva de sub-arrays)
 - [[wiki/concepts/logaritmo]] — por que binary search é O(log n): cada passo descarta metade do problema (`2^x = n`)
 
+## Em JavaScript: indexOf e lastIndexOf
+
+Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], `indexOf` e `lastIndexOf` fazem busca linear num array, do começo ou do fim, e devolvem o índice ou -1. `[external]` São O(n) e não exigem ordenação; para muitas consultas de existência, um `Set` dá O(1) em média.
+
 ## Key sources
 
 - [[wiki/sources/9-algoritmos-que-todo-programador-deveria-saber]]
@@ -87,3 +91,4 @@ Binary Search só é possível porque alguém pagou o custo de ordenar os dados 
 - [[wiki/sources/algoritmos-de-ordenacao-bubble-insertion-selection-merge-quicksort-heapsort]] — ordenação como pré-requisito de Binary Search: seis algoritmos de ordenação (Quicksort incluído) detalhados mecanismo a mecanismo
 - [[wiki/sources/como-calcular-complexidade-de-algoritmos-big-o-em-3-passos]] — busca linear em vetor como primeiro exemplo do método de 3 passos (achar o loop → checar `size()` é O(1) → complexidade final O(n)); busca em estrutura ordenada via `count()` como O(log n)
 - [[wiki/sources/ordenacao-selection-quicksort-bubble-sort-live-coding]] — continuação direta da live de busca binária: ordenar a lista é o passo prévio quando ela não está ordenada; introduz a pergunta de qual algoritmo o `sort` nativo usa ([[wiki/concepts/sort-nativo-das-linguagens]])
+- [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: indexOf e lastIndexOf como busca linear

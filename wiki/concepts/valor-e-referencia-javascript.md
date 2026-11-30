@@ -4,7 +4,7 @@ title: "Valor e referência em JavaScript"
 aliases: ["passagem por referência", "manipulado por referência", "call by sharing", "cópia de objeto", "referência de objeto", "cópia rasa", "shallow copy", "deep copy", "structuredClone"]
 date_created: 2026-11-27
 date_updated: 2026-11-30
-source_count: 6
+source_count: 7
 tags: [javascript, objetos, referencia, mutabilidade, copia, igualdade]
 skill: lang-dynamic
 status: stub
@@ -57,6 +57,10 @@ Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], `conc
 
 Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], `slice()` sem argumento devolve outro array (`x.slice() === x` é `false`), mas `[external]` a cópia é rasa: `[o].slice()[0] === o` dá `true` (verificado).
 
+## No JavaScript Ninja, semana 14, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], `indexOf` compara por referência: `[{x: 1}].indexOf({x: 1})` dá -1, porque o literal cria outro objeto (verificado).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: objetos manipulados por referência; obj === obj2 falso, objCopy === obj verdadeiro
@@ -65,3 +69,4 @@ Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], `slice()` sem argume
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: sort devolve o mesmo array, não uma cópia
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: concat é cópia rasa
 - [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice() como cópia rasa
+- [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: indexOf com objetos compara referência

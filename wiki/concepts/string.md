@@ -4,7 +4,7 @@ title: "String"
 aliases: ["string", "cadeia de caracteres", "string internals", "strings imutáveis"]
 date_created: 2026-06-10
 date_updated: 2026-11-30
-source_count: 14
+source_count: 15
 tags: [strings, encoding, cs-fundamentals, imutabilidade, charset, utf-8, decode]
 skill: cs-fundamentals
 status: stable
@@ -118,6 +118,10 @@ Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], o `to
 
 Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], o `slice` de array. `[external]` String tem o mesmo `slice` (`'abcdef'.slice(1, -1)` dá `'bcde'`), mas não tem `splice`, porque string é imutável (verificado).
 
+## No JavaScript Ninja, semana 14, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], `reduce((a, b) => a + b)` sobre letras concatena o nome, e `reduceRight` o inverte. `[external]` Um inicial 0 vira texto: dá `'0Fernando'` (verificado).
+
 ## Key Sources
 
 - [[wiki/sources/como-strings-realmente-funcionam]]
@@ -134,3 +138,4 @@ Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], o `slice` de array. 
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: join gera string; sort compara por UTF-16
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: toString de array e de objeto; conversão implícita
 - [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: String.prototype.slice existe, splice não
+- [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: reduce concatena strings

@@ -4,7 +4,7 @@ title: "Função de ordem superior"
 aliases: ["higher-order function", "HOF", "função de alta ordem", "função que recebe função", "função que retorna função"]
 date_created: 2026-11-25
 date_updated: 2026-11-30
-source_count: 4
+source_count: 5
 tags: [javascript, funcoes, programacao-funcional, callback, higher-order-function]
 skill: lang-dynamic
 status: stub
@@ -37,9 +37,14 @@ Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], `forEach`, `ever
 
 Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], `map` e `filter` recebem a função e devolvem um array, o que permite encadear: "como retorno já é array, e o array tem um método filter".
 
+## No JavaScript Ninja, semana 14, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], `reduce` recebe a função de redução e um valor inicial opcional; a função recebe o acumulado da volta anterior.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-programacao-funcional-parte-2]]: JavaScript Ninja, semana 8, vídeo 03: função que devolve função (adder)
 - [[wiki/sources/javascript-ninja-programacao-funcional-parte-3]]: JavaScript Ninja, semana 8, vídeo 04: função que recebe função (showFunction)
 - [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: forEach, every e some recebem função
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: map e filter encadeados
+- [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: reduce recebe a função de redução

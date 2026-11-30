@@ -3,8 +3,8 @@ type: concept
 title: "Operador typeof em JavaScript"
 aliases: ["typeof", "operador typeof", "typeof null", "typeof operator", "checagem de tipo em tempo de execução", "type guard typeof"]
 date_created: 2026-11-27
-date_updated: 2026-11-27
-source_count: 1
+date_updated: 2026-11-30
+source_count: 2
 tags: [javascript, typeof, operador-unario, tipos-primitivos, validacao-de-argumentos]
 skill: lang-dynamic
 status: stub
@@ -60,6 +60,11 @@ Em [[wiki/sources/javascript-ninja-typeof]], a regra é "você pode confiar no t
 - [[wiki/concepts/wrapper-objects-javascript]]: `typeof new String('a')` dá `'object'`.
 - [[wiki/concepts/sistema-de-tipos]]: checagem em tempo de execução de uma linguagem dinâmica.
 
+## No JavaScript Ninja, semana 14, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], a aula volta ao `typeof`: serve para primitivos, mas array e objeto dão `'object'`, e a saída é `Array.isArray`. `[external]` `typeof null` também dá `'object'` (verificado); `Array.isArray` funciona entre realms, e `instanceof Array` não.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: tabela do typeof; typeof null; guarda em subtract
+- [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: typeof de array é 'object'; Array.isArray resolve

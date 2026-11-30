@@ -3,8 +3,8 @@ type: concept
 title: "Igualdade em JavaScript (== x ===)"
 aliases: ["==", "===", "igualdade estrita", "igualdade abstrata", "comparação em JavaScript"]
 date_created: 2026-11-16
-date_updated: 2026-11-27
-source_count: 18
+date_updated: 2026-11-30
+source_count: 19
 tags: [javascript, tipos, coercao, lang-dynamic]
 skill: tech-mentor-frontend
 status: stub
@@ -90,6 +90,10 @@ Em [[wiki/sources/javascript-ninja-criacao-de-objetos]], dois literais com as me
 
 Em [[wiki/sources/javascript-ninja-object-create]], `obj3 === obj2` é falso: "são três objetos diferentes", mesmo com `obj3` herdando de `obj2` (verificado, também com `==`).
 
+## No JavaScript Ninja, semana 14, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], `indexOf` e `lastIndexOf` procuram por igualdade estrita. `[external]` `[1, '1'].indexOf('1')` dá 1, `[{x: 1}].indexOf({x: 1})` dá -1, e `[NaN].indexOf(NaN)` dá -1, enquanto `includes`, com SameValueZero, acha o `NaN` (verificado).
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-3-itens-de-coleta-modal-pagina-de-resultados-ecoleta]]: `==` e `!=` em findIndex/filter; "tanto faz" (impreciso)
@@ -110,3 +114,4 @@ Em [[wiki/sources/javascript-ninja-object-create]], `obj3 === obj2` é falso: "s
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: === null no lugar de typeof
 - [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: obj === obj2 falso; mesma referência verdadeiro
 - [[wiki/sources/javascript-ninja-object-create]]: JavaScript Ninja, semana 12, vídeo 02: objeto e o que herda dele não são iguais
+- [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: indexOf usa ===; NaN e includes

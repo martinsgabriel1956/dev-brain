@@ -16994,3 +16994,68 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 3. **Erro de fala:** "o map vai receber o retorno do filter"; é o contrário, e a própria aula corrige na frase seguinte.
 4. **Omissões:** `map` sem `return`, objeto literal em arrow function, `map(parseInt)`, buracos e o custo de duas voltas.
 5. **"Fantochada" = function:** neste vídeo o contexto (`array.map(function...)`) deixa claro. No raw do vídeo 03 ("São uma fantochada") ficou literal, e a Open Question de lá continua válida.
+
+## [2026-11-30] ingest | Arrays: reduce e reduceRight (JavaScript Ninja, semana 14, vídeo 01)
+
+**Fonte:** [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]] (raw: `raw/javascript-ninja-arrays-reduce-e-reduceright.md`, limpo com text-cleaner de `01 - reduce() e reduceRight().srt`). O vídeo já é em português, então não houve tradução. O diff palavra por palavra contra o SRT deixou só correções de legenda e três inserções: `[a]` (2×, "[a] gente") e `[pelo]` em "troquei o reduce [pelo] reduceRight".
+
+**Skill:** lang-dynamic (`⚠️` não há arquivo de referência para métodos de array; precisões `[external]` pela MDN e pela especificação, sem fetch). Reproduzido no Node 22.23.5, as demos batem:
+- **reduce:** `[1..5]` dá 15 com e sem inicial 0, e o original fica intacto. Sem inicial, o callback roda nos índices 1 a 4.
+- **Strings:** as letras de "Fernando" dão `Fernando` com `reduce` e `odnanreF` com `reduceRight`; com inicial 0, `0Fernando` e `0odnanreF`. `[1, 2, 3].join('')` dá a string `'123'`.
+- **Ordem:** `-` em `[1, 2, 3, 4]` dá -8 e -2; `**` em `[2, 3, 5]` dá 32768 e 15625.
+- **Armadilhas:** `[].reduce(fn)` lança TypeError e `[].reduce(fn, 0)` dá 0; `[7].reduce(fn)` dá 7 sem chamar o callback; objetos sem inicial dão `'[object Object]3'`; `[1, , 3]` soma 4; `[0.1, 0.2]` soma `0.30000000000000004`.
+
+**Criado:** [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]].
+
+**Tocadas (13 existentes):**
+- **Concepts:** metodos-de-array-javascript, array, funcao-de-ordem-superior, programacao-funcional, callback-javascript, imutabilidade, string, operadores-aritmeticos-javascript, pitfalls-de-linguagem.
+- **Entities:** fernando-daciuk (seção semana 14, vídeo 01), javascript-ninja (nova seção "Semana 14"), javascript.
+- **Sources:** javascript-ninja-arrays-map-e-filter ("Próximo" aponta para esta source).
+- **Também:** index.md (linha da tabela e da lista do curso) e log.md.
+
+**Correções de ASR:**
+- **Abertura:** "da Silva"→Daciuk; "Rui"→array; "métodos diarreia"→métodos de array; "ruídos"→reduce; "em reduzir"→é reduzir.
+- **array:** "Harry" (várias)/"Rei"/"rei" (várias)/"uma REI"→um array/"REI"/"Warren"/"ai"; "modificou Harry"→modifica o array.
+- **reduce:** "doce"/"induz"/"deduz"/"Edu"/"idoso" (2×)/"Windows"/"Duce" (2×); "Edu estraga"→reduce traga.
+- **reduceRight:** "do seu site" (4×)/"é do seu site"/"uso do seu site"→reduce [pelo] reduceRight/"de juro do seu site"→do reduceRight.
+- **Outras:** "Mac" (2×)→map; "Phil"→filter; "hebreu"→every; "sangue"→some; "um o falso"→true ou false; "metros" (2×)→métodos; "O colocar"→Vou colocar; "tornar"→retornar; "consolo apontou logo deduz"→console.log do reduce; "mas o valor atual"→mais; "dar uma"→dar um; "é o valor atual"→e o valor atual; "com cafeína"→concatena; "um tentação de destruir"→uma concatenação de string; "some isso"→soma isso; "pagar"→pegar; "no valor atual"→o valor atual; "o índice é o Harry e o Harry completa"→o índice e o array, e o array completo.
+
+**Ambíguos (literais no raw):** "com um curso"; "que posso fazer a revisão"; "que precisa ver, que agora vai conversar"; "o método é ele também"; "ser cujo número está no no"; "pertenceu ao array, no caso, array"; "a exemplo, fixação do negócio"; "ninguém ali"; "o array com Kate"; "o atual, o item, é o índice daquela função"; "o valor do 6"; "cada item do array sendo usado nos itens do array ou não"; "se somado ainda"; "segundo parâmetro redução"; "o valor acumulado zero, é"; "3 2 3 6"; "que a próxima entrada"; "itens da realidade"; "de segunda"; "o atual e o índice zero"; "quem precisar passar um valor"; "o valor ele"; "essa fórmula"; "com esses, consigo"; "F, R... D"; "né, array"; "Nem sabe que"; "reduz para 23"; "o idiota" (3×); "reduzir esse método e D converter pra esse timinho"; "no caso disso"; "converter para isso, tem de"; "diz: array, caro"; "Está, mais pra frente"; "Além de 230 mil"; "que faz reduceRight, e reduceRight"; "vou passar para tão alto"; "Pegar 1 0 d."; "Era só eu"; "te viu" e "te vai ver"; "o Metro do RJ"; "também é ao contrário"; "uns dois métodos".
+
+**Notas:**
+1. **Sem conceito novo:** `reduce` já estava na tabela de metodos-de-array-javascript; o acumulador entra lá e em callback-javascript.
+2. **Semana 14 inferida** pela abertura ("a revisão do desafio da semana 13") e pelo prefixo `01 -`.
+3. **Imprecisões:** "retornam um número" (devolve qualquer tipo, como a própria demo com strings mostra); every/some "praticamente a mesma coisa que o reduce".
+4. **Omissões:** erro com array vazio sem inicial, objetos sem inicial, ordem em operações não associativas além da exponenciação, buracos.
+
+## [2026-11-30] ingest | Arrays: indexOf, lastIndexOf e isArray (JavaScript Ninja, semana 14, vídeo 02)
+
+**Fonte:** [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]] (raw: `raw/javascript-ninja-arrays-indexof-lastindexof-e-isarray.md`, limpo com text-cleaner de `02 - indexOf(), lastIndexOf() e isArray().srt`). O vídeo já é em português, então não houve tradução. O diff palavra por palavra contra o SRT deixou só correções de legenda e uma inserção, `[um]` em "retornar menos [um]". Na primeira passada o diff pegou "por porque" encurtado e um "ou" perdido em "Ou próximo"; os dois foram restaurados.
+
+**Skill:** lang-dynamic (`⚠️` não há arquivo de referência para métodos de array; precisões `[external]` pela MDN e pela especificação, sem fetch). Reproduzido no Node 22.23.5, as demos batem e servem para ler os números da legenda:
+- **indexOf:** `[1..5].indexOf(3)` dá 2, e `9` dá -1. Em `['D','a','c','i','u','k']`: `F` dá -1, `c` 2, `u` 4, `a` 1, `('a', 2)` -1, `D` 0.
+- **lastIndexOf:** `i` dá 3 (e `s[3]` é `'i'`); `('i', 2)` dá -1 e `('i', 3)` dá 3; `('k', 3)` dá -1 e `k` dá 5. Em `['a','b','a']`, 0 × 2.
+- **isArray/typeof:** `Array.isArray` dá true para array e false para `{}`, `'ok'` e sem argumento. `typeof` dá `object` para `[]`, `{}` e `null`, e `function` para função.
+- **Extras:** `[NaN].indexOf(NaN)` dá -1 e `includes` dá true; `[1,'1'].indexOf('1')` dá 1; objeto literal dá -1; início negativo (`indexOf(4, -2)` dá 3); `[1, , 3].indexOf(undefined)` dá -1; `indexOf(1)` é 0, falsy.
+
+**Criado:** [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]].
+
+**Tocadas (14 existentes):**
+- **Concepts:** metodos-de-array-javascript, array, typeof-javascript, igualdade-javascript, truthy-e-falsy, algoritmos-de-busca, objetos-javascript, tipos-primitivos-javascript, pitfalls-de-linguagem, valor-e-referencia-javascript.
+- **Entities:** fernando-daciuk, javascript-ninja (bullet na seção "Semana 14"), javascript.
+- **Sources:** javascript-ninja-arrays-reduce-e-reduceright (o "Próximo" aponta para esta source).
+- **Também:** index.md e log.md.
+
+**Correções de ASR:**
+- **Abertura:** "Lá vão estar os concursos já escrito que já"→Olá, voltamos com o curso JavaScript Ninja (mesmo padrão das outras aberturas); "da Silva"→Daciuk.
+- **indexOf:** "Metro Index off"→método indexOf; "metro ainda sofre e"→método indexOf; "Rei ponto Index off"→array.indexOf; "que sofre"→indexOf; "Index of"/"Index off"→indexOf; "ainda que só"→indexOf (1×); "por índices off"→pro indexOf; "indexador" (2×)→indexOf; "índice sobe"→indexOf; "início do off"→indexOf.
+- **lastIndexOf:** "leste Index off"/"leste um mix off"/"leste indexado"/"leste sofre".
+- **isArray:** "Até que ponto exagerei"→Array.isArray; "um consultor"→no construtor; "Harry que tem no consultor Harry"→isArray, que tem no construtor Array.
+- **Outras:** "metro(s)"→método(s); "Rei"/"rei"/"uma Rei"/"Harry"/"Larry"→array; "Tio Rei"→O array; "conselho apontou logo"/"console logo"→console.log; "take off" (2×)→typeof; "tornar" (3×)→retornar; "Truffaut"→true ou false; "proibitivos"→primitivos; "indício"→índice; "menos ou"→menos um; "inicio"→início; "ai"→aí.
+
+**Ambíguos (literais no raw):** "ainda que se olhe lá. Todo mundo sofre"; "dos 12 métodos"; "que faz uma e faz essa função"; "no início do array"; "eu tenho uma ideia"; "o limite político do valor bruto"; "um museu" (2×); "leitora"; "o incio, o 22"; "o valor é 13 meu array"; "22 1 0 e 1 1 2 2 3"; "Se o ensino existir"; "ensinou a array, que é gente que pediu"; "sei que o cara está lá, vai ele ficar aqui"; "o F, chefe"; "seja"; "eu tenho que ser" (= o c); "eu tenho o e" (= o u); "é o que só ele tem"; "o endereço off"; "partido do elemento 2"; "pelo lá"; "o ar" (2×); "Mencionei, existem no estado 21"; "partir de 22"; "primeiro, array"; "a partir de qual é se"; "começo do ano" (2×); "foi bem simples"; "o valor da bola bate bem"; "a menos um"; "detonar"; "não é falso"; "no Minnesota"; "maior é igual a zero, ou menos 1"; "do final por início"; "o início normal"; "o IP"; "visitar 23"; "8 na área 2"; "da receita"; "vai inglês"; "o Wii"; "estatística oficial"; "a partir de 1"; "2 0 2 0"; "procurada para que"; "do C, do C, D"; "Chauí"; "no 23"; "o Caio está no 25"; "um indexOf, ainda que só, eles"; "não passava"; "me convence"; "que ele usa um museu"; "construtor da..."; "uma reunião"; "o falso aviso foi aqui que serviço"; "adorar" (3×); "se eu passar ok, ele vai estourar"; "a lei"; "uma mentira"; "o objeto de relatório objeto pra ele história objeto Singleton se mesmo número"; "objetos horríveis"; "no chão"; "Ele sabe que eu estou lendo"; "pacote Office"; "O pior foi ele"; "ao objeto"; "passou a régua"; "sua beleza".
+
+**Notas:**
+1. **Sem conceito novo:** busca linear já está em algoritmos-de-busca, e `typeof` já tem página.
+2. **Leitura dos números:** a legenda cola "2" antes do índice ("no 22" = no 2) e troca as letras ("Wii"/"Chauí" = i, "Caio" = k). As leituras estão na source, conferidas pelas saídas do Node, e o raw ficou literal.
+3. **Omissões:** `===` (NaN, objetos), `includes`, início negativo, valores repetidos no `lastIndexOf`, `instanceof` × `isArray`.

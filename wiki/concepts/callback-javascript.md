@@ -4,7 +4,7 @@ title: "Callback (JavaScript)"
 aliases: ["callback", "função de callback", "callback hell", "error-first callback"]
 date_created: 2026-11-16
 date_updated: 2026-11-30
-source_count: 19
+source_count: 20
 tags: [javascript, nodejs, assincrono, funcoes, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -86,6 +86,10 @@ Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], o callback do `f
 
 Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], o callback de `map` e `filter` recebe "os mesmos parâmetros" do `forEach` (item, índice, array). No `map`, o retorno vira o item novo; no `filter`, decide se o item fica.
 
+## No JavaScript Ninja, semana 14, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], o callback de `reduce` muda a ordem dos parâmetros: primeiro o acumulado, depois o valor atual, o índice e o array.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-5-banco-de-dados-sqlite-cadastro-pesquisa-ecoleta]]: callbacks do sqlite3 (run/all), error-first, referência x execução, `this` x arrow
@@ -107,3 +111,4 @@ Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], o callback de `map` e 
 - [[wiki/sources/javascript-ninja-programacao-funcional-parte-3]]: JavaScript Ninja, semana 8, vídeo 04: showFunction(fn); passar pelo nome ou anônima direto
 - [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: callback de forEach, every e some
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: retorno do callback em map e filter
+- [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: callback de reduce com acumulador

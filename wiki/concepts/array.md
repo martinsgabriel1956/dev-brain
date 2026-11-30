@@ -4,7 +4,7 @@ title: "Array"
 aliases: ["vetor", "lista indexada", "indexed array"]
 date_created: 2026-06-01
 date_updated: 2026-11-30
-source_count: 35
+source_count: 37
 tags: [cs-fundamentals, estruturas-de-dados, array, performance, big-o]
 skill: cs-fundamentals
 status: draft
@@ -161,6 +161,14 @@ Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], `forEach` percor
 
 Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], `map` devolve um array novo do mesmo tamanho e `filter` um array só com os itens que passam; o original fica intacto. `[external]` `map` mantém buracos e `filter` os remove (verificado).
 
+## No JavaScript Ninja, semana 14, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], `reduce` e `reduceRight` reduzem o array a um valor sem alterá-lo. `[external]` `reduce` pula buracos: `[1, , 3]` soma 4 (verificado).
+
+## No JavaScript Ninja, semana 14, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], `indexOf`/`lastIndexOf` localizam um item pelo valor e `Array.isArray` testa se algo é array, já que `typeof []` dá `'object'`. `[external]` `indexOf` pula buracos: `[1, , 3].indexOf(undefined)` dá -1 (verificado).
+
 ## Key sources
 
 - [[wiki/sources/estruturas-de-dados-pratica-array-hashmap-fila-pilha-arvore]]
@@ -198,3 +206,5 @@ Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], `map` devolve um array
 - [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice (não muta, fim exclusivo) × splice (muta, devolve removidos)
 - [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: forEach, every e some
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: map e filter; buracos
+- [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: reduce e reduceRight
+- [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: indexOf, lastIndexOf e isArray
