@@ -16,6 +16,8 @@ EMBEDDING_MODEL = "text-embedding-3-small"
 EMBEDDING_DIMENSIONS = 1536
 
 CHUNK_SIZE_TOKENS = 500
+# results per search_wiki call (distinct pages). eval_search.py: hit@5 88%, hit@8 100% in production mode.
+SEARCH_TOP_K = 8
 CHUNK_OVERLAP_TOKENS = 50
 # Bump when chunking changes: it is part of the file hash, so every file gets re-ingested once.
 CHUNKING_VERSION = 2
