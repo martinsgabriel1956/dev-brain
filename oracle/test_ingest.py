@@ -113,4 +113,12 @@ assert {r["source"] for r in db.search(nothing, "outbox", 5)} == {"wiki/outbox.m
 assert {r["source"] for r in db.search(nothing, "outbox", 5, prefix="")} == {"wiki/outbox.md", "raw/transcricao.md"}
 assert db.sources_of(db.rank_vector(nothing, 50, "raw/")) == ["raw/transcricao.md"]
 
+# one result per page: a long page matching in every section must not take all k slots
+(wiki / "longa.md").write_text("# Longa\n" + "".join(f"\n## Seção {i}\n\nkappa kappa kappa, parte {i} do texto.\n" for i in range(4)))
+(wiki / "curta.md").write_text("# Curta\n\nmenciona kappa uma vez só, de passagem.")
+run()
+fused = db.fuse(db.rank_vector(nothing, 50, "wiki/"), db.rank_keyword("kappa", 50, "wiki/"))
+assert db.sources_of(fused[:2]) == ["wiki/longa.md", "wiki/longa.md"]  # the problem: chunk-level top 2
+assert [r["source"] for r in db.search(nothing, "kappa", 2)] == ["wiki/longa.md", "wiki/curta.md"]
+
 print("ok")
