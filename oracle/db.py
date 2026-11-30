@@ -19,6 +19,19 @@ create table if not exists sources (
     source text primary key,
     sha256 text not null
 );
+
+-- Learning Engine: one SM-2 card per wiki/concepts/<concept>.md. NOT derived from the repo:
+-- unlike documents/sources, this is the only table a re-ingest cannot rebuild, so back it up.
+create table if not exists reviews (
+    concept text primary key,
+    due text not null,               -- ISO date of the next review
+    interval_days real not null,
+    ease real not null,
+    reps integer not null,
+    last_grade integer not null,
+    last_reviewed text not null
+);
+create index if not exists reviews_due_idx on reviews (due);
 """
 
 _conn: sqlite3.Connection | None = None
