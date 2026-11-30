@@ -1,0 +1,60 @@
+---
+type: concept
+title: "Protótipos e cadeia de protótipos (JavaScript)"
+aliases: ["prototype", "Object.prototype", "cadeia de protótipos", "encadeamento de protótipos", "prototype chain", "herança prototípica", "prototypal inheritance", "Object.create", "__proto__", "Object.getPrototypeOf", "hasOwnProperty", "shadowing", "herança pai e filho"]
+date_created: 2026-11-27
+date_updated: 2026-11-27
+source_count: 3
+tags: [javascript, objetos, prototipo, heranca, object-create]
+skill: lang-dynamic
+status: stub
+---
+
+# Protótipos e cadeia de protótipos
+
+Todo objeto tem um link interno (`[[Prototype]]`) para outro objeto ou `null`. Ao ler uma propriedade que o objeto não tem, o motor procura no protótipo, depois no protótipo dele, até `null`: a **cadeia de protótipos**. Nada é copiado; é delegação na leitura. `[external]` https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain
+
+```js
+Object.getPrototypeOf({}) === Object.prototype       // true
+Object.getPrototypeOf([]) === Array.prototype        // true
+Object.getPrototypeOf(Array.prototype) === Object.prototype  // true
+Object.getPrototypeOf(Object.prototype)              // null: fim da cadeia
+Object.create({ a: 1 }).a                            // 1, herdado
+Object.create(null)                                  // sem protótipo: nem toString
+Object.create()                                      // TypeError: Object prototype may only be an Object or null: undefined
+```
+
+Verificado no Node 22.23.
+
+## Duas coisas com nome parecido
+
+- **`F.prototype`** é uma propriedade de funções construtoras: o objeto que vira protótipo das instâncias de `new F()`. `Object.prototype`, `Array.prototype`, `String.prototype`.
+- **O protótipo de um objeto** (`Object.getPrototypeOf(obj)`, ou o legado `obj.__proto__`) é o link interno. `({}).prototype` é `undefined`.
+
+## Armadilhas
+
+- `for...in` e o operador `in` enxergam a cadeia; `Object.keys` e `Object.hasOwn`, não ([[wiki/concepts/for-in-javascript]]).
+- Mexer em `Object.prototype` afeta todos os objetos: é o vetor de *prototype pollution* em merges de input do usuário `[skill: lang-dynamic]` (`references/nodejs-security.md`). `Object.create(null)` serve de dicionário sem chaves herdadas.
+- **Shadowing.** Atribuir `filho.x` cria `x` próprio no filho e esconde o do pai; o pai não muda. `delete filho.x` faz o herdado reaparecer.
+- **Próprias × herdadas:** `Object.hasOwn(obj, k)` (ES2022) ou `obj.hasOwnProperty(k)`, que não existe em `Object.create(null)`.
+- `class` (ES2015) é sintaxe sobre essa cadeia ([[wiki/concepts/programacao-orientada-a-objetos]]).
+
+## No JavaScript Ninja, semana 12, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-criacao-de-objetos]], o `Object.create` sem argumento dá o erro do protótipo e abre o assunto: "cada vez que você cria um objeto, ele herda do seu próprio protótipo", acessível por `Object.prototype`; Array, RegExp e os demais "herdam Object.prototype. [...] Isso se chama encadeamento de protótipos", e ele é "o pai [...] todos os objetos vão herdar dele". A aula mistura `Object.prototype` (o objeto no topo) com o protótipo de cada objeto e não cita `Object.create(null)`. Continua no vídeo seguinte, sobre `Object.create`.
+
+Relacionado: [[wiki/concepts/objetos-javascript]], [[wiki/concepts/wrapper-objects-javascript]] (autoboxing usa `String.prototype`).
+
+## No JavaScript Ninja, semana 12, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-object-create]], a cadeia na prática: `obj2 = Object.create(obj)` aparece vazio mas lê `obj2.x`; `obj.x = 2` aparece no filho, `obj2.x = 3` não muda o pai ("o objeto pai não muda [...] mas o objeto filho muda"); `obj3 = Object.create(obj2)` vê o que `obj2` muda. `Object.create({})` e o literal herdam `toString` de `Object.prototype`. `[external]` Atribuir no filho cria propriedade própria que esconde a do pai (*shadowing*), verificado; a aula descreve como "modificar o valor que herdou".
+
+## No JavaScript Ninja, semana 12, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], `isPrototypeOf` testa a cadeia: `obj.isPrototypeOf(obj3)` é verdadeiro mesmo sem herança direta, e `obj3.isPrototypeOf(obj4)` passa a ser depois de `Object.create(obj3)`. A aula erra ao dizer que "o protótipo é sempre o objeto principal": o de `obj3` é `obj2` (verificado), e `obj2.isPrototypeOf(obj3)` também dá `true`.
+
+## Key sources
+
+- [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: Object.create sem argumento, Object.prototype, encadeamento de protótipos
+- [[wiki/sources/javascript-ninja-object-create]]: JavaScript Ninja, semana 12, vídeo 02: Object.create(obj), pai × filho, cadeia de três, toString herdado, hasOwnProperty
+- [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: isPrototypeOf em qualquer elo; "protótipo é sempre o principal" é erro

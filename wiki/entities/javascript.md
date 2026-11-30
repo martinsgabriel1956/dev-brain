@@ -3,8 +3,8 @@ type: entity
 title: "JavaScript"
 aliases: ["JS", "Javascript"]
 date_created: 2026-11-16
-date_updated: 2026-11-27
-source_count: 55
+date_updated: 2026-11-30
+source_count: 59
 tags: [linguagem, javascript, ecmascript, frontend, backend, web]
 skill: lang-dynamic
 status: stub
@@ -177,6 +177,22 @@ Em [[wiki/sources/javascript-ninja-lacos-loops]], `do...while`, `for` e [[wiki/c
 
 Em [[wiki/sources/javascript-ninja-saltos]], [[wiki/concepts/break-e-continue-javascript|break e continue]] e o `return` como saltos.
 
+## No JavaScript Ninja, semana 12, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-criacao-de-objetos]], [[wiki/concepts/valor-e-referencia-javascript|referência de objetos]] e [[wiki/concepts/prototipos-javascript|cadeia de protótipos]].
+
+## No JavaScript Ninja, semana 12, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-object-create]], `Object.create`, [[wiki/concepts/prototipos-javascript|herança prototípica]] e `hasOwnProperty`.
+
+## No JavaScript Ninja, semana 12, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], `Object.keys`, `isPrototypeOf`, [[wiki/concepts/json|JSON]] e `push`/`pop`.
+
+## No JavaScript Ninja, semana 12, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], `Array.prototype.join`, `reverse` e `sort`, e quais deles mudam o array.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, módulo de JavaScript, aula 01: o que é JS e o que é ES6+
@@ -234,3 +250,7 @@ Em [[wiki/sources/javascript-ninja-saltos]], [[wiki/concepts/break-e-continue-ja
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: typeof
 - [[wiki/sources/javascript-ninja-lacos-loops]]: JavaScript Ninja, semana 11, vídeo 01: laços
 - [[wiki/sources/javascript-ninja-saltos]]: JavaScript Ninja, semana 11, vídeo 02: saltos
+- [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: criação de objetos
+- [[wiki/sources/javascript-ninja-object-create]]: JavaScript Ninja, semana 12, vídeo 02: Object.create
+- [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: métodos de objeto e JSON
+- [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: join, reverse e sort

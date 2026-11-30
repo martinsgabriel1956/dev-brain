@@ -3,8 +3,8 @@ type: concept
 title: "Efeito Colateral"
 aliases: ["side effect", "efeitos colaterais", "funções puras"]
 date_created: 2026-04-25
-date_updated: 2026-11-24
-source_count: 6
+date_updated: 2026-11-30
+source_count: 7
 tags: [efeito-colateral, software-design, clean-code, funcional]
 skill: tech-mentor-backend
 status: stub
@@ -65,8 +65,13 @@ Em [[wiki/sources/javascript-ninja-operadores-unarios]], o critério na escala d
 
 Em [[wiki/sources/javascript-ninja-metodos-de-objeto]], `pessoa.aniversario()` não devolve nada e muda `pessoa.idade`; `pessoa.nomeCompleto()` só devolve. O método com efeito altera o objeto compartilhado, visível por qualquer referência a ele.
 
+## No JavaScript Ninja, semana 12, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], o critério vai para os métodos de array: `join` "não modificou meu array", enquanto `reverse` e `sort` "têm efeito colateral" porque mudam "o array principal que você está aplicando esse método". `[external]` Como devolvem o próprio array, o efeito atinge toda referência a ele (verificado). `toSorted` e `toReversed` são as versões sem efeito.
+
 ## Key sources (adição 2026-11-03)
 
 - [[wiki/sources/cinco-design-patterns-strategy-observer-adapter-state-machine-retry-circuit-breaker]] — testar notificações exige não enviar e-mail de verdade ao cliente; Strategy com dependência injetada como solução
 - [[wiki/sources/javascript-ninja-operadores-unarios]]: JavaScript Ninja, semana 2, vídeo 02: -x puro × ++/-- com efeito
 - [[wiki/sources/javascript-ninja-metodos-de-objeto]]: JavaScript Ninja, semana 3, vídeo 02: aniversario com efeito × nomeCompleto puro
+- [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: reverse e sort com efeito × join sem

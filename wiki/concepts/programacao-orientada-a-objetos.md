@@ -3,8 +3,8 @@ type: concept
 title: "Programação Orientada a Objetos"
 aliases: ["POO", "OOP", "object-oriented programming", "orientação a objetos"]
 date_created: 2026-11-03
-date_updated: 2026-11-24
-source_count: 8
+date_updated: 2026-11-27
+source_count: 10
 tags: [poo, oop, paradigma, historia-do-software, encapsulamento, polimorfismo, heranca]
 skill: tech-mentor-backend
 status: draft
@@ -65,6 +65,14 @@ Em [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]], o objeto JavaSc
 
 Em [[wiki/sources/javascript-ninja-tipos-de-dados-e-objetos]], JavaScript aparece como linguagem orientada a objetos em que "tudo [...] a gente vai fazer [...] em cima de objetos", comparados aos "da vida real". `[external]` A OO do JavaScript é por protótipo e convive com o estilo funcional; os objetos da aula são literais, sem classe.
 
+## No JavaScript Ninja, semana 12, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-criacao-de-objetos]], "herança" aparece pela primeira vez no curso, como encadeamento de protótipos: Array, RegExp e String herdam de `Object.prototype` ([[wiki/concepts/prototipos-javascript]]). `[external]` É delegação na leitura, não cópia de classe.
+
+## No JavaScript Ninja, semana 12, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-object-create]], a herança vira "objeto pai" e "objeto filho": o filho vê o que o pai tem e muda, sem afetá-lo. `[external]` Sem classe: herda-se direto de um objeto vivo, via [[wiki/concepts/prototipos-javascript|protótipo]].
+
 ## Key sources
 
 - [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]] — história do paradigma e tese de que ele mudou de lugar na arquitetura
@@ -75,3 +83,5 @@ Em [[wiki/sources/javascript-ninja-tipos-de-dados-e-objetos]], JavaScript aparec
 - [[wiki/sources/frontpush-promises-resolve-reject-then-catch]]: FrontPUSH, JavaScript aula 15: Promise como classe instanciada
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: JavaScript Ninja, aula 01: objeto com propriedades e métodos, exemplo pessoa
 - [[wiki/sources/javascript-ninja-tipos-de-dados-e-objetos]]: JavaScript Ninja, semana 3, vídeo 01: "tudo em cima de objetos", objetos da vida real
+- [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: herança como encadeamento de protótipos
+- [[wiki/sources/javascript-ninja-object-create]]: JavaScript Ninja, semana 12, vídeo 02: herança pai/filho entre objetos, sem classe
