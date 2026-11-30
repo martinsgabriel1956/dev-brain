@@ -4,7 +4,7 @@ title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
 date_updated: 2026-11-27
-source_count: 32
+source_count: 35
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -91,6 +91,12 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-lacos-loops]]: vídeo 01, depois da revisão do desafio da semana 10 (a semana 11 é inferida). Laços: `while` testa antes, `do...while` executa uma vez antes; revisão do `for`; `for...in` e `in` em objeto. Anuncia os "saltos" para o vídeo seguinte.
 - [[wiki/sources/javascript-ninja-saltos]]: vídeo 02, saltos: `return` no meio da função (e o early return sem `else`), `break` no `switch` e no `for`, `continue` para pular volta e filtrar ímpares. Não anuncia o vídeo seguinte.
 
+## Semana 12
+
+- [[wiki/sources/javascript-ninja-criacao-de-objetos]]: vídeo 01, depois da revisão do desafio (a semana 12 é inferida). Objetos mutáveis e por referência; literal, `new Object()` e `Object.create`; `Object.prototype` e encadeamento de protótipos. Anuncia mais `Object.create` no vídeo seguinte.
+- [[wiki/sources/javascript-ninja-object-create]]: vídeo 02, `Object.create(obj)`: o novo objeto herda de `obj`; pai muda e o filho vê, filho muda e o pai não; cadeia de três; `for...in` lista as herdadas e `hasOwnProperty` filtra. Não anuncia o vídeo seguinte.
+- [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: vídeo 03, `Object.keys` e `isPrototypeOf`; `JSON.stringify` e `JSON.parse`; depois arrays: índice com buracos, `push` e `pop`. Anuncia mais arrays para o vídeo seguinte.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -126,3 +132,6 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-typeof]]: semana 10, vídeo 02: typeof; validação de argumentos
 - [[wiki/sources/javascript-ninja-lacos-loops]]: semana 11, vídeo 01: do...while, for e for...in
 - [[wiki/sources/javascript-ninja-saltos]]: semana 11, vídeo 02: return, break e continue
+- [[wiki/sources/javascript-ninja-criacao-de-objetos]]: semana 12, vídeo 01: objetos mutáveis, referência, Object.prototype
+- [[wiki/sources/javascript-ninja-object-create]]: semana 12, vídeo 02: Object.create, herança, hasOwnProperty
+- [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: semana 12, vídeo 03: Object.keys, isPrototypeOf, JSON, push e pop

@@ -3,8 +3,8 @@ type: concept
 title: "Herança vs. Composição"
 aliases: ["composição sobre herança", "acoplamento por herança"]
 date_created: 2026-10-05
-date_updated: 2026-11-03
-source_count: 2
+date_updated: 2026-11-27
+source_count: 3
 tags: [heranca, composicao, oop, acoplamento, testes]
 skill: tech-mentor-testing
 status: draft
@@ -24,7 +24,12 @@ Ver [[wiki/concepts/acoplamento-que-impede-teste-unitario]], [[wiki/concepts/go-
 
 [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]] trata a herança como conceito que perdeu relevância com o amadurecimento do paradigma, citando a recomendação da [[wiki/entities/gang-of-four|Gang of Four]] de preferir composição. [external] [[wiki/entities/alan-kay|Alan Kay]] também a deixou de fora como recurso embutido, em [e-mail de 2003](https://userpage.fu-berlin.de/~ram/pub/pub_jf47ht81Ht/doc_kay_oop_en): a desconfiança é quase tão antiga quanto o termo.
 
+## No JavaScript Ninja, semana 12, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-object-create]], herança no estilo do JavaScript: sem classe, `Object.create(pai)` liga um objeto a outro, e mudar o pai muda o que os filhos leem. É o acoplamento da herança em escala de objeto ([[wiki/concepts/prototipos-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/tres-tipos-de-acoplamento-que-impedem-teste-unitario-andre-casciotti]]
 - [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]] — herança como conceito que perdeu relevância com o amadurecimento da POO
+- [[wiki/sources/javascript-ninja-object-create]]: JavaScript Ninja, semana 12, vídeo 02: herança prototípica com Object.create

@@ -1,0 +1,52 @@
+---
+type: concept
+title: "Valor e referência em JavaScript"
+aliases: ["passagem por referência", "manipulado por referência", "call by sharing", "cópia de objeto", "referência de objeto", "cópia rasa", "shallow copy", "deep copy", "structuredClone"]
+date_created: 2026-11-27
+date_updated: 2026-11-27
+source_count: 3
+tags: [javascript, objetos, referencia, mutabilidade, copia, igualdade]
+skill: lang-dynamic
+status: stub
+---
+
+# Valor e referência em JavaScript
+
+Primitivos (`string`, `number`, `boolean`...) são valores imutáveis. Objetos (inclusive arrays e funções) são acessados por referência: a variável aponta para o objeto, e atribuir copia o ponteiro, não o objeto ([[wiki/concepts/tipos-primitivos-javascript]], [[wiki/concepts/objetos-javascript]]). `[external]` https://developer.mozilla.org/en-US/docs/Glossary/Primitive
+
+```js
+var obj  = { prop1: 'prop1', prop2: 'prop2' }
+var obj2 = { prop1: 'prop1', prop2: 'prop2' }
+obj === obj2          // false: dois objetos na memória
+var objCopy = obj
+objCopy === obj       // true: a mesma referência
+objCopy.prop1 = 'x'
+obj.prop1             // 'x'
+```
+
+## Consequências
+
+- **Igualdade compara identidade.** `==` e `===` entre objetos só dão `true` se for o mesmo objeto; conteúdo igual não basta ([[wiki/concepts/igualdade-javascript]]).
+- **Atribuir não copia.** Para copiar: `{ ...obj }` ou `Object.assign({}, obj)` (rasa: objetos aninhados continuam compartilhados) e `structuredClone(obj)` (profunda) `[external]`.
+- **Função recebe a referência por valor** (*call by sharing*). Mutar o parâmetro muda o objeto de fora; reatribuir o parâmetro, não (`o.x = 1; o = {}` deixa o de fora com `x`, verificado no Node 22).
+- **`const` não congela.** Trava a variável, não o objeto; para isso, `Object.freeze` (raso) ([[wiki/concepts/imutabilidade]]).
+
+## No JavaScript Ninja, semana 12, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-criacao-de-objetos]], "os objetos [...] são mutáveis, eles são manipulados por referência": `obj === obj2` é falso ("dois objetos diferentes criados na memória"); `objCopy = obj` "não tem uma cópia [...] simplesmente tem uma referência do mesmo objeto", e mudar `objCopy.prop1` muda `obj`. A aula não distingue isso de passagem por referência nem mostra como copiar.
+
+Relacionado: [[wiki/sources/javascript-ninja-parametros-de-funcoes-como-arrays-e-objetos]] (objeto como argumento é a mesma referência), [[wiki/concepts/pitfalls-de-linguagem]].
+
+## No JavaScript Ninja, semana 12, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-object-create]], "o Object.create [...] cria um novo objeto. Não é uma [...] referência para o objeto". Meia verdade: `obj2 !== obj`, mas o protótipo de `obj2` é uma referência a `obj` (verificado), e por isso a mudança no pai aparece no filho. Nada é copiado.
+
+## No JavaScript Ninja, semana 12, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], `JSON.parse(JSON.stringify(obj))` devolve outro objeto (`=== obj` é falso, verificado). `[external]` Serve de cópia profunda só para dados JSON; `structuredClone` cobre `Date`, `Map` e ciclos ([[wiki/concepts/json]]).
+
+## Key sources
+
+- [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: objetos manipulados por referência; obj === obj2 falso, objCopy === obj verdadeiro
+- [[wiki/sources/javascript-ninja-object-create]]: JavaScript Ninja, semana 12, vídeo 02: Object.create não copia; o protótipo é uma referência
+- [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: JSON ida e volta como cópia

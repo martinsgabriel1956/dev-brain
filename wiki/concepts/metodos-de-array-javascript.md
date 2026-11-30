@@ -3,8 +3,8 @@ type: concept
 title: "Métodos de array em JavaScript (forEach, map, filter, reduce...)"
 aliases: ["forEach", "map", "filter", "reduce", "find", "some", "every", "métodos de array", "array methods", "pop", "push"]
 date_created: 2026-11-16
-date_updated: 2026-11-25
-source_count: 6
+date_updated: 2026-11-27
+source_count: 7
 tags: [javascript, array, foreach, map, filter, reduce, callback, imutabilidade]
 skill: lang-dynamic
 status: stub
@@ -62,6 +62,10 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o primeiro m
 
 Em [[wiki/sources/javascript-ninja-programacao-funcional-parte-3]], o curso mostra função como parâmetro com uma `showFunction` própria, antes dos métodos de array que usam isso. `[external]` `map`, `filter`, `forEach` e `reduce` são funções de ordem superior: `[1, 2, 3].map(function dobro(x) { return x * 2 })` dá `[2, 4, 6]` (verificado) ([[wiki/concepts/funcao-de-ordem-superior]]).
 
+## No JavaScript Ninja, semana 12, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], `push` "coloca no final" e `pop` "remove do final" e "vai retornar o item que ele está removendo" (`var last = array.pop()`). `[external]` `push` devolve o novo `length`, não o array (verificado), e `pop` num array vazio dá `undefined`; os dois mutam no lugar.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-arrays-e-iteracoes-foreach-map-javascript]]: FrontPUSH, JavaScript aula 07: forEach, map e a diferença entre os dois
@@ -70,3 +74,4 @@ Em [[wiki/sources/javascript-ninja-programacao-funcional-parte-3]], o curso most
 - [[wiki/sources/javascript-ninja-arrays-propriedade-length]]: JavaScript Ninja, semana 7, vídeo 02: anuncia os métodos de array
 - [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]]: JavaScript Ninja, semana 7, vídeo 03: push adiciona no fim e devolve o length
 - [[wiki/sources/javascript-ninja-programacao-funcional-parte-3]]: JavaScript Ninja, semana 8, vídeo 04: função como parâmetro antes de map/filter
+- [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: push e pop; o que cada um devolve

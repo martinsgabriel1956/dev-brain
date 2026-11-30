@@ -4,7 +4,7 @@ title: "Array"
 aliases: ["vetor", "lista indexada", "indexed array"]
 date_created: 2026-06-01
 date_updated: 2026-11-27
-source_count: 29
+source_count: 30
 tags: [cs-fundamentals, estruturas-de-dados, array, performance, big-o]
 skill: cs-fundamentals
 status: draft
@@ -137,6 +137,10 @@ Em [[wiki/sources/javascript-ninja-lacos-loops]], o acesso `car[prop]` é chamad
 
 Em [[wiki/sources/javascript-ninja-saltos]], `for (var i = 0; i < array.length; i++)` num array de dez itens, com `break` para sair cedo ("você não precisa testar todos") e `continue` para pular um índice. A demo imprime `i`, não `array[i]`. Num `forEach`, `break` é `SyntaxError` e `return` só pula a volta (verificado); para parar cedo, `some` ou `find`.
 
+## No JavaScript Ninja, semana 12, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], `arr[12] = 12` num array de três itens cria "espaços em branco": `length` 13 e nove buracos (`<9 empty items>`, `11 in arr` falso, verificado), um *array esparso* `[external]`. Para o fim, `push`; `pop` tira o último e devolve o item ([[wiki/concepts/metodos-de-array-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/estruturas-de-dados-pratica-array-hashmap-fila-pilha-arvore]]
@@ -168,3 +172,4 @@ Em [[wiki/sources/javascript-ninja-saltos]], `for (var i = 0; i < array.length; 
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: typeof de array é object; Array.isArray
 - [[wiki/sources/javascript-ninja-lacos-loops]]: JavaScript Ninja, semana 11, vídeo 01: "formato de array" para car[prop]; for...in não serve para array
 - [[wiki/sources/javascript-ninja-saltos]]: JavaScript Ninja, semana 11, vídeo 02: for com length e break; sem break no forEach
+- [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: atribuição por índice cria buracos; push e pop

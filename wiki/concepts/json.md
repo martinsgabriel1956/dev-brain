@@ -1,10 +1,10 @@
 ---
 type: concept
 title: "JSON (JavaScript Object Notation)"
-aliases: ["JSON", "JavaScript Object Notation", "res.json()"]
+aliases: ["JSON", "JavaScript Object Notation", "res.json()", "JSON.stringify", "JSON.parse"]
 date_created: 2026-11-16
-date_updated: 2026-11-17
-source_count: 20
+date_updated: 2026-11-27
+source_count: 21
 tags: [json, javascript, api, formato-de-dados]
 skill: tech-mentor-frontend
 status: stub
@@ -74,6 +74,10 @@ Em [[wiki/sources/frontpush-promises-resolve-reject-then-catch]], o `resolve` re
 
 Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], o `JSON.parse` some: o Axios converte o corpo sozinho e entrega em `response.data`.
 
+## No JavaScript Ninja, semana 12, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], [[wiki/entities/fernando-daciuk|Fernando Daciuk]] apresenta o JSON como "a notação de objeto JavaScript": `JSON.stringify(obj)` cria "uma string [...] no padrão JSON" sem mudar o objeto, e `JSON.parse` volta para objeto. Promete os tipos que ele "não parseia" para depois. `[external]` Verificado no Node 22: `undefined` e funções somem, `NaN`/`Infinity` viram `null`, `Date` vira string, ciclo e `BigInt` dão `TypeError`, propriedades herdadas não entram; `JSON.parse(JSON.stringify(x))` é cópia profunda com essas perdas.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-2-media-queries-formulario-javascript-ecoleta]]: JSON x objeto JavaScript, resposta do IBGE
@@ -96,3 +100,4 @@ Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], o `JSON.par
 - [[wiki/sources/frontpush-o-que-preciso-saber-de-javascript-antes-do-react]]: FrontPUSH, React aula 02: o padrão comum a "várias APIs múltiplas"
 - [[wiki/sources/frontpush-spa-metodos-tradicional-vs-spa-json-api-multiplos-clientes]]: FrontPUSH, React aula 04: "o JSON todos entendem": só a informação, ~5 KB, para web, iOS e Android
 - [[wiki/sources/frontpush-spa-componentes-estrutura-app-js-componentizacao]]: FrontPUSH, React aula 05: "JSON com API fornecendo múltiplos clientes" como base da SPA
+- [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: stringify e parse; o que o JSON perde

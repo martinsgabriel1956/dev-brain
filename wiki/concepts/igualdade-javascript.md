@@ -4,7 +4,7 @@ title: "Igualdade em JavaScript (== x ===)"
 aliases: ["==", "===", "igualdade estrita", "igualdade abstrata", "comparação em JavaScript"]
 date_created: 2026-11-16
 date_updated: 2026-11-27
-source_count: 16
+source_count: 18
 tags: [javascript, tipos, coercao, lang-dynamic]
 skill: tech-mentor-frontend
 status: stub
@@ -82,6 +82,14 @@ Em [[wiki/sources/javascript-ninja-wrapper-objects]], `new String('Daciuk')` é 
 
 Em [[wiki/sources/javascript-ninja-typeof]], "para testar explicitamente pelo valor null [...] o operador de igualdade estrito": `num1 === null`. É o teste que o [[wiki/concepts/typeof-javascript|typeof]] não consegue fazer.
 
+## No JavaScript Ninja, semana 12, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-criacao-de-objetos]], dois literais com as mesmas propriedades e valores dão falso na comparação, "dois objetos diferentes criados na memória"; `objCopy = obj` dá verdadeiro, porque é a mesma referência ([[wiki/concepts/valor-e-referencia-javascript]]). Vale para `==` e `===` (verificado).
+
+## No JavaScript Ninja, semana 12, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-object-create]], `obj3 === obj2` é falso: "são três objetos diferentes", mesmo com `obj3` herdando de `obj2` (verificado, também com `==`).
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-3-itens-de-coleta-modal-pagina-de-resultados-ecoleta]]: `==` e `!=` em findIndex/filter; "tanto faz" (impreciso)
@@ -100,3 +108,5 @@ Em [[wiki/sources/javascript-ninja-typeof]], "para testar explicitamente pelo va
 - [[wiki/sources/javascript-ninja-estrutura-de-repeticao-while]]: JavaScript Ninja, semana 6, vídeo 02: 0 == false, 0 !== false
 - [[wiki/sources/javascript-ninja-wrapper-objects]]: JavaScript Ninja, semana 10, vídeo 01: wrapper == primitivo, mas !==
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: === null no lugar de typeof
+- [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: obj === obj2 falso; mesma referência verdadeiro
+- [[wiki/sources/javascript-ninja-object-create]]: JavaScript Ninja, semana 12, vídeo 02: objeto e o que herda dele não são iguais

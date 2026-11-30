@@ -4,7 +4,7 @@ title: "Tipos Primitivos em JavaScript"
 aliases: ["8 tipos de javascript", "typeof javascript", "primitive types javascript", "Object.prototype.toString"]
 date_created: 2026-07-10
 date_updated: 2026-11-27
-source_count: 21
+source_count: 22
 tags: [javascript, tipagem, type-checking, fundamentos]
 skill: lang-dynamic
 status: draft
@@ -125,6 +125,10 @@ Em [[wiki/sources/javascript-ninja-wrapper-objects]], primitivos "não são obje
 
 Em [[wiki/sources/javascript-ninja-typeof]], o [[wiki/concepts/typeof-javascript|typeof]] é apresentado como a forma de testar o tipo de um valor: confiável para "número, string e Boolean", falho para objetos (array e `null` dão `'object'`). A aula mostra seis dos oito resultados; faltam `symbol` e `bigint`.
 
+## No JavaScript Ninja, semana 12, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-criacao-de-objetos]], o contraste com objeto: a string "Fernando" é "um valor literal, eu não consigo modificá-lo". `[external]` `name[0] = 'X'` não muda nada, e `toUpperCase()` devolve outra string (verificado) ([[wiki/concepts/valor-e-referencia-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/8-tipos-de-javascript]]
@@ -148,3 +152,4 @@ Em [[wiki/sources/javascript-ninja-typeof]], o [[wiki/concepts/typeof-javascript
 - [[wiki/sources/javascript-ninja-retorno-de-funcoes-com-arrays-e-objetos]]: JavaScript Ninja, semana 5, vídeo 01: primitivos como os retornos usados até ali; faltam symbol e bigint
 - [[wiki/sources/javascript-ninja-wrapper-objects]]: JavaScript Ninja, semana 10, vídeo 01: primitivo sem propriedades; wrapper explica o length
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: typeof confiável só para primitivos
+- [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: string imutável × objeto mutável

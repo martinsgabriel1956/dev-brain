@@ -4,7 +4,7 @@ title: "Pitfalls de Linguagem"
 aliases: ["language pitfalls", "armadilhas de linguagem", "gotchas", "bad parts"]
 date_created: 2026-04-22
 date_updated: 2026-11-27
-source_count: 15
+source_count: 18
 tags: [javascript, typescript, linguagem, qualidade, anti-pattern]
 skill: tech-mentor-leadership
 status: stable
@@ -115,6 +115,18 @@ Em [[wiki/sources/javascript-ninja-lacos-loops]], o [[wiki/concepts/for-in-javas
 
 Em [[wiki/sources/javascript-ninja-saltos]], dois furos fora da aula (verificados): `continue` antes do incremento num `while` é loop infinito, e `break` dentro de `forEach` é `SyntaxError`. Ver [[wiki/concepts/break-e-continue-javascript|break e continue]].
 
+## No JavaScript Ninja, semana 12, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-criacao-de-objetos]], dois objetos iguais não são `===`, e `objCopy = obj` não copia: mudar um muda o outro ([[wiki/concepts/valor-e-referencia-javascript]]). `Object.create()` sem argumento é `TypeError`.
+
+## No JavaScript Ninja, semana 12, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-object-create]], `for...in` lista as propriedades herdadas, e o filtro `obj.hasOwnProperty(prop)` quebra em `Object.create(null)` (`TypeError`, verificado) `[external]`; `Object.hasOwn` evita. Mudar o pai muda o que todos os filhos leem.
+
+## No JavaScript Ninja, semana 12, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], três surpresas: `arr[12] = 12` cria buracos (que `forEach` pula), `push` devolve o `length` e não o array, e `JSON.stringify` descarta `undefined`, funções e herdadas sem avisar (verificado).
+
 ## Key Sources
 
 - [[wiki/sources/principio-da-inversao-programador]]
@@ -132,3 +144,6 @@ Em [[wiki/sources/javascript-ninja-saltos]], dois furos fora da aula (verificado
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: typeof null, typeof [], typeof NaN, {} + []
 - [[wiki/sources/javascript-ninja-lacos-loops]]: JavaScript Ninja, semana 11, vídeo 01: for...in com herdadas e em array; in vê o protótipo
 - [[wiki/sources/javascript-ninja-saltos]]: JavaScript Ninja, semana 11, vídeo 02: continue no while, break no forEach
+- [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: igualdade por identidade; atribuição não copia
+- [[wiki/sources/javascript-ninja-object-create]]: JavaScript Ninja, semana 12, vídeo 02: for...in com herdadas; hasOwnProperty em objeto sem protótipo
+- [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: array esparso, retorno do push, perdas do JSON

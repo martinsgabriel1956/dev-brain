@@ -4,7 +4,7 @@ title: "Objetos em JavaScript (literal, this e protótipo)"
 aliases: ["objeto", "object literal", "objeto literal", "this", "protótipo", "prototype chain", "cadeia de protótipos", "method shorthand", "autoboxing"]
 date_created: 2026-11-16
 date_updated: 2026-11-27
-source_count: 27
+source_count: 30
 tags: [javascript, objetos, this, prototipo, metodos, es6]
 skill: lang-dynamic
 status: stub
@@ -32,7 +32,7 @@ Dentro de um método chamado como `obj.metodo()`, `this` é `obj`. O valor depen
 
 ## Protótipo
 
-Todo objeto aponta para outro, o seu protótipo, de onde herda propriedades. `{}` herda de `Object.prototype` (`toString`, `hasOwnProperty`); arrays, de `Array.prototype` (`map`, `filter`). Primitivos não são objetos, mas `'abc'.length` e `(26).toFixed(1)` funcionam porque o motor embrulha o valor num objeto temporário (`String`, `Number`) que usa `String.prototype` ou `Number.prototype` (*autoboxing*). `class` (ES2015) é sintaxe sobre essa cadeia ([[wiki/concepts/programacao-orientada-a-objetos]]).
+Todo objeto aponta para outro, o seu protótipo, de onde herda propriedades. `{}` herda de `Object.prototype` (`toString`, `hasOwnProperty`); arrays, de `Array.prototype` (`map`, `filter`). Primitivos não são objetos, mas `'abc'.length` e `(26).toFixed(1)` funcionam porque o motor embrulha o valor num objeto temporário (`String`, `Number`) que usa `String.prototype` ou `Number.prototype` (*autoboxing*). `class` (ES2015) é sintaxe sobre essa cadeia ([[wiki/concepts/programacao-orientada-a-objetos]]). Detalhe em [[wiki/concepts/prototipos-javascript]]; atribuição e igualdade por referência em [[wiki/concepts/valor-e-referencia-javascript]].
 
 ## Vários objetos do mesmo formato
 
@@ -137,6 +137,18 @@ Em [[wiki/sources/javascript-ninja-typeof]], "qualquer outro objeto que não sej
 
 Em [[wiki/sources/javascript-ninja-lacos-loops]], o [[wiki/concepts/for-in-javascript|for...in]] percorre as propriedades de um carro (`brand`, `model`, `year`) e o operador `in` testa se uma existe (`2 in car` é falso). Os dois enxergam o protótipo: `'toString' in car` é `true` (verificado), o que a aula não comenta.
 
+## No JavaScript Ninja, semana 12, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-criacao-de-objetos]], os objetos são "mutáveis" (mudar, `delete` e recriar propriedade) e "manipulados por referência" ([[wiki/concepts/valor-e-referencia-javascript]]). Três formas de criar: literal, `new Object()` ("exatamente a mesma coisa") e `Object.create`, que sem argumento dá `TypeError` e leva ao protótipo: todo objeto herda de `Object.prototype`, "o pai" ([[wiki/concepts/prototipos-javascript]]). `[external]` Exceção: `Object.create(null)`.
+
+## No JavaScript Ninja, semana 12, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-object-create]], `Object.create(obj)` cria um objeto que herda de `obj` ([[wiki/concepts/prototipos-javascript]]); `hasOwnProperty` separa as propriedades próprias das herdadas, e `toString` vem de `Object.prototype` até para o literal.
+
+## No JavaScript Ninja, semana 12, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], dois métodos de objeto: `Object.keys(obj)` devolve as chaves num array (e `.length` conta), e `isPrototypeOf` testa a herança ([[wiki/concepts/prototipos-javascript]]). Depois, `JSON.stringify` e `JSON.parse` ([[wiki/concepts/json]]). `[external]` `Object.keys` e `JSON.stringify` só veem as propriedades próprias (verificado).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-objetos-javascript-atributos-metodos-this]]: FrontPUSH, JavaScript aula 05: literal, ponto, this, method shorthand, mutação, "filho de outro objeto"
@@ -166,3 +178,6 @@ Em [[wiki/sources/javascript-ninja-lacos-loops]], o [[wiki/concepts/for-in-javas
 - [[wiki/sources/javascript-ninja-wrapper-objects]]: JavaScript Ninja, semana 10, vídeo 01: objeto = propriedades e métodos; construtores com new
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: typeof de objeto, array e null é object
 - [[wiki/sources/javascript-ninja-lacos-loops]]: JavaScript Ninja, semana 11, vídeo 01: for...in nas propriedades; operador in
+- [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: mutáveis e por referência; literal, new Object e Object.create; Object.prototype
+- [[wiki/sources/javascript-ninja-object-create]]: JavaScript Ninja, semana 12, vídeo 02: Object.create; próprias × herdadas
+- [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: Object.keys, isPrototypeOf, JSON
