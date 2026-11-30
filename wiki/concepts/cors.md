@@ -3,8 +3,8 @@ type: concept
 title: "CORS"
 aliases: ["cross-origin resource sharing", "erro de cors"]
 date_created: 2026-09-30
-date_updated: 2026-11-16
-source_count: 5
+date_updated: 2026-11-30
+source_count: 6
 tags: [cors, navegador, seguranca, http, origem]
 skill: tech-mentor-networking
 status: stub
@@ -30,9 +30,14 @@ Em [[wiki/sources/frontpush-api-e-protocolo-http-metodos-get-post-put-delete]], 
 
 Em [[wiki/sources/frontpush-modules-js-import-export-default]], o ESM no navegador "precisa estar rodando em um servidorzinho" (Live Server). O motivo é o CORS: scripts módulo são buscados com as regras de CORS, e a página aberta por `file://` tem origem `null`.
 
+## Com Cookies, `*` Não Serve
+
+Em [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]], `origin: '*'` no `@elysiajs/cors` não destrava o login com sessão. `[external]` O navegador recusa `*` em requisição com credenciais ([MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS/Errors/CORSNotSupportingCredentials)). Depois de resolvido o CORS, ainda falta o `trustedOrigins` do Better Auth, que é outra camada ([[wiki/concepts/csrf]]).
+
 ## Key sources
 - [[wiki/sources/requisicao-http-anatomia-metodos-headers-body-status-code-middleware]] — CORS como política do navegador e correção no servidor
 - [[wiki/sources/nlw-1-diego-fernandes-dia-2-back-end-express-knex-sqlite-ecoleta]]: cors() no Express; não é controle de acesso
 - [[wiki/sources/nlw-2-diego-fernandes-dia-2-api-rest-node-express-knex-proffy]]: NLW #2, Diego, dia 2: cors() para o front em :3000
 - [[wiki/sources/frontpush-api-e-protocolo-http-metodos-get-post-put-delete]]: FrontPUSH, JavaScript aula 13: CORS mal definido ("requisição dentro de requisição")
 - [[wiki/sources/frontpush-modules-js-import-export-default]]: FrontPUSH, JavaScript aula 17: módulos exigem servidor por causa do CORS
+- [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: `*` + credentials; CORS × `trustedOrigins`

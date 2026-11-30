@@ -3,8 +3,8 @@ type: concept
 title: "Identity Provider e Terceirização de Autenticação"
 aliases: ["identity provider", "auth as a service", "Clerk", "Auth0", "Cognito", "Better Auth"]
 date_created: 2026-08-26
-date_updated: 2026-08-26
-source_count: 1
+date_updated: 2026-11-30
+source_count: 2
 tags: [segurança, autenticação, identity-provider, clerk, auth0, cognito, better-auth, passwordless]
 skill: tech-mentor-security
 status: stub
@@ -35,6 +35,11 @@ Quanto mais alto na escada, menos controle e maior dependência de um fornecedor
 - [[wiki/concepts/oauth2]] / [[wiki/concepts/openid-connect]] — mecanismo por trás do login social no nível 4
 - [[wiki/concepts/federated-identity]] — mesma lógica de terceirização de confiança, em contexto corporativo/B2B
 
+## Nível 2 na Prática
+
+Em [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]], o Better Auth ganha página própria ([[wiki/entities/better-auth]]). Ele é posicionado como alternativa a Clerk e Auth0 e reúne login social, passkeys, OTP, 2FA, RBAC, organizações e pagamentos em plugins. O custo do nível 2 aparece na demo: configurar CORS e as origens confiáveis fica a cargo de quem usa.
+
 ## Key Sources
 
 - [[wiki/sources/armazenamento-seguro-de-senhas-hash-salt-pepper-galego]]
+- [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: Better Auth como nível 2, na prática

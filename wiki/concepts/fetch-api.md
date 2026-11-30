@@ -3,8 +3,8 @@ type: concept
 title: "Fetch API"
 aliases: ["fetch", "fetch()", "window.fetch"]
 date_created: 2026-11-16
-date_updated: 2026-11-16
-source_count: 9
+date_updated: 2026-11-30
+source_count: 10
 tags: [frontend, javascript, fetch-api, http, promise, json]
 skill: tech-mentor-frontend
 status: stub
@@ -38,6 +38,10 @@ Em [[wiki/sources/frontpush-promises-resolve-reject-then-catch]], a Promise é c
 
 Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], o Axios é vendido como "mais enxuto" que o XHR à mão. O fetch nativo também cabe em uma linha; o que o Axios acrescenta é rejeitar em 4xx/5xx, o JSON automático, os interceptors e a `baseURL`.
 
+## `credentials: 'include'`
+
+Por padrão o `fetch` não manda cookies para outra origem. Com `credentials: 'include'`, manda, e assim a sessão do Better Auth chega à API em `:3333`. Ver [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]].
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-2-media-queries-formulario-javascript-ecoleta]]: estados e municípios do IBGE com fetch + then
@@ -49,3 +53,4 @@ Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], o Axios é 
 - [[wiki/sources/frontpush-ajax-xmlhttprequest-open-send-readystate]]: FrontPUSH, JavaScript aula 14: XHR, o antecessor do fetch
 - [[wiki/sources/frontpush-promises-resolve-reject-then-catch]]: FrontPUSH, JavaScript aula 15: Promise manual × fetch
 - [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]]: FrontPUSH, JavaScript aula 16: Axios × fetch
+- [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: `credentials: 'include'` para mandar o cookie de sessão

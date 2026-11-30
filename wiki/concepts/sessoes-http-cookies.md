@@ -3,8 +3,8 @@ type: concept
 title: "Sessões HTTP e Cookies"
 aliases: ["sessão HTTP", "session ID", "cookie de sessão", "sessão stateful"]
 date_created: 2026-07-27
-date_updated: 2026-11-03
-source_count: 11
+date_updated: 2026-11-30
+source_count: 12
 tags: [sessao, cookie, autenticacao, stateless, http, seguranca]
 skill: tech-mentor-security
 status: draft
@@ -73,6 +73,10 @@ Redis é o padrão de produção justamente por resolver o caso de múltiplos se
 
 [[wiki/sources/omxterm-terminal-web-pty-websocket-ssh-deploy-docker-traefik-otavio-miranda]] demonstra três cookies de sessão (`device-token`, `session-id`, `session-token`) com `HttpOnly`, `Secure` e `SameSite=Strict`, que somem ao fechar o navegador; o WebSocket, por ser stateful, autentica por [[wiki/concepts/ticket-de-uso-unico-websocket|ticket de uso único]] em vez de cookie, evitando [[wiki/concepts/cross-site-websocket-hijacking]] e [[wiki/concepts/csrf]].
 
+## Envio Entre Origens Não É Automático
+
+Em [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]], o cookie do [[wiki/entities/better-auth|Better Auth]] é descrito como enviado "automaticamente". Numa SPA em outra origem, porém, o `fetch` só manda o cookie com `credentials: 'include'`, e o servidor precisa responder com a origem explícita e `Access-Control-Allow-Credentials: true`. No SSR, quem repassa os cookies é o servidor.
+
 ## Key Sources
 
 - [[wiki/sources/omxterm-terminal-web-pty-websocket-ssh-deploy-docker-traefik-otavio-miranda]] — cookies HttpOnly/Secure/SameSite=Strict + WebSocket via ticket
@@ -86,3 +90,4 @@ Redis é o padrão de produção justamente por resolver o caso de múltiplos se
 - [[wiki/sources/historia-do-captcha-do-teste-de-turing-ao-turnstile]] — idade do cookie como sinal do [[wiki/concepts/recaptcha]]: cookie maduro (>9 dias) garantia passar; geração massiva de cookies por um IP
 - [[wiki/sources/requisicao-http-anatomia-metodos-headers-body-status-code-middleware]] — `Cookie` como header de sessão entre os metadados da requisição (ver [[wiki/concepts/http-headers]])
 - [[wiki/sources/csrf-cross-site-request-forgery]] — o envio automático de cookies como peça central do CSRF
+- [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: cookie do Better Auth; `credentials: 'include'` em SPA de outra origem

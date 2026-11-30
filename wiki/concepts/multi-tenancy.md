@@ -3,8 +3,8 @@ type: concept
 title: "Multi-tenancy"
 aliases: ["multi-tenancy", "multitenancy", "tenant isolation", "saas isolation"]
 date_created: 2026-04-22
-date_updated: 2026-11-16
-source_count: 3
+date_updated: 2026-11-30
+source_count: 4
 tags: [system-design, saas, isolamento, postgresql, rls, gdpr, migrations, arquitetura]
 skill: tech-mentor-system-design
 status: stable
@@ -159,3 +159,4 @@ Em [[wiki/sources/jstack-http-e-apis-rest]], o exemplo de custom header é `X-Or
 - [[wiki/sources/mainframe-as-a-service-casas-bahia-sulamerica-kyndryl]] — multitenância de infra: LPARs de um mesmo mainframe para clientes distintos
 - [[wiki/sources/multi-tenancy]]
 - [[wiki/sources/jstack-http-e-apis-rest]]: X-Org-ID para escolher a organização; validar no servidor
+- [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: plugin de organizações do Better Auth: organização ativa, membros, `OrganizationSwitcher`

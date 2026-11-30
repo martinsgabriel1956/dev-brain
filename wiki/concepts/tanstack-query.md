@@ -3,8 +3,8 @@ type: concept
 title: "TanStack Query"
 aliases: ["React Query", "react-query", "tanstack-query", "@tanstack/react-query"]
 date_created: 2026-04-22
-date_updated: 2026-11-10
-source_count: 3
+date_updated: 2026-11-30
+source_count: 4
 tags: [tanstack-query, server-state, cache, frontend, react]
 skill: tech-mentor-frontend
 status: stable
@@ -79,6 +79,10 @@ gcTime    → quanto tempo o dado fica no cache após não ter consumidores
 
 Com dado stale, nova montagem da query refaz a busca. Em interfaces de expandir e recolher, cada abertura pode voltar ao servidor, o que reduz a economia do lazy; `staleTime` controla isso. Ver [[wiki/concepts/lazy-vs-eager-loading]] e [[wiki/sources/lazy-load-eager-load-economia-dados-react-trpc]].
 
+## Query Autenticada por Cookie
+
+Num `queryFn` com `fetch`, a sessão em cookie só chega a uma API de outra origem com `credentials: 'include'`. Sem isso, a resposta é unauthorized. Ver [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]].
+
 ## Key Sources
 
 - [[wiki/sources/tanstack-query-tudo-que-voce-precisa-saber]]
@@ -87,3 +91,4 @@ Com dado stale, nova montagem da query refaz a busca. Em interfaces de expandir 
 ## Key sources (adição 2026-11-10)
 
 - [[wiki/sources/lazy-load-eager-load-economia-dados-react-trpc]] — recarga ao abrir e fechar um componente, via tRPC
+- [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: `useQuery` com `fetch` + `credentials: 'include'`

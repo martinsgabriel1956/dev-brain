@@ -3,8 +3,8 @@ type: concept
 title: "Stateless"
 aliases: ["servidor stateless", "sem estado", "stateless server", "stateless architecture"]
 date_created: 2026-06-26
-date_updated: 2026-10-30
-source_count: 8
+date_updated: 2026-11-30
+source_count: 9
 tags: [system-design, stateless, escalabilidade, load-balancer, sessao]
 skill: tech-mentor-system-design
 status: draft
@@ -62,6 +62,10 @@ O mesmo trade-off aparece na dupla access token / refresh token: manter o access
 - [[redis]] — destino natural para sessões e dados temporários
 - [[wiki/concepts/jwt]] — access token stateless vs. refresh token stateful como aplicação do mesmo trade-off em autenticação
 
+## Auth Stateful por Escolha
+
+O [[wiki/entities/better-auth|Better Auth]] usa sessão stateful por padrão e oferece JWT como opção. O autor cita CSRF como custo. O ganho, que ele não cita, é a revogação imediata. Ver [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]].
+
 ## Key sources
 
 - [[wiki/sources/escalabilidade-vertical-horizontal-system-design]]
@@ -85,3 +89,4 @@ Upload salvo no disco local torna o servidor stateful: o load balancer manda o d
 ## Key sources (adição 2026-10-30)
 
 - [[wiki/sources/upload-download-arquivos-gigantes-presigned-url-multipart-tier-s]] — upload no disco local quebra com load balancer e auto scaling
+- [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: Better Auth: sessão stateful por padrão
