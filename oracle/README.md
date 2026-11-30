@@ -4,8 +4,8 @@ MCP server que expõe busca RAG (Retrieval-Augmented Generation) sobre a wiki pe
 
 ## Como funciona
 
-1. Um script de ingestão lê os arquivos `.md`/`.pdf`/`.epub` de `wiki/` e `raw/`, quebra o texto em chunks, gera embeddings via API da OpenAI e grava tudo num arquivo SQLite (`brain.db`) com a extensão `sqlite-vec`. É incremental: arquivos com o mesmo SHA-256 da última execução são pulados e arquivos apagados do disco saem do banco.
-2. O servidor MCP expõe `search_wiki(query, top_k)`, que embeda a pergunta recebida e faz uma busca por similaridade de cosseno no SQLite (`vec_distance_cosine`), retornando os trechos mais relevantes com a fonte, e `get_page(page)`, que devolve uma página inteira da wiki.
+1. Um script de ingestão lê os arquivos `.md`/`.pdf`/`.epub` de `wiki/` e `raw/`, quebra o texto em chunks por seção (cada chunk começa com `Título (aliases) > Seção > Subseção`, para continuar dizendo do que trata depois de recortado; seções que são só listas de links, como `Key Sources`, ficam de fora), gera embeddings via API da OpenAI e grava tudo num arquivo SQLite (`brain.db`) com a extensão `sqlite-vec`. É incremental: arquivos com o mesmo SHA-256 da última execução são pulados e arquivos apagados do disco saem do banco.
+2. O servidor MCP expõe `search_wiki(query, top_k)`, uma busca **híbrida**: ranking vetorial (similaridade de cosseno, `vec_distance_cosine`) + ranking por palavra-chave (FTS5/BM25, sem diferenciar acento e caixa), fundidos com Reciprocal Rank Fusion. Vetores pegam paráfrases; palavras-chave pegam termos exatos (`splice`, nomes de API) que o embedding dilui. Cada trecho volta com a fonte e por qual caminho foi encontrado; e `get_page(page)`, que devolve uma página inteira da wiki.
 3. **Learning Engine** (revisão espaçada): cada página de `wiki/concepts/` é um cartão. `record_review(concept, grade)` registra como você se saiu (0–5) e agenda a próxima revisão com SM-2; `next_reviews(limit)` lista o que venceu hoje. Um conceito entra no deck na primeira vez que é revisado. As perguntas são escritas pela LLM do client a partir da página (`get_page`); o servidor só guarda o agendamento.
 4. **Tutor:** a metodologia de ensino vive em `instructions.md` e é enviada a todo client no momento da conexão (campo `instructions` do MCP), então Claude, ChatGPT, Codex e Gemini seguem o mesmo método sem cada um ter seu system prompt. Dois prompts MCP iniciam sessões prontas: `revisar` (revisões vencidas) e `estudar(tema)`; no Claude Code aparecem como `/mcp__oracle__revisar` e `/mcp__oracle__estudar`. Editou o `.md`? `sudo systemctl restart oracle`.
 5. Quem gera a resposta final em linguagem natural é a LLM do client que chamou a tool (Claude Web, Code, etc.) — o servidor não gera texto, só recupera contexto. É RAG puro, sem geração no lado do servidor.
@@ -19,6 +19,7 @@ MCP server que expõe busca RAG (Retrieval-Augmented Generation) sobre a wiki pe
 | **Transporte HTTP** (`streamable-http`), não stdio | stdio só funciona para processos locais. Para Web e outras superfícies remotas acessarem o mesmo server, é necessário um endpoint HTTP público. |
 | **Python** | Ecossistema de RAG/embeddings mais maduro que Node para esse tipo de pipeline (SDK oficial do MCP, `sqlite-vec`, `tiktoken`), e o projeto é greenfield — sem legado a considerar. |
 | **SQLite + `sqlite-vec`** num arquivo local da VPS (antes: Turso) | Servidor e banco na mesma máquina: sem rede entre eles, sem fornecedor extra, sem token de banco. Busca por força bruta leva milissegundos no volume de uma wiki pessoal (~dezenas de milhares de chunks); índice ANN seria otimização prematura. WAL permite o ingest escrever enquanto o servidor lê. |
+| **Busca híbrida (vetor + FTS5) com RRF**, não só vetorial | Busca puramente vetorial devolvia listas de backlinks que citavam o termo em vez da página que o explica, com similaridade ~0.5. FTS5 já vem no SQLite (zero dependência), e RRF funde rankings sem precisar calibrar escalas de score diferentes. |
 | **OpenAI `text-embedding-3-small`** para embeddings, em vez de Voyage AI (recomendação oficial da Anthropic) | A Anthropic não tem modelo de embedding próprio — recomenda Voyage AI como parceira. Optou-se por manter o custo mínimo: `text-embedding-3-small` custa ~$0.02/1M tokens, e o volume de conteúdo pessoal (milhares de artigos) gira em torno de centavos de dólar no total. |
 | **Ingestão na VPS via cron, sem CI** | A VPS dá `git pull` periodicamente e roda `ingest.py`. Como o ingest é incremental, cada execução só paga embeddings dos arquivos que mudaram. |
 | **VPS (Hostinger KVM 1) com systemd + Caddy** (antes: Railway) | Custo fixo e máquina própria. systemd mantém o processo vivo; Caddy faz HTTPS automático (Let's Encrypt) e é o único exposto à internet — o servidor Python escuta só em `127.0.0.1`. Sem Docker: um processo Python não precisa de container numa máquina dedicada. |
@@ -215,6 +216,8 @@ Clients que não deixam configurar header fixo (ex.: conectores custom de alguma
 
 ### Atualizar o código
 
+Mudou o jeito de quebrar chunks? Aumente `CHUNKING_VERSION` em `config.py`: a versão entra no hash dos arquivos, então o próximo ingest reprocessa tudo uma vez (alguns minutos e centavos de embedding; o `flock` do cron evita execuções sobrepostas enquanto isso).
+
 O cron só atualiza conteúdo. Mudou algum `.py`:
 
 ```bash
@@ -263,5 +266,4 @@ Esses arquivos ficam na própria VPS: protegem contra erro e corrupção, não c
 
 ## Próximos passos
 
-- Qualidade da busca: headings como contexto dos chunks e FTS5 + vetor (busca híbrida).
 - Se o token único virar um problema (mais de um usuário/client), migrar para um token por client ou OAuth.

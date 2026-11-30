@@ -25,19 +25,17 @@ openai_client = OpenAI(api_key=config.OPENAI_API_KEY)
 
 @mcp.tool()
 def search_wiki(query: str, top_k: int = 5) -> str:
-    """Search the personal dev-brain wiki and return the most relevant excerpts with their sources."""
+    """Search the personal dev-brain wiki (semantic + keyword) and return the most relevant excerpts with their sources.
+    Each excerpt starts with 'Page title > Section'; use get_page on the source to read the whole page."""
     embedding = openai_client.embeddings.create(
         model=config.EMBEDDING_MODEL, input=query
     ).data[0].embedding
 
-    matches = db.match_documents(embedding, match_count=top_k)
+    matches = db.search(embedding, query, k=top_k)
     if not matches:
         return "Nenhum resultado encontrado na wiki para essa consulta."
 
-    parts = [
-        f"[{m['source']}] (similaridade: {m['similarity']:.2f})\n{m['content']}"
-        for m in matches
-    ]
+    parts = [f"[{m['source']}] ({m['match']})\n{m['content']}" for m in matches]
     return "\n\n---\n\n".join(parts)
 
 
