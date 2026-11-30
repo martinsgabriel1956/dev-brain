@@ -1,3 +1,5 @@
+import pathlib
+
 import uvicorn
 from mcp.server.fastmcp import FastMCP
 from mcp.server.transport_security import TransportSecuritySettings
@@ -14,6 +16,8 @@ import learning
 allowed_hosts = ["127.0.0.1:*", "localhost:*", "[::1]:*"] + ([config.PUBLIC_HOST] if config.PUBLIC_HOST else [])
 mcp = FastMCP(
     "oracle",
+    # tutor methodology, sent to every client on connect; edit the .md and restart the service
+    instructions=(pathlib.Path(__file__).parent / "instructions.md").read_text(encoding="utf-8"),
     transport_security=TransportSecuritySettings(enable_dns_rebinding_protection=True, allowed_hosts=allowed_hosts),
 )
 openai_client = OpenAI(api_key=config.OPENAI_API_KEY)
@@ -60,6 +64,26 @@ def record_review(concept: str, grade: int) -> dict:
     grade: 5 perfect, 4 correct after hesitation, 3 correct with difficulty, 2 wrong but familiar once
     shown, 1 wrong, 0 blank. A concept not yet in the deck is added. Returns the next due date."""
     return learning.record_review(concept, grade)
+
+
+@mcp.prompt()
+def revisar() -> str:
+    """Sessão de revisão espaçada com os conceitos vencidos hoje."""
+    return (
+        "Vamos revisar. Chame next_reviews e, para cada conceito vencido, siga o método do oracle: "
+        "leia a página com get_page, pergunte uma coisa por vez, dê feedback e registre a nota com record_review. "
+        "No fim, resuma as notas e as próximas datas."
+    )
+
+
+@mcp.prompt()
+def estudar(tema: str) -> str:
+    """Estudar um tema a partir da wiki, terminando com quiz e registro na revisão espaçada."""
+    return (
+        f"Quero estudar: {tema}. Ache o conceito central na wiki (search_wiki, depois get_page). "
+        "Antes de explicar, me pergunte o que eu já sei. Ensine seguindo o método do oracle e termine "
+        "com um quiz curto cuja nota vá para record_review."
+    )
 
 
 class BearerAuthMiddleware(BaseHTTPMiddleware):
