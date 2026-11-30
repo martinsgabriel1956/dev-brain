@@ -3,8 +3,8 @@ type: concept
 title: "CSRF (Cross-Site Request Forgery)"
 aliases: ['csrf', 'xsrf', 'cross-site request forgery']
 date_created: 2026-09-30
-date_updated: 2026-11-03
-source_count: 2
+date_updated: 2026-11-30
+source_count: 3
 tags: [csrf, seguranca, cookies, owasp, tech-mentor-security]
 skill: tech-mentor-security
 status: draft
@@ -41,7 +41,12 @@ A política nunca é violada: a requisição autenticada basta, e o atacante nã
 
 [[wiki/concepts/cross-site-websocket-hijacking]], [[wiki/concepts/xss]], [[wiki/concepts/cors-misconfiguration]].
 
+## Checagem de Origem Embutida no Framework
+
+O [[wiki/entities/better-auth|Better Auth]] valida o `Origin` das requisições que mudam estado contra `trustedOrigins` e responde 403 `invalid origin` quando a origem não está na lista. Em [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]], esse 403 aparece logo depois do erro de CORS, e é fácil confundir os dois. É o caso de "começar pela proteção do framework" que o cheat sheet da OWASP recomenda.
+
 ## Key Sources
 
 - [[wiki/sources/omxterm-terminal-web-pty-websocket-ssh-deploy-docker-traefik-otavio-miranda]]
 - [[wiki/sources/csrf-cross-site-request-forgery]] — mecanismo completo, cenário do banco, laboratório e duas defesas
+- [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: 403 `invalid origin` do Better Auth como defesa anti-CSRF

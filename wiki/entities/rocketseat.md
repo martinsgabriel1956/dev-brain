@@ -4,7 +4,7 @@ title: "Rocketseat"
 aliases: ["Rocket Seat", "Rocket City"]
 date_created: 2026-11-13
 date_updated: 2026-11-30
-source_count: 29
+source_count: 31
 tags: [empresa, educacao, programacao, branding]
 skill: ux-ui-mentor
 status: stub
@@ -127,3 +127,5 @@ Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], [[wiki/e
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-construir-um-portfolio]]: FrontPUSH, Monetização e Freelancer aula 05: Rocketshoes do GoStack Bootcamp como README de exemplo; Jonas Milan, UI designer na Rocketseat
 - [[wiki/sources/frontpush-dashboards-wireframes-e-fluxos]]: FrontPUSH, dashboards aula 07: nome "trilhas"
 - [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: Jupiter gera títulos de aula a partir do slug com IA
+- [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: Better Auth no front-end com React (Diego Fernandes)
+- [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]]: Next.js 16 e Cache Components (Diego Fernandes)

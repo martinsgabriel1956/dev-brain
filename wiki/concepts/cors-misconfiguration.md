@@ -3,8 +3,8 @@ type: concept
 title: "CORS Mal Configurado"
 aliases: ["cors misconfiguration", "cors permissivo demais", "access-control-allow-origin wildcard"]
 date_created: 2026-08-03
-date_updated: 2026-11-16
-source_count: 3
+date_updated: 2026-11-30
+source_count: 4
 tags: [cors, seguranca, api-security, csrf]
 skill: tech-mentor-security
 status: stub
@@ -43,3 +43,4 @@ Definir explicitamente uma **allowlist** de origens permitidas, validada no serv
 - [[wiki/sources/autenticacao-moderna-senha-sessao-jwt-oauth-mfa-passkeys]]
 - [[wiki/sources/requisicao-http-anatomia-metodos-headers-body-status-code-middleware]] — CORS como política do navegador; correção certa é permitir origem específica no servidor (ver [[wiki/concepts/cors]])
 - [[wiki/sources/nlw-2-diego-fernandes-dia-2-api-rest-node-express-knex-proffy]]: NLW #2, Diego, dia 2: cors() aberto em desenvolvimento
+- [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: `origin: '*'` deixado "por enquanto" num backend com sessão em cookie

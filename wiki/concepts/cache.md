@@ -3,8 +3,8 @@ type: concept
 title: "Cache"
 aliases: ["caching", "cache de aplicação"]
 date_created: 2026-06-26
-date_updated: 2026-11-21
-source_count: 22
+date_updated: 2026-11-30
+source_count: 23
 tags: [cache, performance, redis, arquitetura, backend, grande-rollback, buffer]
 skill: tech-mentor-backend
 status: stable
@@ -92,6 +92,10 @@ Guardar `user_id` → `photo_url` no Redis com TTL de 5 min, atualizando a chave
 
 Aviso: cache é cópia temporária reconstruível; tratá-lo como única fonte de dado importante é "roleta-russa" ([[wiki/concepts/fonte-de-verdade-vs-copia-derivada]]).
 
+## Cache Declarativo no Next.js 16
+
+No Next 16, `'use cache'` marca função, componente ou página como cacheável, e `cacheLife` define o TTL por perfil. Até um cache de 1 segundo absorve picos, mas "uma ida ao backend por segundo" só vale se os misses concorrentes forem deduplicados ([[wiki/concepts/cache-stampede]]). Ver [[wiki/concepts/use-cache-nextjs]] e [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]].
+
 ## Key Sources
 
 
@@ -127,3 +131,4 @@ Em [[wiki/sources/frontpush-como-usar-svg-img-background-object-inline]]: o inli
 
 - [[wiki/sources/introducao-arquitetura-de-software-conceitos-decisoes-kiper-academy]] — cache como troca de frescor por latência/custo; ver [[wiki/concepts/tolerancia-a-desatualizacao-de-cache]].
 - [[wiki/sources/frontpush-como-usar-svg-img-background-object-inline]]: FrontPUSH, mini curso de CSS Animations, propriedades SVG aula 02: inline × arquivo cacheável
+- [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]]: `use cache` + `cacheLife` no Next 16; microcache de 1 s

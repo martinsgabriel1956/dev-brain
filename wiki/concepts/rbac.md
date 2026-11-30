@@ -3,8 +3,8 @@ type: concept
 title: "Rbac"
 aliases: []
 date_created: 2026-09-22
-date_updated: 2026-11-24
-source_count: 5
+date_updated: 2026-11-30
+source_count: 6
 tags: [rbac]
 skill: tech-mentor-security
 status: stub
@@ -42,3 +42,4 @@ Na [[wiki/sources/frontpush-dashboards-wireframes-e-fluxos|aula 07 do módulo de
 - [[wiki/sources/frontpush-dashboards-principios-parte-2]]: FrontPUSH, dashboards aula 05: perfil de usuário e acesso hierárquico
 - [[wiki/sources/frontpush-dashboards-levantamento-de-requisitos-dashclass]]: FrontPUSH, dashboards aula 06: perfil × três atores
 - [[wiki/sources/frontpush-dashboards-wireframes-e-fluxos]]: FrontPUSH, dashboards aula 07: ícone de ADM só para quem tem perfil
+- [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: Better Auth: RBAC, organizações e `organizationClient` como plugins

@@ -3,8 +3,8 @@ type: concept
 title: "Renderização SSR vs. CSR"
 aliases: ["server-side rendering", "client-side rendering", "SSR", "CSR", "SSR vs CSR"]
 date_created: 2026-09-14
-date_updated: 2026-11-17
-source_count: 11
+date_updated: 2026-11-30
+source_count: 13
 tags: [frontend, ssr, csr, nodejs, event-loop, performance, nextjs]
 skill: lang-dynamic
 status: stable
@@ -62,6 +62,10 @@ Em [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]], a "dinamicid
 
 Em [[wiki/sources/frontpush-dom-parte-2-criar-elementos-createelement-appendchild]], a demo é CSR em miniatura: página vazia, JavaScript cria o link e o anexa a `div#app`. A frase "o JavaScript sozinho constrói a página" só vale para esse modo.
 
+## Shell Estático e Buracos Dinâmicos (Next 16)
+
+Com Cache Components, o dado lento fica num `<Suspense>`: a sidebar sai na hora e o resto chega em streaming. Sem a boundary, o Next acusa erro. Ver [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]].
+
 ## Key Sources
 
 - [[wiki/sources/node-single-thread-ssr-bloqueio-event-loop]]
@@ -81,3 +85,5 @@ De novo a `div#root` vazia: o React "vai rodar sempre a partir do lado do client
 - [[wiki/sources/frontpush-conceitos-gerais-react-interface-dinamica-spa-virtual-dom-jsx]]: FrontPUSH, React aula 03: a KaBuM recarrega a página: exemplo de servidor, não de SPA
 - [[wiki/sources/frontpush-spa-metodos-tradicional-vs-spa-json-api-multiplos-clientes]]: FrontPUSH, React aula 04: "método tradicional" (servidor monta HTML, ~50 KB) × "método SPA" (JSON, ~5 KB)
 - [[wiki/sources/frontpush-spa-componentes-estrutura-app-js-componentizacao]]: FrontPUSH, React aula 05: produto 10 × produto 12: "computacionalmente [...] bem mais barato" mandar só a informação
+- [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: auth em CSR (cookie via browser) × SSR (repassar headers com `next/headers`)
+- [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]]: Suspense obrigatório para dado não cacheado (PPR)

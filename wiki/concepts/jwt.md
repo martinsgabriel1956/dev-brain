@@ -3,8 +3,8 @@ type: concept
 title: "JWT — JSON Web Token"
 aliases: ["JWT", "JSON Web Token", "access token", "refresh token"]
 date_created: 2026-07-27
-date_updated: 2026-11-16
-source_count: 9
+date_updated: 2026-11-30
+source_count: 10
 tags: [jwt, autenticacao, stateless, token, seguranca]
 skill: tech-mentor-security
 status: draft
@@ -123,3 +123,4 @@ Em [[wiki/sources/jstack-http-e-apis-rest]], o header `authorization: Bearer use
 - [[wiki/sources/anatomia-de-um-token-1-opaco-vs-autocontido-bernardo-lobato]] — "Anatomia de um Token 1", vídeo predecessor da fonte acima: contraste formal entre token autocontido (JWT) e token opaco, e introdução em nível superficial do JOSE
 - [[wiki/sources/requisicao-http-anatomia-metodos-headers-body-status-code-middleware]] — `Authorization: Bearer <token>` como header; erros de formato (esquecer `Bearer`, espaço) geram 401
 - [[wiki/sources/jstack-http-e-apis-rest]]: JWT no header Authorization Bearer
+- [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: Better Auth: sessão por padrão, JWT como opção

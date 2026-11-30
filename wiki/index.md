@@ -61,6 +61,8 @@ date_updated: 2026-11-30
 | [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]] | [[wiki/entities/fabricio-veronez\|Fabrício Veronez]]: introdução ao [[wiki/concepts/opentelemetry\|OpenTelemetry]] — observabilidade em três pilares, instrumentação (expor) vs. telemetria (coletar e enviar), o problema de um SDK e um formato por backend, e a resposta: SDK único + OTLP + [[wiki/concepts/opentelemetry-collector\|Collector]]. Demo em Docker Compose: três apps Python A→B→C com erro e latência simulados → Collector → Prometheus, Loki, Jaeger e Grafana. Sem sampling, correlação nem config do Collector |
 | [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]] | [[wiki/entities/augusto-galego\|Augusto Galego]] faz um [[wiki/concepts/encurtador-de-url\|encurtador de URL]] ao vivo: duas ações, MVP = lógica de negócio, intuição [[wiki/concepts/hashmap\|hashmap]] (O(1)) corrigida para chave-valor persistida, MongoDB (DynamoDB se sério), checagem com IA (Abacus, patrocínio), escala com Lambda + DynamoDB + SPA em S3/CDN + WAF; código Express + Mongoose em JS puro, ID com Math.random/shortid, bug de schema antigo no Mongo. Sem cache, 301/302 ou ID Base62 |
 | [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]] | [[wiki/entities/diego-fernandes\|Diego Fernandes]] (Rocketseat, ~2023): IA vale mais como feature de produto do que para escrever código (exemplo: títulos de aula gerados do slug); chatbot em Next.js com [[wiki/concepts/design-by-copy-and-paste\|shadcn/ui]] e a primeira versão da [[wiki/entities/vercel-ai-sdk\|Vercel AI SDK]] (`ai` + `openai-edge`, rota Edge com GPT-3.5 Turbo em streaming, `useChat`); system message para formato e RAG como próximos passos. API hoje desatualizada |
+| [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]] | [[wiki/entities/diego-fernandes\|Diego Fernandes]] (Rocketseat): front-end Vite + React ligado a um backend Bun/Elysia com [[wiki/entities/better-auth\|Better Auth]]; `signIn.email`/`signUp.email` com React Hook Form + Zod; três tropeços didáticos: [[wiki/concepts/cors\|CORS]] com `*` + credentials, 403 `invalid origin` (`trustedOrigins`, defesa anti-[[wiki/concepts/csrf\|CSRF]]) e `credentials: 'include'` no fetch; sessão stateful em cookie, JWT opcional; hooks e plugin de organizações |
+| [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]] | [[wiki/entities/diego-fernandes\|Diego Fernandes]] (Rocketseat): o cache do [[wiki/entities/nextjs\|Next.js]] 16 refeito com [[wiki/concepts/use-cache-nextjs\|`'use cache'`]] em função, componente ou página; Suspense obrigatório para dado lento; `cacheLife` por perfil; `cacheTag` + `revalidateTag(tag, 'max')` (SWR) × `updateTag` (read-your-writes); `'use cache: private'` para cookies; Vercel Workflows anunciado |
 | [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]] | Páscoa Dev: [[wiki/entities/jev\|Jev]] lido como "tornar estados inválidos irrepresentáveis" para IA — System 1 vs. 2, choice/score/Noul, RLCD vs. RLHF, limites (só texto, ruim em matemática, injection continua), números auto-reportados da TypeSafe com ressalva, paradoxo de Jevons no nome; teste caseiro com 34 comentários (Jev ~4,5x mais rápido que Claude, zero fora de formato, discordâncias nos ambíguos). Calibração contestada por pesquisa externa ([[wiki/concepts/calibracao-de-probabilidade\|calibração]]) |
 | [[wiki/sources/javascript-ninja-arrays-propriedade-length]] | Semana 7, vídeo 02 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 11 min): [[wiki/concepts/array\|array]] como objeto embutido com propriedades e métodos; `length` dá "a quantidade de itens"; array com string, `null`, `true`, objeto e função; percurso de trás para frente com `while` e `qtd = array.length`, de `array[qtd--]` (lê o 5, `undefined`, e pula o 0) até `array[--qtd]` (4 a 0); `array[3].bola` dá "azul"; anuncia métodos. `length` é maior índice + 1, não contagem; `array[-1]` é `undefined` (use `at(-1)`); `null.bola` lança TypeError |
 | [[wiki/sources/javascript-ninja-operador-modulo]] | Semana 7, vídeo 01 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 9 min): o [[wiki/concepts/operadores-aritmeticos-javascript\|operador %]] devolve o resto da divisão (bolas e carros, `5 % 2` é 1); par quando `n % 2 === 0`; pares de 0 a 20 com `while`, com off-by-one (`<= 20`) e um erro ao vivo (incremento antes do teste mostra os ímpares); "você vai errar"; anuncia arrays como "objetos disfarçados". `%` é resto, não módulo (`-13 % 2` dá -1); com fração não é inteiro; `n += 2` dispensa o `%` |
@@ -1157,6 +1159,12 @@ date_updated: 2026-11-30
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Next.js 16: Cache Components e use cache (2026-11-30)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/use-cache-nextjs]] | Cache explícito no Next 16: `'use cache'` + `cacheLife`/`cacheTag`; `revalidateTag` (SWR) × `updateTag` (read-your-writes); `'use cache: private'` só no navegador; armadilhas de chave por usuário, stampede e réplicas |
 
 ### Jev: saída tipada e confiança calibrada (2026-11-30)
 
@@ -4501,6 +4509,18 @@ date_updated: 2026-11-30
 | [[wiki/concepts/ami]] | Imagem/SO da EC2; obrigatória sem launch_template |
 
 ## Entities
+
+### Next.js 16: Cache Components e use cache (2026-11-30)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/nextjs]] | Metaframework React da Vercel; do App Router (13) e cache implícito (≤ 15) ao cache explícito com `use cache` (16) |
+
+### Better Auth no front-end com React (2026-11-30)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/better-auth]] | Framework de auth em TypeScript que roda na sua app e no seu banco (nível 2 da escada de terceirização); sessão em cookie, plugins (social, passkeys, 2FA, organizações, pagamentos), `trustedOrigins` anti-CSRF |
 
 ### Os principais modelos de IA e o que diferencia cada um (2026-11-30)
 

@@ -17258,3 +17258,65 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 2. **Tensão com a wiki:** a source anterior do Código Fonte TV e as pages do Jev aceitavam a calibração como afirmação do fornecedor. A pesquisa externa mostra resultados mistos: superconfiança num cenário e empate com uma baseline clássica. A ressalva foi registrada em entities/jev e no novo concept calibracao-de-probabilidade.
 3. **Exagero do vídeo:** "LLM devolve texto livre e exige parse/retry" ignora structured outputs e constrained decoding. A vantagem real do Jev é calibração + latência + custo, não o formato.
 4. **Confusão conceitual:** "calibrado ⇒ alucina menos" mistura detectar o erro com reduzi-lo.
+
+## [2026-11-30] ingest | Better Auth no front-end com React: login, cadastro e sessão (Diego Fernandes)
+
+**Fonte:** [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]] (raw: `raw/better-auth-no-front-end-com-react-diego-fernandes.md`, limpo com text-cleaner a partir da transcrição colada no chat). O vídeo já é em português, então não houve tradução. O diff palavra por palavra (sem pontuação nem caixa) contra o original deixou só correções de legenda, junções de identificadores (`onSubmit`, `handleSubmit`, `baseURL`, `callbackURL`, `useSession` etc.) e inserções entre colchetes (`[auth]`, `[Schema]`, `[In]`, `[Up]` 2×, `[5]`, `[sign]`). Na primeira passada, o diff pegou três perdas: um "a" ("front a realizar"), um "ponto" ("context ponto") e o "BR" repetido do e-mail. As três foram restauradas.
+
+**Skill:** tech-mentor-security (`references/appsec-authn-authz.md`: sessão em cookie, `SameSite`; `references/appsec-owasp.md`: CORS com credentials).
+
+**Pesquisa externa:** duas WebSearch padrão. A primeira foi na documentação do Better Auth ([Security](https://better-auth.com/docs/reference/security), [Options](https://better-auth.com/docs/reference/options)) e confirmou que o 403 `invalid origin` é a checagem de `Origin` contra `trustedOrigins`. A segunda foi no MDN ([CORSNotSupportingCredentials](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS/Errors/CORSNotSupportingCredentials)) e confirmou que `*` é recusado com credentials.
+
+**Criados:** [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]], [[wiki/entities/better-auth]].
+
+**Tocadas (17 existentes):**
+- **Entities:** diego-fernandes, rocketseat, react, axios.
+- **Concepts:** identity-provider-terceirizacao-autenticacao, sessoes-http-cookies, csrf, cors, cors-misconfiguration, jwt, stateless, fetch-api, tanstack-query, renderizacao-ssr-vs-csr, rbac, multi-tenancy, bundler.
+- **Também:** index.md (source e entity) e log.md.
+
+**Correções de ASR:**
+- **Better Auth:** "Rocket City"/"rocket"/"rocketcit"/"rockets"→Rocketseat (também nos e-mails: diego@rocketseat.com.br, diego2, diego3; "digo3"→diego3); "Balth"/"Better Althma"/"Better Health"/"Better Alth"/"Better Alf"/"Better off"/"Bter Alp"/"betterout"→Better Auth / better-auth; "Alth"/"alth"/"alt"/"Alf"/"libal"→auth / lib/auth.
+- **Auth:** "clerk off zero"→Clerk, Auth0; "PES Keys"→passkeys; "to factor"→two-factor; "CS CRF"→CSRF; "corse"/"Course"/"course"/"cores"→CORS; "credential"→credentials; "origem"→origin; "invalid mail"→invalid email; "password to short"→password too short.
+- **Runtime e libs:** "Ban"/"ban"/"Bund"→Bun; "bandev"/"bandevo"/"bund dev"→bun dev; "Eligia"/"Eliia"→Elysia; "eligia core"→@elysiajs/cors; "Vit"→Vite; "Vittest latest"→Vite@latest; "roll down vit"→rolldown-vite; "T Stack Start"/"t stack start"→TanStack Start; "tanto stacker"→TanStack; "testack"→TanStack; "React Hook Farm"→React Hook Form; "tent"/"Twend"/"tawind"→Tailwind; "Z"→Zed; "cloud code"→Claude Code; "ya"→IA.
+- **Código:** "app.testx"→app.tsx; "indexs"→index.css; "um.ts"→um [auth].ts; "Anonimals client"→anonymousClient; "signando o"→signIn[Schema] usando o; "skima"/"skema"/"esquema"/"esquima"→Schema; "formate"→formState; "aight"/"weight"/"weit"→await; "fat"/"fatch"→fetch; "aquisição"→requisição; "use Cre"→useQuery; "ey function"→async function; "cost"/"constata"→const / const data; "jonjon"→json; "divon string"→div, JSON.stringify; "us session"→useSession; "mi TSX"→me.tsx; "HTP"→HTTP; "headaders"→headers; "front change"→front-end; "cooks"→cookies; "semibolt"→semibold; "antialized"→antialiased; classes Tailwind normalizadas (bg-zinc-950, px-4, rounded-lg, flex-col etc.); "create in box"→create [sign]-in box.
+
+**Ambíguos (literais no raw):**
+- **Números:** "localhost 333" 2× (provavelmente 3333).
+- **Trechos:** "dar o bun no lugar do E"; "projeto de bun, ou melhor, react... vamos a react mesmo" (o diretório depois é react-auth); "jogar um tail" (teal?); "dá um cent de novo"; "auth origins" (trustedOrigins); "a relacionário"; "nivo" (nome do projeto); "aqui no também"; "formulário app login".
+
+**Notas:**
+1. **Ligação na wiki:** o Better Auth só aparecia como alias em identity-provider-terceirizacao-autenticacao e ganhou entity.
+2. **Precisão:** o vídeo trata CORS e o 403 `invalid origin` como um problema só. São duas camadas: CORS do navegador e checagem anti-CSRF do Better Auth. A source registra a distinção.
+3. **Tensão interna do vídeo:** ele diz que o cookie vai "automaticamente" e depois precisa de `credentials: 'include'`. A source ressalva.
+4. **Imprecisão de ferramenta:** Rolldown é bundler, não "compiler". A ressalva está registrada em concepts/bundler.
+5. **Sem contradição** com páginas existentes. Fica como lacuna o vídeo anterior (backend Better Auth + Bun + Elysia), que não está na wiki.
+
+## [2026-11-30] ingest | Next.js 16: Cache Components, use cache, updateTag e use cache: private (Diego Fernandes)
+
+**Fonte:** [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]] (raw: `raw/nextjs-16-cache-components-use-cache-diego-fernandes.md`, limpo com text-cleaner a partir da transcrição colada no chat). O vídeo já é em português, então não houve tradução. O diff palavra por palavra (sem pontuação nem caixa) contra o original deixou só correções de legenda, junções de identificadores (`getCurrentTime`, `revalidateTag`, `setTimeout`, `cookieStorage` etc.) e as inserções `[que]` 2× e `[é]`. Na primeira passada, o diff pegou um "é" hesitante que tinha sumido ao juntar "on é update current date"; foi restaurado.
+
+**Skill:** tech-mentor-frontend (`references/frontend-framework-deltas-2026.md`: Cache Components, `use cache`, `updateTag`/`revalidateTag`, armadilhas de self-host e de cookies).
+
+**Pesquisa externa:** duas WebSearch padrão na documentação do Next.js: [revalidateTag](https://nextjs.org/docs/app/api-reference/functions/revalidateTag), [updateTag](https://nextjs.org/docs/app/api-reference/functions/updateTag), [Server Actions](https://nextjs.org/docs/app/guides/server-actions), [upgrade v16](https://nextjs.org/docs/app/guides/upgrading/version-16) e [use cache: private](https://nextjs.org/docs/app/api-reference/directives/use-cache-private).
+
+**Criados:** [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]], [[wiki/entities/nextjs]], [[wiki/concepts/use-cache-nextjs]].
+
+**Tocadas (15 existentes):**
+- **Entities:** diego-fernandes, rocketseat, react, vercel.
+- **Concepts:** cache, cache-invalidation, stale-while-revalidate, ttl, cache-stampede, thundering-herd, tolerancia-a-desatualizacao-de-cache, renderizacao-ssr-vs-csr, hydration, sessoes-http-cookies, filas-e-workers.
+- **Também:** index.md (source, entity e concept) e log.md.
+
+**Correções de ASR:**
+- **Canal e Next:** "Rocket City"→Rocketseat; "cash"/"cas"→cache (73×); "Cash Components"→Cache Components; "Cash Life"→cacheLife; "Next Cash"→next/cache; "cash tag"→cacheTag; "hashtag"→cache tag; "unstable cash"→unstable_cache; "ush"→use cache; "Sever Action"→server action; "vem por configurado"→vem pré-configurado; "Dev to"→DevTools; "NextJS"→Next.js.
+- **fetch e HTTP:** "Fatch"/"fat"/"FAT"/"Fat"/"FATET"/"FEAT"→fetch; "HTP"→HTTP; "Axos"→Axios; "Jason"/"jon"→JSON; "jon stringf"→JSON.stringify; "nu"→null; "pon2 ISO string"→ponto toISOString; "constata ait response.jon"→const data = await response.json; "ait"→await.
+- **Arquivos e componentes:** "root ts"→route.ts; "search"→src; "testx"→tsx; "currentdate"→current-date; "oncilick"→onClick; "componente Pie"→componente pai; "fall"→fallback; "pré"→pre; "padings"→padding; "set time out"→setTimeout; "node timers promises"→node:timers/promises; "side bar"→sidebar.
+- **Outros:** "PI"/"PIDCh"→API / API de cache; "local host"/"local de 3.000"→localhost(:)3000; "/p/"→/api/; "Z"→Zed; "Versel"/"versal"/"Versal"→Vercel; "injust"/"injest"/"Inj"→Inngest; "cloudf"→Cloudflare; "liberna"→lib externa; "appí"→app; "sessões"→seções; "pôr"→por; "depercate"→deprecate; "conttrl V"→Ctrl+V; "trouesse"→trouxesse; "identação"→indentação; "vi"→vir; "eh"→éh.
+
+**Ambíguos (literais no raw):** "eu não quero h incarem"; "com Node, com B" (Bun?); "Ah, faltou o aqui"; "vai ser replace"; "outros frameworks do Next"; "Telefonema de telemarketing" (aparte na gravação).
+
+**Notas:**
+1. **Imprecisão sobre o `revalidateTag`:** o vídeo diz que ele "apaga do cache" e que o próximo acesso carrega de novo. A documentação do Next 16 diz que, com `'max'`, é stale-while-revalidate, e que `{ expire: 0 }` bloqueia no dado fresco. A demo provavelmente estava em dev. Registrado na source e em use-cache-nextjs.
+2. **Exagero:** "1 milhão de pessoas, uma ida ao backend por segundo" ignora o stampede na expiração e o cache por instância em self-host. Registrado em cache, cache-stampede e na source.
+3. **Contradição interna:** o vídeo defende tag nomeando a ação, não o recurso, mas a demo e a documentação usam o recurso. Registrado em cache-invalidation.
+4. **Diretivas:** `use cache` e `use workflow` são da Vercel e do Next, não do React. Registrado em react.
+5. **Sem contradição** com páginas existentes. Lacunas: o vídeo anterior sobre cache no Next e o vídeo prometido sobre Vercel Workflows.

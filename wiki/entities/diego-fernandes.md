@@ -4,7 +4,7 @@ title: "Diego Fernandes"
 aliases: ["Diego", "Diego Fernandes Rocketseat"]
 date_created: 2026-11-16
 date_updated: 2026-11-30
-source_count: 14
+source_count: 16
 tags: [pessoa, educador, rocketseat, nodejs, react, react-native, typescript]
 skill: lang-dynamic
 status: stub
@@ -82,3 +82,5 @@ Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], Diego de
 - [[wiki/sources/nlw-2-diego-fernandes-dia-4-mobile-react-native-expo-navegacao-proffy]]: NLW #2, Diego, dia 4: NLW #2, dia 4: app mobile
 - [[wiki/sources/nlw-2-diego-fernandes-dia-5-listagem-filtros-api-favoritos-mobile-proffy]]: NLW #2, Diego, dia 5: NLW #2, dia 5: fim do app
 - [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: chatbot com Vercel AI SDK; IA como feature de produto; Jupiter
+- [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: Better Auth no front-end com React: login, cadastro, CORS e `trustedOrigins`
+- [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]]: Next.js 16: `use cache`, `updateTag` × `revalidateTag`, `use cache: private`

@@ -3,8 +3,8 @@ type: concept
 title: "Bundler (Webpack, Vite, esbuild, Rollup)"
 aliases: ["module bundler", "empacotador", "Webpack", "Vite", "empacotamento de módulos"]
 date_created: 2026-11-17
-date_updated: 2026-11-17
-source_count: 1
+date_updated: 2026-11-30
+source_count: 2
 tags: [frontend, build, webpack, vite, esbuild, rollup, modulos, tooling]
 skill: tech-mentor-frontend
 status: stub
@@ -35,3 +35,4 @@ Em [[wiki/sources/frontpush-jsx-webpack-babel-react-createelement-create-react-a
 ## Key Sources
 
 - [[wiki/sources/frontpush-jsx-webpack-babel-react-createelement-create-react-app]]: FrontPUSH, React aula 06: o Webpack ao lado do Babel
+- [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: rolldown-vite apresentado como "compiler" (é bundler)
