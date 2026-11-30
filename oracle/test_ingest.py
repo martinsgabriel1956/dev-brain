@@ -101,4 +101,16 @@ with db.read_snapshot():
     assert db.sources_of(ids) == ["wiki/a.md"] * len(ids)
 assert db.rank_keyword("gamma") == []  # after the snapshot, the delete is visible
 
+# search is wiki-only by default; raw/ transcripts only when asked (prefix "")
+raw = tmp / "raw"
+raw.mkdir()
+(raw / "transcricao.md").write_text("transcrição falando de outbox outbox outbox, bem repetitiva")
+(wiki / "outbox.md").write_text("# Outbox\n\nO outbox grava o evento na mesma transação do banco.")
+config.RAW_ROOT = str(raw)
+run()
+nothing = fake_embed(["nada"])[0]
+assert {r["source"] for r in db.search(nothing, "outbox", 5)} == {"wiki/outbox.md"}
+assert {r["source"] for r in db.search(nothing, "outbox", 5, prefix="")} == {"wiki/outbox.md", "raw/transcricao.md"}
+assert db.sources_of(db.rank_vector(nothing, 50, "raw/")) == ["raw/transcricao.md"]
+
 print("ok")
