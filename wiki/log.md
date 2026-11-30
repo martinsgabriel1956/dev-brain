@@ -17320,3 +17320,80 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 3. **Contradição interna:** o vídeo defende tag nomeando a ação, não o recurso, mas a demo e a documentação usam o recurso. Registrado em cache-invalidation.
 4. **Diretivas:** `use cache` e `use workflow` são da Vercel e do Next, não do React. Registrado em react.
 5. **Sem contradição** com páginas existentes. Lacunas: o vídeo anterior sobre cache no Next e o vídeo prometido sobre Vercel Workflows.
+
+## [2026-11-30] ingest | JS no browser (JavaScript Ninja, semana 15, vídeo 01)
+
+**Fonte:** [[wiki/sources/javascript-ninja-js-no-browser]] (raw: `raw/javascript-ninja-js-no-browser.md`, limpo com text-cleaner a partir de `transcricoes/Javascript Ninja/01 - JS no browser.srt`). O vídeo já é em português, então não houve tradução. O diff palavra por palavra (sem pontuação nem caixa) contra o SRT deixou só correções de legenda e as inserções `[a]` 4×, `[A]` e `[na]`. A primeira passada pegou palavras perdidas ("e um", "dar", "é", "que", "um") e três reconstruções indevidas ("undefined", "sobrescrever", "name" no lugar de "nome"); todas foram restauradas para o literal.
+
+**Skill:** lang-dynamic (sem arquivo de referência para tag script, carregamento no navegador ou `window.name`; precisões marcadas `[external]`, com a [MDN de Window.name](https://developer.mozilla.org/en-US/docs/Web/API/Window/name)).
+
+**Criados:** [[wiki/sources/javascript-ninja-js-no-browser]].
+
+**Tocadas (12 existentes):**
+- **Entities:** javascript-ninja (nova seção Semana 15), fernando-daciuk, javascript.
+- **Concepts:** carregamento-de-scripts, script-async-defer, http-caching, poluicao-do-escopo-global, escopo-javascript, iife, var-let-const, hoisting-javascript, window-e-bom.
+- **Também:** index.md e log.md.
+
+**Correções de ASR:**
+- **Curso e instrutor:** "jovem ninja"→JavaScript Ninja; "nasci Silva"→Daciuk.
+- **Navegador e HTML:** "Brasil"/"Braudel"/"progresso"→browser; "rádio"/"Red"/"Reddit"/"rede"→head; "bar"/"baile"/"Balaio"→body; "tecla"→tag; "escrita"/"escrito"/"escritores"/"clipes"/"eu tenho escrito"→script(s)/tag script; "até um"→tag; "C"→src; "único ponto HTML"→index.html; "criação"→criar; "PTB"→pt-BR; "passear"→parsear; "esquetes"→cache; "ou recomendado e"→o recomendado é.
+- **Console e servidor:** "console pronto logo"/"conselho ponto log"/"console apontou logo"/"pontua logo"/"Fotolog"/"conselho logo"/"começar o logo"/"console blog"→console.log; "blog"→log; "consolo"→console; "já está [no Brasil]"→JS [no browser]; "Payton"→Python; "Simple HTTP Server"→SimpleHTTPServer; "contra Apache"→com Apache; "mod"/"noite"→Node; "servidor vizinho"/"vizinho se"→servidorzinho; "local Route"→localhost; "subiu"→subir.
+- **Arquivos e variáveis:** "meio ponto JS"/"meio"→main.js/main; "uma em dois pontos JS"/"em dois"/"nem dois"/"2"/"em dois dias"→main2(.js); "nem"/"nem me"/"nem me dá"/"nem me dava"/"alguém me"/"game"/"anime"→name/a name; "vaidade"→variável; "vai"→var; "só que escreveu"→sobrescreveu.
+- **Escopo:** "a FIA"/"gafe"/"FPF"/"esfera"/"é f"→IIFE; "auto executável"→autoexecutável; "esse corpo"→escopo; "suportar"→exportar; "excessão"→exceção; "inclui"→incluir; "adicionem"→adicionei; "foi"→for; "porquê"→por quê; "definiu"→defini; "de executava"→que executava.
+
+**Ambíguos (literais no raw):** "que posso fazer a revisão"; "diretório que JavaScript que nem de exemplos"; "vou abrir o meu, me abrir, e ainda vou ter na timeline"; "o novo serviço, o cliente"; "criar aqui e montar inscritos"; "passaporte aqui. Ter menos ele"; "você tem 9 mil"; "não está avaliado"; "head titular de mídia"; "meu sobrinho"; "o nome de humanos"; "exemplos de água"; "arquivo em um padrão"; "na metade do século 20"; "adicionar esses crimes"; "colocar o texto clique"; "a minha ideia é"; "nem é aquilo nem"; "indique se"; "ACM Neto"; "em mim"; "uma e afinal"; "qualquer experiência nesse campo"; "diretório de hotéis"; "detonar Fernando [...] encomendou isso"; "imitando a variável"; "variada doida"; "meio campo global"; "essa mulher"; "no mundo pra ninguém"; "vice escopo global"; "na máquina global"; "irão bombar"; "não usa o se local"; "o mundo modificou".
+
+**Notas:**
+1. **window.name:** a aula usou `name` como variável global e viu o valor sobreviver ao reload, atribuindo a "algo que ficou na memória". O mecanismo real é `window.name`, que persiste na aba. Registrado na source, em window-e-bom e em poluicao-do-escopo-global.
+2. **Sem defer:** a regra "script no fim do body" é a da era ES5; `defer`/`type="module"` no head não aparecem. Registrado em carregamento-de-scripts e script-async-defer.
+3. **Semana 15** é inferida pela "revisão do desafio da semana 14" na abertura.
+
+## [2026-11-30] ingest | O objeto this (JavaScript Ninja, semana 15, vídeo 02)
+
+**Fonte:** [[wiki/sources/javascript-ninja-o-objeto-this]] (raw: `raw/javascript-ninja-o-objeto-this.md`, limpo com text-cleaner a partir de `transcricoes/Javascript Ninja/02 - O objeto this.srt`). Vídeo em português, sem tradução. O diff palavra por palavra contra o SRT deixou só correções de legenda e as inserções `[a]` 3×, `[o]`, `[em]`, `[é]` e `[no]`. A primeira passada pegou palavras perdidas ("há", "que", "nem", "dar"), uma troca indevida ("objetivo"→objeto) e uma reconstrução ("var, é" no lugar de "var, ser"); todas restauradas.
+
+**Skill:** lang-dynamic (sem arquivo de referência para `this` nem funções construtoras; precisões marcadas `[external]`, com demos reproduzidas no Node 22.23: construtor sem `new` cria `globalThis.prop1`; `new Object() === new Object()` é `false`; método solto tem `this === globalThis`; modo estrito dá `TypeError: Cannot set properties of undefined`; `class` sem `new` dá `TypeError`; `return {b: 2}` substitui a instância).
+
+**Criados:** [[wiki/sources/javascript-ninja-o-objeto-this]], [[wiki/concepts/this-javascript]], [[wiki/concepts/funcao-construtora-javascript]].
+
+**Tocadas (13 existentes):**
+- **Entities:** javascript-ninja (Semana 15), fernando-daciuk, javascript, nodejs.
+- **Concepts:** objetos-javascript (também aponta para this-javascript na seção "this"), window-e-bom, poluicao-do-escopo-global, var-let-const, valor-e-referencia-javascript, igualdade-javascript, prototipos-javascript, arrow-functions, funcoes-javascript.
+- **Também:** sources/javascript-ninja-js-no-browser (aponta para este vídeo como o seguinte), index.md e log.md.
+
+**Correções de ASR:**
+- **Curso e instrutor:** "como o curso estava escrito Fininho já"→com o curso JavaScript Ninja; "da Silva"→Daciuk.
+- **this:** "disco"/"disse"/"diz"/"dia"/"dia ele"/"disso"/"display"/"índice"/"Visa"/"eu disse"→this/o this/é o this; "disso" (tradução)→de this; "envolveu disse"→envolver this; "irá aparecer"→this aparece.
+- **Nomes do código:** "Maior Object"/"mais objetivo"/"maior bilheteria"/"mais óbvio"/"maior objectividade"/"mais objetos"/"May Object"/"maior bilhete"/"maior de um objeto"→myObject; "Ignite"/"Int"/"inútil"/"inicial"/"momento do início"→init/método init; "Funchal"/"fonte fui chamado mas Funchal"/"mais fundo chão"/"mais infantil"→myFunction/função chamada myFunction; "fonte"/"fase o chão está"→função; "disso conta o próprio"/"disco conta própria"→this.prop; "propio"/"próprio um"/"ponto propio"/"próprio dono"/"próprio própio"→prop1; "próprio 2"/"próprio depois"→prop2; "disso. Ponto um"→this.prop1; "propio diz o próprio 2"→prop1, this.prop2; "próprio Windows ponto o próprio 2"→prop1, window.prop2; "próprio Estado"→prop1, está.
+- **JavaScript:** "metros"→métodos; "Hi-Fi"/"F"→IIFE; "console ponto logo"/"apontou logo"/"pronto logo"/"pontual"/"console logo"→console.log; "eleitoral disso"→o return this; "retorno"→return; "detonar"→retornar; "Windows"→window; "Brasil"→browser; "dom Odilo"/"frutinha"/"novo"/"nome de"→Node; "Rei"/"Rui"→Array; "estilingue"/"suingue"→String; "mil"/"vinil"/"uniu"→new; "mil objetos"/"mil ovelha"/"mil óbitos"/"mil ou bilhete"→new Object; "objeto" (função)→Object; "consultores"/"consultor"→construtores/construtor; "construir"→Construtor; "distanciado"→instanciado; "a definir"/"ao default"→undefined; "vai"/"Vaio"/"seu vai"→var/sem var; "digamos script"→JavaScript; "otimizar"→utilizar; "variado"→variável [no].
+- **Outros:** "tal"→tá; "atualizem"→atualizei; "quem precisa"→que precisa; "porque"→por que (pergunta); "Olha eu que"→Olha o que; "e"/"em"→é.
+
+**Ambíguos (literais no raw):** "encontrá-lo dizem métodos"; "dentro do método init dizem"; "gostei do nosso HTML"; "própria TIM"; "Tim Maia próprio"; "Ela está muito doente"; "o bisneto"; "uma loja de ponto limite"; "Tem gente aqui"; "aparelhinho"; "numa reflexão dessa validação"; "igual ou maior 20 vezes, data e hora"; "mais um ponto para o window 8"; "valor líquido"; "retorna ao Brasil para ser chamado sozinho"; "new 15 new"; "uma nova Jersey"; "meu objetivo"; "o hobbit é igualzinho ao bilhete"; "var mais construtor"; "ele vai ser uma pessoa"; "atribuí-la"; "a si prop2"; "pensou cuidar de si"; "qualquer indiferença"; "Maicossuel"; "supercomputador"; "você leva quem te viu"; "a Xiaomi prop1"; "como var, ser, eu não sei como var"; "para o filme"; "eu pendura"; "window um falha"; "de seus utilizar"; "Aquilo consertou"; "o custo"; "chamar direta que uma construtora"; "da Intel diz em seu window"; "seu brilhante construtor"; "uma má ideia"; "bem que ele existe".
+
+**Notas:**
+1. **"Lugar onde está" × forma de chamar:** a aula mistura os dois; para funções comuns, só a chamada decide. Registrado na source e em this-javascript.
+2. **Modo estrito ausente:** o `this` = `window` da função solta e o vazamento do construtor sem `new` são do modo não estrito. Registrado em this-javascript, funcao-construtora-javascript e poluicao-do-escopo-global.
+3. **`return` em construtor:** a aula diz que qualquer retorno seria devolvido; com `new`, só objeto substitui a instância. Registrado em funcao-construtora-javascript.
+4. **objetos-javascript** mantém o alias "this" e passa a apontar para a página dedicada.
+
+## [2026-11-30] ingest | Objeto arguments (JavaScript Ninja, semana 15, vídeo 03)
+
+**Fonte:** [[wiki/sources/javascript-ninja-objeto-arguments]] (raw: `raw/javascript-ninja-objeto-arguments.md`, limpo com text-cleaner a partir de `transcricoes/Javascript Ninja/03 - Objeto arguments.srt`). Vídeo em português, sem tradução. O diff palavra por palavra contra o SRT deixou só correções de legenda e as inserções `[é]` e `[a]`. A primeira passada pegou um "a" perdido ("retornar a esse cara") e duas trocas incertas ("escreve"/"escreveu"→sobrescreve/sobrescreveu), que voltaram ao literal.
+
+**Skill:** lang-dynamic (sem arquivo de referência para `arguments`; precisões `[external]`, com demos no Node 22.23: `typeof arguments` é `'object'`, `Array.isArray` é `false`, `.map` lança `TypeError`, `slice.call` e `Array.from` convertem; parâmetro chamado `arguments` devolve 1 sem erro; em modo estrito, `SyntaxError: Unexpected eval or arguments in strict mode`; `arguments[0] = 99` muda o parâmetro só fora do modo estrito).
+
+**Criados:** [[wiki/sources/javascript-ninja-objeto-arguments]], [[wiki/concepts/arguments-javascript]].
+
+**Tocadas (10 existentes):**
+- **Entities:** javascript-ninja (Semana 15), fernando-daciuk, javascript.
+- **Concepts:** funcoes-javascript, arrow-functions, identificadores-javascript, escopo-javascript, metodos-de-array-javascript, desestruturacao-javascript, this-javascript.
+- **Também:** sources/javascript-ninja-o-objeto-this (aponta para este vídeo como o seguinte), index.md e log.md.
+
+**Correções de ASR:** "os jovens pequeninos já"→JavaScript Ninja; "da Silva"→Daciuk; "disso"/"esse"→this; "argumentos"/"argumenta"/"argumentou"/"argumento" (o objeto)→arguments; "analítico"→array-like; "rei"/"Rei"/"uma Rei"/"Harry"/"arrebentar"→array/um array; "aí filha"→IIFE; "mais fashion"/"uma infantil"→myFunction/um myFunction; "logo"→log; "diferente"→undefined (2×); "entornar"→retornar; "nomeei"→nomeie; "subscrevendo"→sobrescrevendo; "chamo"→chamado; "utilizou"→utilize; "procurei"→procure; "dos jovens"→do JS; "do ser humano"→da semana; "porque"→por que (pergunta).
+
+**Ambíguos (literais no raw):** "na última noite vi gente"; "uma formação aqui"; "o sinal de, de, de conflitos ali vazio"; "André falei correto"; "eu mando então não argumentou"; "ele vai retornando e falei"; "olhar para 22"; "dentro de argumentos"; "a Liga Etólia"; "uma receita"; "que é um parâmetro, dois argumentos"; "O me agora"; "eu não tenho interesse argumentando que um retorno você não defende"; "vai tornar esses caras"; "eu já vi"; "torná-lo dois"; "porque ele escreve"/"porque você escreveu"; "Puxou a minha função de fantoche"; "foco mais na frente"; "se é que"; "tirar o array e tornar"; "mandei um email [...] abro uma roda de comentários sobre uma enquete"; "que eu vou dizer você".
+
+**Notas:**
+1. **"Acho que vai gerar um erro":** só em modo estrito; fora dele, o parâmetro `arguments` só esconde o objeto. Registrado na source, em arguments-javascript e em identificadores-javascript.
+2. **Rest parameter ausente:** a aula é ES5. Registrado em arguments-javascript e desestruturacao-javascript.
+3. **Semana 15 confirmada** pelo desafio lançado no fecho.

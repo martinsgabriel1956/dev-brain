@@ -4,7 +4,7 @@ title: "JavaScript"
 aliases: ["JS", "Javascript"]
 date_created: 2026-11-16
 date_updated: 2026-11-30
-source_count: 65
+source_count: 68
 tags: [linguagem, javascript, ecmascript, frontend, backend, web]
 skill: lang-dynamic
 status: stub
@@ -217,6 +217,18 @@ Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], `reduce` e `re
 
 Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], `indexOf`/`lastIndexOf` e `Array.isArray` (ES5).
 
+## No JavaScript Ninja, semana 15, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser]], o curso passa da linguagem para o navegador: a tag `script`, a ordem de carregamento e o global compartilhado entre arquivos ([[wiki/concepts/carregamento-de-scripts]]).
+
+## No JavaScript Ninja, semana 15, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-o-objeto-this]], `this` ([[wiki/concepts/this-javascript]]) e funções construtoras com `new` ([[wiki/concepts/funcao-construtora-javascript]]), na versão ES5, sem modo estrito nem `class`.
+
+## No JavaScript Ninja, semana 15, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-arguments]], o `arguments` ([[wiki/concepts/arguments-javascript]]), na versão ES5, sem rest parameter.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, módulo de JavaScript, aula 01: o que é JS e o que é ES6+
@@ -284,3 +296,6 @@ Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], `inde
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: map e filter
 - [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: reduce e reduceRight
 - [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: indexOf, lastIndexOf e isArray
+- [[wiki/sources/javascript-ninja-js-no-browser]]: JavaScript Ninja, semana 15, vídeo 01: JS no browser
+- [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: o objeto this
+- [[wiki/sources/javascript-ninja-objeto-arguments]]: JavaScript Ninja, semana 15, vídeo 03: objeto arguments

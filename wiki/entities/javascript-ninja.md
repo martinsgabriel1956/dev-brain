@@ -4,7 +4,7 @@ title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
 date_updated: 2026-11-30
-source_count: 42
+source_count: 45
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -110,6 +110,12 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: vídeo 01, depois da revisão do desafio da semana 13 (a semana 14 é inferida). `reduce` (acumulado, atual, índice, array; valor inicial opcional) e `reduceRight` (da direita para a esquerda). Anuncia mais métodos de array.
 - [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: vídeo 02, `indexOf` e `lastIndexOf` (recebem valor, não função; índice ou -1; segundo parâmetro é o início) e `Array.isArray`, porque `typeof` de array dá `'object'`.
 
+## Semana 15
+
+- [[wiki/sources/javascript-ninja-js-no-browser]]: vídeo 01, depois da revisão do desafio da semana 14. Abre JavaScript no navegador: a tag `script` (com `src` ou inline), head × fim do body, script externo pelo cache, e dois arquivos que dividem o mesmo global. Regra: no browser, tudo dentro de uma IIFE. Promete "exportar como global" e continua o assunto no vídeo seguinte.
+- [[wiki/sources/javascript-ninja-o-objeto-this]]: vídeo 02, o `this`: em método é o objeto, em função solta é o `window`, em construtor com `new` é o objeto instanciado. `new Object()` e construtores próprios; sem `new`, as propriedades vão para o `window`. Promete continuar o assunto e desafios sobre `this`.
+- [[wiki/sources/javascript-ninja-objeto-arguments]]: vídeo 03, o `arguments`: objeto array-like implícito em toda função, acesso por índice, e o aviso de não nomear parâmetro como `arguments`. Fecha com o desafio da semana 15, o que confirma a numeração.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -155,3 +161,6 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: semana 13, vídeo 04: map, filter e encadeamento
 - [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: semana 14, vídeo 01: reduce e reduceRight
 - [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: semana 14, vídeo 02: indexOf, lastIndexOf e isArray
+- [[wiki/sources/javascript-ninja-js-no-browser]]: semana 15, vídeo 01: JS no browser; script no head × fim do body; externo e cache; global entre arquivos; IIFE
+- [[wiki/sources/javascript-ninja-o-objeto-this]]: semana 15, vídeo 02: o objeto this; construtor com new; construtor sem new vaza para o window
+- [[wiki/sources/javascript-ninja-objeto-arguments]]: semana 15, vídeo 03: objeto arguments; desafio da semana 15

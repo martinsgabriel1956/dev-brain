@@ -4,7 +4,7 @@ title: "Fernando Daciuk"
 aliases: ["Daciuk", "da2k"]
 date_created: 2026-11-24
 date_updated: 2026-11-30
-source_count: 42
+source_count: 45
 tags: [pessoa, instrutor, javascript, educacao]
 skill: lang-dynamic
 status: stub
@@ -160,6 +160,18 @@ Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], depois da revi
 
 Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], `indexOf` e `lastIndexOf` com as letras do próprio sobrenome, e `Array.isArray` como a resposta ao `typeof` que diz `'object'` para array.
 
+## Semana 15, vídeo 01
+
+Em [[wiki/sources/javascript-ninja-js-no-browser]], depois da revisão do desafio da semana 14, sobe um `SimpleHTTPServer` do Python e mostra dois scripts (`main.js`, `main2.js`) que dividem a variável `name`. A demo esbarra no `window.name`, que sobrevive ao reload, e ele interpreta como "algo que ficou na memória".
+
+## Semana 15, vídeo 02
+
+Em [[wiki/sources/javascript-ninja-o-objeto-this]], apresenta o `this` com `myObject.init()`, `myFunction()` e um construtor com `this.prop1`/`this.prop2`, chamado com e sem `new`. Diz que o `this` "é bastante perigoso se você não souber como usar".
+
+## Semana 15, vídeo 03
+
+Em [[wiki/sources/javascript-ninja-objeto-arguments]], mostra o `arguments` numa `myFunction` sem parâmetros e avisa para nunca usar "qualquer nome explícito de JavaScript" como nome de parâmetro. Fecha a semana 15 com o desafio.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis com `var` e os tipos de dados
@@ -204,3 +216,6 @@ Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], `inde
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: semana 13, vídeo 04: map e filter; desafio da semana 13
 - [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: semana 14, vídeo 01: reduce e reduceRight
 - [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: semana 14, vídeo 02: indexOf, lastIndexOf e isArray
+- [[wiki/sources/javascript-ninja-js-no-browser]]: semana 15, vídeo 01: JS no browser
+- [[wiki/sources/javascript-ninja-o-objeto-this]]: semana 15, vídeo 02: o objeto this
+- [[wiki/sources/javascript-ninja-objeto-arguments]]: semana 15, vídeo 03: objeto arguments

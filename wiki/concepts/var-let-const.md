@@ -3,8 +3,8 @@ type: concept
 title: "var, let e const (JavaScript)"
 aliases: ["var", "let", "const", "declaração de variável", "variáveis em JavaScript"]
 date_created: 2026-11-16
-date_updated: 2026-11-26
-source_count: 14
+date_updated: 2026-11-30
+source_count: 16
 tags: [javascript, variaveis, escopo, lang-dynamic]
 skill: tech-mentor-frontend
 status: stub
@@ -73,6 +73,14 @@ Em [[wiki/sources/javascript-ninja-escopo-de-funcoes]], `var number1`/`number2` 
 
 Em [[wiki/sources/javascript-ninja-hoisting]], o `var` sobe para o início da função "como um undefined" e só recebe valor na linha da atribuição: `console.log` antes de `var x = 10` mostra `undefined` ([[wiki/concepts/hoisting-javascript]]). A dica da aula é declarar "sempre no início da função". `[external]` É o estilo Crockford/JSLint da era `var`; com `let`/`const`, a leitura antecipada lança `ReferenceError` (zona morta temporal), e a recomendação atual é declarar perto do uso.
 
+## No JavaScript Ninja, semana 15, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser]], a mesma regra de [[wiki/sources/javascript-ninja-escopo-de-variaveis-e-funcoes]] aplicada a dois arquivos: sem `var`, a atribuição dentro da função "acabou modificando a variável global"; com `var`, são duas variáveis "apesar de ter o mesmo nome".
+
+## No JavaScript Ninja, semana 15, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-o-objeto-this]], a variável criada "sem var dentro de uma função, ou de qualquer lugar do teu código" aparece como propriedade do `window`: "tudo que é nesse [es]copo global fica pendurado no window". `[external]` Vale para `var` e globais implícitas em script clássico; `let`/`const` no topo ficam no global léxico, fora do `window`.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-2-media-queries-formulario-javascript-ecoleta]]: variável como memória; var, let e const "tanto faz" (impreciso)
@@ -89,3 +97,5 @@ Em [[wiki/sources/javascript-ninja-hoisting]], o `var` sobe para o início da fu
 - [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]]: JavaScript Ninja, semana 7, vídeo 03: var no cabeçalho do for
 - [[wiki/sources/javascript-ninja-escopo-de-funcoes]]: JavaScript Ninja, semana 9, vídeo 01: var vale para a função inteira; hoisting só do nome
 - [[wiki/sources/javascript-ninja-hoisting]]: JavaScript Ninja, semana 9, vídeo 02: var içado como undefined; declarar no topo da função
+- [[wiki/sources/javascript-ninja-js-no-browser]]: JavaScript Ninja, semana 15, vídeo 01: sem var dentro da função muda a global; com var cria outra
+- [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: sem var vira propriedade do window

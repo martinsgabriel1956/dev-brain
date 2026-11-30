@@ -3,8 +3,8 @@ type: concept
 title: "Carregamento de scripts: posição, defer e async"
 aliases: ["defer", "async", "script defer", "script no fim do body", "<script> no head", "carregamento de JavaScript"]
 date_created: 2026-11-16
-date_updated: 2026-11-16
-source_count: 4
+date_updated: 2026-11-30
+source_count: 5
 tags: [javascript, html, performance, dom, critical-rendering-path, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -33,9 +33,14 @@ Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], o script do
 
 Em [[wiki/sources/frontpush-modules-js-import-export-default]], `<script type="module">` é o requisito para `import`/`export` no navegador. Um script módulo é adiado como `defer` por padrão, roda em *strict mode* e não cria globais ([[wiki/concepts/modulos-nodejs]]).
 
+## No JavaScript Ninja, semana 15, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser]], a tag `script` vai "tanto no head como no body". No head, o browser "primeiro vai baixar aquele script, vai parsear" e só depois continua a página; com muitos scripts, o body espera todos. Daí a regra do curso: script "sempre no final, antes do fechamento do body". `[external]` É a regra da era ES5; a aula não cita `defer`, que hoje permite o script no head sem bloquear o parser.
+
 ## Key sources
 
 - [[wiki/sources/nlw-2-dia-3-formulario-dar-aulas-javascript-proffy]]: script no fim do body, no começo (erro) e no head com `defer` (só externo)
 - [[wiki/sources/frontpush-dom-parte-2-criar-elementos-createelement-appendchild]]: FrontPUSH, JavaScript aula 09: querySelector('#app') depende da ordem do script
 - [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]]: FrontPUSH, JavaScript aula 16: ordem das tags (Axios antes do app)
 - [[wiki/sources/frontpush-modules-js-import-export-default]]: FrontPUSH, JavaScript aula 17: type="module"
+- [[wiki/sources/javascript-ninja-js-no-browser]]: JavaScript Ninja, semana 15, vídeo 01: head bloqueia; script no fim do body; externo por causa do cache

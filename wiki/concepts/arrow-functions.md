@@ -4,7 +4,7 @@ title: "Arrow functions em JavaScript"
 aliases: ["arrow function", "função de seta", "=>", "fat arrow", "retorno implícito", "this léxico"]
 date_created: 2026-11-16
 date_updated: 2026-11-30
-source_count: 12
+source_count: 14
 tags: [javascript, funcoes, arrow-function, es6, this, react, vue]
 skill: lang-dynamic
 status: stub
@@ -72,6 +72,14 @@ Em [[wiki/sources/javascript-ninja-hoisting]], a função atribuída a `var` dep
 
 Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], a aula usa `function`. `[external]` Com arrow function, devolver um objeto no `map` exige parênteses: `i => ({ index: i })`; sem eles, `{ index: i }` é um bloco com rótulo e o `map` dá `undefined` (verificado).
 
+## No JavaScript Ninja, semana 15, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-o-objeto-this]], o `this` muda com "a forma como ele é chamado": objeto no método, `window` na função solta, instância no construtor. `[external]` Arrow function não entra em nenhuma dessas regras: herda o `this` de onde foi escrita e não pode ser construtor (`new` lança `TypeError`) ([[wiki/concepts/this-javascript]]).
+
+## No JavaScript Ninja, semana 15, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-arguments]], o `arguments` aparece "implicitamente dentro de funções". `[external]` Só nas funções comuns: arrow function não tem o próprio e usa `...args` ([[wiki/concepts/arguments-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-functions-e-arrow-functions-javascript]]: FrontPUSH, JavaScript aula 04: de function a arrow com retorno implícito
@@ -86,3 +94,5 @@ Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], a aula usa `function`.
 - [[wiki/sources/javascript-ninja-escopo-de-funcoes]]: JavaScript Ninja, semana 9, vídeo 01: declaração içada; arrow em const não
 - [[wiki/sources/javascript-ninja-hoisting]]: JavaScript Ninja, semana 9, vídeo 02: função em variável não é içada com o corpo
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: objeto literal no map exige parênteses
+- [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: this por chamada em função comum (contraste com arrow)
+- [[wiki/sources/javascript-ninja-objeto-arguments]]: JavaScript Ninja, semana 15, vídeo 03: arguments só em função comum

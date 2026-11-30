@@ -3,8 +3,8 @@ type: concept
 title: "Funções em JavaScript"
 aliases: ["função", "function", "arrow function", "função anônima", "callback", "argumento", "parâmetro", "return"]
 date_created: 2026-11-16
-date_updated: 2026-11-27
-source_count: 35
+date_updated: 2026-11-30
+source_count: 37
 tags: [javascript, funcoes, arrow-function, callback, lang-dynamic]
 skill: tech-mentor-frontend
 status: stub
@@ -145,6 +145,14 @@ Em [[wiki/sources/javascript-ninja-iife]], as formas de invocar: pelo nome (decl
 
 Em [[wiki/sources/javascript-ninja-saltos]], o `return` é o primeiro salto: "só pode ser usado dentro de funções" (fora, `SyntaxError: Illegal return statement`, verificado) e, no meio da função, pula "todo o restante". Ver [[wiki/concepts/break-e-continue-javascript|break e continue]].
 
+## No JavaScript Ninja, semana 15, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-o-objeto-this]], a mesma função muda de papel pela forma de chamar: solta, `this` é o `window`; como método, o objeto; com `new`, um objeto novo ([[wiki/concepts/this-javascript]], [[wiki/concepts/funcao-construtora-javascript]]).
+
+## No JavaScript Ninja, semana 15, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-arguments]], toda função recebe um `arguments` implícito com "todos os argumentos passados para a função", declarados ou não. Parâmetro sem argumento correspondente vale `undefined` ([[wiki/concepts/arguments-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-2-media-queries-formulario-javascript-ecoleta]]: registrar x executar, argumento, anônima, arrow, referência
@@ -182,3 +190,5 @@ Em [[wiki/sources/javascript-ninja-saltos]], o `return` é o primeiro salto: "s�
 - [[wiki/sources/javascript-ninja-hoisting]]: JavaScript Ninja, semana 9, vídeo 02: declaração içada inteira × expressão em var
 - [[wiki/sources/javascript-ninja-iife]]: JavaScript Ninja, semana 9, vídeo 03: invocar por nome, variável, propriedade ou IIFE; named function expression
 - [[wiki/sources/javascript-ninja-saltos]]: JavaScript Ninja, semana 11, vídeo 02: return como salto, só dentro de função
+- [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: a mesma função como função, método ou construtor
+- [[wiki/sources/javascript-ninja-objeto-arguments]]: JavaScript Ninja, semana 15, vídeo 03: arguments implícito; parâmetro sem argumento é undefined

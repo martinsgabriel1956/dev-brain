@@ -4,7 +4,7 @@ title: "Igualdade em JavaScript (== x ===)"
 aliases: ["==", "===", "igualdade estrita", "igualdade abstrata", "comparação em JavaScript"]
 date_created: 2026-11-16
 date_updated: 2026-11-30
-source_count: 19
+source_count: 20
 tags: [javascript, tipos, coercao, lang-dynamic]
 skill: tech-mentor-frontend
 status: stub
@@ -94,6 +94,10 @@ Em [[wiki/sources/javascript-ninja-object-create]], `obj3 === obj2` é falso: "s
 
 Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], `indexOf` e `lastIndexOf` procuram por igualdade estrita. `[external]` `[1, '1'].indexOf('1')` dá 1, `[{x: 1}].indexOf({x: 1})` dá -1, e `[NaN].indexOf(NaN)` dá -1, enquanto `includes`, com SameValueZero, acha o `NaN` (verificado).
 
+## No JavaScript Ninja, semana 15, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-o-objeto-this]], `new Object()` comparado com outro `new Object()` dá `false`, e `===` serve para mostrar que o `this` de `myFunction()` é o próprio `window` e o de `myObject.init()` é o próprio `myObject`: igualdade de objeto é identidade.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-3-itens-de-coleta-modal-pagina-de-resultados-ecoleta]]: `==` e `!=` em findIndex/filter; "tanto faz" (impreciso)
@@ -115,3 +119,4 @@ Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], `inde
 - [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: obj === obj2 falso; mesma referência verdadeiro
 - [[wiki/sources/javascript-ninja-object-create]]: JavaScript Ninja, semana 12, vídeo 02: objeto e o que herda dele não são iguais
 - [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: indexOf usa ===; NaN e includes
+- [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: dois objetos novos nunca são iguais; myFunction() === window

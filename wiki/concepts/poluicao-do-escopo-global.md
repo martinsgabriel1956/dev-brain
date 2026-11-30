@@ -3,8 +3,8 @@ type: concept
 title: "Poluição do escopo global (JavaScript)"
 aliases: ["poluição do escopo global", "global namespace pollution", "variável global implícita", "implicit global", "global leak", "globais acidentais"]
 date_created: 2026-11-24
-date_updated: 2026-11-26
-source_count: 5
+date_updated: 2026-11-30
+source_count: 7
 tags: [javascript, escopo, escopo-global, var, modo-estrito, memoria, boas-praticas]
 skill: lang-dynamic
 status: stub
@@ -52,6 +52,14 @@ Em [[wiki/sources/javascript-ninja-hoisting]], `myFunction` declarada no topo do
 
 Em [[wiki/sources/javascript-ninja-iife]], a IIFE é a resposta do curso ao global: "você fecha um escopo local". O exemplo: com "30 arquivos JavaScript", uma variável global mudada em um muda em todos. "Quanto menor for o teu escopo, melhor para você." Daí em diante, todos os desafios vêm dentro de uma IIFE ([[wiki/concepts/iife]]). `[external]` O compartilhamento vale para `<script>` clássicos; módulos ES e arquivos do Node têm escopo próprio.
 
+## No JavaScript Ninja, semana 15, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser]], a demonstração concreta dos "30 arquivos": `name` criada em `main.js` aparece num `console.log` em `main2.js`, e `main2` a sobrescreve. "Isso é bastante perigoso." O remédio é a IIFE em todo arquivo, e o que precisar ser compartilhado será exportado "como global" de propósito. `[external]` A variável escolhida, `name`, já existe no global do navegador (`window.name`): o setter converte para string e o valor fica na aba entre recarregamentos, o que explica o "João" que a aula viu sobreviver ao reload ([[wiki/concepts/window-e-bom]]).
+
+## No JavaScript Ninja, semana 15, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-o-objeto-this]], outra porta para o global: um construtor chamado sem `new` tem `this` igual ao `window`, e `this.prop1 = ...` cria `window.prop1`. A aula liga isso à variável sem `var` da aula anterior. `[external]` Modo estrito transforma os dois casos em erro (`TypeError` no construtor, `ReferenceError` na atribuição sem declaração) ([[wiki/concepts/funcao-construtora-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-escopo-de-variaveis-e-funcoes]]: JavaScript Ninja, semana 4, vídeo 03: global como erro de design; variável sem var; conflito de nomes e memória
@@ -59,3 +67,5 @@ Em [[wiki/sources/javascript-ninja-iife]], a IIFE é a resposta do curso ao glob
 - [[wiki/sources/javascript-ninja-operador-virgula-e-switch]]: JavaScript Ninja, semana 6, vídeo 01: ponto e vírgula no lugar da vírgula vira global implícita
 - [[wiki/sources/javascript-ninja-hoisting]]: JavaScript Ninja, semana 9, vídeo 02: função no topo do arquivo; global no navegador, módulo no Node
 - [[wiki/sources/javascript-ninja-iife]]: JavaScript Ninja, semana 9, vídeo 03: IIFE contra o global; 30 arquivos no mesmo escopo
+- [[wiki/sources/javascript-ninja-js-no-browser]]: JavaScript Ninja, semana 15, vídeo 01: main.js e main2.js dividem o global; window.name sobrevive ao reload
+- [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: construtor chamado sem new pendura as propriedades no window

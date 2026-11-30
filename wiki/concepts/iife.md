@@ -3,8 +3,8 @@ type: concept
 title: "IIFE (Immediately-Invoked Function Expression)"
 aliases: ["IIFE", "IIFEs", "função autoexecutável", "função auto executável", "função autoinvocada", "expressão de função invocada imediatamente", "self-invoking function"]
 date_created: 2026-11-26
-date_updated: 2026-11-26
-source_count: 1
+date_updated: 2026-11-30
+source_count: 2
 tags: [javascript, funcoes, iife, escopo, function-expression, module-pattern]
 skill: lang-dynamic
 status: stub
@@ -33,6 +33,11 @@ Uma função escrita como **expressão** e chamada no mesmo lugar em que é defi
 
 Em [[wiki/sources/javascript-ninja-iife]], a IIFE é "uma expressão [de] função invocada imediatamente, ou uma função auto executável". O caminho até ela: uma função só se invoca pelo nome, pela variável ou pela propriedade de objeto; a declaração seguida de `()` dá "um erro sintático"; envolvida em parênteses, ela vira "uma expressão de função" e executa "a partir do momento em que ele termina de fazer a leitura". A vantagem é que "você fecha um escopo local". A partir daí, todos os desafios do curso vêm dentro de uma IIFE.
 
+## No JavaScript Ninja, semana 15, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser]], a IIFE vira a regra para o navegador: "quem for trabalhar no browser [...] a gente vai sempre trabalhar dentro de uma IIFE". Para compartilhar algo entre arquivos, "a gente vai exportar esse cara como global", prometido para depois. `[external]` É o padrão de pendurar um único objeto em `window` de dentro da IIFE; módulos ES substituem as duas coisas.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-iife]]: JavaScript Ninja, semana 9, vídeo 03: declaração × expressão; parênteses; escopo local; desafios dentro de IIFE
+- [[wiki/sources/javascript-ninja-js-no-browser]]: JavaScript Ninja, semana 15, vídeo 01: IIFE em todo script no browser; exportar como global de propósito

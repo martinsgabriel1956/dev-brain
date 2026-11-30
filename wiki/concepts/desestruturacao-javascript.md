@@ -3,8 +3,8 @@ type: concept
 title: "Desestruturação (JavaScript)"
 aliases: ["desestruturação", "destructuring", "destructuring assignment", "desestruturar objeto", "desestruturar array"]
 date_created: 2026-11-16
-date_updated: 2026-11-25
-source_count: 7
+date_updated: 2026-11-30
+source_count: 8
 tags: [javascript, sintaxe, objeto, array, lang-dynamic]
 skill: tech-mentor-data
 status: stub
@@ -46,6 +46,10 @@ Em [[wiki/sources/jstack-o-que-sao-modulos]], `const { printName, lastName } = r
 
 Em [[wiki/sources/frontpush-desestruturacao-objetos-arrays-mousemove]], [[wiki/entities/nasser|Násser]] parte do `mousemove`: uma `const` por propriedade (`event.clientX`, `event.clientY`) vira `const { clientX, clientY } = event` e depois `function mouseMove({ clientX, clientY })`, desestruturando "diretamente no argumento". Para arrays, `const [marca1, marca2, marca3, marca4] = carros`: "objeto chaves, array, colchetes". Diz que dá para usar outro nome ("eixoX"), mas não mostra a sintaxe `{ clientX: eixoX }`, sem a qual o valor sai `undefined`. O caso de "desestruturação com funções" que o React usa é `const [count, setCount] = useState(0)`.
 
+## Rest parameter × arguments (JavaScript Ninja, semana 15, vídeo 03)
+
+Em [[wiki/sources/javascript-ninja-objeto-arguments]], o curso usa o `arguments` da era ES5 para ler todos os argumentos. `[external]` A sintaxe `...` como rest parameter (`function f(...args)`) dá um array de verdade com os argumentos restantes e é o substituto atual ([[wiki/concepts/arguments-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]]: desestruturação no require, no split e nos parâmetros do createProffy
@@ -55,3 +59,4 @@ Em [[wiki/sources/frontpush-desestruturacao-objetos-arrays-mousemove]], [[wiki/e
 - [[wiki/sources/frontpush-desestruturacao-objetos-arrays-mousemove]]: FrontPUSH, JavaScript aula 18: objeto, parâmetro e array com mousemove
 - [[wiki/sources/javascript-ninja-retorno-de-funcoes-com-arrays-e-objetos]]: JavaScript Ninja, semana 5, vídeo 01: retorno de array/objeto, que hoje se lê com desestruturação
 - [[wiki/sources/javascript-ninja-parametros-de-funcoes-como-arrays-e-objetos]]: JavaScript Ninja, semana 5, vídeo 02: objeto recebido sem defesa; hoje, padrão `{ curso } = {}`
+- [[wiki/sources/javascript-ninja-objeto-arguments]]: JavaScript Ninja, semana 15, vídeo 03: arguments, que o rest parameter substitui

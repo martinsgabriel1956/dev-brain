@@ -4,7 +4,7 @@ title: "Métodos de array em JavaScript (forEach, map, filter, reduce...)"
 aliases: ["forEach", "map", "filter", "reduce", "find", "some", "every", "métodos de array", "array methods", "pop", "push"]
 date_created: 2026-11-16
 date_updated: 2026-11-30
-source_count: 14
+source_count: 15
 tags: [javascript, array, foreach, map, filter, reduce, callback, imutabilidade]
 skill: lang-dynamic
 status: stub
@@ -94,6 +94,10 @@ Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], `reduce` (call
 
 Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], os primeiros métodos de busca do curso, que recebem um valor em vez de função: `indexOf(valor, início)` (primeira ocorrência ou -1), `lastIndexOf` (procura do fim, devolve o índice normal) e `Array.isArray`, que é do construtor. `[external]` `indexOf` usa `===` e não acha `NaN`; `includes` acha (verificado).
 
+## No JavaScript Ninja, semana 15, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-arguments]], o `arguments` "funciona como array, mas ele não é um array": índice e `length`, sem `map` nem `forEach`. `[external]` `Array.isArray(arguments)` é `false`; `Array.from(arguments)` ou `Array.prototype.slice.call(arguments)` convertem (verificado no Node 22) ([[wiki/concepts/arguments-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-arrays-e-iteracoes-foreach-map-javascript]]: FrontPUSH, JavaScript aula 07: forEach, map e a diferença entre os dois
@@ -110,3 +114,4 @@ Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], os pr
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: map, filter e encadeamento; map(parseInt)
 - [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: reduce e reduceRight; acumulador e valor inicial
 - [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: indexOf, lastIndexOf e Array.isArray
+- [[wiki/sources/javascript-ninja-objeto-arguments]]: JavaScript Ninja, semana 15, vídeo 03: arguments é array-like, sem métodos de array

@@ -3,8 +3,8 @@ type: concept
 title: "Script async e defer"
 aliases: ["async vs defer", "parser blocking script"]
 date_created: 2026-07-28
-date_updated: 2026-07-28
-source_count: 1
+date_updated: 2026-11-30
+source_count: 2
 tags: [browser, javascript, async, defer, parser-blocking, rendering-pipeline]
 skill: tech-mentor-frontend
 status: draft
@@ -23,5 +23,10 @@ Dois atributos resolvem o bloqueio:
 
 **Eventos**: `DOMContentLoaded` dispara quando o HTML foi parseado e os scripts `defer` executaram (CSS/imagens podem ainda estar carregando); `load` só dispara quando tudo terminou de carregar (imagens, fontes, iframes).
 
+## No JavaScript Ninja, semana 15, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser]], o bloqueio do parser aparece como motivo para pôr o script no fim do body. `defer` e `async` não são mencionados; resolvem o mesmo problema com o script no head ([[wiki/concepts/carregamento-de-scripts]]).
+
 ## Key sources
 - [[wiki/sources/pipeline-de-renderizacao-do-browser-url-ate-pixel]]
+- [[wiki/sources/javascript-ninja-js-no-browser]]: JavaScript Ninja, semana 15, vídeo 01: o bloqueio do parser como motivo do script no fim do body (sem defer)

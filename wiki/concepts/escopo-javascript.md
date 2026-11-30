@@ -3,8 +3,8 @@ type: concept
 title: "Escopo em JavaScript (global, de função e de bloco)"
 aliases: ["escopo", "scope", "escopo de função", "escopo de bloco", "escopo global", "escopo léxico", "lexical scope", "function scope", "block scope"]
 date_created: 2026-11-24
-date_updated: 2026-11-26
-source_count: 9
+date_updated: 2026-11-30
+source_count: 11
 tags: [javascript, escopo, funcoes, var, let, const, closure]
 skill: lang-dynamic
 status: stub
@@ -56,6 +56,14 @@ Em [[wiki/sources/javascript-ninja-hoisting]], a recapitulação: `myFunction`, 
 
 Em [[wiki/sources/javascript-ninja-iife]], a IIFE cria um escopo de função só para isolar o código ([[wiki/concepts/iife]]). O nome próprio de uma função atribuída a variável existe "dentro desse escopo", não fora.
 
+## No JavaScript Ninja, semana 15, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser]], o escopo global do navegador é um só para todos os `<script>` clássicos da página. Dentro de uma função, atribuir sem `var` muda a global ("as duas viram local"); com `var`, "o JavaScript cria duas variáveis" com o mesmo nome, a local sombreando a global.
+
+## No JavaScript Ninja, semana 15, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-arguments]], um parâmetro chamado `arguments` "vai virar local" e esconde o objeto implícito da função: o mesmo sombreamento de [[wiki/sources/javascript-ninja-js-no-browser]], agora entre um parâmetro e um nome que a linguagem cria ([[wiki/concepts/arguments-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-funcoes]]: var dentro da função não existe fora; o de fora é acessível de dentro
@@ -67,3 +75,5 @@ Em [[wiki/sources/javascript-ninja-iife]], a IIFE cria um escopo de função só
 - [[wiki/sources/javascript-ninja-escopo-de-funcoes]]: JavaScript Ninja, semana 9, vídeo 01: função aninhada só existe dentro da externa e lê o escopo dela
 - [[wiki/sources/javascript-ninja-hoisting]]: JavaScript Ninja, semana 9, vídeo 02: global × local na recapitulação; existir × estar disponível
 - [[wiki/sources/javascript-ninja-iife]]: JavaScript Ninja, semana 9, vídeo 03: IIFE como escopo local; nome da função só dentro dela
+- [[wiki/sources/javascript-ninja-js-no-browser]]: JavaScript Ninja, semana 15, vídeo 01: global compartilhado entre scripts; sem var muda a global, com var sombreia
+- [[wiki/sources/javascript-ninja-objeto-arguments]]: JavaScript Ninja, semana 15, vídeo 03: parâmetro chamado arguments sombreia o objeto
