@@ -3,8 +3,8 @@ type: concept
 title: "Código para o Futuro Eu"
 aliases: ["future self coding", "escrever para seu eu futuro", "código para manutenção futura"]
 date_created: 2026-07-29
-date_updated: 2026-09-30
-source_count: 2
+date_updated: 2026-12-01
+source_count: 3
 tags: [naming, manutenibilidade, carreira, testes, refatoracao]
 skill: tech-mentor-leadership
 status: draft
@@ -36,7 +36,12 @@ O livro nota algo contraintuitivo: mesmo os melhores programadores do mundo escr
 - [[wiki/concepts/refatoracao]] — a otimização precoce sem revisão é exatamente o tipo de dívida que se acumula e exige refatoração depois.
 - [[wiki/concepts/tech-debt-como-ferramenta]] — código escrito só para o eu atual é uma forma comum de acumular dívida técnica não intencional.
 
+## O próprio autor esquece (Ousterhout, cap. 12)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] (12.5) usa o mesmo argumento: comentários valem mesmo quando quem altera o código é o projetista original, porque "se já se passaram mais de algumas semanas" ele terá esquecido muitos detalhes do projeto. Sem documentação, quem vem depois precisa deduzir ou adivinhar as intenções, com custo de tempo e risco de bugs.
+
 ## Key Sources
 
 - [[wiki/sources/14-habitos-desenvolvedores-altamente-produtivos]] — Hábito 5, único source até o momento
 - [[wiki/sources/o-que-diferencia-pleno-de-junior-decisoes-legibilidade-modelagem]] — projetos de 15–20 anos e rotatividade como motivo para escrever para o próximo leitor
+- [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.5: depois de algumas semanas, o autor esqueceu o design

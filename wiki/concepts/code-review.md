@@ -3,8 +3,8 @@ type: concept
 title: "Code Review"
 aliases: ["revisão de código", "pull request review", "PR review"]
 date_created: 2026-07-03
-date_updated: 2026-11-25
-source_count: 26
+date_updated: 2026-12-01
+source_count: 27
 tags: [code-review, qualidade, carreira, júnior, mentoria, grill-me, babysitting-de-agentes, quality-gate, under-engineering]
 skill: tech-mentor-leadership
 status: draft
@@ -143,6 +143,10 @@ A nota do tradutor em [[wiki/sources/filosofia-do-design-de-software-cap-01-trad
 
 O cap. 2.1 de Ousterhout dá a razão de fundo para revisar código: "a complexidade é mais evidente para quem lê do que para quem escreve". Se o autor acha o código simples e os outros não, ele é complexo, e vale investigar com os colegas de onde vem a diferença ([[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]]). Isso dá ao revisor a palavra final sobre legibilidade, coisa que a seção "treino de design" acima só sugeria.
 
+## Revisão contra comentários obsoletos (Ousterhout, cap. 12)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] (12.3) responde à desculpa "comentários ficam desatualizados" apontando a revisão de código como "um excelente mecanismo para detectar e corrigir comentários obsoletos", ao lado de manter a documentação perto do código e sem duplicação (cap. 16).
+
 ## Key Sources
 
 
@@ -175,3 +179,4 @@ O cap. 2.1 de Ousterhout dá a razão de fundo para revisar código: "a complexi
 ## Key sources (adição 2026-10-26)
 
 - [[wiki/sources/anthropic-code-review-por-agentes-sete-camadas]] descreve o pipeline em sete camadas da Anthropic para ~30 mil mudanças/dia: a pergunta passa de "alguém leu?" para "o que pode dar errado e qual checagem pega melhor?", com revisor agente de contexto limpo, consenso multiagente e humanos dimensionados por classificador. Ver [[wiki/concepts/revisao-em-camadas-queijo-suico]], [[wiki/concepts/consenso-multiagente-em-code-review]], [[wiki/concepts/classificador-de-risco-de-revisao-humana]] e [[wiki/concepts/review-md]]; limites em [[wiki/concepts/limites-empiricos-de-revisao-por-ia]].
+- [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.3: revisão de código para pegar comentários obsoletos

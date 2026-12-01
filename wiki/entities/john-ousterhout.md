@@ -4,7 +4,7 @@ title: "John Ousterhout"
 aliases: ["ousterhout", "philosophy of software design"]
 date_created: 2026-07-09
 date_updated: 2026-12-01
-source_count: 16
+source_count: 17
 tags: [autor, complexidade, arquitetura, deep-modules, professor]
 skill: tech-mentor-backend
 status: draft
@@ -80,6 +80,10 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 
 [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] traz o autor criticando o próprio design: no Tcl, `unset` lançava erro para variável inexistente, e ele chama isso de "um dos maiores erros que cometi no design do Tcl" (10.2). O capítulo também usa o RAMCloud, sistema de armazenamento do seu grupo, como exemplo de [[wiki/concepts/agregacao-de-excecoes]]: objetos corrompidos são promovidos a *crash* de servidor para reaproveitar um único mecanismo de recuperação. As quatro técnicas do capítulo: [[wiki/concepts/definir-erros-para-fora-da-existencia]], [[wiki/concepts/mascaramento-de-excecoes]], agregação e abortar ([[wiki/concepts/let-it-crash]]).
 
+## Cap. 12: comentários não são falhas (2026-12-01)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] abre o bloco de documentação (caps. 12 a 16). Ousterhout rebate as quatro desculpas para não comentar, diz que sem comentários não há abstração, estima o custo em ~10% do tempo e responde a *Clean Code*: "Comentários bem escritos não são falhas". Ver [[wiki/concepts/comentarios-como-ferramenta-de-design]].
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -98,3 +102,4 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 - [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — texto do cap. 9, juntar ou separar, métodos siameses, resposta a *Clean Code*
 - [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — texto do cap. 10, quatro técnicas contra exceções, o `unset` do Tcl e o RAMCloud
 - [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] — texto do cap. 11, projetar duas vezes, a classe de texto em três interfaces e o aparte sobre pessoas inteligentes
+- [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — texto do cap. 12, as quatro desculpas e a resposta a *Clean Code*

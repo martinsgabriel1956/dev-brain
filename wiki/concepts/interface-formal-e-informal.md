@@ -3,8 +3,8 @@ type: concept
 title: "Interface Formal e Informal (Ousterhout)"
 aliases: ["interface formal", "interface informal", "formal and informal interface", "interface vs implementação", "interface e implementação"]
 date_created: 2026-11-25
-date_updated: 2026-11-27
-source_count: 2
+date_updated: 2026-12-01
+source_count: 3
 tags: [design, ousterhout, interface, modulo-profundo, documentacao, contrato]
 skill: tech-mentor-backend
 status: stub
@@ -50,7 +50,12 @@ A regra que decide o que entra: "se um desenvolvedor precisa saber de uma inform
 
 Cada [[wiki/concepts/parametro-de-configuracao]] é parte da interface: o usuário precisa saber que existe, o que controla e que valor escolher. [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] trata isso como complexidade empurrada para cima e pede padrões razoáveis para o caso comum.
 
+## A parte informal só existe em comentário (cap. 12)
+
+A 12.1 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]]) volta à divisão: só uma pequena parte da interface, como as assinaturas, pode ser especificada no código. A descrição de alto nível do método, o significado do resultado e as condições em que faz sentido chamá-lo só cabem em comentários. Exemplo: a declaração de um `substring(start, end)` não diz se `end` entra nem o que acontece se `start > end`. A conclusão é mais forte que a do cap. 4: sem comentários, a única abstração de um método é a declaração, e ela não basta.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-04-modulos-devem-ser-profundos]]: definição de interface e implementação (4.1), parte formal e informal (4.2), nota de rodapé sobre especificação formal
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — cap. 8: parâmetros de configuração aumentam a interface
+- [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.1: declaração sem comentário não é abstração suficiente; exemplo do `substring`

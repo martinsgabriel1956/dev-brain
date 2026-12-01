@@ -4,7 +4,7 @@ title: "Uncle Bob (Robert C. Martin)"
 aliases: ["uncle bob", "robert c. martin", "robert cecil martin"]
 date_created: 2026-07-03
 date_updated: 2026-12-01
-source_count: 19
+source_count: 20
 tags: [clean-code, clean-architecture, solid, autor, quality-gate]
 skill: tech-mentor-backend
 status: stub
@@ -92,6 +92,10 @@ No cap. 5 de *A Philosophy of Software Design*, Ousterhout diz que o ocultamento
 
 [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] (9.8) cita o cap. 3 de *Clean Code* (funções pequenas, depois menores ainda; blocos de `if` com uma linha; um ou dois níveis de indentação) e responde que, abaixo de algumas dezenas de linhas, encurtar pouco ajuda e cada divisão é mais uma interface: "Não sacrifique a profundidade em prol do tamanho." O livro atribui a Martin "até mesmo 10 linhas é algo longo demais"; a regra das 20 linhas da 9.7 é de sala de aula. Ver [[wiki/concepts/juntar-ou-separar]].
 
+## "Comentários são sempre falhas" e a resposta de Ousterhout (cap. 12)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] (12.6) cita o capítulo de comentários de *Clean Code* ("na melhor das hipóteses, um mal necessário"; "comentários são sempre falhas") e responde que a informação dos comentários é diferente da do código e hoje não cabe nele. Critica a técnica de extrair blocos em métodos com nomes longos no lugar de comentários e teme que a filosofia leve programadores a evitar comentários "para não parecerem fracassados". É a segunda discordância nomeada do livro com Martin, depois do tamanho dos métodos (cap. 9).
+
 ## Key Sources
 
 
@@ -114,3 +118,4 @@ No cap. 5 de *A Philosophy of Software Design*, Ousterhout diz que o ocultamento
 - [[wiki/sources/agile-a-verdade-por-tras-do-metodo-akita]] — entrevista de 2010 sobre certificações e Ágil; teoria sobre Schwaber não conferida
 - [[wiki/sources/filosofia-do-design-de-software-cap-05-ocultacao-de-informacao-e-vazamento]] — "tornar uma classe um pouco maior" contra a regra de classes pequenas
 - [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — 9.8: Ousterhout cita e contesta a regra de funções pequenas de *Clean Code*
+- [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — cap. 12: "comentários são sempre falhas" citado e rebatido

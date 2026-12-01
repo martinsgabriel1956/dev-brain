@@ -4,7 +4,7 @@ title: "Módulo Profundo (Deep Module)"
 aliases: ["deep module", "shallow module", "módulo raso", "caixa cinza"]
 date_created: 2026-07-09
 date_updated: 2026-12-01
-source_count: 15
+source_count: 16
 tags: [arquitetura, complexidade, design, ousterhout, interface, encapsulamento]
 skill: tech-mentor-backend
 status: draft
@@ -110,6 +110,10 @@ A regra que sai da 4.7 é **tornar o caso comum simples**: se a maioria só usa 
 
 [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] lista "qual alternativa tem interface mais simples" entre os fatores para escolher um design, abaixo da facilidade de uso para o código de cima. O capítulo não fala em profundidade; ligar o exercício de comparar alternativas a módulos mais profundos é leitura da wiki. Ver [[wiki/concepts/projetar-duas-vezes]].
 
+## Ler a implementação gera métodos rasos (cap. 12)
+
+A 12.1 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]]) dá mais uma origem dos métodos rasos: quem escreve esperando que os outros leiam a implementação em vez de um comentário tende a encurtar cada método e dividir os não triviais. O resultado são muitos métodos rasos, e o código não fica mais fácil de ler, porque entender o método de cima exige entender os aninhados. O comentário de interface é o que deixa o método profundo continuar utilizável sem ser lido.
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -127,3 +131,4 @@ A regra que sai da 4.7 é **tornar o caso comum simples**: se a maioria só usa 
 - [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — texto do cap. 9: juntar ou separar pela profundidade; métodos longos e profundos aceitáveis; *logging* raso
 - [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — 10.2: exceções como parte da interface; 10.5 e 10.6: menos exceções, classe mais profunda
 - [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] — interface mais simples como critério de comparação entre alternativas
+- [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.1: documentação ausente empurra para métodos curtos e rasos

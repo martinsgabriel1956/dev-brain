@@ -3,8 +3,8 @@ type: concept
 title: "Comentários: O Quê, Não o Como"
 aliases: ["comments explain what not how", "comentar propósito", "comentários clean code"]
 date_created: 2026-04-29
-date_updated: 2026-11-24
-source_count: 4
+date_updated: 2026-12-01
+source_count: 5
 tags: [comentarios, clean-code, refactoring, legibilidade, craftsmanship, coding-agents]
 skill: tech-mentor-leadership
 status: stub
@@ -39,9 +39,14 @@ Em [[wiki/sources/frontpush-css-classes-e-ids-seletores-link-style-css]], [[wiki
 
 Em [[wiki/sources/javascript-ninja-estrutura-lexica]], os dois formatos: `//` até o fim da linha e `/* */` para uma ou várias linhas, que o JavaScript "simplesmente ignora e não interpreta". Usos citados: "dizer o que está sendo feito naquele momento" (o "como" que esta página desaconselha) e "marcar alguns trechos de código". Bloco não aninha ([[wiki/concepts/estrutura-lexica-javascript]]).
 
+## Tensão com Ousterhout (cap. 12)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] concorda com esta página no "por quê": comentários capturam o que estava na cabeça do projetista e não cabe no código (12.5). Diverge na regra "se o como precisa de comentário, refatore". Ousterhout concede que bom design reduz comentários dentro do corpo dos métodos, mas critica a troca de um comentário por um método extraído com nome longo, a técnica de *Clean Code* (12.6), e dá como conteúdo legítimo de comentário uma peculiaridade de hardware que justifica um trecho complicado (12.5). Leitura da wiki: a regra desta página vale para o "como" que um nome melhor resolve; não vale para o "como" que depende de um fato externo ao código.
+
 ## Key Sources
 
 - [[wiki/sources/estilo-de-codigo-convencoes]]
 - [[wiki/sources/quality-gate-ratchet-multiplos-agentes-ia]] — comentários como contexto recuperável via grep por agentes de IA
 - [[wiki/sources/frontpush-css-classes-e-ids-seletores-link-style-css]]: comentário como "desligar" código e como explicação; tensão com esta página
 - [[wiki/sources/javascript-ninja-estrutura-lexica]]: JavaScript Ninja, semana 2, vídeo 03: // e /* */
+- [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — cap. 12 de Ousterhout: concorda no "por quê", diverge da troca de comentário por método extraído

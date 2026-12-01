@@ -3,8 +3,8 @@ type: concept
 title: "Abstração"
 aliases: ["abstraction", "esconder detalhes", "contrato genérico"]
 date_created: 2026-04-25
-date_updated: 2026-11-27
-source_count: 14
+date_updated: 2026-12-01
+source_count: 15
 tags: [abstracao, software-design, clean-code, arquitetura, interfaces]
 skill: tech-mentor-backend
 status: stable
@@ -99,6 +99,10 @@ O exemplo é o sistema de arquivos. A escolha dos blocos no disco pode ficar esc
 
 [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]]: em um sistema bem projetado, a abstração muda a cada camada (arquivo → cache de blocos → drivers; fluxo de bytes TCP → pacotes de melhor esforço). Se duas camadas vizinhas oferecem a mesma abstração, uma delas provavelmente não esconde nada. Ver [[wiki/concepts/camada-diferente-abstracao-diferente]].
 
+## Sem comentário, não há abstração (Ousterhout, cap. 12)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] (12.1) liga abstração e documentação: se o usuário precisa ler o código de um método para usá-lo, "não há abstração", porque toda a complexidade fica exposta. Sem comentários, a abstração se reduz à declaração (nomes e tipos), que omite informação essencial. Na linguagem do cap. 4, um método sem comentário tende à falsa abstração por omissão. Os comentários em linguagem humana são menos precisos que o código, mas mais expressivos.
+
 ## Key sources
 
 - [[wiki/sources/code-was-never-the-hard-part-reacao-lucas-montana]] — linguagem natural como nova camada no topo da cadeia assembly→C→bytecode/JVM
@@ -118,3 +122,4 @@ O exemplo é o sistema de arquivos. A escolha dos blocos no disco pode ficar esc
 - [[wiki/sources/filosofia-do-design-de-software-cap-04-modulos-devem-ser-profundos]] — 4.3: os dois erros de uma abstração, a falsa abstração e o *flushing* do sistema de arquivos
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] — 6.4: o método `backspace` como falsa abstração
 - [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]] — abstração deve mudar a cada camada (introdução do cap. 7)
+- [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — cap. 12: sem comentários não há abstração, só a declaração
