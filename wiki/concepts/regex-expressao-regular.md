@@ -4,7 +4,7 @@ title: "Regex (Expressões Regulares)"
 aliases: ['regex', 'regexp', 'expressão regular']
 date_created: 2026-10-14
 date_updated: 2026-12-01
-source_count: 5
+source_count: 8
 tags: [regex, texto, cs-fundamentals, perl, javascript]
 skill: tech-mentor-frontend
 status: draft
@@ -32,6 +32,18 @@ Em [[wiki/sources/javascript-ninja-regex-parte-2]], `\w` ("alfanumérico") e `\d
 
 Em [[wiki/sources/javascript-ninja-regex-parte-3]], a ordem dos intervalos vem da tabela Unicode (`[A-z]` pega `[ \ ] ^ _` e a crase, então use `[A-Za-z]`), o escape resolve "dúvida de algum caractere" e a regex entra no `replace`: sem `g` troca só o primeiro, com `g` todos; [[wiki/concepts/grupo-de-captura-regex|grupos de captura]] com `$1`, `$2`, `$&`; e função como segundo argumento para tratar cada match. `[external]` Com a flag `u`, escape desnecessário é `SyntaxError` (`/\a/u`, `/\-/u`); o traço "esquisito" do texto é o meia-risca U+2013 (verificado no Node 22).
 
+## No JavaScript Ninja, semana 18, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-continuacao-de-regex]], a revisão da semana 17 ganha `\s` (espaço em branco, que casa também tabulação e quebra de linha), `\n`, `\t` e o ponto (qualquer caractere menos quebra de linha). Cada token casa **um** caractere: dois dígitos são `\d\d`, e `g` só faz a busca continuar pelo texto. Os "repetidores" (quantificadores) ficam para o vídeo seguinte. `[external]` Com a flag `s` o ponto casa também `\n`; em `new RegExp('\s')` a string engole a barra e o padrão vira `/s/`, então escreva `'\\s'` (verificado no Node 22).
+
+## No JavaScript Ninja, semana 18, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-negacao]], a negação: `[^abc]` (circunflexo "dentro da lista"), e a maiúscula que inverte o atalho (`\W`, `\D`, `\S`); `[\S\s]` pega "todos os caracteres". Depois, o primeiro "repetidor", o intervalo `{n,m}` ([[wiki/concepts/quantificador-regex]]). `[external]` O `^` fora da classe é âncora de início, não negação; `{n,m}` é guloso e `{0,m}` casa vazio (verificado no Node 22).
+
+## No JavaScript Ninja, semana 18, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-repetidores]], os repetidores fecham a sintaxe básica ([[wiki/concepts/quantificador-regex]]) e entram três usos "mais reais": validar URL (`https?:\/\/\w+\.\w+...`), validar e-mail (`[\w+]+@\w+\.\w+(\.\w+)?`) e extrair chave e valor da query string (`[?&](\w+)=(\w+)` com `replace` e função). `[external]` Sem `^`/`$` a regex só testa se o texto **contém** o padrão; para URL e query string, `URL` e `URLSearchParams` fazem melhor (verificado no Node 22).
+
 ## Key sources
 
 - [[wiki/sources/historia-do-front-end-akita-ep4]]
@@ -39,3 +51,6 @@ Em [[wiki/sources/javascript-ninja-regex-parte-3]], a ordem dos intervalos vem d
 - [[wiki/sources/javascript-ninja-regex-parte-1]]: JavaScript Ninja, semana 17, vídeo 01: literais, match, flags g e i, RegExp
 - [[wiki/sources/javascript-ninja-regex-parte-2]]: JavaScript Ninja, semana 17, vídeo 02: \w, \d, |, classes, grupos, intervalos
 - [[wiki/sources/javascript-ninja-regex-parte-3]]: JavaScript Ninja, semana 17, vídeo 03: [A-z], escape, replace com g, $1/$&, função
+- [[wiki/sources/javascript-ninja-continuacao-de-regex]]: JavaScript Ninja, semana 18, vídeo 01: \s, \n, \t, ponto; um token, um caractere
+- [[wiki/sources/javascript-ninja-regex-negacao]]: JavaScript Ninja, semana 18, vídeo 02: [^...], \W/\D/\S, [\s\S], {n,m}
+- [[wiki/sources/javascript-ninja-regex-repetidores]]: JavaScript Ninja, semana 18, vídeo 03: repetidores; URL, e-mail e query string

@@ -4,7 +4,7 @@ title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
 date_updated: 2026-12-01
-source_count: 53
+source_count: 56
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -130,6 +130,12 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-regex-parte-2]] (vídeo 02): `\w`, `\d`, `match` devolvendo `null`, alternância com `|`, classes de caracteres entre colchetes, agrupamento e intervalos (`[0-9]`, `[a-z]`); próximo: tabela Unicode.
 - [[wiki/sources/javascript-ninja-regex-parte-3]] (vídeo 03): tabela Unicode e por que `[A-z]` falha; escape; `replace` com regex e `g`; grupos de captura com `$1`, `$2`, `$&`; função no `replace` (intercala letras sem loop). Desafio da semana 17.
 
+## Semana 18
+
+- [[wiki/sources/javascript-ninja-continuacao-de-regex]] (vídeo 01, depois da revisão do desafio 17): revisão de lista, grupo, `\w`, `\d`; novos `\s`, `\n`, `\t` e o ponto; cada token casa um caractere (`\d\d`); repetidores anunciados. O ponto não exclui `\t` nem espaço; com a flag `s` casa quebra de linha.
+- [[wiki/sources/javascript-ninja-regex-negacao]] (vídeo 02): lista negada `[^abc]` e `[^aeiou]`; `\W`, `\D`, `\S`; `[\S\s]` pega tudo; primeiro repetidor, o intervalo `{n,m}` (`\d{2,4}`). A lista negada casa `\n`; `\W` pega `é`; `{n,m}` é guloso e `{0,m}` casa vazio.
+- [[wiki/sources/javascript-ninja-regex-repetidores]] (vídeo 03): `{n,}`, `{n}`, `?`, `+`, `*`; validar URL e e-mail; chave e valor da query string com `replace` e função; painel Match Information do regex101. Desafio da semana 18; depois, "JavaScript no browser". A regex de URL não ancora; `URL`, `URLSearchParams` e `matchAll` fazem melhor.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -186,3 +192,6 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-regex-parte-1]]: semana 17, vídeo 01: regex parte 1; literais, match, flags g e i
 - [[wiki/sources/javascript-ninja-regex-parte-2]]: semana 17, vídeo 02: regex parte 2; \w, \d, classes, intervalos
 - [[wiki/sources/javascript-ninja-regex-parte-3]]: semana 17, vídeo 03: regex parte 3; replace, $1, função; desafio 17
+- [[wiki/sources/javascript-ninja-continuacao-de-regex]]: semana 18, vídeo 01: continuação de regex
+- [[wiki/sources/javascript-ninja-regex-negacao]]: semana 18, vídeo 02: regex, negação
+- [[wiki/sources/javascript-ninja-regex-repetidores]]: semana 18, vídeo 03: regex, repetidores

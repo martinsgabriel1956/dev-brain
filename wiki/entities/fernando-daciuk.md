@@ -4,7 +4,7 @@ title: "Fernando Daciuk"
 aliases: ["Daciuk", "da2k"]
 date_created: 2026-11-24
 date_updated: 2026-12-01
-source_count: 53
+source_count: 56
 tags: [pessoa, instrutor, javascript, educacao]
 skill: lang-dynamic
 status: stub
@@ -259,3 +259,6 @@ Em [[wiki/sources/javascript-ninja-regex-parte-3]], mostra na tabela Unicode por
 - [[wiki/sources/javascript-ninja-regex-parte-1]]: semana 17, vídeo 01: regex parte 1
 - [[wiki/sources/javascript-ninja-regex-parte-2]]: semana 17, vídeo 02: regex parte 2
 - [[wiki/sources/javascript-ninja-regex-parte-3]]: semana 17, vídeo 03: regex parte 3
+- [[wiki/sources/javascript-ninja-continuacao-de-regex]]: semana 18, vídeo 01: continuação de regex
+- [[wiki/sources/javascript-ninja-regex-negacao]]: semana 18, vídeo 02: regex, negação
+- [[wiki/sources/javascript-ninja-regex-repetidores]]: semana 18, vídeo 03: regex, repetidores

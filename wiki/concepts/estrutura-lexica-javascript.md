@@ -4,7 +4,7 @@ title: "Estrutura léxica do JavaScript"
 aliases: ["gramática léxica", "lexical grammar", "estrutura léxica", "case sensitive", "literais JavaScript", "literal", "comentários em JavaScript"]
 date_created: 2026-11-24
 date_updated: 2026-12-01
-source_count: 3
+source_count: 4
 tags: [javascript, estrutura-lexica, case-sensitive, comentarios, literais, tokens, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -62,8 +62,13 @@ Em [[wiki/sources/javascript-ninja-lacos-loops]], o ponto e vírgula depois do `
 
 Em [[wiki/sources/javascript-ninja-regex-parte-1]], o literal de regex é "duas barras" com o padrão no meio, e a aula esbarra na dúvida de `//` ser comentário de linha. `[external]` Por isso não existe literal regex vazio: `new RegExp('')` vira `/(?:)/`. A regex é case sensitive como o resto da linguagem, salvo com a flag `i` ([[wiki/concepts/regex-expressao-regular]]).
 
+## No JavaScript Ninja, semana 18, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-continuacao-de-regex]], o ponto da regex não casa "quebra de linha". `[external]` Os *line terminators* do JS são `\n`, `\r`, U+2028 e U+2029, e são exatamente o que o ponto exclui sem a flag `s` (verificado no Node 22).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-estrutura-lexica]]: JavaScript Ninja, semana 2, vídeo 03: case sensitive, comentários, literais, identificadores, reservadas
 - [[wiki/sources/javascript-ninja-lacos-loops]]: JavaScript Ninja, semana 11, vídeo 01: ; depois do do...while e a inserção automática
 - [[wiki/sources/javascript-ninja-regex-parte-1]]: JavaScript Ninja, semana 17, vídeo 01: literal regex entre barras
+- [[wiki/sources/javascript-ninja-continuacao-de-regex]]: JavaScript Ninja, semana 18, vídeo 01: o ponto e os line terminators

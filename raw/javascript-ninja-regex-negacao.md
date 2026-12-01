@@ -1,0 +1,51 @@
+# Regex: negação
+
+Olá. Voltamos com o curso JavaScript Ninja. Eu sou o Fernando Daciuk, e nós estamos falando sobre expressões regulares. Agora eu tinha falado sobre os repetidores, mas a gente vai ver, na verdade, daqui a pouco. Primeiro vai ver quais são os caracteres de negação que a gente pode utilizar.
+
+## A lista negada
+
+Como assim, negação? Bom, a gente viu que a gente tem, dentro de uma lista, né, a gente tem os caracteres que a gente faz match um ou outro daqueles caracteres ali. Então, por exemplo, se eu tiver uma lista aqui como a, b, c, ele vai ser feito match com a ou b ou c. Qualquer um deles que for encontrado, o meu match vai ser feito. Não precisam estar em sequência. Ali é feito, né.
+
+Aí, qual é a negação dessa lista? A gente vai utilizar, dentro da lista, não pode ser fora, tem que ser dentro da lista, o sinal de circunflexo, que vai dizer que o match deve ser feito com qualquer item menos com esse da lista. No exemplo, o que você está vendo na tela: os itens, ou os matches, que podem ser feitos é qualquer coisa que não seja o alvo. Deu certo? Por exemplo.
+
+Então vamos ver isso na prática aqui. Então aqui eu vou fazer global, pra ele pegar todos os resultados, e eu quero fazer o match com qualquer letra que seja a, b ou c. Olha só: ele fez o que ele fez bem, ele fez o c. Agora eu quero qualquer coisa que não seja nem a, nem b e nem c. Eu simplesmente coloco o sinal de circunflexo na frente, que ele faz, ele nega essa lista pra mim. Então eu estou dizendo que eu quero que ele é, que ele faça o match com a expressão regular facilmente com qualquer caractere, desde que ele não seja a, b ou c.
+
+Então aqui se vê o que ele fez com N maiúsculo, mas com aquilo não fez, ele fez com ele, como com ele, e com espaço em branco, até que aquele com aquele caractere de traço esquisito lá quem tinha ele feito, com a vírgula, com um ponto. Ele vai fazer match com todos os caracteres. Ou seja, qualquer coisa mesmo, desde que não seja a, b ou c.
+
+## Negando as vogais
+
+Tá. Aí eu quero fazer o match com todas as vogais. É algo que ele vai fazer com somente com as vogais. Eu não quero as vogais, então vou colocar o sinal de negação para dizer: eu quero match de qualquer coisa menos das vogais. Então você viu que o erro caiu fora, o ficar de fora, o ar ficar de fora. Tá, tudo que está induzindo aquilo que foi feito na net. O que está em branco, ou o que não tem fundo aqui, significa que não foi feito match com ele. Ele fica azul claro, azul escuro, pra, pra você ver que ele fez dois matches, matches, né. O mais claro, mais escuro, pra você ver que foram métodos diferentes o que ele fez.
+
+Se eu não utilizar o barra g, é óbvio, ele vai pegar só o primeiro caractere. Como é que eu faço, vou pegar mais? Aí eu posso duplicar a lista e fazer várias listas. Eu quero um, dois, três, quatro, cinco caracteres só aqui, seguido um do outro, desde que não seja as letras A, E, o que ele casou com a viga ou o espaço dos números e mais um espaço. Ele conseguiu fazer um match de cinco caracteres.
+
+Mesma coisa que vou fazer aqui só usando o... usando ora que o pipe. Eu quero fazer o match com o ar, com o Icon e com o Estado. Fez o match. Só quero fazer com todos do texto, faço globalmente, um de cada vez. Cada um vai ser diferente. E se eu quiser fazer com que ele seja qualquer caractere menos um desses, eu vou utilizar a negação aqui, que é o sinal de circunflexo dentro da lista. Lembrando: sempre dentro da lista.
+
+## \W, \D e \S
+
+A gente tem também a negação com barra W maiúsculo. A gente viu que o w minúsculo, ele casa com qualquer caractere alfanumérico, de A a Z maiúsculo, de a a z minúsculo, e de 0 a 9, que são os números, e o underline. Ou barra W maiúsculo, ele faz o contrário. Então você pode ver que basicamente o que vai contrariar, o que vai fazer a negação desses caracteres especiais, é o sinal maiúsculo. O barra W maiúsculo, por exemplo, vai negar, ou seja, vai fazer o match com qualquer caractere desde que não seja um doce alfanumérico.
+
+Então, por exemplo, se eu quiser fazer todos os alfanuméricos, ou seja, menos espaço aqui, letras maiúsculas e minúsculas, números e underline. Se eu quiser voltar a liderar aquilo que faz o match também, agora sei utilizar o W maiúsculo. Ele vai fazer o match com todos os outros caracteres que não são alfanuméricos. Ou seja, faz um espaço em branco, faz isso com a vírgula, faz aqui com o abre parênteses, faz com um traço esquisito aqui, está. Ele vai fazer, então, um qualquer caractere desde que não seja letras maiúsculas, letras minúsculas, números e underscore. Ele faz o match ao contrário. Beleza.
+
+A letra maiúscula. Tem também o D maiúsculo, que faz o match com qualquer caractere menos com os dígitos. Então o d minúsculo, ele só pega dígitos, e o D maiúsculo só pega não dígitos, ou seja, qualquer outro caractere desde que não sejam números. Logo daqui a pouco vai ver alguns exemplos, de alguns exemplos de como fazer isso, é porque a gente vai utilizar isso, está utilizando, porque a gente vai ver daqui a pouquinho alguns exemplos bem legais de como e como utilizar. É importante você saber que isso como funciona.
+
+E temos também o barra S maiúsculo, que é qualquer caractere menos os representados por espaço em branco. Então baixe o, o S maiúsculo aqui. Ele faz qualquer caractere, só que tenho 136 matches. Se eu quebrar a linha, ele não faz um match, porque qualquer caractere menos os caracteres de espaço em branco. Se eu fizer barra s, todos os caracteres de espaço em branco, quebra de linha, e o barra S maiúsculo são os caracteres, qualquer caractere que não seja representado por espaço em branco.
+
+## O truque de pegar tudo
+
+Ou seja, isso aqui tem um truque legal: que se você quiser pegar, precisar pegar todos os caracteres, que você pode fazer barra S maiúsculo, barra s minúsculo, ou seja, ele vai pegar todos os caracteres que não sejam um [espaço] em branco ou os caracteres que sejam um espaço em branco. Você vai pegar todos os caracteres do nosso texto. Isso é um truque vizinho quando a gente precisa pegar todos os caracteres. Ele utiliza o barra S maiúsculo e o barra s minúsculo em uma lista, que ele vai fazer um match de todos os caracteres pra gente. Tá bem bacana, né. Então esses são os caracteres de negação.
+
+## Repetidores: o intervalo
+
+E agora a gente vai ver sobre os repetidores. Que são os repetidores? Bom, a gente viu que pra gente fazer match de mais de um caractere, por exemplo, eu quero fazer um match de uma letra, de um, de um caractere alfanumérico, seguido de outro, seguido de outro, seguido de outro. Altera o quadro para quatro letras numéricas, ou quatro caracteres alfanuméricos juntos. Pelo que o humano, porque ele não pegou aqui? Porque ele ficou sobrando. Ele pegou mandou aqui, mas não pegou ele, porque ele não entrou em quatro caracteres. Sobrando tem o Emil, o ênio e o L, que sobraram. O próximo caractere dele no espaço, então ele acabou não entrando na brincadeira.
+
+Se eu colocar mais um barra w aqui: 1, 2, 3, 4. Aí, se eu colocar 5, já entrou, e ele entrou: 5 caracteres. 6. Só que, meu, olha só: que eu tenho que fazer isso, tem que ficar repetindo barra w várias vezes aqui, né. Quero pegar dois números: barra d pega um número, e barra d de novo pega dois números. Agora fez o match com dois. Tirar lhe faz um, um de cada vez, e aquele faz o match 2 a 2: com esses dois, com esses dois, com esses dois e com esses dois. Aquele faz o match com dois números por vez.
+
+Mas por que a gente não pode repetir esses números? A gente tem alguns repetidores em expressões regulares. Um deles é o intervalo, o intervalo, representado por, pelos, pelas chaves. Eu sei que são bastante, são bastante, são bastante caracteres especiais. Quem está utilizando no regex aqui mais, você vai pegar isso aqui só com treino. Por isso um dos desafios vai focar bastante nessa parte, pra você pegar bem isso, entender bem essa parte ali do repetidores, dos da negação, pra você entender bem, porque são realmente bastante coisas pra gravar pra gente entender. Mas você não precisa ficar gravando na cabeça a todo momento, está. Quando você precisar, você vai verificar o que é aquele caractere, e quanto mais você for utilizando ele no teu dia a dia, quanto [mais] você for utilizando novos desafios, você vai entender bem fácil como eles funcionam.
+
+Então vamos lá. O intervalo, ele pode receber dois números ali: o n, vírgula, o m. O que é o n e [o m]? O n significa que o item anterior, ou seja, o item que vem antes desse intervalo, ele vai se repetir no mínimo n vezes e no máximo m vezes. Como assim? Vou explicar. Então, por exemplo, aqui eu quero, digamos, que ele pegue um número: barra d. Eu quero que esse número se repita no mínimo duas vezes. Olha só: é como se eu fizesse um barraco de madeira viva, no máximo quatro vezes. Então assim eu consigo pegar todos os números que começam aqui em dois, ou que tenham dois ou quatro números. Eu posso pegar com três andares, se eu colocar um, dois, três. Ele faz o match.
+
+Se eu colocar só um, não faz: só um número, não match; um número seguido de quebra de linha, não faz match; o número seguido de espaço, número seguido de letra, não são repetições desse caractere. Então eu quero no mínimo 2 a 4 caracteres de dois dígitos. Não é qualquer caractere, são caracteres de um repetidor. Ele sempre vai diferenciar o item que vem antes dele. Então eu estou dizendo aqui que eu quero um número, na barra dele, que tenha entre dois e quatro caracteres.
+
+Aqui eu tenho dois, aqui eu tenho quatro, eu tenho três. Se eu colocar aqui mais dois, ou ele faz um match com os quatro, mas com o que ele não faz. Se eu colocar o espaço, ele faz o match dos três daqui e faz um outro match com dois aqui, porque eu disse que é de dois até quatro. Eu deu mais espaço e colocar mais um número, ele não vai fazer um match, porque eu quero no mínimo dois ter quatro. Se eu quisesse que ele pegasse um, eu colocaria de um até quatro. E se eu quiser do zero ou quatro, não entendo, vai fazer o match de zero caracteres ou quatro aqui pra mim. Então esse é o repetidor de intervalo.
+
+Bom, nosso tempo por essa aula já acabou, e ele vai continuar vendo os repetidores na próxima aula, ou no próximo vídeo. Beleza. Um abraço e até lá.

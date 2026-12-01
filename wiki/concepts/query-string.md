@@ -3,8 +3,8 @@ type: concept
 title: "Query string"
 aliases: ["query string", "query strings", "parâmetros de URL", "req.query", "URLSearchParams"]
 date_created: 2026-11-16
-date_updated: 2026-11-17
-source_count: 12
+date_updated: 2026-12-01
+source_count: 13
 tags: [http, url, formulario, backend, web]
 skill: lang-dynamic
 status: stub
@@ -58,6 +58,10 @@ Em [[wiki/sources/jstack-criando-a-primeira-rota-da-api]], a rota compara `reque
 
 Em [[wiki/sources/frontpush-json-parse-stringify-comunicacao-front-back]], a URL do e-commerce "passa um monte de informações", como "o ID do produto [...] o serial number", para o back-end buscar aquele produto. Na URL vão path e query string; o JSON vem na resposta.
 
+## No JavaScript Ninja, semana 18, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-repetidores]], a query de uma página de busca (`?s=...&b=...&c=...`) é lida com `[?&](\w+)=(\w+)` e uma função no `replace`: "se a chave for igual a s, aí eu sei que eu estou na busca". `[external]` Com `.+` no valor o guloso engole o resto da query; `URLSearchParams` faz o trabalho e decodifica (`'?s=a%20b+c'` → `'a b c'`), verificado no Node 22.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-5-banco-de-dados-sqlite-cadastro-pesquisa-ecoleta]]: req.query no Express; GET x POST no formulário do Ecoleta
@@ -72,3 +76,4 @@ Em [[wiki/sources/frontpush-json-parse-stringify-comunicacao-front-back]], a URL
 - [[wiki/sources/jstack-criando-a-primeira-rota-da-api]]: request.url inclui a query; usar new URL
 - [[wiki/sources/frontpush-json-parse-stringify-comunicacao-front-back]]: FrontPUSH, JavaScript aula 11: ID do produto na URL do e-commerce
 - [[wiki/sources/frontpush-spa-metodos-tradicional-vs-spa-json-api-multiplos-clientes]]: FrontPUSH, React aula 04: `?codigo=` na URL da KaBuM chamado de "método GET"
+- [[wiki/sources/javascript-ninja-regex-repetidores]]: JavaScript Ninja, semana 18, vídeo 03: chave e valor por regex; URLSearchParams

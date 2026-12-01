@@ -3,8 +3,8 @@ type: concept
 title: "Validação de Entrada"
 aliases: ["input validation", "validação de dados", "nunca confie no client"]
 date_created: 2026-07-09
-date_updated: 2026-11-30
-source_count: 16
+date_updated: 2026-12-01
+source_count: 17
 tags: [validacao, seguranca, backend, regra-de-negocio, arquitetura-em-camadas, celebrate, joi, schema-validation]
 skill: tech-mentor-backend
 status: stub
@@ -87,6 +87,10 @@ Em [[wiki/sources/javascript-ninja-typeof]], `subtract` só calcula se `typeof n
 
 Em [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], o MVP não valida nada, e o autor diz que num serviço sério usaria Zod ("é crucial que a gente valide os inputs") e um middleware de tratamento de erro. Num encurtador, validar a URL de entrada também é defesa contra abuso (phishing, open redirect).
 
+## No JavaScript Ninja, semana 18, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-repetidores]], e-mail validado por `[\w+]+@\w+\.\w+(\.\w+)?` (o `+` porque "o Google permitiu"). `[external]` A regex recusa `fernando.daciuk@x.com`; formato só filtra erro de digitação, e a confirmação real é o e-mail de verificação (verificado no Node 22).
+
 ## Key sources
 
 - [[wiki/sources/10-conceitos-fundamentais-backend]]
@@ -105,3 +109,4 @@ Em [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], o MVP
 - [[wiki/sources/nlw-2-diego-fernandes-dia-5-listagem-filtros-api-favoritos-mobile-proffy]]: NLW #2, Diego, dia 5: filtros em texto livre
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: guarda com typeof em subtract; NaN passa
 - [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: Zod e middleware de erro como o que faltou no MVP
+- [[wiki/sources/javascript-ninja-regex-repetidores]]: JavaScript Ninja, semana 18, vídeo 03: e-mail por regex

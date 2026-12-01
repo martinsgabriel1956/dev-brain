@@ -3,8 +3,8 @@ type: concept
 title: "URL — Uniform Resource Locator"
 aliases: ["url", "uniform resource locator", "endereço web", "localizador de recurso"]
 date_created: 2026-10-09
-date_updated: 2026-11-21
-source_count: 6
+date_updated: 2026-12-01
+source_count: 7
 tags: [uri, url, http, redes, networking]
 skill: tech-mentor-networking
 status: draft
@@ -45,6 +45,10 @@ Em [[wiki/sources/jstack-criando-a-primeira-rota-da-api]], `request.url` no Node
 
 Em [[wiki/sources/frontpush-introducao-hospedagem-de-websites-url-localhost-porta]], `http://127.0.0.1:5500/index.html` vira um esquema com quatro rótulos: protocolo, host, porta, "arquivo ou diretório". A barra é "a raiz do meu projeto" e o `index.html` "não precisa [...] ser escrito"; quem o escolhe é o servidor, não o browser (ver [[wiki/concepts/servidor-web-vs-servidor-de-aplicacao]]). Host local: [[wiki/concepts/localhost]].
 
+## No JavaScript Ninja, semana 18, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-repetidores]], uma regex valida URLs de teste: `http`, `s` opcional (`https?`), `:`, barras escapadas (`\/\/`), `\w+` separados por `\.`. `[external]` A regex aprova pouco: recusa caminho, porta, hífen e acento. `new URL()`/`URL.canParse()` seguem a especificação WHATWG, mas aceitam `http://.com` (verificado no Node 22).
+
 ## Key sources
 - [[wiki/sources/url-vs-uri-diferenca-urn-identificacao-localizacao]] — URL como URI com localização; uso coloquial vs. técnico
 - [[wiki/sources/nlw-1-dia-1-programacao-web-html-css-ecoleta]]: URL como endereço; sigla dita errada
@@ -52,3 +56,4 @@ Em [[wiki/sources/frontpush-introducao-hospedagem-de-websites-url-localhost-port
 - [[wiki/sources/jstack-http-e-apis-rest]]: URL × endpoint × query params
 - [[wiki/sources/jstack-criando-a-primeira-rota-da-api]]: request.url é o request target
 - [[wiki/sources/frontpush-introducao-hospedagem-de-websites-url-localhost-porta]]: FrontPUSH, hospedagem aula 01: protocolo, host, porta, arquivo ou diretório
+- [[wiki/sources/javascript-ninja-regex-repetidores]]: JavaScript Ninja, semana 18, vídeo 03: validar URL com regex; URL.canParse
