@@ -4,7 +4,7 @@ title: "DOM — Document Object Model"
 aliases: ["Document Object Model"]
 date_created: 2026-07-28
 date_updated: 2026-12-01
-source_count: 25
+source_count: 26
 tags: [browser, dom, html-parsing, rendering-pipeline, frontend-frameworks]
 skill: tech-mentor-frontend
 status: draft
@@ -122,3 +122,4 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]], a prim
 - [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: árvore do DOM; getElementById, getElementsByClassName, getElementsByTagName
 - [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]]: JavaScript Ninja, semana 20, vídeo 03: getElementsByName, querySelector e querySelectorAll; prefixo $
 - [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]]: JavaScript Ninja, semana 20, vídeo 04: value e addEventListener
+- [[wiki/sources/javascript-ninja-sync-vs-async]]: JavaScript Ninja, semana 21, vídeo 01: listener de click no document como exemplo de assíncrono

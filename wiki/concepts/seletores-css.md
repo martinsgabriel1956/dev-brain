@@ -4,7 +4,7 @@ title: "Seletores CSS"
 aliases: [seletor CSS, seletores, classe e ID, class e id, seletor de classe, seletor de ID, seletor universal, CSS selectors, combinadores CSS, seletor descendente, seletor filho, seletor adjacente, seletor de atributo]
 date_created: 2026-11-16
 date_updated: 2026-12-01
-source_count: 16
+source_count: 17
 tags: [css, html, seletores, classe, id, frontend, seletores-css, combinadores]
 skill: tech-mentor-frontend
 status: draft
@@ -114,6 +114,10 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]], "a gente não 
 
 Em [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]], `querySelector` e `querySelectorAll` recebem o seletor "exatamente como é o seletor no CSS": tag (`input`), classe (`.input`, "com o pontinho"), id (`#username`) e atributo (`[type="text"]`, "colocaria os colchetes"). A ressalva: o seletor precisa existir no navegador. `[external]` No IE8 só valiam seletores do CSS 2.1; seletor inválido lança `SyntaxError`.
 
+## Seletor de atributo para o JavaScript (JavaScript Ninja, semana 21, vídeo 03)
+
+Em [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]], o curso passa a pegar elementos com o seletor de atributo `[data-js="button"]` no `querySelector`, deixando as classes para o estilo ([[wiki/concepts/atributos-data-html]]).
+
 ## Key sources
 
 - [[wiki/sources/classes-e-ids-no-css]] — classe x ID (CPF), `#` e `.`, reset universal, estilos por tag, `.btn` com variações, ID de checkout
@@ -132,3 +136,4 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]
 - [[wiki/sources/frontpush-propriedade-transform-parte-1-translate-scale-rotate-skew-matrix-perspectiva]]: FrontPUSH, mini curso de CSS Animations, básico CSS aula 01: seletor universal no reset
 - [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: id único × classe repetida na busca do DOM
 - [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]]: JavaScript Ninja, semana 20, vídeo 03: seletores CSS no querySelector/querySelectorAll
+- [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]]: JavaScript Ninja, semana 21, vídeo 03: [data-js="..."] no querySelector

@@ -4,7 +4,7 @@ title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
 date_updated: 2026-12-01
-source_count: 63
+source_count: 66
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -149,6 +149,12 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]] (vídeo 03): `getElementsByName` num form; prefixo `$` em variável de elemento; os três `getElementsBy*` são "dinâmicos" (o `length` sobe sem reatribuir), o que a aula chama de efeito colateral; `querySelector` e `querySelectorAll` com seletor CSS são estáticos e viram a regra do curso; suporte desde o IE8. `getElementsByName` e `querySelectorAll` devolvem NodeList; seletor inválido lança `SyntaxError`.
 - [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]] (vídeo 04): `value` dos inputs como getter e setter; `method="get"` e a query string; primeira aula de eventos: `addEventListener('click', callback, false)`, objeto de evento, `preventDefault()` no botão de envio, listener em input e no `document`. Desafio da semana 20; a semana 21 promete eventos e manipulação do DOM. O `submit` dispara antes do envio (a aula diz depois) e pega o Enter; senha não vai por GET.
 
+## Semana 21
+
+- [[wiki/sources/javascript-ninja-sync-vs-async]] (vídeo 01, depois da revisão do desafio 20): sync × async antes de seguir com eventos. JavaScript numa thread só; um `for` com 10 mil `console.log` trava a página; o event loop desenhado como um círculo "numa thread separada" que guarda o listener numa fila; `document.addEventListener('click', ...)` entre os logs de início e fim mostra o callback rodando depois; "callback significa retorno". O listener não fica em outra thread (é o navegador que espera o clique, e o loop roda na thread principal); a lentidão dos 10 mil é quase toda do console. O próximo vídeo traz outras formas de criar código assíncrono (`setTimeout`).
+- [[wiki/sources/javascript-ninja-settimeout]] (vídeo 02): exemplos práticos de "jogar eventos na fila" com [[wiki/concepts/settimeout-e-setinterval]]. `setTimeout(callback, 1000)` entre os logs de início e fim sai por último; `setInterval` "não para" e, a 100 ms, "mais de 600 vezes" na fila deixariam a aplicação lenta; `setTimeout` recursivo com um `counter` fora da função e um `if` de uma linha para parar no dez; as duas premissas da recursão. O `setInterval` não acumula callbacks atrasados; recursão direta estoura a pilha com `RangeError`, e o `setTimeout` recursivo não cresce a pilha. O vídeo 03 promete explicar por que preferir o `setTimeout` recursivo.
+- [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]] (vídeo 03): `setTimeout` recursivo × `setInterval`: o primeiro só agenda a próxima volta depois da anterior, e a recomendação é usá-lo sempre, com `setInterval` só para intervalos longos ("a diferença deles é performance"); `clearTimeout`/`clearInterval` com o id guardado em `temporizador`, num botão "Parar cronômetro"; nova boa prática do curso: `data-js` para o JavaScript e classe só para o CSS; o `id` "cria uma global". Desafio 21. A diferença é de ritmo (pausa após cada execução × ritmo fixo), não de performance; o id é um inteiro sequencial compartilhado, e `clearTimeout` também para um `setInterval`.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -215,3 +221,6 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: semana 20, vídeo 02: confirm, document, árvore do DOM e getElement(s)By*
 - [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]]: semana 20, vídeo 03: getElementsByName, coleções vivas, querySelector e querySelectorAll
 - [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]]: semana 20, vídeo 04: formulários (value, GET) e eventos (addEventListener, preventDefault); desafio 20
+- [[wiki/sources/javascript-ninja-sync-vs-async]]: semana 21, vídeo 01: sync vs async; thread única, bloqueio, event loop e callback de evento
+- [[wiki/sources/javascript-ninja-settimeout]]: semana 21, vídeo 02: setTimeout, setInterval e setTimeout recursivo com condição de parada
+- [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]]: semana 21, vídeo 03: setTimeout recursivo × setInterval, clearTimeout/clearInterval, data-js; desafio 21

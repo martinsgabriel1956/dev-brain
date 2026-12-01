@@ -3,8 +3,8 @@ type: concept
 title: "Recursão"
 aliases: ["recursion", "função recursiva", "chamada recursiva"]
 date_created: 2026-06-26
-date_updated: 2026-09-29
-source_count: 7
+date_updated: 2026-12-01
+source_count: 9
 tags: [cs-fundamentals, algoritmos, recursao, pilha-de-execucao, dividir-e-conquistar]
 skill: cs-fundamentals
 status: draft
@@ -108,6 +108,14 @@ Nem todo problema "naturalmente recursivo" precisa de recursão de fato — bina
 - [[wiki/concepts/church-turing-thesis]] — base formal de por que toda recursão é conversível em iteração
 - [[wiki/concepts/tail-call-optimization]] — mecanismo de compilador que elimina o crescimento da call stack quando a chamada recursiva é a última operação da função
 
+## No JavaScript Ninja, semana 21, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-settimeout]], recursão é "fazer com que um método ou uma função chame ela própria", com "duas premissas": invocar a si mesma e "ter alguma forma de parar" (um `if` quando o contador passa de 10). A aula usa um `setTimeout` recursivo; sem o timer, diz, a thread trava por falta de memória. Verificado no Node 22: a recursão direta lança `RangeError: Maximum call stack size exceeded` quase na hora, e o `setTimeout` recursivo não cresce a pilha (cada volta começa numa task nova), então é reagendamento, não recursão no sentido da pilha. Ver [[wiki/concepts/settimeout-e-setinterval]].
+
+## No JavaScript Ninja, semana 21, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]], a vantagem do `setTimeout` recursivo sobre o `setInterval` é que a próxima volta só é agendada "depois que essa função também já executou"; o `return` do caso base impede o próximo agendamento, enquanto no `setInterval` "não adianta colocar o if" e só o `clearInterval` para.
+
 ## Key sources
 
 - [[wiki/sources/10-conceitos-fundamentais-computacao]]
@@ -117,3 +125,5 @@ Nem todo problema "naturalmente recursivo" precisa de recursão de fato — bina
 - [[wiki/sources/algoritmos-de-ordenacao-bubble-insertion-selection-merge-quicksort-heapsort]] — Merge Sort e Quicksort como exemplos canônicos de dividir-para-conquistar recursivo, com trace numérico completo de divisão e (no Merge Sort) remontagem
 - [[wiki/sources/recursao-vs-iteracao-call-stack-tail-call-optimization]] — por que "recursão é mais lenta" é específico de linguagens sem TCO, não universal; conversão de fatorial recursivo em iterativo com stack manual; leitura de assembly (`call` vs. `jump`); tese de Church-Turing como base formal da equivalência recursão/iteração
 - [[wiki/sources/ordenacao-selection-quicksort-bubble-sort-live-coding]] — Quicksort como recursão "inteligente": caso base `len(array) < 2`, cada chamada recebe um subarray menor; distinção Quicksort (recursivo) × Bubble Sort (dois loops iterativos); ver [[wiki/concepts/quicksort]] e [[wiki/concepts/dividir-para-conquistar]]
+- [[wiki/sources/javascript-ninja-settimeout]]: JavaScript Ninja, semana 21, vídeo 02: duas premissas da recursão; setTimeout recursivo não usa a pilha
+- [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]]: JavaScript Ninja, semana 21, vídeo 03: caso base do setTimeout recursivo × clearInterval

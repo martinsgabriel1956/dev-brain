@@ -4,7 +4,7 @@ title: "Callback (JavaScript)"
 aliases: ["callback", "função de callback", "callback hell", "error-first callback"]
 date_created: 2026-11-16
 date_updated: 2026-12-01
-source_count: 22
+source_count: 24
 tags: [javascript, nodejs, assincrono, funcoes, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -98,6 +98,14 @@ Em [[wiki/sources/javascript-ninja-regex-parte-3]], o `replace` recebe uma funç
 
 Em [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]], o segundo parâmetro do `addEventListener` é "uma função de callback, que vai ser executada quando eu clicar". A "função de callback de evento" recebe o objeto de evento, com o nome que se quiser (`event`, `evt`) ([[wiki/concepts/event-listener-javascript]]).
 
+## No JavaScript Ninja, semana 21, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-sync-vs-async]], "callback, que significa um retorno. Uma função de retorno": a função passada ao `addEventListener` é lançada na thread principal quando o evento acontece, "não exatamente na hora em que ela estava declarada". `call back` é "chamar de volta"; e callback não é sinônimo de assíncrono (os de `forEach` e `map`, das semanas 13 e 14, rodam na hora).
+
+## No JavaScript Ninja, semana 21, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-settimeout]], o primeiro parâmetro de `setTimeout` e `setInterval` é "uma função de callback que vai ser executada". No `setTimeout` recursivo, a função passa a si mesma pelo nome (`setTimeout(timer, 1000)`); a primeira tentativa da aula chama a função errada, o tropeço clássico de passar a execução em vez da referência.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-5-banco-de-dados-sqlite-cadastro-pesquisa-ecoleta]]: callbacks do sqlite3 (run/all), error-first, referência x execução, `this` x arrow
@@ -122,3 +130,5 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]], o segu
 - [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: callback de reduce com acumulador
 - [[wiki/sources/javascript-ninja-regex-parte-3]]: JavaScript Ninja, semana 17, vídeo 03: função como argumento do replace
 - [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]]: JavaScript Ninja, semana 20, vídeo 04: callback de evento no addEventListener
+- [[wiki/sources/javascript-ninja-sync-vs-async]]: JavaScript Ninja, semana 21, vídeo 01: "função de retorno" executada depois, pelo event loop
+- [[wiki/sources/javascript-ninja-settimeout]]: JavaScript Ninja, semana 21, vídeo 02: callback de setTimeout e setInterval; função que se reagenda pelo nome

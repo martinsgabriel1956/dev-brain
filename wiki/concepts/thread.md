@@ -3,8 +3,8 @@ type: concept
 title: "Thread"
 aliases: ["thread", "linha de execução", "worker thread", "multithreading"]
 date_created: 2026-04-22
-date_updated: 2026-11-19
-source_count: 6
+date_updated: 2026-12-01
+source_count: 7
 tags: [sistema-operacional, concorrência, thread, cs-fundamentals]
 skill: cs-fundamentals
 status: stable
@@ -74,6 +74,10 @@ Em [[wiki/sources/jstack-como-funciona-o-nodejs]]: "single thread, [...] apenas 
 
 Em [[wiki/sources/frontpush-otimizacao-de-animacoes-pipeline-renderizacao-transform-opacity-compositor]], a thread principal "é mais importante" e "passa na frente" do compositor, interrompendo as animações. Está invertido: as threads não têm prioridade uma sobre a outra, e a vantagem do compositor é continuar animando `transform`/`opacity` mesmo com a principal ocupada. O JS fica na principal porque mexe no DOM, não por importância; trabalho pesado vai para Web Workers.
 
+## "O JavaScript trabalha somente com uma thread" (JavaScript Ninja, semana 21)
+
+Em [[wiki/sources/javascript-ninja-sync-vs-async]], num processador de quatro cores, "num desses cores" roda o JavaScript; por ser uma thread, um comando demorado bloqueia a página. A imagem do núcleo fixo é didática (o SO move a thread entre núcleos, e o navegador tem outras threads: rede, compositor, GPU). A aula também põe o event loop numa "segunda thread"; ele roda na thread principal da página, e paralelismo de JavaScript só com Web Workers.
+
 ## Key Sources
 
 - [[wiki/sources/sistema-operacional-por-baixo-dos-panos]]
@@ -82,3 +86,4 @@ Em [[wiki/sources/frontpush-otimizacao-de-animacoes-pipeline-renderizacao-transf
 - [[wiki/sources/node-single-thread-ssr-bloqueio-event-loop]] — worker threads como uma das três soluções (junto de chunking e filas) para SSR CPU-bound travando o event loop; distinção worker threads vs. cluster vs. child process calibrada com `references/nodejs-core.md` da skill `lang-dynamic`
 - [[wiki/sources/jstack-como-funciona-o-nodejs]]: single thread = uma call stack; o processo tem outras threads
 - [[wiki/sources/frontpush-otimizacao-de-animacoes-pipeline-renderizacao-transform-opacity-compositor]]: FrontPUSH, otimização aula 07: compositor não é interrompido pela principal
+- [[wiki/sources/javascript-ninja-sync-vs-async]]: JavaScript Ninja, semana 21, vídeo 01: JS numa thread só; o event loop não é uma segunda thread

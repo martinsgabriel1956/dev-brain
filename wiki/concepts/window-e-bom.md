@@ -4,7 +4,7 @@ title: "window e BOM (Browser Object Model)"
 aliases: ["window", "BOM", "Browser Object Model", "objeto global do navegador", "location", "globalThis"]
 date_created: 2026-11-16
 date_updated: 2026-12-01
-source_count: 7
+source_count: 9
 tags: [javascript, navegador, window, bom, location, dom, web-apis]
 skill: lang-dynamic
 status: stub
@@ -62,6 +62,14 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], `wi
 
 Em [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]], "window, ele representa então a janela do browser em si", e dele sai `document`: `window.document`, `document` e o `document` "sem o window" são o mesmo objeto (verificado no navegador: `window.document === document`). É a ponte entre o BOM e o [[wiki/concepts/dom]].
 
+## No JavaScript Ninja, semana 21, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-settimeout]], `setTimeout` "na verdade [...] é um método de window", chamado sem o prefixo como os outros globais. No Node, `setTimeout` também é global, mas devolve um objeto `Timeout` em vez de um número ([[wiki/concepts/settimeout-e-setinterval]]).
+
+## No JavaScript Ninja, semana 21, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]], o `id` "cria uma global [...] uma referência àquele elemento", motivo para não usá-lo como gancho do JavaScript (mostrado na próxima aula). Verificado no Chromium do app: `<p id="paragrafo">` vira `window.paragrafo`, o mesmo nó do `getElementById`. É o acesso por nome do `window`, legado do HTML; qualquer variável global com o mesmo nome o esconde.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-dom-parte-1-arvore-de-elementos-queryselector]]: FrontPUSH, JavaScript aula 08: window, location e document
@@ -71,3 +79,5 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]], "window, ele r
 - [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: JavaScript Ninja, semana 16, vídeo 02: this solto = window; construtor sem new cria window.name
 - [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]]: JavaScript Ninja, semana 20, vídeo 01: window como parâmetro da IIFE; alert e prompt; global sem prefixo
 - [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: window.document e o DOM; confirm
+- [[wiki/sources/javascript-ninja-settimeout]]: JavaScript Ninja, semana 21, vídeo 02: setTimeout como método de window
+- [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]]: JavaScript Ninja, semana 21, vídeo 03: id vira propriedade do window

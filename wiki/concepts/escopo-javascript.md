@@ -4,7 +4,7 @@ title: "Escopo em JavaScript (global, de função e de bloco)"
 aliases: ["escopo", "scope", "escopo de função", "escopo de bloco", "escopo global", "escopo léxico", "lexical scope", "function scope", "block scope"]
 date_created: 2026-11-24
 date_updated: 2026-12-01
-source_count: 14
+source_count: 15
 tags: [javascript, escopo, funcoes, var, let, const, closure]
 skill: lang-dynamic
 status: stub
@@ -76,6 +76,10 @@ Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], o `with` 
 
 Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], o que está "fora do nosso alcance local" (um objeto global) entra na [[wiki/concepts/iife|IIFE]] como parâmetro e passa a ser local a ela. O nome solto, sem parâmetro, também funciona: a busca sobe a cadeia de escopo até o global, e o `with` põe um objeto na frente dessa cadeia ([[wiki/concepts/with-javascript]]).
 
+## No JavaScript Ninja, semana 21, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-settimeout]], o contador do `setTimeout` recursivo fica fora da função: "o counter precisa ficar fora, porque senão ele vai sempre iniciar zerado". Cada chamada cria um escopo novo; o valor que sobrevive entre as voltas está no escopo de fora (a IIFE), alcançado por closure.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-funcoes]]: var dentro da função não existe fora; o de fora é acessível de dentro
@@ -92,3 +96,4 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], o q
 - [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: use strict barra a global implícita; diretiva com escopo de arquivo ou de função
 - [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: JavaScript Ninja, semana 16, vídeo 02: with põe um objeto na cadeia de escopo
 - [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]]: JavaScript Ninja, semana 20, vídeo 01: global como parâmetro da IIFE; with na cadeia de escopo
+- [[wiki/sources/javascript-ninja-settimeout]]: JavaScript Ninja, semana 21, vídeo 02: contador fora da função para sobreviver às chamadas
