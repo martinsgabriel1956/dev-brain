@@ -3,8 +3,8 @@ type: concept
 title: "var, let e const (JavaScript)"
 aliases: ["var", "let", "const", "declaração de variável", "variáveis em JavaScript"]
 date_created: 2026-11-16
-date_updated: 2026-11-30
-source_count: 16
+date_updated: 2026-12-01
+source_count: 18
 tags: [javascript, variaveis, escopo, lang-dynamic]
 skill: tech-mentor-frontend
 status: stub
@@ -81,6 +81,14 @@ Em [[wiki/sources/javascript-ninja-js-no-browser]], a mesma regra de [[wiki/sour
 
 Em [[wiki/sources/javascript-ninja-o-objeto-this]], a variável criada "sem var dentro de uma função, ou de qualquer lugar do teu código" aparece como propriedade do `window`: "tudo que é nesse [es]copo global fica pendurado no window". `[external]` Vale para `var` e globais implícitas em script clássico; `let`/`const` no topo ficam no global léxico, fora do `window`.
 
+## No JavaScript Ninja, semana 16, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]], esquecer o `var` deixa de passar calado: com `'use strict'`, `myName = ...` dentro da função lança `ReferenceError` ([[wiki/concepts/modo-estrito-javascript]]). Com `var`, volta a funcionar. `[external]` `let`/`const` já não criam globais implícitas, mas a atribuição sem declaração só vira erro no modo estrito (padrão em módulos ES).
+
+## No JavaScript Ninja, semana 16, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], `var myVar = 2; delete myVar` devolve `false` e a variável continua lá; no modo estrito é `SyntaxError` ([[wiki/concepts/operador-delete-javascript]]). `[external]` Uma global criada sem `var` é apagável (`delete` dá `true`), porque vira propriedade configurável do objeto global.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-2-media-queries-formulario-javascript-ecoleta]]: variável como memória; var, let e const "tanto faz" (impreciso)
@@ -99,3 +107,5 @@ Em [[wiki/sources/javascript-ninja-o-objeto-this]], a variável criada "sem var 
 - [[wiki/sources/javascript-ninja-hoisting]]: JavaScript Ninja, semana 9, vídeo 02: var içado como undefined; declarar no topo da função
 - [[wiki/sources/javascript-ninja-js-no-browser]]: JavaScript Ninja, semana 15, vídeo 01: sem var dentro da função muda a global; com var cria outra
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: sem var vira propriedade do window
+- [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: sem var vira ReferenceError com use strict
+- [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: JavaScript Ninja, semana 16, vídeo 03: delete não apaga variável declarada com var

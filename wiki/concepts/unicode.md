@@ -3,8 +3,8 @@ type: concept
 title: "Unicode"
 aliases: ["unicode", "codepoint", "unicode charset", "universal character set"]
 date_created: 2026-06-10
-date_updated: 2026-11-24
-source_count: 5
+date_updated: 2026-12-01
+source_count: 7
 tags: [unicode, charset, utf-8, strings, cs-fundamentals, internacionalização, surrogate-pair, codepoint-maximo, iso-8859-1]
 skill: cs-fundamentals
 status: stable
@@ -77,3 +77,11 @@ Em [[wiki/sources/javascript-ninja-estrutura-lexica]], "o JavaScript [...] [é e
 - [[wiki/sources/codificacao-de-caracteres-ascii-iso-8859-1-unicode]] — framing didático de Unicode como "codificação" de 8–32 bits (imprecisão frente à distinção charset/encoding)
 - [[wiki/sources/cs50-2026-semana-0-representacao-dados-algoritmos-scratch]] — emoji como caractere padronizado (não imagem); exemplo visual de divergência de renderização entre iOS/Google/Telegram para o mesmo codepoint
 - [[wiki/sources/javascript-ninja-estrutura-lexica]]: JavaScript Ninja, semana 2, vídeo 03: π como nome de variável
+
+## No JavaScript Ninja, semana 16, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-string]], `length` "conta a quantidade de caracteres". `[external]` Em JavaScript conta unidades de código UTF-16: `'😀'.length` é 2 e `[...'😀'].length` é 1 (verificado no Node 22). `charAt` e colchetes também indexam por unidade, e podem partir um emoji ao meio ([[wiki/concepts/metodos-de-string-javascript]]).
+
+## No JavaScript Ninja, semana 16, vídeo 05 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], `toUpperCase`/`toLowerCase` para caixa alta e baixa. `[external]` A conversão depende do idioma: `'ß'.toUpperCase()` dá `'SS'` e `'i'.toLocaleUpperCase('tr')` dá `'İ'` (verificado no Node 22); para texto de usuário, `toLocaleUpperCase` ([[wiki/concepts/metodos-de-string-javascript]]).

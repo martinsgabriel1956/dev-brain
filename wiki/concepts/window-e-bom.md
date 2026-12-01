@@ -3,8 +3,8 @@ type: concept
 title: "window e BOM (Browser Object Model)"
 aliases: ["window", "BOM", "Browser Object Model", "objeto global do navegador", "location", "globalThis"]
 date_created: 2026-11-16
-date_updated: 2026-11-30
-source_count: 4
+date_updated: 2026-12-01
+source_count: 5
 tags: [javascript, navegador, window, bom, location, dom, web-apis]
 skill: lang-dynamic
 status: stub
@@ -50,9 +50,14 @@ Em [[wiki/sources/javascript-ninja-js-no-browser]], [[wiki/entities/fernando-dac
 
 Em [[wiki/sources/javascript-ninja-o-objeto-this]], "tudo aquilo que eu consigo acessar sem uma referência [a] qualquer tipo de objeto vem basicamente desse objeto global", inclusive o construtor `Array`. `this` numa função solta é o `window` (`myFunction() === window`), fora do modo estrito ([[wiki/concepts/this-javascript]]).
 
+## No JavaScript Ninja, semana 16, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], o `this` de uma função solta é o `window` no modo normal, e um construtor sem `new` cria `window.name`, `window.lastName` e `window.age`. O `name` que já mostrava "Fernando" antes da demo é o `window.name` persistente da semana 15. Com `'use strict'`, `this` vira `undefined` e nada vai para o `window` ([[wiki/concepts/modo-estrito-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-dom-parte-1-arvore-de-elementos-queryselector]]: FrontPUSH, JavaScript aula 08: window, location e document
 - [[wiki/sources/frontpush-dom-parte-3-eventos-addeventlistener-target-keydown]]: FrontPUSH, JavaScript aula 10: resize e keydown no window
 - [[wiki/sources/javascript-ninja-js-no-browser]]: JavaScript Ninja, semana 15, vídeo 01: var name no topo escreve em window.name, que sobrevive ao reload
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: this de função solta é window; Array e o resto pendurados nele
+- [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: JavaScript Ninja, semana 16, vídeo 02: this solto = window; construtor sem new cria window.name

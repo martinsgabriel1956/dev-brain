@@ -3,8 +3,8 @@ type: entity
 title: "JavaScript"
 aliases: ["JS", "Javascript"]
 date_created: 2026-11-16
-date_updated: 2026-11-30
-source_count: 68
+date_updated: 2026-12-01
+source_count: 73
 tags: [linguagem, javascript, ecmascript, frontend, backend, web]
 skill: lang-dynamic
 status: stub
@@ -229,6 +229,26 @@ Em [[wiki/sources/javascript-ninja-o-objeto-this]], `this` ([[wiki/concepts/this
 
 Em [[wiki/sources/javascript-ninja-objeto-arguments]], o `arguments` ([[wiki/concepts/arguments-javascript]]), na versão ES5, sem rest parameter.
 
+## No JavaScript Ninja, semana 16, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]], o modo estrito ([[wiki/concepts/modo-estrito-javascript]]), na versão ES5, aplicado por função dentro de uma IIFE.
+
+## No JavaScript Ninja, semana 16, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], `with` ([[wiki/concepts/with-javascript]]) e o `this` de função solta no modo estrito ([[wiki/concepts/modo-estrito-javascript]]).
+
+## No JavaScript Ninja, semana 16, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], o operador `delete` ([[wiki/concepts/operador-delete-javascript]]) e as restrições do modo estrito para nomes duplicados ([[wiki/concepts/modo-estrito-javascript]]).
+
+## No JavaScript Ninja, semana 16, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-string]], os métodos do objeto `String` ([[wiki/concepts/metodos-de-string-javascript]]), na versão ES5, sem `includes` nem `replaceAll`.
+
+## No JavaScript Ninja, semana 16, vídeo 05 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], mais métodos de string ([[wiki/concepts/metodos-de-string-javascript]]) e encadeamento de métodos ([[wiki/concepts/encadeamento-de-metodos]]).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, módulo de JavaScript, aula 01: o que é JS e o que é ES6+
@@ -299,3 +319,8 @@ Em [[wiki/sources/javascript-ninja-objeto-arguments]], o `arguments` ([[wiki/con
 - [[wiki/sources/javascript-ninja-js-no-browser]]: JavaScript Ninja, semana 15, vídeo 01: JS no browser
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: o objeto this
 - [[wiki/sources/javascript-ninja-objeto-arguments]]: JavaScript Ninja, semana 15, vídeo 03: objeto arguments
+- [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: use strict
+- [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: JavaScript Ninja, semana 16, vídeo 02: with e this undefined
+- [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: JavaScript Ninja, semana 16, vídeo 03: delete, objetos e funções
+- [[wiki/sources/javascript-ninja-objeto-string]]: JavaScript Ninja, semana 16, vídeo 04: objeto String
+- [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: JavaScript Ninja, semana 16, vídeo 05: objeto String, parte 2

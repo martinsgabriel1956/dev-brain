@@ -3,8 +3,8 @@ type: entity
 title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
-date_updated: 2026-11-30
-source_count: 45
+date_updated: 2026-12-01
+source_count: 50
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -116,6 +116,14 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: vídeo 02, o `this`: em método é o objeto, em função solta é o `window`, em construtor com `new` é o objeto instanciado. `new Object()` e construtores próprios; sem `new`, as propriedades vão para o `window`. Promete continuar o assunto e desafios sobre `this`.
 - [[wiki/sources/javascript-ninja-objeto-arguments]]: vídeo 03, o `arguments`: objeto array-like implícito em toda função, acesso por índice, e o aviso de não nomear parâmetro como `arguments`. Fecha com o desafio da semana 15, o que confirma a numeração.
 
+## Semana 16
+
+- [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: vídeo 01, depois da revisão do desafio da semana 15. `'use strict'`: diretiva do ES5, só uma string ignorada por motores antigos; variável sem `var` vira `ReferenceError`; no topo do arquivo vale para o global, dentro da função só para ela. Regra: IIFE com a diretiva dentro. Promete `eval`, `with` e outras restrições nos vídeos seguintes.
+- [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: vídeo 02, `with` (encurta caminho de objeto; proibido no modo estrito por confundir escopo) e `this` de função solta `undefined` com `'use strict'`, retomando o `Person` sem `new` do desafio 15. Promete mais restrições no vídeo seguinte.
+- [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: vídeo 03, `delete` (apaga propriedade; variável e "objeto inteiro" dão `false` ou erro no modo estrito), propriedades duplicadas no literal (a última vence; a aula diz que o estrito proíbe, regra que caiu no ES2015) e parâmetros duplicados (`SyntaxError` no estrito). Promete outros assuntos no vídeo seguinte.
+- [[wiki/sources/javascript-ninja-objeto-string]]: vídeo 04, objeto `String` com `'Fernando'`: `length` (como no array; funciona pelo wrapper), `charAt` e colchetes, `concat`, `indexOf`/`lastIndexOf`, `replace` (só a primeira), `slice` e `split`; `split` + `join` para substituir todas. Anuncia mais métodos de string.
+- [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: vídeo 05, `substring` (inverte início e fim), `toLowerCase`/`toUpperCase`, primeira letra maiúscula com `fer[0].toUpperCase() + fer.slice(1)` e "métodos encadeados". Fecha com o desafio da semana 16, o que confirma a numeração da semana.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -164,3 +172,8 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-js-no-browser]]: semana 15, vídeo 01: JS no browser; script no head × fim do body; externo e cache; global entre arquivos; IIFE
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: semana 15, vídeo 02: o objeto this; construtor com new; construtor sem new vaza para o window
 - [[wiki/sources/javascript-ninja-objeto-arguments]]: semana 15, vídeo 03: objeto arguments; desafio da semana 15
+- [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: semana 16, vídeo 01: use strict; variável sem var; IIFE com a diretiva
+- [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: semana 16, vídeo 02: with e this === undefined no modo estrito
+- [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: semana 16, vídeo 03: delete; propriedades e parâmetros duplicados no modo estrito
+- [[wiki/sources/javascript-ninja-objeto-string]]: semana 16, vídeo 04: objeto String; length, charAt, concat, indexOf, replace, slice, split
+- [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: semana 16, vídeo 05: substring, caixa alta/baixa, métodos encadeados; desafio 16

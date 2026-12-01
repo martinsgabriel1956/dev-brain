@@ -3,8 +3,8 @@ type: concept
 title: "IIFE (Immediately-Invoked Function Expression)"
 aliases: ["IIFE", "IIFEs", "função autoexecutável", "função auto executável", "função autoinvocada", "expressão de função invocada imediatamente", "self-invoking function"]
 date_created: 2026-11-26
-date_updated: 2026-11-30
-source_count: 2
+date_updated: 2026-12-01
+source_count: 3
 tags: [javascript, funcoes, iife, escopo, function-expression, module-pattern]
 skill: lang-dynamic
 status: stub
@@ -37,7 +37,12 @@ Em [[wiki/sources/javascript-ninja-iife]], a IIFE é "uma expressão [de] funç�
 
 Em [[wiki/sources/javascript-ninja-js-no-browser]], a IIFE vira a regra para o navegador: "quem for trabalhar no browser [...] a gente vai sempre trabalhar dentro de uma IIFE". Para compartilhar algo entre arquivos, "a gente vai exportar esse cara como global", prometido para depois. `[external]` É o padrão de pendurar um único objeto em `window` de dentro da IIFE; módulos ES substituem as duas coisas.
 
+## No JavaScript Ninja, semana 16, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]], a IIFE ganha `'use strict'` como primeira linha, e o curso passa a usar as duas sempre juntas. O motivo de não pôr a diretiva no topo do arquivo: ela valeria para todo o escopo global e poderia quebrar "códigos de terceiros". `[external]` É o problema da concatenação de arquivos da era ES5; a IIFE limita a diretiva ao próprio código ([[wiki/concepts/modo-estrito-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-iife]]: JavaScript Ninja, semana 9, vídeo 03: declaração × expressão; parênteses; escopo local; desafios dentro de IIFE
 - [[wiki/sources/javascript-ninja-js-no-browser]]: JavaScript Ninja, semana 15, vídeo 01: IIFE em todo script no browser; exportar como global de propósito
+- [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: use strict dentro da IIFE, nunca no global

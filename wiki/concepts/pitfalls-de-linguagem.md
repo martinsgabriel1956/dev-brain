@@ -3,8 +3,8 @@ type: concept
 title: "Pitfalls de Linguagem"
 aliases: ["language pitfalls", "armadilhas de linguagem", "gotchas", "bad parts"]
 date_created: 2026-04-22
-date_updated: 2026-11-30
-source_count: 25
+date_updated: 2026-12-01
+source_count: 28
 tags: [javascript, typescript, linguagem, qualidade, anti-pattern]
 skill: tech-mentor-leadership
 status: stable
@@ -182,3 +182,15 @@ Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: `type
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: ordem da cadeia; map(parseInt); map sem return
 - [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: reduce sem valor inicial
 - [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: typeof [], indexOf 0 e NaN
+
+## No JavaScript Ninja, semana 16, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]], a diretiva só vale como **primeira** instrução da função ou do script; `[external]` depois de qualquer código, `'use strict'` vira uma string solta e o modo continua normal, sem aviso (verificado: `var a = 1; "use strict"; b = 2` cria `b` global) ([[wiki/concepts/modo-estrito-javascript]]).
+
+## No JavaScript Ninja, semana 16, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], duas armadilhas do modo normal: `with`, onde o mesmo nome pode ser propriedade ou variável de fora conforme o objeto ([[wiki/concepts/with-javascript]]), e o construtor chamado sem `new`, que pendura as propriedades no `window` sem erro. O modo estrito transforma as duas em erro ([[wiki/concepts/modo-estrito-javascript]]).
+
+## No JavaScript Ninja, semana 16, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], falhas silenciosas do modo normal: `delete myVar` devolve `false` sem aviso, a propriedade duplicada no literal sobrescreve a primeira e o parâmetro duplicado esconde o primeiro argumento ([[wiki/concepts/modo-estrito-javascript]]). `[external]` Só a primeira e a terceira viram erro no estrito; a propriedade duplicada é permitida desde o ES2015, e o lint (`no-dupe-keys`) é quem pega.

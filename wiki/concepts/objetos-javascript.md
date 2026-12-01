@@ -3,8 +3,8 @@ type: concept
 title: "Objetos em JavaScript (literal, this e protótipo)"
 aliases: ["objeto", "object literal", "objeto literal", "this", "protótipo", "prototype chain", "cadeia de protótipos", "method shorthand", "autoboxing"]
 date_created: 2026-11-16
-date_updated: 2026-11-30
-source_count: 33
+date_updated: 2026-12-01
+source_count: 35
 tags: [javascript, objetos, this, prototipo, metodos, es6]
 skill: lang-dynamic
 status: stub
@@ -161,6 +161,14 @@ Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], `type
 
 Em [[wiki/sources/javascript-ninja-o-objeto-this]], `myObject.init()` com `return this` devolve o próprio `myObject`, "a mesma coisa que [...] retornar [...] o próprio myObject", e `this.prop` lê a propriedade. É a resposta ao problema de [[wiki/sources/javascript-ninja-metodos-de-objeto]], onde os métodos liam o objeto pelo nome da variável. Ver [[wiki/concepts/this-javascript]].
 
+## No JavaScript Ninja, semana 16, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], um objeto aninhado em quatro níveis (`obj.prop1.prop2.prop3.prop31`) motiva o `with`, que lê as propriedades do último nível sem repetir o caminho ([[wiki/concepts/with-javascript]]). `[external]` O substituto sem ambiguidade é guardar o caminho numa variável ou desestruturar ([[wiki/concepts/desestruturacao-javascript]]).
+
+## No JavaScript Ninja, semana 16, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], `delete obj.prop1` remove a propriedade, mas `delete obj` não apaga o objeto ([[wiki/concepts/operador-delete-javascript]]). Com dois `prop1` no mesmo literal, vale o último. A aula diz que no modo estrito isso é erro; `[external]` era no ES5, e o ES2015 liberou (verificado no Node 22).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-objetos-javascript-atributos-metodos-this]]: FrontPUSH, JavaScript aula 05: literal, ponto, this, method shorthand, mutação, "filho de outro objeto"
@@ -196,3 +204,5 @@ Em [[wiki/sources/javascript-ninja-o-objeto-this]], `myObject.init()` com `retur
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: array como objeto; toString de objeto
 - [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: typeof não separa objeto de array
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: this em método é o próprio objeto; new Object()
+- [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: JavaScript Ninja, semana 16, vídeo 02: objeto aninhado e caminho longo; with
+- [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: JavaScript Ninja, semana 16, vídeo 03: delete de propriedade; propriedades duplicadas no literal

@@ -3,8 +3,8 @@ type: concept
 title: "Builder Pattern"
 aliases: ["builder", "method chaining"]
 date_created: 2026-05-05
-date_updated: 2026-05-05
-source_count: 1
+date_updated: 2026-12-01
+source_count: 2
 tags: [design-patterns, creational, builder, gof]
 skill: tech-mentor-backend
 status: stable
@@ -58,6 +58,11 @@ const request = new RequestBuilder()
 - `RequestBuilder` em HTTP clients
 - `StringBuilder` em Java
 
+## Encadeamento sem builder (JavaScript Ninja, semana 16, vídeo 05)
+
+Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], encadeamento de métodos de string: cada chamada devolve uma string nova, não `this`. `[external]` O builder encadeia pelo outro caminho, devolvendo o próprio objeto mutável ([[wiki/concepts/encadeamento-de-metodos]]).
+
 ## Key Sources
 
 - [[wiki/sources/sete-padroes-de-design-de-software]]
+- [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: JavaScript Ninja, semana 16, vídeo 05: encadeamento por valor novo × builder que devolve this

@@ -3,8 +3,8 @@ type: concept
 title: "Desestruturação (JavaScript)"
 aliases: ["desestruturação", "destructuring", "destructuring assignment", "desestruturar objeto", "desestruturar array"]
 date_created: 2026-11-16
-date_updated: 2026-11-30
-source_count: 8
+date_updated: 2026-12-01
+source_count: 9
 tags: [javascript, sintaxe, objeto, array, lang-dynamic]
 skill: tech-mentor-data
 status: stub
@@ -50,6 +50,10 @@ Em [[wiki/sources/frontpush-desestruturacao-objetos-arrays-mousemove]], [[wiki/e
 
 Em [[wiki/sources/javascript-ninja-objeto-arguments]], o curso usa o `arguments` da era ES5 para ler todos os argumentos. `[external]` A sintaxe `...` como rest parameter (`function f(...args)`) dá um array de verdade com os argumentos restantes e é o substituto atual ([[wiki/concepts/arguments-javascript]]).
 
+## Substituto do with (JavaScript Ninja, semana 16, vídeo 02)
+
+Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], o `with` é apresentado para evitar repetir `obj.prop1.prop2.prop3`. `[external]` `const { prop31, prop32, prop33 } = obj.prop1.prop2.prop3` faz o mesmo de forma explícita e funciona no modo estrito ([[wiki/concepts/with-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]]: desestruturação no require, no split e nos parâmetros do createProffy
@@ -60,3 +64,4 @@ Em [[wiki/sources/javascript-ninja-objeto-arguments]], o curso usa o `arguments`
 - [[wiki/sources/javascript-ninja-retorno-de-funcoes-com-arrays-e-objetos]]: JavaScript Ninja, semana 5, vídeo 01: retorno de array/objeto, que hoje se lê com desestruturação
 - [[wiki/sources/javascript-ninja-parametros-de-funcoes-como-arrays-e-objetos]]: JavaScript Ninja, semana 5, vídeo 02: objeto recebido sem defesa; hoje, padrão `{ curso } = {}`
 - [[wiki/sources/javascript-ninja-objeto-arguments]]: JavaScript Ninja, semana 15, vídeo 03: arguments, que o rest parameter substitui
+- [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: JavaScript Ninja, semana 16, vídeo 02: desestruturação como substituto do with

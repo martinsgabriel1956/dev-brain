@@ -3,8 +3,8 @@ type: concept
 title: "Imutabilidade"
 aliases: ["immutability", "dados imutáveis", "readonly"]
 date_created: 2026-04-25
-date_updated: 2026-11-30
-source_count: 20
+date_updated: 2026-12-01
+source_count: 22
 tags: [imutabilidade, software-design, estado, clean-code, programacao-funcional, datomic, event-sourcing, strings, encoding]
 skill: tech-mentor-backend
 status: stable
@@ -104,6 +104,14 @@ Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], `slice` devolve um a
 
 Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], `map` e `filter` devolvem arrays novos: o original "se mantém o mesmo, por mais que o filter retorne qualquer outra coisa". `[external]` A cópia é rasa: os objetos dentro são os mesmos (verificado).
 
+## No JavaScript Ninja, semana 16, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-string]], `concat`, `replace`, `slice` e `split` deixam a string original intacta; a aula diz que `concat` é "a única coisa que ele não modifica", mas repete a ressalva nos outros. `[external]` Strings são imutáveis: nenhum método as modifica, e `s[0] = 'X'` não faz nada (no modo estrito, `TypeError`, verificado) ([[wiki/concepts/metodos-de-string-javascript]]).
+
+## No JavaScript Ninja, semana 16, vídeo 05 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], a primeira letra maiúscula só aparece em `fer` porque o resultado é atribuído de volta (`fer = fer[0].toUpperCase() + fer.slice(1)`); `toUpperCase` e `slice` não mexem na string original ([[wiki/concepts/metodos-de-string-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/acoplamento-abstracao-estado]]
@@ -157,3 +165,5 @@ Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: "ele também n
 - [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice copia; splice muta; toSpliced
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: map e filter não mutam
 - [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: reduce não muta o array
+- [[wiki/sources/javascript-ninja-objeto-string]]: JavaScript Ninja, semana 16, vídeo 04: métodos de string não modificam a original
+- [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: JavaScript Ninja, semana 16, vídeo 05: atribuir de volta o resultado de métodos de string

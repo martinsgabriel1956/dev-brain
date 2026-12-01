@@ -1,0 +1,49 @@
+---
+type: concept
+title: "Métodos de String (JavaScript)"
+aliases: ["métodos de string", "String.prototype", "objeto String", "charAt", "indexOf de string", "replace", "replaceAll", "split", "slice de string", "concat de string"]
+date_created: 2026-12-01
+date_updated: 2026-12-01
+source_count: 2
+tags: [javascript, string, metodos-de-string, imutabilidade, string-prototype]
+skill: lang-dynamic
+status: stub
+---
+
+# Métodos de String (JavaScript)
+
+Métodos de `String.prototype`, disponíveis em qualquer string literal porque o motor embrulha o primitivo num objeto `String` na hora da chamada ([[wiki/concepts/wrapper-objects-javascript]]). **Nenhum modifica a string**: strings são primitivos imutáveis, e todo método devolve um valor novo ([[wiki/concepts/imutabilidade]]). `[external]` https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String
+
+Exemplos com `s = 'Fernando'`, verificados no Node 22.23:
+
+| Método | Exemplo | Resultado | Observação |
+|---|---|---|---|
+| `length` (propriedade) | `s.length` | `8` | conta unidades UTF-16: `'😀'.length` é 2 ([[wiki/concepts/unicode]]) |
+| `charAt(i)` / `s[i]` | `s.charAt(0)`, `s[0]` | `'F'` | fora do limite: `''` × `undefined` |
+| `concat(...)` | `s.concat(' Daciuk')` | `'Fernando Daciuk'` | converte para string; `+` e template literal fazem o mesmo |
+| `indexOf(trecho, início?)` | `s.indexOf('n')`, `s.indexOf('n', 4)` | `3`, `5` | -1 se não acha; diferencia maiúsculas |
+| `lastIndexOf(trecho)` | `s.lastIndexOf('n')` | `5` | busca do fim para o começo |
+| `includes`, `startsWith`, `endsWith` (ES2015) | `s.includes('nan')` | `true` | preferíveis a `indexOf(...) !== -1` |
+| `replace(padrão, novo)` | `s.replace('n', 'z')` | `'Ferzando'` | só a primeira com string; `$&` e `$1` são especiais |
+| `replaceAll` (ES2021) | `s.replaceAll('n', 'z')` | `'Ferzazdo'` | ou `replace(/n/g, 'z')` ([[wiki/concepts/regex-expressao-regular]]) |
+| `slice(início, fim?)` | `s.slice(3)`, `s.slice(3, 6)`, `s.slice(-3)` | `'nando'`, `'nan'`, `'ndo'` | fim exclusivo; negativo conta do fim |
+| `substring(a, b)` | `s.substring(6, 3)` | `'nan'` | troca os argumentos se `a > b`; sem negativos |
+| `split(sep?, limite?)` | `s.split('n')`, `s.split('')` | `['Fer','a','do']`, letras | sem argumento: `['Fernando']`; o separador some |
+| `toUpperCase`, `toLowerCase`, `trim`, `padStart`, `repeat`, `at` | `s.at(-1)` | `'o'` | `at` (ES2022) aceita índice negativo |
+
+## Relação com arrays
+
+Vários nomes repetem os de array (`length`, `concat`, `indexOf`, `slice`, índice com colchetes), o que faz a string parecer "meio que um array". Ela é *array-like* só para leitura: não tem `map`/`push`, e escrever num índice não faz nada (`TypeError` no modo estrito). `split` vai de string para array e `join` volta ([[wiki/concepts/metodos-de-array-javascript]]).
+
+## No JavaScript Ninja, semana 16, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-string]], com `'Fernando'`: `length` "exatamente como o Array", `charAt`, `concat`, `indexOf`/`lastIndexOf`, `replace` (troca "só o primeiro"), `slice` e `split`. A técnica para substituir todas as ocorrências é `split('n').join('z')`. `[external]` Hoje `replaceAll` faz isso direto, e a imutabilidade vale para todos os métodos, não só para `concat`.
+
+## No JavaScript Ninja, semana 16, vídeo 05 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], `substring` ("se eu inverter os números [...] ele simplesmente faz essa inversão"), `toLowerCase`/`toUpperCase` e a primeira letra maiúscula com `fer[0].toUpperCase() + fer.slice(1)`, apresentada como exemplo de métodos encadeados ([[wiki/concepts/encadeamento-de-metodos]]). `[external]` A inversão não é a única diferença para o `slice`: `substring` trata negativos como 0 (`substring(-3)` dá a string inteira, verificado).
+
+## Key sources
+
+- [[wiki/sources/javascript-ninja-objeto-string]]: JavaScript Ninja, semana 16, vídeo 04: length, charAt, concat, indexOf, lastIndexOf, replace, slice, split; split + join para substituir todas
+- [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: JavaScript Ninja, semana 16, vídeo 05: substring, toLowerCase, toUpperCase, primeira maiúscula

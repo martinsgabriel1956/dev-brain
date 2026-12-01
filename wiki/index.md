@@ -59,6 +59,11 @@ date_updated: 2026-11-30
 | [[wiki/sources/javascript-ninja-js-no-browser]] | Semana 15, vídeo 01 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 17,5 min): tag `script` com `src` ou inline; no head o parser espera baixar e executar, então script no fim do body (sem citar `defer`); externo pelo cache; `main.js` e `main2.js` dividem o global; sem `var` na função muda a global; IIFE em todo arquivo. O "João" que sobrevive ao reload é `window.name` |
 | [[wiki/sources/javascript-ninja-o-objeto-this]] | Semana 15, vídeo 02 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 19,5 min): `this` em método é o objeto, em função solta é o `window` (`global` no Node), em construtor com `new` é a instância; `new Object() === new Object()` é `false`; construtor com maiúscula por convenção; sem `new`, `this.prop1` vaza para o `window`. Sem modo estrito, `call`/`bind`, arrow nem `class` |
 | [[wiki/sources/javascript-ninja-objeto-arguments]] | Semana 15, vídeo 03 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 5,5 min): `arguments` implícito em toda função, array-like (índice e `length`, sem `map`; `Array.isArray` é `false`); parâmetro chamado `arguments` o esconde (erro só em modo estrito). Sem rest parameter. Fecha com o desafio da semana 15 |
+| [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]] | Semana 16, vídeo 01 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 11 min): [[wiki/concepts/modo-estrito-javascript\|'use strict']] como diretiva do ES5, só uma string que motores antigos ignoram; dentro da IIFE, `myName` sem `var` vira `ReferenceError` na atribuição; tem que ser a primeira instrução; no topo do arquivo vale para o global; regra: IIFE com a diretiva dentro, por causa de código de terceiros. IE 8 não tem modo estrito (só IE 10); ECMAScript é especificação, não consórcio; módulos e classes já são estritos |
+| [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]] | Semana 16, vídeo 02 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 9,5 min): [[wiki/concepts/with-javascript\|with]] encurta `obj.prop1.prop2.prop3`, mas os nomes "podem se confundir com variáveis fora do escopo", então o [[wiki/concepts/modo-estrito-javascript\|modo estrito]] dá `SyntaxError`; `this` de função solta é `window` no normal e `undefined` no estrito; `Person` sem `new` pendura `name`/`lastName`/`age` no `window`, com a diretiva lança `TypeError`. O `with` põe o objeto na cadeia de escopo (não "diminui o objeto"); a regra do `this` é da chamada, não do escopo global; desestruturação substitui |
+| [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]] | Semana 16, vídeo 03 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 8 min): [[wiki/concepts/operador-delete-javascript\|delete]] apaga propriedade (`true`); `delete myVar` e `delete obj` dão `false` no normal e erro no [[wiki/concepts/modo-estrito-javascript\|estrito]]; propriedade duplicada no literal: vence a última; parâmetros `(a, a, b)` dão 5 no normal e `SyntaxError` no estrito. A propriedade duplicada não é bug do Chrome: o ES2015 liberou; o erro do `delete` de variável é `SyntaxError` de análise; `delete` não apaga objetos nem libera memória |
+| [[wiki/sources/javascript-ninja-objeto-string]] | Semana 16, vídeo 04 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 13 min): [[wiki/concepts/metodos-de-string-javascript\|objeto String]] com `'Fernando'`: `length` pelo [[wiki/concepts/wrapper-objects-javascript\|wrapper]] `new String`, `charAt` e colchetes, `concat`, `indexOf`/`lastIndexOf`, `replace` (só a primeira: "Ferzando"), `slice(3, 6)` e `split('n')` (`['Fer','a','do']`); `split` + `join` substitui todas. Nenhum método modifica a string (não só o `concat`); `length` conta UTF-16; `replaceAll` (ES2021) e `/g` substituem o truque; `$&` no `replace` |
+| [[wiki/sources/javascript-ninja-objeto-string-parte-2]] | Semana 16, vídeo 05 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 5,5 min): `substring` como o `slice`, mas inverte início > fim; `toLowerCase`/`toUpperCase`; primeira maiúscula com `fer[0].toUpperCase() + fer.slice(1)`; [[wiki/concepts/encadeamento-de-metodos\|métodos encadeados]] porque o método devolve outra string. Desafio 16. `substring` também zera negativos; `''[0].toUpperCase()` quebra (`charAt` não); `'ß'` vira `'SS'` |
 | [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]] | Papinho Tech com [[wiki/entities/valdemar-neto\|Valdemar Neto]] ([[wiki/entities/tech-leads-club\|Tech Leads Club]]): liderança técnica é prática, não cargo; quem mais quer ser tech lead é o pleno, e sem referências nem tempo livre a [[wiki/concepts/promocao-prematura-a-tech-lead\|promoção prematura]] vira burnout; IE + controle de ego para formar os outros e virar staff ("impacto entre times"); [[wiki/concepts/disagree-and-commit\|disagree and commit]] por convicção; teste e maturidade de entrega antes de arquitetura; over engineering só contra métricas acordadas; decidir por escrito; IA não conserta fluxo nem cultura (meça antes); pós/MBA de 400h não protege; livros XP, Staff Engineer's Path, Projeto Fênix, DDIA |
 | [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]] | Vídeo de divulgação (canal não identificado): ChatGPT por gerações (GPT-3.5 a GPT-5.2), Gemini pelo ecossistema Google, Claude por segurança e texto longo, DeepSeek por raciocínio e eficiência, Llama como modelo base, [[wiki/entities/perplexity\|Perplexity]] como busca com citações, Grok pelo tempo real via X, Midjourney por imagem. Mistura [[wiki/concepts/modelo-vs-produto-de-ia\|modelo e produto]], chama Llama de "código aberto" e trata como exclusivo o que já é comum (multimodal, contexto longo) |
 | [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]] | [[wiki/entities/fabricio-veronez\|Fabrício Veronez]]: introdução ao [[wiki/concepts/opentelemetry\|OpenTelemetry]] — observabilidade em três pilares, instrumentação (expor) vs. telemetria (coletar e enviar), o problema de um SDK e um formato por backend, e a resposta: SDK único + OTLP + [[wiki/concepts/opentelemetry-collector\|Collector]]. Demo em Docker Compose: três apps Python A→B→C com erro e latência simulados → Collector → Prometheus, Loki, Jaeger e Grafana. Sem sampling, correlação nem config do Collector |
@@ -4523,6 +4528,36 @@ date_updated: 2026-11-30
 | Page | Hook |
 |---|---|
 | [[wiki/concepts/arguments-javascript]] | Objeto implícito com todos os argumentos da chamada; array-like (converter com `Array.from`); ligado aos parâmetros fora do modo estrito; ausente em arrow; substituído pelo rest parameter `...args` |
+
+### JavaScript Ninja, semana 16, vídeo 01: use strict (2026-12-01)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/modo-estrito-javascript]] | `'use strict'` (ES5): global implícita vira `ReferenceError`, `this` solto é `undefined`, `with` proibido, `eval` isolado; só como primeira instrução; automático em módulos ES e `class`; dentro da IIFE na era da concatenação |
+
+### JavaScript Ninja, semana 16, vídeo 02: with e this undefined (2026-12-01)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/with-javascript]] | Põe um objeto na frente da cadeia de escopo; nome solto pode ser propriedade ou variável de fora conforme o objeto; `SyntaxError` no modo estrito; substituir por variável ou desestruturação |
+
+### JavaScript Ninja, semana 16, vídeo 03: delete, objetos e funções (2026-12-01)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/operador-delete-javascript]] | Remove propriedade configurável; variável dá `false` (normal) ou `SyntaxError` (estrito); não configurável dá `TypeError` no estrito; não apaga objetos nem libera memória; em array deixa buraco |
+
+### JavaScript Ninja, semana 16, vídeo 04: objeto String (2026-12-01)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/metodos-de-string-javascript]] | Métodos de `String.prototype` com exemplos verificados; todos devolvem string nova; `length` em UTF-16; `replace` só a primeira × `replaceAll`; `slice` × `substring`; `split`/`join` como ponte para arrays |
+
+### JavaScript Ninja, semana 16, vídeo 05: objeto String, parte 2 (2026-12-01)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
 

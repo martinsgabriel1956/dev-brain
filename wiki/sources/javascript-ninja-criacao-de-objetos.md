@@ -80,6 +80,7 @@ Primeiro vídeo da semana 12 do [[wiki/entities/javascript-ninja|JavaScript Ninj
 
 ## Concepts
 
+- [[wiki/concepts/operador-delete-javascript]]
 - [[wiki/concepts/objetos-javascript]]
 - [[wiki/concepts/valor-e-referencia-javascript]]
 - [[wiki/concepts/prototipos-javascript]]
