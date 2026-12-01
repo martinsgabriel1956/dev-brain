@@ -4,7 +4,7 @@ title: "Single Responsibility Principle (SRP)"
 aliases: ["SRP", "single responsibility", "responsabilidade única"]
 date_created: 2026-05-01
 date_updated: 2026-12-01
-source_count: 7
+source_count: 8
 tags: [solid, oop, architecture]
 skill: tech-mentor-backend
 status: stub
@@ -51,3 +51,4 @@ Via [[wiki/sources/solid-principles-in-pictures-ugonna-thelma]]: "uma classe dev
 - [[wiki/sources/design-pattern-facade-codigo-fonte-tv]] — posição contrária: Facade que orquestra múltiplos serviços fere SRP, mesmo sem lógica de negócio própria
 - [[wiki/sources/clean-architecture-frontend-vue-diagrama-camadas-login]] — componente de login (Vue.js) reduzido de ~10 para 4 responsabilidades via separação em camadas de Clean Architecture
 - [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — 9.7: "uma coisa por completo" ao lado do SRP; tamanho não é critério
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]] — aula 1 do curso de Otávio Lemos liga coesão (cada módulo responsável por uma coisa) ao SRP, anunciado para mais adiante no curso

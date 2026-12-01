@@ -3,8 +3,8 @@ type: entity
 title: "Kent Beck"
 aliases: ["kent beck"]
 date_created: 2026-07-09
-date_updated: 2026-11-30
-source_count: 15
+date_updated: 2026-12-01
+source_count: 16
 tags: [autor, tdd, extreme-programming, design-incremental, junit, xunit, yagni]
 skill: tech-mentor-testing
 status: stub
@@ -88,3 +88,4 @@ A citação "invest in the design of the system every day" foi atribuída a Beck
 - [[wiki/sources/agilidade-manifesto-agil-fabio-akita]] — signatário do manifesto de 2001; criador do XP com Ward Cunningham, recomendado como ponto de partida para iniciantes em vez do Scrum
 - [[wiki/sources/pluggable-behavior-xunitpatterns]] — autor de *Smalltalk Best Practice Patterns* [SBPP], origem do padrão Pluggable Behavior citado (sem definição) em [[wiki/sources/testcase-object-xunitpatterns]]
 - [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]: XP como primeira leitura do roadmap sênior+
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]] — citado na aula 1 do curso de Otávio Lemos como quem diz que acoplamento e coesão são "as métricas fundamentais da engenharia de software" (formulação não localizada; a ideia vem de Constantine via *Tidy First?*)

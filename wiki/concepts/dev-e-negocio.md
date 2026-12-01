@@ -3,8 +3,8 @@ type: concept
 title: "Dev e Negócio"
 aliases: ["desenvolvedor e negócio", "business awareness dev", "entender o negócio"]
 date_created: 2026-04-22
-date_updated: 2026-10-07
-source_count: 6
+date_updated: 2026-12-01
+source_count: 7
 tags: [carreira, senioridade, negócio, receita, impacto, liderança, precificacao]
 skill: tech-mentor-leadership
 status: stable
@@ -62,3 +62,4 @@ Entender o negócio inclui saber **cobrar**. [[wiki/sources/precificacao-ancorag
 - [[wiki/sources/o-que-diferencia-pleno-de-junior-decisoes-legibilidade-modelagem]] — 'entenda a regra de negócio' como o que diferencia o dev, inclusive ao usar IA
 
 - [[wiki/sources/contribuidor-de-alto-impacto-high-agency-founder-mode-galego]] — saber de onde vem o dinheiro e ter [[wiki/concepts/taste-do-desenvolvedor|taste]] como base do alto impacto
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-4-os-dois-valores-do-software]] — contraponto: "lutar pela arquitetura" e convencer executivos de que a estrutura vale mais que o comportamento

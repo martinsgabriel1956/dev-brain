@@ -3,8 +3,8 @@ type: concept
 title: "Big Ball of Mud"
 aliases: ["big ball of mud", "grande bola de lama", "BBoM", "bola de lama"]
 date_created: 2026-08-14
-date_updated: 2026-08-14
-source_count: 1
+date_updated: 2026-12-01
+source_count: 3
 tags: [big-ball-of-mud, anti-patterns, arquitetura, entropia-de-software, legado, code-rot]
 skill: tech-mentor-backend
 status: draft
@@ -46,3 +46,5 @@ O verbete trata a BBoM como puramente indesejável, mas há uma tensão produtiv
 ## Key Sources
 
 - [[wiki/sources/codigo-espaguete-wikipedia]] — definição de Foote & Yoder (PLoP '97) e as três forças (negócio, turnover, entropia)
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-0-motivando-a-arquitetura-limpa]] — o "software mal projetado" como experiência mais comum: mudanças triviais levam semanas e trazem riscos
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-3-objetivo-da-arquitetura-limpa]] — "a assinatura de uma bagunça": produtividade perto de zero e custo por linha explodindo

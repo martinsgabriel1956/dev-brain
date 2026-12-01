@@ -3,8 +3,8 @@ type: concept
 title: "CI/CD"
 aliases: ["CI/CD", "continuous integration", "continuous delivery", "continuous deployment", "pipeline de entrega", "deployment pipeline"]
 date_created: 2026-04-22
-date_updated: 2026-10-06
-source_count: 16
+date_updated: 2026-12-01
+source_count: 17
 tags: [devops, cicd, deploy, automação, qualidade, projetos-novos, dora, trunk-based-development]
 skill: tech-mentor-infra
 status: stable
@@ -158,3 +158,4 @@ Essa fonte também **contrasta** com o fluxo `feature → dev/staging → main` 
 - [[wiki/sources/dev-na-era-da-ia-qualidade-esteira-e-novas-preocupacoes]] — IA na esteira: gerar vs. executar; evals agendados
 - [[wiki/sources/versionamento-de-prompts-reprodutibilidade-rollback-metadados-golden-dataset]] — prompt versionado como artefato de entrega, com rollback
 - [[wiki/sources/migrations-flyway-spring-boot-versionamento-de-banco]] — ambientes (teste, produção) construídos pelos mesmos scripts de migration, sem DDL manual
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]] — viscosidade de ambiente: pipeline lento leva a menos push; regra dos três pipelines (cafezinho, almoço, noite inteira)

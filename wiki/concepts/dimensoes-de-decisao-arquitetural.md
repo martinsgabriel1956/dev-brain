@@ -3,8 +3,8 @@ type: concept
 title: "Dimensões de Decisão Arquitetural"
 aliases: ["decisão estrutural vs design de código"]
 date_created: 2026-10-06
-date_updated: 2026-10-06
-source_count: 1
+date_updated: 2026-12-01
+source_count: 2
 tags: [arquitetura, decisao-arquitetural, design]
 skill: tech-mentor-system-design
 status: stub
@@ -24,3 +24,4 @@ As dimensões se combinam (ex.: quebrar o MVC em partes pode virar decisão estr
 ## Key sources
 
 - [[wiki/sources/introducao-arquitetura-de-software-conceitos-decisoes-kiper-academy]]
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-2-o-que-e-arquitetura-de-software]] — contraponto: Martin (via Otávio Lemos) diz que não há linha entre arquitetura e design, só um contínuo de decisões

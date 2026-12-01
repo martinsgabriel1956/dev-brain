@@ -4,7 +4,7 @@ title: "Code Smells"
 aliases: ["code smell", "cheiro de código", "sinais de código ruim"]
 date_created: 2026-08-18
 date_updated: 2026-12-01
-source_count: 7
+source_count: 8
 tags: [code-smells, clean-code, refactoring, craftsmanship]
 skill: tech-mentor-backend
 status: draft
@@ -61,6 +61,7 @@ O catálogo de Meszaros divide "Test Smells" em três subcategorias: **Code Smel
 - [[wiki/sources/developers-not-writing-tests-xunitpatterns]] — segundo Project Smell da mesma taxonomia irmã; cunha o termo "test debt"
 - [[wiki/sources/hard-to-test-code-xunitpatterns]] — Test Smell (categoria distinta de Project Smell) com três causas nomeadas: Highly Coupled Code, Asynchronous Code, Untestable Test Code
 - [[wiki/sources/frequent-debugging-xunitpatterns]] — primeira fonte da subcategoria "Behavior Smells": Frequent Debugging, causado por falta de Defect Localization
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]] — contraste: sintomas de Martin observados no comportamento diante da mudança, não no código; ver [[wiki/concepts/sintomas-de-design-podre]]
 
 ## Key sources (adição 2026-10-30)
 

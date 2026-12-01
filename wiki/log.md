@@ -17939,3 +17939,120 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 **Tocadas (16 existentes):** comentarios-como-ferramenta-de-design (custo e desatualização corrigidos, seção do cap. 12), comentarios-o-que-nao-o-como (tensão), interface-formal-e-informal, abstracao, modulo-profundo, comprimento-de-funcao, sintomas-de-complexidade-ousterhout, causas-de-complexidade-ousterhout, programacao-tatica-vs-estrategica, naming, code-review, codigo-para-o-futuro-eu (concepts); john-ousterhout, uncle-bob (entities); filosofia-do-design-de-software-livro-completo (nota no claim do cap. 12 e lista de capítulos), filosofia-do-design-de-software-cap-11-projete-duas-vezes (link para o cap. 12) (sources). Também index.md e log.md.
 
 **Notas:** (1) **Correção:** comentarios-como-ferramenta-de-design dizia que comentários "raramente passam de ~5% do tempo"; o texto estima ~10% no limite superior. A origem dos 5% não foi achada. (2) **Acréscimo:** a desculpa da desatualização tinha só "mitigável com disciplina"; o texto argumenta por proporcionalidade e aponta a revisão de código. (3) **Nuance:** o resumo do livro completo atribuía ao cap. 12 "unidades, pré-condições, efeitos colaterais"; o cap. 12 dá outros exemplos (descrição de alto nível, significado do resultado, justificativa, condições de chamada); os primeiros devem ser do cap. 13. (4) **Tensão registrada:** comentarios-o-que-nao-o-como ("se o como precisa de comentário, refatore") × 12.5/12.6 (peculiaridade de hardware como comentário legítimo; crítica à troca de comentário por método extraído). (5) **Precisão:** documentação ajuda com carga cognitiva e incógnitas desconhecidas, não com amplificação de mudanças (12.5). (6) **Sem dados:** os ~10%, a tendência de equipes que documentam e o efeito da filosofia de Martin são opinião do autor. Sem conceito novo: o capítulo cabe em comentarios-como-ferramenta-de-design. Próximo: cap. 13, comentários que descrevem o que não é óbvio.
+
+## [2026-12-01] ingest | Motivando a Arquitetura Limpa (curso de Otávio Lemos, aula 0)
+
+**Fonte:** [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-0-motivando-a-arquitetura-limpa]] (raw: `raw/arquitetura-limpa-otavio-lemos-aula-0-motivando-a-arquitetura-limpa.md`, limpo com text-cleaner a partir de `transcricoes/Otavio Lemos/Aula 0 - Motivando a Arquitetura Limpa.pt_br.srt`). Vídeo em português, sem tradução. O diff palavra por palavra contra o SRT (ignorando colchetes, caixa, acentos e pontuação) deixou só correções de legenda e as inserções `[e]`, `[de]`, `[é]` (×2), `[que você]`, `[em que]` e `[vezes]`.
+
+**Skill:** tech-mentor-backend (SKILL.md e `references/architecture-foundations.md`, seção Clean Architecture). Busca web: a abertura acompanha a introdução da Parte I de *Clean Architecture* ([O'Reilly](https://www.oreilly.com/library/view/clean-architecture-a/9780134494272/part1.xhtml)); "kids in high school" e "Getting software right is hard" confirmados, trecho das startups com PHP não.
+
+**Criado:** [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-0-motivando-a-arquitetura-limpa]].
+
+**Tocadas (9 existentes):**
+- **Entities:** otavio-lemos (nova seção do curso em vídeo), uncle-bob.
+- **Concepts:** clean-architecture (seção "A motivação: facilidade de mudança"), regra-de-negocio (seção "Domínio vs. aplicação"), arquitetura-de-software, ciclo-da-desgraca-software, big-ball-of-mud, scratch-linguagem-de-blocos.
+- **Sources:** arquitetura-limpa-na-pratica (mesmo autor).
+- **Também:** index.md e log.md.
+
+**Correções de ASR:** "envolvem"→desenvolvem; "Startup bilionários"→startups bilionárias; "a força"→à força; "só ter" (×2)/"só que"→software (média); "bancos"→bugs; "e minimizado EA"→é minimizado e a; "o posto"→o oposto; "que te tura"→arquitetura; "e números"→inúmeros; "agente"→a gente; "multando"→lutando (média); "devolver"→desenvolver; "e pensou"→já pensou (média); "alimentos"→elementos; "do dente"→do domínio (média, vocabulário do livro do autor); "um aqui. Boa"→uma arquitetura boa (média); "a mãe"→a gente (média); "with well, se"→while, if (média); "só"→for (média); "textura limpa"→Arquitetura Limpa; "Kinect os modos"→Clean Architecture, nos moldes (média).
+
+**Ambíguos (literais no raw):** "adquire movimento da programação" (talvez "requer conhecimento"); "Assim, dizer que na verdade que existe"; "e os problemas. Não sabe ainda, nem imagina o que ele tem que investir tempo" (Martin: "programmers never dreamed they'd need"); "de desenvolver software, ter um profissionalismo"; "algo mágico"; "documento, sistema de rastreamento de" (Martin: "massive requirements documents held in huge issue tracking systems"); "no sistema"; "manter sistema"; "que não tenho medo de fazer"; "Específico deste curso".
+
+**Notas:**
+1. **Primeira aula do curso:** a pasta tem as aulas 0 a 7; só a 0 foi ingerida.
+2. **Tensão registrada:** "muito menos recursos humanos" é promessa, sem números; [[wiki/concepts/ciclo-da-desgraca-software]] descreve o caminho inverso (contratar mais devs piora).
+3. **Sem conceito novo:** "facilidade de mudança" como critério de arquitetura fica para a aula 4 (os dois valores do software).
+
+## [2026-12-01] ingest | Os 4 Sintomas de um Sistema Podre (curso de Otávio Lemos, aula 1)
+
+**Fonte:** [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]] (raw: `raw/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre.md`, limpo com text-cleaner a partir de `transcricoes/Otavio Lemos/Aula 1 - Os 4 Sintomas de Um Sistema Podre.pt_br.srt`). Vídeo em português, sem tradução. O diff palavra por palavra contra o SRT deixou só correções de legenda e as inserções `[Se o]`, `[acoplado]`, `[a]` (×2), `[para]`, `[se]`, `[é mais]`, `[de]` (×3), `[que]` e `[forma]`. A primeira passada tinha trocado "espalhado" por "espalhada" e engolido um "a" dentro de colchetes; corrigido.
+
+**Skill:** tech-mentor-backend (já carregada na aula 0; `references/architecture-foundations.md`). Busca web: os quatro sintomas e o efeito "adverse management policy" conferidos no artigo de Martin *Design Principles and Design Patterns* (2000) ([cópia SDSU](https://eli.sdsu.edu/courses/fall19/cs635/Principles_and_Patterns.pdf)); acoplamento/coesão e equivalência de Constantine em *Tidy First?* ([O'Reilly](https://www.oreilly.com/library/view/tidy-first/9781098151232/ch30.html), [Substack](https://tidyfirst.substack.com/p/constantines-equivalence)).
+
+**Criado:** [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]], [[wiki/concepts/sintomas-de-design-podre]].
+
+**Tocadas (13 existentes):**
+- **Entities:** otavio-lemos, uncle-bob, kent-beck.
+- **Concepts:** acoplamento (seção "Os quatro sintomas de design podre"), coesao (seção "Coesão e rigidez"), single-responsibility-principle, sintomas-de-complexidade-ousterhout, ci-cd, loop-de-feedback-rapido, dry, clean-architecture, code-smells.
+- **Sources:** arquitetura-limpa-otavio-lemos-aula-0-motivando-a-arquitetura-limpa (link para a aula seguinte).
+- **Também:** index.md e log.md.
+
+**Correções de ASR:** "arte cultura"→arquitetura; "e sintomas"→Esses sintomas (média); "cliente Beck"→Kent Beck; "Terê de"→TDD; "a dança"→mudança; "altera"→alterar; "modo"/"modos" (×8)→módulo/módulos; "funcionária"→funcionalidade (média); "tar"→tá; "Fischer" (×2)/"filho"→feature; "fichas"→features; "se vai lá eu ter"→cê vai lá e altera (média); "com o Enzo"→coeso; "que quer"→requer (média); "Power"→pau; "nome"→motor (média); "que te tura"→arquitetura; "Tenda da pauciflora"→tende a dar pau, se for dar (média); "mobilidade"→imobilidade (média); "realizar"→reutilizar (média); "devolvi"→desenvolvi; "em móvel"/"e móvel"→imóvel; "De mobilidade"→A imobilidade (média); "sem" (×2)→se eu (média); "com"→quando (média); "comente"→comumente; "Raquel"→hack (média); "recuperação"→recompilação (média); "entre vende-se"→end-to-end (média); "atentado"→é tentado (média); "puxe" (×2)→push; "pilares"→pipelines (média); "pai pela"→pipeline (média); "o"→ou (média); "enquanto Melhoras e"→quanto melhor é (média).
+
+**Ambíguos (literais no raw):** "os quatros sintomas"; "Quer dizer que sistema está crescendo"; "implementar em poucas coisas, né? Coisas, coisas, você já..."; "Não tem a ver com Single Responsibility Principle, que tiver mais para frente" (o contexto pede "tem a ver"); "Tem uns quatro e sintomas"; "no qual você acha que está relacionado qualquer alteração"; "em apenas um lado"; "pode até afetar o problema dos gerentes"; "que está, por sua vez, complemento"; "que não sabe se no outro ponto do sistema"; "Para a gente não fica com medo [...]? A gente não perde a confiança [...]?"; "no ponto sistema"; "Eu falei do meu gerente"; "comemos o próprio desenvolvedor" (talvez "mesmo o próprio"); "avisa"; "extrair vídeos do sistema" (talvez "pedaços"/"módulos"); "inventando a roda a todos"; "os movimentos mais velozes"; "sido o projeto" (talvez "ou seja, o projeto"); "quando era muito para compilar"; "Então isso que o nosso ambiente está viscoso"; "um sistema, de um ambiente viscoso"; "estão em apodrecimento de design".
+
+**Notas:**
+1. **Origem não citada:** a aula usa os sintomas de Martin (2000), incluindo a passagem sobre a gerência, sem atribuir. Registrado na source e no conceito novo.
+2. **Novo conceito:** sintomas-de-design-podre, porque a wiki não tinha a taxonomia de Martin (só a de Ousterhout).
+3. **Ainda sem commit:** os ingests das aulas 0 e 1 estão no mesmo working tree.
+
+## [2026-12-01] ingest | O que é Arquitetura de Software? (curso de Otávio Lemos, aula 2)
+
+**Fonte:** [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-2-o-que-e-arquitetura-de-software]] (raw: `raw/arquitetura-limpa-otavio-lemos-aula-2-o-que-e-arquitetura-de-software.md`, limpo com text-cleaner a partir de `transcricoes/Otavio Lemos/Aula 2 - O que é Arquitetura de Software?.pt_br.srt`). Vídeo em português, sem tradução. O diff palavra por palavra contra o SRT deixou só correções de legenda e as inserções `[é]`, `[qual o]`, `[que]`, `[a]` e `[software]`. A primeira passada tinha engolido o "é" de "É, a resposta"; restaurado.
+
+**Skill:** tech-mentor-backend (`references/architecture-foundations.md`). Busca web: cap. 1 de *Clean Architecture* conclui "There is no difference between them" e descreve o uso comum de arquitetura como alto nível "divorced from the lower-level details" ([O'Reilly](https://www.oreilly.com/library/view/clean-architecture-a/9780134494272/ch1.xhtml), [notas de Rob Richardson](https://rob-richardson.gitbook.io/software-engineering/clean-architecture/part-1/1-design-and-architecture)); a analogia da casa e o "tecido contínuo" não foram conferidos palavra por palavra.
+
+**Criado:** [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-2-o-que-e-arquitetura-de-software]].
+
+**Tocadas (10 existentes):**
+- **Entities:** otavio-lemos, uncle-bob.
+- **Concepts:** arquitetura-de-software (seção "Arquitetura e design são a mesma coisa (Martin)"), clean-architecture, arquitetura-cliente-servidor, microsservicos, dimensoes-de-decisao-arquitetural, high-level-design, low-level-design.
+- **Sources:** arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre (link para a aula seguinte).
+- **Também:** index.md e log.md.
+
+**Correções de ASR:** "que te tura" (×2)/"te tura"→arquitetura; "culturais"→arquiteturais; "e"→de (média); "a"→há (×2); "leis"→tiers (média); "medo"→mesmo; "a traição"→a estruturação (média); "a"→aí (média); "objeto o"→projeto ou (média); "temos"→um dos (média); "como me senti senti"→convincente: se (média); "já"→vê (média); "EA"→e a (×2); "mês"→mesmo (média); "conhecido"→convencido; "Clean, architecture"→Clean Architecture.
+
+**Ambíguos (literais no raw):** "Vão falar um pouquinho"; "Fala, por exemplo, sobre a arquitetura de duas camadas, architecture, architecture geral, como se fala de architecture" (provavelmente "two-tier architecture"); "nos design"; "de preços das coisas dessa maneira encaixe"; "não há confusão entre design e arquitetura" (pelo livro, "diferença"); "Muito dele é muito simples" (talvez "o argumento dele"); "onde tomada"; "Isso também no software"; "por mais baixo nível".
+
+**Notas:**
+1. **Sem conceito novo:** "arquitetura = design" virou seção de arquitetura-de-software, não página própria.
+2. **Tensão registrada:** o contínuo de Martin contra as divisões em dimensões (Kiper) e HLD/LLD; o autor também tira os estilos arquiteturais do conceito de "arquitetura em si".
+3. **Ainda sem commit:** os ingests das aulas 0, 1 e 2 estão no mesmo working tree.
+
+## [2026-12-01] ingest | Objetivo da Arquitetura Limpa (curso de Otávio Lemos, aula 3)
+
+**Fonte:** [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-3-objetivo-da-arquitetura-limpa]] (raw: `raw/arquitetura-limpa-otavio-lemos-aula-3-objetivo-da-arquitetura-limpa.md`, limpo com text-cleaner a partir de `transcricoes/Otavio Lemos/Aula 3 - Objetivo da Arquitetura Limpa.pt_br.srt`; 1 título, 2 `##`). Vídeo em português, sem tradução. O diff palavra por palavra contra o SRT deixou só correções de legenda e as inserções `[e]` (×2), `[mil e]`, `[a]` (×4), `[vezes]`, `[na]`, `[do]` (×2), `[O]` (×2), `[de]`, `[Se]`, `[com]` (×2) e `[comprando]`. A primeira passada tinha apagado o "do" de "fábula do, da lebre" e o "um" de "um mínimo", e posto o "a" de "a gente" dentro de colchetes; corrigido.
+
+**Slides:** cinco prints enviados pelo usuário (engenheiros, KLOC, custo por linha, produtividade por release, folha mensal), lidos e transcritos numa tabela na página de source; não copiados para `raw/attachments`. Pela leitura das barras, o custo por linha sobe ~30-32 vezes, não "quase 40".
+
+**Skill:** tech-mentor-backend (`references/architecture-foundations.md`). Busca web: fábula da lebre e da tartaruga e "Making messes is always slower than staying clean" confirmadas em resumos do cap. 1 ([Rob Richardson](https://rob-richardson.gitbook.io/software-engineering/clean-architecture/part-1/1-design-and-architecture), [Goodreads](https://www.goodreads.com/notes/36239393-clean-architecture/15626364-isaac-rodriguez/993f577c-968a-4c6c-a20c-74691150efdd)); "signature of a mess", a frase do objetivo e o "40 times" não apareceram nos resultados.
+
+**Criado:** [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-3-objetivo-da-arquitetura-limpa]].
+
+**Tocadas (11 existentes):**
+- **Entities:** otavio-lemos, uncle-bob.
+- **Concepts:** arquitetura-de-software (seção "Objetivo: minimizar os recursos humanos (Martin)"), clean-architecture, lei-de-brooks, ciclo-da-desgraca-software, refactor-vs-rewrite-matrix, tech-debt, big-ball-of-mud.
+- **Sources:** prompt-context-harness-engineering-tres-pilares (localiza os gráficos citados de memória), arquitetura-limpa-otavio-lemos-aula-2-o-que-e-arquitetura-de-software (link para a aula seguinte).
+- **Também:** index.md e log.md.
+
+**Correções de ASR:** "cidade"→qualidade; "mantendo"→e manter (média); "desse"→se esse; "tema"→sistema; "Clínica HB"→Clean Architecture, Bob (média); "dentro de bebedores"→duzentos desenvolvedores (média, com `[mil e]` pelo slide); "e"→em (média); "vai para"→repara (média); "galo"→gra... (início de "gráfico", média); "Elise"→release (média); "Eu"→é o; "só"→ó (média); "o felizes"→os releases; "vir"→ver; "rua"→release (média); "Máscara"→mais caro; "tempo"→O (média); "eu"→vai (média); "com frustante"→como frustrante; "de cai"→decai; "Fit"/"fichas"→features; "caso"→caos (média); "Estão"→Então; "possibilidade"→produtividade (média); "sextou"→CFO (média); "fungos"→chefes (média); "cooperadores"→colaboradores (média); "jogo entre mais"→Bob Martin (média); "Lá"→Não (média); "que"→aqui (média); "sua"→sujeira; "Lebes"→lebre; "é que te tura"→a arquitetura; "com sua"→cuja; "né criatura"→na arquitetura (média); "Porque"→Por que.
+
+**Ambíguos (literais no raw):** "Parece o tópico"; "o esforço para o sistema é baixo, que quando ela é ruim"; "para mostrar, real"; "periodicamente"; "e foi a TIM. Assim tu tá aqui"; "drenar esse do modelo de negócio" (Martin: drenar os lucros); "de uma de quando o sistema são colocados"; "surfar nessa linha do calço"; "a cada um deles"; "trabalhando com isso" (talvez "com afinco"); "eles tá se gastando"; "que imediato é necessário abrir Cat desastre" (Martin: ação imediata para evitar o desastre); "que temos que são muito confiantes"; "o segredo é o que a gente já desenvolveu"; "acha que é o parar"; "o que a fazer arquitetura limpa"; "para quem te produziu um sistema que gere lucro, ele falou para a empresa"; "a gente não consegue adicionar valor, a gente"; "moviment no meu canal o nome aqui" (talvez "não vou mencionar o nome"); "que ter colocado"; "e se desenvolver"; "para que nós temos".
+
+**Notas:**
+1. **Sem conceito novo:** o objetivo da arquitetura virou seção de arquitetura-de-software.
+2. **Tensões registradas:** "quase 40 vezes" contra ~30 lido no slide; a gambiarra como falácia da lebre contra a dívida técnica consciente de outras fontes.
+3. **Ainda sem commit:** os ingests das aulas 0 a 3 estão no mesmo working tree.
+
+## [2026-12-01] ingest | Os Dois Valores do Software (curso de Otávio Lemos, aula 4)
+
+**Fonte:** [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-4-os-dois-valores-do-software]] (raw: `raw/arquitetura-limpa-otavio-lemos-aula-4-os-dois-valores-do-software.md`, limpo com text-cleaner a partir de `transcricoes/Otavio Lemos/Aula 4 - Os dois valores do software.pt_br.srt`; 1 título, 4 `##`). Vídeo em português, sem tradução. O diff palavra por palavra contra o SRT deixou só correções de legenda e as inserções `[em]`, `[é]` (×2), `[O]`, `[escopo]`, `[que eu]`, `[a]` (×2), `[cujo]`, `[é a]`, `[se]` e `[o]`. A primeira passada tinha posto sem colchetes um "O" e um "é" que não estão na legenda; corrigido.
+
+**Skill:** tech-mentor-backend (`references/architecture-foundations.md`). Busca web: cap. 2 de *Clean Architecture* ("A Tale of Two Values") com behavior e structure, metáfora da forma, matriz de Eisenhower e seção "Fight for the Architecture" ([O'Reilly](https://www.oreilly.com/library/view/clean-architecture-a/9780134494272/ch2.xhtml), [Rob Richardson](https://rob-richardson.gitbook.io/software-engineering/clean-architecture/part-1/2-a-tale-of-two-values)); a frase sobre escopo e formato não apareceu literalmente.
+
+**Criado:** [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-4-os-dois-valores-do-software]], [[wiki/concepts/dois-valores-do-software]].
+
+**Tocadas (10 existentes):**
+- **Entities:** otavio-lemos, uncle-bob.
+- **Concepts:** arquitetura-de-software, clean-architecture, matriz-de-eisenhower (seção "Arquitetura: importante, raramente urgente (Martin)"), sintomas-de-design-podre, dev-e-negocio, visao-de-negocio-do-desenvolvedor, tech-debt.
+- **Sources:** arquitetura-limpa-otavio-lemos-aula-3-objetivo-da-arquitetura-limpa (link para a aula seguinte).
+- **Também:** index.md e log.md.
+
+**Correções de ASR:** "hora"→aula; "EA"→E a; "que" (×2)→ou (média); "implemento"→implementar; "vai. O"→valor, que (média); "Valley"→vai lá e (média); "eu"→é; "q s s o"→que é esse o (média); "só que"→software (média); "só queria"→soft, que quer (média); "só quer"→soft; "sem"→se a; "curso"→custo; "os"→o escopo (média); "para"→é (média); "que a"→aquela (média); "Presidente hoover"→pro stakeholder (média); "clinitec"→Clean Architecture (média); "a"→é; "está o"→extremo (média); "Pelo"→Pensa (média); "Fitness"→features; "ló"→lógica (média); "possível"→impossível; "você já"→cuja (média); "agora"→fora; "mais tem"→Martin; "com os filhos"→as features (média); "Se espera"→Eu espero (média); "de"→te; "se mudando"→estudando; "porque"→por que.
+
+**Ambíguos (literais no raw):** "que só tem um planeta"; "na arquitetura do sistema, de arquitetura"; "ele vai ser dia... alterado" (talvez "difícil de ser alterado"); "que sejam integrados o sistema"; "qual é o maior valor do..."; "Da para executivos e dos gerentes"; "que não pensa como desenvolvedor"; "as features, certo?" (talvez faltou "mudam"); "quando você não cuida na arquitetura"; "Tem o que acontece, pessoal".
+
+**Notas:**
+1. **Novo conceito:** dois-valores-do-software, com a matriz de Eisenhower do mesmo capítulo marcada `[external]` porque a aula a omite.
+2. **Tensão registrada:** "lutar pela arquitetura" contra a gestão vs. traduzir a estrutura em custo e prazo (dev-e-negocio).
+3. **Ainda sem commit:** os ingests das aulas 0 a 4 estão no mesmo working tree.

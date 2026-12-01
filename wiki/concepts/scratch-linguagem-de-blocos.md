@@ -3,8 +3,8 @@ type: concept
 title: "Scratch (Linguagem de Blocos)"
 aliases: ["Scratch", "linguagem visual de programação", "drag-and-drop programming"]
 date_created: 2026-08-24
-date_updated: 2026-08-24
-source_count: 1
+date_updated: 2026-12-01
+source_count: 2
 tags: [cs-fundamentals, scratch, programacao-visual, ensino-de-programacao, cs50, mit]
 skill: cs-fundamentals
 status: stub
@@ -56,3 +56,4 @@ Repetir manualmente os mesmos blocos (ex.: copiar e colar 3x um par de blocos pa
 ## Key sources
 
 - [[wiki/sources/cs50-2026-semana-0-representacao-dados-algoritmos-scratch]] — introdução completa à interface, demos ao vivo (Hello world, chatbot de voz, bug de sincronização, blocos customizados) e dois projetos completos (Oscar Time, IB's Hardest Game)
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-0-motivando-a-arquitetura-limpa]] — citado como exemplo de que fazer software funcionar é fácil ("meus filhos de 8 [e] 12 anos desenvolvem programinhas lá no Scratch")

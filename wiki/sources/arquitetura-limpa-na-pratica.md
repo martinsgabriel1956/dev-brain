@@ -3,7 +3,7 @@ type: source
 title: "Arquitetura Limpa na Prática — Livro Completo"
 aliases: ["arquitetura limpa na prática", "clean architecture na prática otávio lemos", "thewisepad"]
 date_created: 2026-08-03
-date_updated: 2026-08-03
+date_updated: 2026-12-01
 source_file: /home/gabriel-martins/Documentos/dev-brain/raw/arquitetura-limpa-na-pratica.md
 source_url: ""
 author: "Otávio Lemos"
@@ -89,3 +89,7 @@ Livro-tutorial em português que ensina Arquitetura Limpa (Robert C. Martin) por
 
 - O livro não trata de estratégias de concorrência/locking em repositórios (reconhecido explicitamente pelo autor como fora de escopo) — fica em aberto como a Arquitetura Limpa se combina formalmente com Unit of Work em TypeScript/Node.js.
 - As afirmações sobre uso de Arquitetura Limpa em iFood, Amazon, Mercado Livre e Nubank são anedóticas (conversas pessoais do autor), sem fonte publicada verificável — tratar com confiança média, ao contrário dos casos Netflix/Uber que citam posts de engenharia públicos.
+
+## Key Sources
+
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-0-motivando-a-arquitetura-limpa]] — aula 0 do curso em vídeo do mesmo autor; mesma distinção domínio × aplicação do cap. 1
