@@ -3,8 +3,8 @@ type: concept
 title: "Callback (JavaScript)"
 aliases: ["callback", "função de callback", "callback hell", "error-first callback"]
 date_created: 2026-11-16
-date_updated: 2026-11-30
-source_count: 20
+date_updated: 2026-12-01
+source_count: 21
 tags: [javascript, nodejs, assincrono, funcoes, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -90,6 +90,10 @@ Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], o callback de `map` e 
 
 Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], o callback de `reduce` muda a ordem dos parâmetros: primeiro o acumulado, depois o valor atual, o índice e o array.
 
+## No JavaScript Ninja, semana 17, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-parte-3]], o `replace` recebe uma função que é chamada uma vez por match, e o retorno dela vira a substituição. Com `/(\w)(\w)/g`, a função intercala maiúscula e minúscula sem loop ([[wiki/concepts/grupo-de-captura-regex]]). `[external]` Sem `return`, cada match vira `'undefined'`.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-5-banco-de-dados-sqlite-cadastro-pesquisa-ecoleta]]: callbacks do sqlite3 (run/all), error-first, referência x execução, `this` x arrow
@@ -112,3 +116,4 @@ Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], o callback de 
 - [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: callback de forEach, every e some
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: retorno do callback em map e filter
 - [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: callback de reduce com acumulador
+- [[wiki/sources/javascript-ninja-regex-parte-3]]: JavaScript Ninja, semana 17, vídeo 03: função como argumento do replace

@@ -1,6 +1,6 @@
 ---
 type: index
-date_updated: 2026-11-30
+date_updated: 2026-12-01
 ---
 
 
@@ -66,6 +66,9 @@ date_updated: 2026-11-30
 | [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]] | Semana 16, vídeo 03 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 8 min): [[wiki/concepts/operador-delete-javascript\|delete]] apaga propriedade (`true`); `delete myVar` e `delete obj` dão `false` no normal e erro no [[wiki/concepts/modo-estrito-javascript\|estrito]]; propriedade duplicada no literal: vence a última; parâmetros `(a, a, b)` dão 5 no normal e `SyntaxError` no estrito. A propriedade duplicada não é bug do Chrome: o ES2015 liberou; o erro do `delete` de variável é `SyntaxError` de análise; `delete` não apaga objetos nem libera memória |
 | [[wiki/sources/javascript-ninja-objeto-string]] | Semana 16, vídeo 04 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 13 min): [[wiki/concepts/metodos-de-string-javascript\|objeto String]] com `'Fernando'`: `length` pelo [[wiki/concepts/wrapper-objects-javascript\|wrapper]] `new String`, `charAt` e colchetes, `concat`, `indexOf`/`lastIndexOf`, `replace` (só a primeira: "Ferzando"), `slice(3, 6)` e `split('n')` (`['Fer','a','do']`); `split` + `join` substitui todas. Nenhum método modifica a string (não só o `concat`); `length` conta UTF-16; `replaceAll` (ES2021) e `/g` substituem o truque; `$&` no `replace` |
 | [[wiki/sources/javascript-ninja-objeto-string-parte-2]] | Semana 16, vídeo 05 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 5,5 min): `substring` como o `slice`, mas inverte início > fim; `toLowerCase`/`toUpperCase`; primeira maiúscula com `fer[0].toUpperCase() + fer.slice(1)`; [[wiki/concepts/encadeamento-de-metodos\|métodos encadeados]] porque o método devolve outra string. Desafio 16. `substring` também zera negativos; `''[0].toUpperCase()` quebra (`charAt` não); `'ß'` vira `'SS'` |
+| [[wiki/sources/javascript-ninja-regex-parte-1]] | Semana 17, vídeo 01 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 13 min): abre [[wiki/concepts/regex-expressao-regular\|expressões regulares]] ("vale um curso só pra isso"); literal entre barras, testes no [[wiki/entities/regex101\|regex101]]; caracteres literais "representam a si próprios"; sem flag só o primeiro match, `g` todos, `i` ignora caixa; `texto.match(/m/g)`; objeto `RegExp`. Regex não é primitivo (`typeof` dá `'object'`); `match` sem resultado dá `null`; `g` com `test` guarda `lastIndex` |
+| [[wiki/sources/javascript-ninja-regex-parte-2]] | Semana 17, vídeo 02 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 14 min): `\w` ("alfanumérico") e `\d`; `match` sem resultado dá `null`; `|` como "ou lógico"; [[wiki/concepts/classe-de-caracteres-regex\|classes de caracteres]] entre colchetes ("um único caractere"); agrupamento com parênteses; intervalos `[0-9]`, `[a-z]`, `[A-Za-z0-9]`. `\w` inclui `_` e exclui acentuadas; `|` tenta na ordem escrita; parênteses capturam; `[A-z]` casa `_` e `^` |
+| [[wiki/sources/javascript-ninja-regex-parte-3]] | Semana 17, vídeo 03 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 16,5 min): tabela Unicode; `[a-g]` = `[abcdefg]`; `[A-z]` pega `[ \ ] ^ _` e a crase; escape de um traço "esquisito"; `replace` com regex troca só o primeiro sem `g`; [[wiki/concepts/grupo-de-captura-regex\|grupos de captura]] com `$1`, `$2`, `$&`; função no `replace` (`arguments`: match, capturas); letras intercaladas sem loop; desafio 17. Escape desnecessário é erro com `u`; o traço era U+2013; a função recebe também posição e string; ímpar deixa a última letra |
 | [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]] | Papinho Tech com [[wiki/entities/valdemar-neto\|Valdemar Neto]] ([[wiki/entities/tech-leads-club\|Tech Leads Club]]): liderança técnica é prática, não cargo; quem mais quer ser tech lead é o pleno, e sem referências nem tempo livre a [[wiki/concepts/promocao-prematura-a-tech-lead\|promoção prematura]] vira burnout; IE + controle de ego para formar os outros e virar staff ("impacto entre times"); [[wiki/concepts/disagree-and-commit\|disagree and commit]] por convicção; teste e maturidade de entrega antes de arquitetura; over engineering só contra métricas acordadas; decidir por escrito; IA não conserta fluxo nem cultura (meça antes); pós/MBA de 400h não protege; livros XP, Staff Engineer's Path, Projeto Fênix, DDIA |
 | [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]] | Vídeo de divulgação (canal não identificado): ChatGPT por gerações (GPT-3.5 a GPT-5.2), Gemini pelo ecossistema Google, Claude por segurança e texto longo, DeepSeek por raciocínio e eficiência, Llama como modelo base, [[wiki/entities/perplexity\|Perplexity]] como busca com citações, Grok pelo tempo real via X, Midjourney por imagem. Mistura [[wiki/concepts/modelo-vs-produto-de-ia\|modelo e produto]], chama Llama de "código aberto" e trata como exclusivo o que já é comum (multimodal, contexto longo) |
 | [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]] | [[wiki/entities/fabricio-veronez\|Fabrício Veronez]]: introdução ao [[wiki/concepts/opentelemetry\|OpenTelemetry]] — observabilidade em três pilares, instrumentação (expor) vs. telemetria (coletar e enviar), o problema de um SDK e um formato por backend, e a resposta: SDK único + OTLP + [[wiki/concepts/opentelemetry-collector\|Collector]]. Demo em Docker Compose: três apps Python A→B→C com erro e latência simulados → Collector → Prometheus, Loki, Jaeger e Grafana. Sem sampling, correlação nem config do Collector |
@@ -1176,6 +1179,18 @@ date_updated: 2026-11-30
 |---|---|
 | [[wiki/concepts/mascaramento-de-excecoes]] | Tratar a exceção embaixo para que as camadas de cima não saibam dela (TCP reenvia, NFS espera o servidor); mascarar resolve, engolir esconde; limite da 10.9 |
 | [[wiki/concepts/agregacao-de-excecoes]] | Um tratador só no topo para muitas exceções (despachante Web com mensagem dentro da exceção e superclasse comum); RAMCloud promove objeto corrompido a *crash* de servidor |
+
+### JavaScript Ninja, semana 17, vídeo 03: regex, parte 3 (2026-12-01)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/grupo-de-captura-regex]] | Parênteses agrupam e guardam o texto: `(?:)` só agrupa, `(?<nome>)`, `\1`; em JS aparece no `match`/`exec`, em `$1`/`$&`/`$<nome>` do `replace` e nos argumentos da função de substituição (match, capturas, posição, string) |
+
+### JavaScript Ninja, semana 17, vídeo 02: regex, parte 2 (2026-12-01)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/classe-de-caracteres-regex]] | Casa um único caractere de um conjunto: `[abc]`, `[^abc]`, intervalos por code point (`[a-z]` sem `é`, `[A-z]` com `_`), `\d`, `\w` (sem acentos), `\s`, `.`, `\p{L}`; classe × alternância × grupo |
 
 ### A Filosofia do Design de Software, cap. 9: melhor juntos ou melhor separados? (2026-12-01)
 
@@ -4576,6 +4591,12 @@ date_updated: 2026-11-30
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### JavaScript Ninja, semana 17, vídeo 01: regex, parte 1 (2026-12-01)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/regex101]] | Site para testar regex com sabor escolhido (JavaScript, PCRE, Python); onde o JavaScript Ninja testa literais e as flags `g` e `i` |
 
 ### Next.js 16: Cache Components e use cache (2026-11-30)
 

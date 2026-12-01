@@ -4,7 +4,7 @@ title: "JavaScript"
 aliases: ["JS", "Javascript"]
 date_created: 2026-11-16
 date_updated: 2026-12-01
-source_count: 73
+source_count: 76
 tags: [linguagem, javascript, ecmascript, frontend, backend, web]
 skill: lang-dynamic
 status: stub
@@ -249,6 +249,18 @@ Em [[wiki/sources/javascript-ninja-objeto-string]], os métodos do objeto `Strin
 
 Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], mais métodos de string ([[wiki/concepts/metodos-de-string-javascript]]) e encadeamento de métodos ([[wiki/concepts/encadeamento-de-metodos]]).
 
+## No JavaScript Ninja, semana 17, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-parte-1]], regex em JavaScript: literal `/.../`, objeto `RegExp`, `String.prototype.match`, flags `g` e `i` ([[wiki/concepts/regex-expressao-regular]]).
+
+## No JavaScript Ninja, semana 17, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-parte-2]], atalhos `\w` e `\d`, classes, alternância e intervalos em regex de JavaScript; `match` devolve `null` sem resultado ([[wiki/concepts/classe-de-caracteres-regex]]).
+
+## No JavaScript Ninja, semana 17, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-parte-3]], `String.prototype.replace` com regex, `g`, [[wiki/concepts/grupo-de-captura-regex|grupos de captura]] e função de substituição.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, módulo de JavaScript, aula 01: o que é JS e o que é ES6+
@@ -324,3 +336,6 @@ Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], mais métodos de str
 - [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: JavaScript Ninja, semana 16, vídeo 03: delete, objetos e funções
 - [[wiki/sources/javascript-ninja-objeto-string]]: JavaScript Ninja, semana 16, vídeo 04: objeto String
 - [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: JavaScript Ninja, semana 16, vídeo 05: objeto String, parte 2
+- [[wiki/sources/javascript-ninja-regex-parte-1]]: JavaScript Ninja, semana 17, vídeo 01: regex parte 1
+- [[wiki/sources/javascript-ninja-regex-parte-2]]: JavaScript Ninja, semana 17, vídeo 02: regex parte 2
+- [[wiki/sources/javascript-ninja-regex-parte-3]]: JavaScript Ninja, semana 17, vídeo 03: regex parte 3

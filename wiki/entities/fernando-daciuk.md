@@ -4,7 +4,7 @@ title: "Fernando Daciuk"
 aliases: ["Daciuk", "da2k"]
 date_created: 2026-11-24
 date_updated: 2026-12-01
-source_count: 50
+source_count: 53
 tags: [pessoa, instrutor, javascript, educacao]
 skill: lang-dynamic
 status: stub
@@ -192,6 +192,18 @@ Em [[wiki/sources/javascript-ninja-objeto-string]], apresenta o objeto `String` 
 
 Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], mostra `substring`, `toLowerCase`/`toUpperCase` e como deixar só a primeira letra de "fernando" maiúscula, chamando isso de "métodos encadeados". Fecha a semana 16 com o desafio.
 
+## Semana 17, vídeo 01
+
+Em [[wiki/sources/javascript-ninja-regex-parte-1]], abre as expressões regulares no regex101 com um texto da Wikipédia: literais, flags `g` e `i`, `match`. Avisa que regex "vale um curso só pra isso".
+
+## Semana 17, vídeo 02
+
+Em [[wiki/sources/javascript-ninja-regex-parte-2]], `\w`, `\d`, `|`, [[wiki/concepts/classe-de-caracteres-regex|classes de caracteres]], agrupamento e intervalos; anuncia a tabela Unicode para o vídeo seguinte.
+
+## Semana 17, vídeo 03
+
+Em [[wiki/sources/javascript-ninja-regex-parte-3]], mostra na tabela Unicode por que `[A-z]` falha, escapa um traço "esquisito" e usa `replace` com regex, `$1`/`$&` e função; intercala letras de "Fernando" sem loop. Fecha a semana 17.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis com `var` e os tipos de dados
@@ -244,3 +256,6 @@ Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], mostra `substring`, 
 - [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: semana 16, vídeo 03: delete, objetos e funções
 - [[wiki/sources/javascript-ninja-objeto-string]]: semana 16, vídeo 04: objeto String
 - [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: semana 16, vídeo 05: objeto String, parte 2
+- [[wiki/sources/javascript-ninja-regex-parte-1]]: semana 17, vídeo 01: regex parte 1
+- [[wiki/sources/javascript-ninja-regex-parte-2]]: semana 17, vídeo 02: regex parte 2
+- [[wiki/sources/javascript-ninja-regex-parte-3]]: semana 17, vídeo 03: regex parte 3

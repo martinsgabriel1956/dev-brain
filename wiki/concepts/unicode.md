@@ -4,7 +4,7 @@ title: "Unicode"
 aliases: ["unicode", "codepoint", "unicode charset", "universal character set"]
 date_created: 2026-06-10
 date_updated: 2026-12-01
-source_count: 7
+source_count: 10
 tags: [unicode, charset, utf-8, strings, cs-fundamentals, internacionalização, surrogate-pair, codepoint-maximo, iso-8859-1]
 skill: cs-fundamentals
 status: stable
@@ -70,6 +70,18 @@ O encoding dominante para Unicode é o [[utf-8]], criado por Ken Thompson e Rob 
 
 Em [[wiki/sources/javascript-ninja-estrutura-lexica]], "o JavaScript [...] [é escrito] com um conjunto de caracteres Unicode", e identificadores aceitam `π`. A regra exata é a das propriedades *ID_Start*/*ID_Continue*: letras de qualquer alfabeto valem, emoji não ([[wiki/concepts/identificadores-javascript]]).
 
+## No JavaScript Ninja, semana 17, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-parte-1]], a flag `i` ignora caixa. [skill: cs-fundamentals] Para texto fora do ASCII, `\w` não cobre letras acentuadas nem com a flag `u`; use `\p{L}` com `u` ([[wiki/concepts/regex-expressao-regular]]).
+
+## No JavaScript Ninja, semana 17, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-parte-2]], o intervalo `[a-z]` de uma regex "vem" da "tabela Unicode", tema anunciado para o vídeo seguinte. `[external]` O intervalo é por code point, então `[a-z]` não pega `é`, e `\w` também não; `\p{L}` com `u` pega (verificado no Node 22) ([[wiki/concepts/classe-de-caracteres-regex]]).
+
+## No JavaScript Ninja, semana 17, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-parte-3]], a "tabela Unicode" mostrada é a primeira página, o bloco que coincide com o [[wiki/concepts/ascii|ASCII]]; dela vem a ordem dos intervalos de regex. Um traço copiado da Wikipédia não casa com o do teclado: "são dois traços". `[external]` Provavelmente o meia-risca U+2013 contra o hífen U+002D; `'1–2'.match(/[\w-]/g)` dá `['1', '2']` (verificado no Node 22).
+
 ## Key Sources
 
 - [[wiki/sources/como-strings-realmente-funcionam]]
@@ -77,6 +89,9 @@ Em [[wiki/sources/javascript-ninja-estrutura-lexica]], "o JavaScript [...] [é e
 - [[wiki/sources/codificacao-de-caracteres-ascii-iso-8859-1-unicode]] — framing didático de Unicode como "codificação" de 8–32 bits (imprecisão frente à distinção charset/encoding)
 - [[wiki/sources/cs50-2026-semana-0-representacao-dados-algoritmos-scratch]] — emoji como caractere padronizado (não imagem); exemplo visual de divergência de renderização entre iOS/Google/Telegram para o mesmo codepoint
 - [[wiki/sources/javascript-ninja-estrutura-lexica]]: JavaScript Ninja, semana 2, vídeo 03: π como nome de variável
+- [[wiki/sources/javascript-ninja-regex-parte-1]]: JavaScript Ninja, semana 17, vídeo 01: flag i; \p{L} com u para letras acentuadas
+- [[wiki/sources/javascript-ninja-regex-parte-2]]: JavaScript Ninja, semana 17, vídeo 02: intervalos de regex pela tabela Unicode
+- [[wiki/sources/javascript-ninja-regex-parte-3]]: JavaScript Ninja, semana 17, vídeo 03: tabela Unicode; meia-risca × hífen
 
 ## No JavaScript Ninja, semana 16, vídeo 04 (Fernando Daciuk)
 

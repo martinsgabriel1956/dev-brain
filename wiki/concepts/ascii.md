@@ -3,8 +3,8 @@ type: concept
 title: "ASCII"
 aliases: ["ascii", "american standard code for information interchange", "tabela ascii"]
 date_created: 2026-06-10
-date_updated: 2026-08-24
-source_count: 5
+date_updated: 2026-12-01
+source_count: 7
 tags: [ascii, charset, encoding, strings, cs-fundamentals, representacao, decode, iso-8859-1]
 skill: cs-fundamentals
 status: stable
@@ -68,6 +68,14 @@ Como todo byte ASCII tem o bit mais significativo em `0` (`b0 < 0x80`), um decod
 
 A mesma fonte descreve um exercício em sala onde 8 voluntários representam, com as mãos levantadas ou abaixadas, os 8 bits de um byte (pesos 1, 2, 4, 8, 16, 32, 64, 128) — cada rodada de "levantar ou não a mão" corresponde a um byte, e a plateia decodifica o valor decimal resultante consultando a tabela ASCII. Três rodadas decodificam os valores 66, 79 e 87 — B, O, W — soletrando "BOW". Serve como demonstração tangível de que uma mensagem de texto é, literalmente, uma sequência de decisões binárias por posição.
 
+## No JavaScript Ninja, semana 17, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-parte-2]], intervalos de regex como `[A-Z]` e `[a-z]` seguem a ordem da tabela. `[external]` Por isso `[A-z]` é armadilha: entre `Z` (90) e `a` (97) estão `[`, `\`, `]`, `^`, `_` e `` ` ``, e `/[A-z]/` casa `_` e `^` (verificado no Node 22) ([[wiki/concepts/classe-de-caracteres-regex]]).
+
+## No JavaScript Ninja, semana 17, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-parte-3]], a aula mostra na tabela os caracteres entre `Z` e `a` ("abre colchetes, a barra invertida, o fecha com[chetes], o sinal de circunflexo, underline e a crase") para explicar por que `[A-z]` não serve ([[wiki/concepts/classe-de-caracteres-regex]]).
+
 ## Key Sources
 
 - [[wiki/sources/como-strings-realmente-funcionam]]
@@ -75,3 +83,5 @@ A mesma fonte descreve um exercício em sala onde 8 voluntários representam, co
 - [[wiki/sources/algoritmo-decode-utf8-com-tdd]] — ASCII como caso trivial (fast path) no decoder
 - [[wiki/sources/codificacao-de-caracteres-ascii-iso-8859-1-unicode]] — estrutura de bits (7 dados + verificação), tabela de contiguidade alfabética, exercício de decode
 - [[wiki/sources/gzip-deflate-huffman-lz77]] — ASCII (largura fixa) como contraste didático para explicar o Huffman coding (largura variável)
+- [[wiki/sources/javascript-ninja-regex-parte-2]]: JavaScript Ninja, semana 17, vídeo 02: [A-z] pega os seis símbolos entre Z e a
+- [[wiki/sources/javascript-ninja-regex-parte-3]]: JavaScript Ninja, semana 17, vídeo 03: os seis entre Z e a, mostrados na tabela

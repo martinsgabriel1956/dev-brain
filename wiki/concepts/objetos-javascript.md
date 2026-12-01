@@ -4,7 +4,7 @@ title: "Objetos em JavaScript (literal, this e protótipo)"
 aliases: ["objeto", "object literal", "objeto literal", "this", "protótipo", "prototype chain", "cadeia de protótipos", "method shorthand", "autoboxing"]
 date_created: 2026-11-16
 date_updated: 2026-12-01
-source_count: 35
+source_count: 36
 tags: [javascript, objetos, this, prototipo, metodos, es6]
 skill: lang-dynamic
 status: stub
@@ -169,6 +169,10 @@ Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], um objeto
 
 Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], `delete obj.prop1` remove a propriedade, mas `delete obj` não apaga o objeto ([[wiki/concepts/operador-delete-javascript]]). Com dois `prop1` no mesmo literal, vale o último. A aula diz que no modo estrito isso é erro; `[external]` era no ES5, e o ES2015 liberou (verificado no Node 22).
 
+## No JavaScript Ninja, semana 17, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-parte-1]], a regex é chamada de "tipo primitivo", e logo depois de "objeto chamado RegExp". `[external]` A segunda está certa: cada literal `/m/` cria um objeto novo (`/m/ === /m/` dá `false`, verificado no Node 22), com propriedades como `flags`, `global` e `lastIndex` ([[wiki/concepts/regex-expressao-regular]]).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-objetos-javascript-atributos-metodos-this]]: FrontPUSH, JavaScript aula 05: literal, ponto, this, method shorthand, mutação, "filho de outro objeto"
@@ -206,3 +210,4 @@ Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], `delet
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: this em método é o próprio objeto; new Object()
 - [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: JavaScript Ninja, semana 16, vídeo 02: objeto aninhado e caminho longo; with
 - [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: JavaScript Ninja, semana 16, vídeo 03: delete de propriedade; propriedades duplicadas no literal
+- [[wiki/sources/javascript-ninja-regex-parte-1]]: JavaScript Ninja, semana 17, vídeo 01: regex como objeto RegExp

@@ -4,7 +4,7 @@ title: "Tipos Primitivos em JavaScript"
 aliases: ["8 tipos de javascript", "typeof javascript", "primitive types javascript", "Object.prototype.toString"]
 date_created: 2026-07-10
 date_updated: 2026-12-01
-source_count: 24
+source_count: 26
 tags: [javascript, tipagem, type-checking, fundamentos]
 skill: lang-dynamic
 status: draft
@@ -137,6 +137,14 @@ Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: o `ty
 
 Em [[wiki/sources/javascript-ninja-objeto-string]], a string primitiva usa os métodos de `String.prototype` sem deixar de ser primitiva: `concat`, `replace` e `slice` devolvem strings novas e a variável "continua com o mesmo valor" ([[wiki/concepts/metodos-de-string-javascript]]).
 
+## No JavaScript Ninja, semana 17, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-parte-1]], a aula diz que expressão regular "é um tipo primitivo em JavaScript", como número, booleano e string. Contradiz a semana 3 do próprio curso, que põe tudo fora dos primitivos como objeto. `[external]` Verificado no Node 22: `typeof /m/` dá `'object'` e `/m/ instanceof RegExp` dá `true`. O literal `/.../` é só sintaxe, como `[]` e `{}` ([[wiki/concepts/regex-expressao-regular]]).
+
+## No JavaScript Ninja, semana 17, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-parte-2]], a recapitulação repete "o tipo primitivo de expressões regulares". Continua sendo objeto (`typeof /x/` é `'object'`); ver a seção do vídeo 01 acima.
+
 ## Key sources
 
 - [[wiki/sources/8-tipos-de-javascript]]
@@ -163,3 +171,5 @@ Em [[wiki/sources/javascript-ninja-objeto-string]], a string primitiva usa os m�
 - [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: string imutável × objeto mutável
 - [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: typeof serve para primitivos
 - [[wiki/sources/javascript-ninja-objeto-string]]: JavaScript Ninja, semana 16, vídeo 04: string primitiva e métodos que devolvem valor novo
+- [[wiki/sources/javascript-ninja-regex-parte-1]]: JavaScript Ninja, semana 17, vídeo 01: diz que regex é primitivo; é objeto RegExp
+- [[wiki/sources/javascript-ninja-regex-parte-2]]: JavaScript Ninja, semana 17, vídeo 02: repete regex como primitivo

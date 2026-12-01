@@ -4,7 +4,7 @@ title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
 date_updated: 2026-12-01
-source_count: 50
+source_count: 53
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -124,6 +124,12 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-objeto-string]]: vídeo 04, objeto `String` com `'Fernando'`: `length` (como no array; funciona pelo wrapper), `charAt` e colchetes, `concat`, `indexOf`/`lastIndexOf`, `replace` (só a primeira), `slice` e `split`; `split` + `join` para substituir todas. Anuncia mais métodos de string.
 - [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: vídeo 05, `substring` (inverte início e fim), `toLowerCase`/`toUpperCase`, primeira letra maiúscula com `fer[0].toUpperCase() + fer.slice(1)` e "métodos encadeados". Fecha com o desafio da semana 16, o que confirma a numeração da semana.
 
+## Semana 17
+
+- [[wiki/sources/javascript-ninja-regex-parte-1]] (vídeo 01, depois da revisão do desafio 16): expressões regulares, só "o básico"; literais, regex101, `match`, flags `g` e `i`, objeto `RegExp`. Chama regex de "tipo primitivo" (é objeto).
+- [[wiki/sources/javascript-ninja-regex-parte-2]] (vídeo 02): `\w`, `\d`, `match` devolvendo `null`, alternância com `|`, classes de caracteres entre colchetes, agrupamento e intervalos (`[0-9]`, `[a-z]`); próximo: tabela Unicode.
+- [[wiki/sources/javascript-ninja-regex-parte-3]] (vídeo 03): tabela Unicode e por que `[A-z]` falha; escape; `replace` com regex e `g`; grupos de captura com `$1`, `$2`, `$&`; função no `replace` (intercala letras sem loop). Desafio da semana 17.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -177,3 +183,6 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: semana 16, vídeo 03: delete; propriedades e parâmetros duplicados no modo estrito
 - [[wiki/sources/javascript-ninja-objeto-string]]: semana 16, vídeo 04: objeto String; length, charAt, concat, indexOf, replace, slice, split
 - [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: semana 16, vídeo 05: substring, caixa alta/baixa, métodos encadeados; desafio 16
+- [[wiki/sources/javascript-ninja-regex-parte-1]]: semana 17, vídeo 01: regex parte 1; literais, match, flags g e i
+- [[wiki/sources/javascript-ninja-regex-parte-2]]: semana 17, vídeo 02: regex parte 2; \w, \d, classes, intervalos
+- [[wiki/sources/javascript-ninja-regex-parte-3]]: semana 17, vídeo 03: regex parte 3; replace, $1, função; desafio 17
