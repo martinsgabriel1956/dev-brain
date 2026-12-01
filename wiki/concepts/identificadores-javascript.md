@@ -4,7 +4,7 @@ title: "Identificadores e palavras reservadas em JavaScript"
 aliases: ["identificador", "identifier", "nome de variável", "palavras reservadas", "reserved words", "palavras-chave JavaScript", "keywords"]
 date_created: 2026-11-24
 date_updated: 2026-12-01
-source_count: 3
+source_count: 4
 tags: [javascript, identificadores, palavras-reservadas, naming, unicode, estrutura-lexica, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -48,8 +48,13 @@ Em [[wiki/sources/javascript-ninja-objeto-arguments]], "nunca utilize o nome arg
 
 Em [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]], o curso passa a usar `'use strict'`. `[external]` No modo estrito, `eval` e `arguments` não podem ser nome de variável nem de parâmetro, e `implements`, `interface`, `let`, `package`, `private`, `protected`, `public`, `static` e `yield` ficam reservadas ([[wiki/concepts/modo-estrito-javascript]]).
 
+## No JavaScript Ninja, semana 20, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]], variável que guarda elemento do DOM começa com `$` (`$inputs`). `[external]` É convenção da era jQuery; para a linguagem, `$` é só mais um caractere válido no nome.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-estrutura-lexica]]: JavaScript Ninja, semana 2, vídeo 03: regras de identificador, Unicode e palavras reservadas
 - [[wiki/sources/javascript-ninja-objeto-arguments]]: JavaScript Ninja, semana 15, vídeo 03: não nomear parâmetro como arguments nem com nomes da linguagem
 - [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: use strict reserva eval/arguments e outras palavras
+- [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]]: JavaScript Ninja, semana 20, vídeo 03: prefixo $ em variável de elemento do DOM

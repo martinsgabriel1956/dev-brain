@@ -3,8 +3,8 @@ type: concept
 title: "Árvore (Tree)"
 aliases: ["tree", "árvore binária", "binary tree", "BST", "B-tree"]
 date_created: 2026-06-01
-date_updated: 2026-08-18
-source_count: 7
+date_updated: 2026-12-01
+source_count: 8
 tags: [cs-fundamentals, estruturas-de-dados, arvore, tree, hierarquia, big-o]
 skill: cs-fundamentals
 status: draft
@@ -67,6 +67,10 @@ Entender árvores te ajuda a entender por que `SELECT` em coluna sem índice var
 - [[wiki/concepts/algoritmos-de-grafo]] — árvore é um caso particular de grafo (acíclico e conectado); DFS/BFS percorrem ambos da mesma forma
 - [[wiki/concepts/priority-queue]] — estrutura auxiliar usada para construir a árvore de Huffman (heap ordenado por frequência, não é ele mesmo a árvore final)
 
+## O DOM como árvore (JavaScript Ninja, semana 20, vídeo 02)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]], o DOM é "a nossa árvore", explicada como "uma árvore genealógica [...] seus avós, seus pais": `document` na raiz, o elemento `html` como "elemento raiz", `head` e `body` como filhos, e textos como folhas ([[wiki/concepts/dom]]).
+
 ## Key sources
 
 - [[wiki/sources/como-um-banco-de-dados-funciona-por-dentro]] — B-tree como estrutura por trás do índice, dentro do fluxo completo de escrita de um banco (páginas → buffer pool → WAL → commit)
@@ -76,3 +80,4 @@ Entender árvores te ajuda a entender por que `SELECT` em coluna sem índice var
 - [[wiki/sources/sql-nao-e-banco-de-dados-uncle-bob]] — B-tree como uma das duas coisas que uma base de dados "deve fazer" (armazenamento), junto com WAL/páginas
 - [[wiki/sources/indice-de-banco-de-dados]] — demonstração visual passo a passo: inserção sequencial de IDs reordenando a B-tree, e busca do ID 7 resolvida em 3 comparações via percurso binário (>4? >6?) em vez de 7 comparações lineares
 - [[wiki/sources/gzip-deflate-huffman-lz77]] — construção passo a passo da árvore de Huffman via priority queue, dentro do algoritmo deflate usado pelo gzip
+- [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: o DOM como árvore genealógica de nós

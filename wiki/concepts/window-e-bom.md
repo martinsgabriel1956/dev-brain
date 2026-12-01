@@ -4,7 +4,7 @@ title: "window e BOM (Browser Object Model)"
 aliases: ["window", "BOM", "Browser Object Model", "objeto global do navegador", "location", "globalThis"]
 date_created: 2026-11-16
 date_updated: 2026-12-01
-source_count: 5
+source_count: 7
 tags: [javascript, navegador, window, bom, location, dom, web-apis]
 skill: lang-dynamic
 status: stub
@@ -54,6 +54,14 @@ Em [[wiki/sources/javascript-ninja-o-objeto-this]], "tudo aquilo que eu consigo 
 
 Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], o `this` de uma função solta é o `window` no modo normal, e um construtor sem `new` cria `window.name`, `window.lastName` e `window.age`. O `name` que já mostrava "Fernando" antes da demo é o `window.name` persistente da semana 15. Com `'use strict'`, `this` vira `undefined` e nada vai para o `window` ([[wiki/concepts/modo-estrito-javascript]]).
 
+## No JavaScript Ninja, semana 20, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], `window` é "referência à janela aqui do navegador", com "várias propriedades, vários métodos, vários objetos pendurados nele". Três usos na aula: passar `window` como parâmetro da [[wiki/concepts/iife|IIFE]]; os métodos `alert` e `prompt` ([[wiki/concepts/alert-confirm-prompt]]); e o acesso sem prefixo ("o JavaScript vai entender que eu estou tentando puxar aquela propriedade de window"). `[external]` O inverso não vale sempre: `let`, `const` e `class` no topo de um script são globais, mas não viram propriedade de `window` (verificado no Node 22 com `vm.runInThisContext`: `var gv` aparece em `globalThis`, `let gl` não).
+
+## No JavaScript Ninja, semana 20, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]], "window, ele representa então a janela do browser em si", e dele sai `document`: `window.document`, `document` e o `document` "sem o window" são o mesmo objeto (verificado no navegador: `window.document === document`). É a ponte entre o BOM e o [[wiki/concepts/dom]].
+
 ## Key sources
 
 - [[wiki/sources/frontpush-dom-parte-1-arvore-de-elementos-queryselector]]: FrontPUSH, JavaScript aula 08: window, location e document
@@ -61,3 +69,5 @@ Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], o `this` 
 - [[wiki/sources/javascript-ninja-js-no-browser]]: JavaScript Ninja, semana 15, vídeo 01: var name no topo escreve em window.name, que sobrevive ao reload
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: this de função solta é window; Array e o resto pendurados nele
 - [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: JavaScript Ninja, semana 16, vídeo 02: this solto = window; construtor sem new cria window.name
+- [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]]: JavaScript Ninja, semana 20, vídeo 01: window como parâmetro da IIFE; alert e prompt; global sem prefixo
+- [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: window.document e o DOM; confirm

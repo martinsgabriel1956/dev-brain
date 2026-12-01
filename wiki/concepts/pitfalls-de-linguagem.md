@@ -4,7 +4,7 @@ title: "Pitfalls de Linguagem"
 aliases: ["language pitfalls", "armadilhas de linguagem", "gotchas", "bad parts"]
 date_created: 2026-04-22
 date_updated: 2026-12-01
-source_count: 28
+source_count: 29
 tags: [javascript, typescript, linguagem, qualidade, anti-pattern]
 skill: tech-mentor-leadership
 status: stable
@@ -194,3 +194,7 @@ Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], duas arma
 ## No JavaScript Ninja, semana 16, vídeo 03 (Fernando Daciuk)
 
 Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], falhas silenciosas do modo normal: `delete myVar` devolve `false` sem aviso, a propriedade duplicada no literal sobrescreve a primeira e o parâmetro duplicado esconde o primeiro argumento ([[wiki/concepts/modo-estrito-javascript]]). `[external]` Só a primeira e a terceira viram erro no estrito; a propriedade duplicada é permitida desde o ES2015, e o lint (`no-dupe-keys`) é quem pega.
+
+## No JavaScript Ninja, semana 20, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], duas armadilhas: o `if`/`else` sem chaves, em que o `console.log` da linha seguinte "vai mostrar sempre" (a aula recomenda chaves "por segurança" e `if` de uma única linha), e o `with`. `[external]` Também o `prompt` testado com `if (resposta)`: OK com o campo vazio devolve `""`, falsy como o `null` do Cancelar ([[wiki/concepts/truthy-e-falsy]]).

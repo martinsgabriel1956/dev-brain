@@ -3,8 +3,8 @@ type: concept
 title: "DOM — Document Object Model"
 aliases: ["Document Object Model"]
 date_created: 2026-07-28
-date_updated: 2026-11-21
-source_count: 22
+date_updated: 2026-12-01
+source_count: 25
 tags: [browser, dom, html-parsing, rendering-pipeline, frontend-frameworks]
 skill: tech-mentor-frontend
 status: draft
@@ -84,6 +84,18 @@ Em [[wiki/sources/frontpush-propriedades-svg-introducao-o-que-e-por-que-usar]]: 
 
 Em [[wiki/sources/frontpush-como-usar-svg-img-background-object-inline]]: `<img>` e background ficam "sem edição no DOM"; o inline "permite a edição no DOM, na árvore de elementos", com CSS em cada parte ([[wiki/concepts/formas-de-inserir-svg]]).
 
+## No JavaScript Ninja, semana 20, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]], o DOM é o HTML "apresentado em formato de objeto, e não no formato de string", com a imagem clássica da árvore (Document, root element `html`, `head`, `body`, `title`, `a` "My link", `h1` "My header") e cada elemento ou texto como nó. Os três seletores antigos: `getElementById` (um elemento; com id duplicado, o primeiro, verificado no navegador), `getElementsByClassName` e `getElementsByTagName` (uma [[wiki/concepts/htmlcollection-e-nodelist|HTMLCollection]] viva). `[external]` Quem monta o DOM é o parser HTML do navegador, não o JavaScript; e a quebra de linha entre tags vira nó de texto (`document.body.firstChild` é `#text`), que a imagem não mostra.
+
+## No JavaScript Ninja, semana 20, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]], fecham as formas de selecionar: `getElementsByName` (campo pelo `name`) e `querySelector`/`querySelectorAll`, com sintaxe de seletor CSS (`input`, `.input`, `#username`, `[type="text"]`). O curso adota só os dois últimos, por serem estáticos ([[wiki/concepts/htmlcollection-e-nodelist]]). Convenção: variável que guarda elemento começa com `$`. `[external]` `querySelector` sem resultado dá `null`; seletor inválido lança `SyntaxError` (verificado no navegador).
+
+## No JavaScript Ninja, semana 20, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]], a primeira manipulação: `input.value` lido e escrito, e eventos com `addEventListener` em botão, input e no próprio `document`. A semana 21 promete "manipulação de elementos [do] DOM". `[external]` `value` é getter/setter no protótipo de `HTMLInputElement` (verificado no navegador).
+
 ## Key sources
 - [[wiki/sources/pipeline-de-renderizacao-do-browser-url-ate-pixel]]
 - [[wiki/sources/10-conceitos-internos-frameworks-frontend]]
@@ -107,3 +119,6 @@ Em [[wiki/sources/frontpush-como-usar-svg-img-background-object-inline]]: `<img>
 - [[wiki/sources/frontpush-bibliotecas-js-vs-css-puro-otimizacao-vs-facilidade]]: FrontPUSH, mini curso de CSS Animations, aula 04: JS manipula o CSS via DOM
 - [[wiki/sources/frontpush-propriedades-svg-introducao-o-que-e-por-que-usar]]: FrontPUSH, mini curso de CSS Animations, propriedades SVG aula 01: árvore do SVG inline manipulável por JS
 - [[wiki/sources/frontpush-como-usar-svg-img-background-object-inline]]: FrontPUSH, mini curso de CSS Animations, propriedades SVG aula 02: img/background fora do DOM; inline dentro
+- [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: árvore do DOM; getElementById, getElementsByClassName, getElementsByTagName
+- [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]]: JavaScript Ninja, semana 20, vídeo 03: getElementsByName, querySelector e querySelectorAll; prefixo $
+- [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]]: JavaScript Ninja, semana 20, vídeo 04: value e addEventListener

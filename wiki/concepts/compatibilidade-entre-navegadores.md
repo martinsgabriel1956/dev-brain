@@ -3,8 +3,8 @@ type: concept
 title: "Compatibilidade entre navegadores (Can I use, Baseline)"
 aliases: ["suporte de navegadores", "cross-browser", "Can I use", "caniuse", "browser support"]
 date_created: 2026-11-16
-date_updated: 2026-11-19
-source_count: 7
+date_updated: 2026-12-01
+source_count: 8
 tags: [frontend, navegador, css, javascript, compatibilidade, baseline]
 skill: tech-mentor-frontend
 status: stub
@@ -40,6 +40,10 @@ Em [[wiki/sources/axlepush-por-que-usar-o-spline-webgl-threejs]], o 3D precisa r
 
 Em [[wiki/sources/frontpush-otimizacao-de-imagens-svg-webp-lazy-loading]], o `loading="lazy"` "está sendo implementado de forma nativa em todos os browsers", conferido no [[wiki/entities/can-i-use]]. Hoje é Baseline: Chrome 2019, Firefox 2020, Safari 2022 (imagens) e 2023 (iframes).
 
+## querySelector desde o IE8 (JavaScript Ninja, semana 20, vídeo 03)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]], `querySelector`/`querySelectorAll` têm "suporte desde o IE8", com a restrição de que o seletor CSS usado precisa existir naquele navegador. `[external]` O IE8 aceitava só seletores do CSS 2.1; hoje os dois são universais.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-configurando-o-ambiente-git-node-yarn-vs-code-extensoes]]: Can I use, `transform` x `backdrop-filter` no Firefox
@@ -49,3 +53,4 @@ Em [[wiki/sources/frontpush-otimizacao-de-imagens-svg-webp-lazy-loading]], o `lo
 - [[wiki/sources/frontpush-jsx-webpack-babel-react-createelement-create-react-app]]: FrontPUSH, React aula 06: "o browser não entende JS atualizado", com arrow function e CSS Grid como exemplos
 - [[wiki/sources/axlepush-por-que-usar-o-spline-webgl-threejs]]: AxlePUSH: WebGL entre navegadores e fallback
 - [[wiki/sources/frontpush-otimizacao-de-imagens-svg-webp-lazy-loading]]: FrontPUSH, otimização aula 03: Can I Use para o lazy loading
+- [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]]: JavaScript Ninja, semana 20, vídeo 03: querySelector desde o IE8, limitado aos seletores do navegador

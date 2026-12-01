@@ -3,8 +3,8 @@ type: concept
 title: "Métodos HTTP"
 aliases: ["http methods", "get post put delete", "verbos http"]
 date_created: 2026-09-30
-date_updated: 2026-11-17
-source_count: 14
+date_updated: 2026-12-01
+source_count: 15
 tags: [http, api, rest, idempotencia]
 skill: tech-mentor-networking
 status: stub
@@ -68,6 +68,10 @@ Em [[wiki/sources/frontpush-ajax-xmlhttprequest-open-send-readystate]], o métod
 
 Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], cada método vira um método do Axios: `.get` na aula, e "eu poderia muito bem colocar aqui o método .put, método .delete, método .post". `post` e `put` recebem o corpo como segundo argumento.
 
+## No JavaScript Ninja, semana 20, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]], o form usa `method="get"` e os campos vão na URL como [[wiki/concepts/query-string]]. `[external]` Com campo de senha, o certo é `method="post"`: no GET, a senha fica no histórico, nos logs do servidor e no `Referer`.
+
 ## Key sources
 - [[wiki/sources/requisicao-http-anatomia-metodos-headers-body-status-code-middleware]] — GET/PUT/DELETE idempotentes, POST não
 - [[wiki/sources/csrf-cross-site-request-forgery]] — POST de troca de e-mail explorado por CSRF
@@ -83,3 +87,4 @@ Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], cada métod
 - [[wiki/sources/frontpush-ajax-xmlhttprequest-open-send-readystate]]: FrontPUSH, JavaScript aula 14: GET no XHR.open
 - [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]]: FrontPUSH, JavaScript aula 16: axios.get/post/put/delete
 - [[wiki/sources/frontpush-spa-metodos-tradicional-vs-spa-json-api-multiplos-clientes]]: FrontPUSH, React aula 04: GET confundido com a query string
+- [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]]: JavaScript Ninja, semana 20, vídeo 04: form com method GET (e senha na URL)

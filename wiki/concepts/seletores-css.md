@@ -3,8 +3,8 @@ type: concept
 title: "Seletores CSS"
 aliases: [seletor CSS, seletores, classe e ID, class e id, seletor de classe, seletor de ID, seletor universal, CSS selectors, combinadores CSS, seletor descendente, seletor filho, seletor adjacente, seletor de atributo]
 date_created: 2026-11-16
-date_updated: 2026-11-20
-source_count: 14
+date_updated: 2026-12-01
+source_count: 16
 tags: [css, html, seletores, classe, id, frontend, seletores-css, combinadores]
 skill: tech-mentor-frontend
 status: draft
@@ -106,6 +106,14 @@ Em [[wiki/sources/frontpush-dom-parte-1-arvore-de-elementos-queryselector]], `qu
 
 Em [[wiki/sources/frontpush-propriedade-transform-parte-1-translate-scale-rotate-skew-matrix-perspectiva]]: "o asterisco é um seletor, onde eu falo para ele aplicar para todas as tags HTML da minha página". `[external]` O seletor universal não alcança pseudo-elementos; por isso o reset comum é `*, *::before, *::after`.
 
+## Id único, classe repetida (JavaScript Ninja, semana 20, vídeo 02)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]], "a gente não pode ter o mesmo [id] pra vários elementos, mas a gente pode ter uma classe": `getElementById` (sem `s`) devolve um elemento, `getElementsByClassName` vários. `[external]` O navegador não impede id duplicado; `getElementById` devolve o primeiro. `querySelectorAll` faz as duas buscas com sintaxe de seletor CSS ([[wiki/concepts/htmlcollection-e-nodelist]]).
+
+## Seletor CSS no JavaScript (JavaScript Ninja, semana 20, vídeo 03)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]], `querySelector` e `querySelectorAll` recebem o seletor "exatamente como é o seletor no CSS": tag (`input`), classe (`.input`, "com o pontinho"), id (`#username`) e atributo (`[type="text"]`, "colocaria os colchetes"). A ressalva: o seletor precisa existir no navegador. `[external]` No IE8 só valiam seletores do CSS 2.1; seletor inválido lança `SyntaxError`.
+
 ## Key sources
 
 - [[wiki/sources/classes-e-ids-no-css]] — classe x ID (CPF), `#` e `.`, reset universal, estilos por tag, `.btn` com variações, ID de checkout
@@ -122,3 +130,5 @@ Em [[wiki/sources/frontpush-propriedade-transform-parte-1-translate-scale-rotate
 - [[wiki/sources/frontpush-nesting-aninhamento-sass]]: Sass aula 05: `a .active` × `a.active`; `&`
 - [[wiki/sources/frontpush-dom-parte-1-arvore-de-elementos-queryselector]]: FrontPUSH, JavaScript aula 08: seletores de CSS no querySelector
 - [[wiki/sources/frontpush-propriedade-transform-parte-1-translate-scale-rotate-skew-matrix-perspectiva]]: FrontPUSH, mini curso de CSS Animations, básico CSS aula 01: seletor universal no reset
+- [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: id único × classe repetida na busca do DOM
+- [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]]: JavaScript Ninja, semana 20, vídeo 03: seletores CSS no querySelector/querySelectorAll

@@ -3,8 +3,8 @@ type: entity
 title: "Can I Use"
 aliases: ["caniuse", "caniuse.com"]
 date_created: 2026-11-19
-date_updated: 2026-11-21
-source_count: 2
+date_updated: 2026-12-01
+source_count: 3
 tags: [ferramenta, compatibilidade, navegadores, html, css, javascript]
 skill: tech-mentor-frontend
 status: stub
@@ -26,3 +26,4 @@ Em [[wiki/sources/frontpush-como-usar-svg-img-background-object-inline]]: "uma c
 
 - [[wiki/sources/frontpush-otimizacao-de-imagens-svg-webp-lazy-loading]]: FrontPUSH, otimização aula 03: suporte do `loading="lazy"`
 - [[wiki/sources/frontpush-como-usar-svg-img-background-object-inline]]: FrontPUSH, mini curso de CSS Animations, propriedades SVG aula 02: suporte ao SVG; IE 6–8 e Android antigo
+- [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]]: JavaScript Ninja, semana 20, vídeo 03: suporte de querySelector "desde o IE8" e de seletores CSS

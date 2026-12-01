@@ -3,8 +3,8 @@ type: concept
 title: "Formulário HTML (form, fieldset, label, input, select)"
 aliases: ["form", "formulário", "fieldset", "legend", "label", "input", "select", "option", "input hidden", "button submit"]
 date_created: 2026-11-16
-date_updated: 2026-11-16
-source_count: 9
+date_updated: 2026-12-01
+source_count: 11
 tags: [html, formulario-html, acessibilidade, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -58,6 +58,14 @@ Em [[wiki/sources/nlw-2-dia-3-formulario-dar-aulas-javascript-proffy]], o cadast
 
 `main` com três `fieldset`/`legend` ("usar as tags do HTML a nosso favor"), botão dentro do `legend`, `select` com placeholder `value="" disabled hidden`, `input type="time"` (valor sempre em 24 h), `textarea` com `resize: vertical`, `type="submit"` vs `type="button"`. Os ids repetem a cada linha de horário (`from`, `to`). Ver [[wiki/sources/nlw-2-diego-fernandes-dia-3-formulario-estado-axios-proffy]].
 
+## No JavaScript Ninja, semana 20, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]], um form com `method="get"`, input `username` (text), `pass` e botão submit serve de base para `getElementsByName('username')` e `querySelectorAll('[type="text"]')`. O `method GET` fica para depois. `[external]` `form.elements` é uma `HTMLFormControlsCollection` viva que dá os campos por `name` (verificado no navegador).
+
+## No JavaScript Ninja, semana 20, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]], o form da semana ganha JavaScript: `value` lê e escreve os campos (getter e setter, [[wiki/concepts/getter-e-setter-javascript]]), o `method="get"` mostra a query string, e o click do botão com `preventDefault()` impede o envio. `[external]` Verificado no navegador: depois de `input.value = '...'`, `getAttribute('value')` e `defaultValue` continuam com o valor do HTML; o atributo é só o inicial.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-2-media-queries-formulario-javascript-ecoleta]]: cadastro do Ecoleta, fieldset, name, number, disabled, hidden
@@ -69,3 +77,5 @@ Em [[wiki/sources/nlw-2-dia-3-formulario-dar-aulas-javascript-proffy]], o cadast
 - [[wiki/sources/nlw-2-dia-2-landing-page-grid-pagina-de-estudo-proffy]]: NLW #2, dia 2: filtros do Proffy; for liga ao id
 - [[wiki/sources/nlw-2-dia-3-formulario-dar-aulas-javascript-proffy]]: NLW #2, dia 3: fieldset, required, form=, name[]
 - [[wiki/sources/nlw-2-diego-fernandes-dia-3-formulario-estado-axios-proffy]]: NLW #2, Diego, dia 3: fieldsets do cadastro de aula; ids duplicados
+- [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]]: JavaScript Ninja, semana 20, vídeo 03: form com username/pass para getElementsByName e querySelectorAll
+- [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]]: JavaScript Ninja, semana 20, vídeo 04: value, method GET e preventDefault no envio

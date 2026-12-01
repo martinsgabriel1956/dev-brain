@@ -4,7 +4,7 @@ title: "MDN Web Docs"
 aliases: ["MDN", "Mozilla Developer Network", "MDN da Firefox", "developer.mozilla.org"]
 date_created: 2026-11-16
 date_updated: 2026-12-01
-source_count: 7
+source_count: 11
 tags: [documentacao, web, html, css, javascript, referencia, mozilla]
 skill: tech-mentor-frontend
 status: stub
@@ -27,3 +27,7 @@ Em [[wiki/sources/javascript-ninja-estrutura-lexica]], [[wiki/entities/fernando-
 - [[wiki/sources/javascript-ninja-outros-simbolos-regex]]: JavaScript Ninja, semana 19, vídeo 01: referência das precisões sobre âncoras, `?` preguiçoso, `(?:)` e `\k<nome>` (Assertions, Quantifiers, Groups and backreferences)
 - [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]]: JavaScript Ninja, semana 19, vídeo 02: referência das precisões sobre `match`, `search`, `split`, `matchAll` e `replaceAll`
 - [[wiki/sources/javascript-ninja-objeto-regexp]]: JavaScript Ninja, semana 19, vídeo 03: referência das precisões sobre `RegExp`, `test`, `exec`, `lastIndex` e escapes de string
+- [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]]: JavaScript Ninja, semana 20, vídeo 01: referência das precisões sobre `with`, `Window.prompt`, `alert` e globais fora de `window`
+- [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: referência das precisões sobre `confirm`, `getElementById`, HTMLCollection e NodeList
+- [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]]: JavaScript Ninja, semana 20, vídeo 03: referência das precisões sobre `getElementsByName`, `querySelectorAll` e NodeList
+- [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]]: JavaScript Ninja, semana 20, vídeo 04: referência das precisões sobre `value`, eventos `click`/`submit`, `preventDefault` e captura

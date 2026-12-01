@@ -4,7 +4,7 @@ title: "Array"
 aliases: ["vetor", "lista indexada", "indexed array"]
 date_created: 2026-06-01
 date_updated: 2026-12-01
-source_count: 38
+source_count: 39
 tags: [cs-fundamentals, estruturas-de-dados, array, performance, big-o]
 skill: cs-fundamentals
 status: draft
@@ -173,6 +173,10 @@ Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], `inde
 
 Em [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]], `split` com regex "vai converter esse cara num array": `split(/\D/)` deixa no array só os grupos de dígitos do CPF; e `match` com `g` devolve o array de matches.
 
+## No JavaScript Ninja, semana 20, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]], `getElementsByClassName` "vai me gerar um array, tecnicamente falando. Ele não é um array, ele é uma HTMLCollection". `[external]` `Array.isArray` dá `false` (verificado no navegador); `Array.from` converte ([[wiki/concepts/htmlcollection-e-nodelist]]).
+
 ## Key sources
 
 - [[wiki/sources/estruturas-de-dados-pratica-array-hashmap-fila-pilha-arvore]]
@@ -213,3 +217,4 @@ Em [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]], `split` com re
 - [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: reduce e reduceRight
 - [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: indexOf, lastIndexOf e isArray
 - [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]]: JavaScript Ninja, semana 19, vídeo 02: split e match devolvendo arrays
+- [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: HTMLCollection parece array, mas não é

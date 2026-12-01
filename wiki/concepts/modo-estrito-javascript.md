@@ -4,7 +4,7 @@ title: "Modo estrito em JavaScript ('use strict')"
 aliases: ["use strict", "'use strict'", "\"use strict\"", "modo estrito", "strict mode", "diretiva use strict", "sloppy mode", "modo não estrito"]
 date_created: 2026-12-01
 date_updated: 2026-12-01
-source_count: 3
+source_count: 4
 tags: [javascript, modo-estrito, use-strict, es5, escopo, boas-praticas]
 skill: lang-dynamic
 status: stub
@@ -52,8 +52,13 @@ Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], mais duas
 
 Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], três restrições: `delete` de variável vira erro ([[wiki/concepts/operador-delete-javascript]]), propriedades duplicadas no literal "são um erro de sintaxe no modo estrito" e parâmetros duplicados também. `[external]` A segunda deixou de valer no ES2015: no Chrome da aula (e no Node 22) o literal com `prop1` duplicado não dá erro, e não é bug. Os outros dois continuam `SyntaxError` (verificado).
 
+## No JavaScript Ninja, semana 20, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], o `with` "está sendo removido do JavaScript". `[external]` O que existe é a proibição no modo estrito (e portanto em módulos e classes): `SyntaxError: Strict mode code may not include a with statement` no Node 22. Em script clássico, o `with` continua valendo ([[wiki/concepts/with-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: diretiva do ES5; variável sem var vira ReferenceError; topo do arquivo × dentro da IIFE
 - [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: JavaScript Ninja, semana 16, vídeo 02: with proibido; this de função solta é undefined; construtor sem new lança TypeError
 - [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: JavaScript Ninja, semana 16, vídeo 03: delete de variável, propriedades e parâmetros duplicados
+- [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]]: JavaScript Ninja, semana 20, vídeo 01: with não some do JS; só é proibido no estrito

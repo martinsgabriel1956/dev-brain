@@ -4,7 +4,7 @@ title: "Fernando Daciuk"
 aliases: ["Daciuk", "da2k"]
 date_created: 2026-11-24
 date_updated: 2026-12-01
-source_count: 59
+source_count: 63
 tags: [pessoa, instrutor, javascript, educacao]
 skill: lang-dynamic
 status: stub
@@ -265,3 +265,7 @@ Em [[wiki/sources/javascript-ninja-regex-parte-3]], mostra na tabela Unicode por
 - [[wiki/sources/javascript-ninja-outros-simbolos-regex]]: semana 19, vídeo 01: outros símbolos da regex
 - [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]]: semana 19, vídeo 02: métodos de string com regex
 - [[wiki/sources/javascript-ninja-objeto-regexp]]: semana 19, vídeo 03: o objeto RegExp; desafio 19
+- [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]]: semana 20, vídeo 01: JS no browser: window, alert, with, prompt
+- [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: semana 20, vídeo 02: confirm e o DOM (getElementById, getElementsByClassName, getElementsByTagName)
+- [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]]: semana 20, vídeo 03: getElementsByName, coleções dinâmicas, querySelector e querySelectorAll
+- [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]]: semana 20, vídeo 04: formulários e eventos; desafio 20

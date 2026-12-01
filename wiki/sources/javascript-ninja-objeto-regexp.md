@@ -128,6 +128,7 @@ Terceiro e último vídeo da semana 19 do [[wiki/entities/javascript-ninja|JavaS
 - **"dois tabs"** (legenda: "dois termos"): reconstruído.
 - **"Julius Baer"**: a palavra inglesa com apóstrofo; literal. **"dizendo que essa não é uma variável"**: literal.
 - **"esses métodos de regex"** (legenda: "métodos de Jacques"): reconstruído. **"de e-commerce em outro assunto"**, **"pode criar mais de um ano de intercâmbio"** (talvez "uma issue no repositório"): literais.
+- O vídeo seguinte na wiki é [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]] (semana 20, vídeo 01), que abre o bloco de JavaScript no browser.
 
 ## Raw quotes
 
