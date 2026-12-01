@@ -4,7 +4,7 @@ title: "Poluição do escopo global (JavaScript)"
 aliases: ["poluição do escopo global", "global namespace pollution", "variável global implícita", "implicit global", "global leak", "globais acidentais"]
 date_created: 2026-11-24
 date_updated: 2026-12-01
-source_count: 10
+source_count: 11
 tags: [javascript, escopo, escopo-global, var, modo-estrito, memoria, boas-praticas]
 skill: lang-dynamic
 status: stub
@@ -72,6 +72,10 @@ Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], a segunda
 
 Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], `delete` não apaga variável declarada. `[external]` A global implícita é exceção: é propriedade configurável do objeto global, e `delete` a remove (verificado). Mais uma diferença entre esquecer o `var` e declarar ([[wiki/concepts/operador-delete-javascript]]).
 
+## No JavaScript Ninja, semana 20, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], tudo o que está em `window` "a gente pode utilizar também sem chamar o window", e um global entra na IIFE como parâmetro. `[external]` Só `var` e `function` no topo de script clássico viram propriedades de `window`; `let`, `const` e `class` ficam num registro global à parte, que ainda polui o escopo compartilhado mas não o objeto ([[wiki/concepts/window-e-bom]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-escopo-de-variaveis-e-funcoes]]: JavaScript Ninja, semana 4, vídeo 03: global como erro de design; variável sem var; conflito de nomes e memória
@@ -84,3 +88,4 @@ Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], `delet
 - [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: use strict transforma global implícita em ReferenceError
 - [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: JavaScript Ninja, semana 16, vídeo 02: use strict impede o construtor sem new de pendurar propriedades no window
 - [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: JavaScript Ninja, semana 16, vídeo 03: global implícita é apagável com delete, var não
+- [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]]: JavaScript Ninja, semana 20, vídeo 01: global entra na IIFE por parâmetro; globais sem o prefixo window

@@ -3,8 +3,8 @@ type: entity
 title: "W3Schools"
 aliases: [w3schools, cssref w3schools, Try CSS Selector, w3schools.com, W3 Schools]
 date_created: 2026-11-16
-date_updated: 2026-11-20
-source_count: 4
+date_updated: 2026-12-01
+source_count: 5
 tags: [site, referencia, tutorial, web, css, html, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -33,3 +33,4 @@ Em [[wiki/sources/frontpush-propriedade-animation-parte-1-keyframes-from-to-dura
 - [[wiki/sources/principais-propriedades-css-color-background-font]] — referência para os valores de `background-size`
 - [[wiki/sources/frontpush-propriedade-transform-parte-2-transform-origin-transform-style-preserve-3d]]: FrontPUSH, mini curso de CSS Animations, básico CSS aula 02: slide de transform-style copiado do W3Schools
 - [[wiki/sources/frontpush-propriedade-animation-parte-1-keyframes-from-to-duration-direction-fill-mode]]: FrontPUSH, mini curso de CSS Animations, básico CSS aula 03: exemplos Play it das propriedades de animation
+- [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: a imagem da árvore do HTML DOM ("Root element", "My link", "My header") usada na aula (inferido)

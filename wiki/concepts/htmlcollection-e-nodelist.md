@@ -1,0 +1,44 @@
+---
+type: concept
+title: "HTMLCollection e NodeList"
+aliases: ["HTMLCollection", "NodeList", "coleção viva", "live collection", "coleção estática", "getElementsByClassName", "getElementsByTagName", "getElementsByName"]
+date_created: 2026-12-01
+date_updated: 2026-12-01
+source_count: 2
+tags: [javascript, dom, htmlcollection, nodelist, array-like, navegador, frontend]
+skill: lang-dynamic
+status: stub
+---
+
+# HTMLCollection e NodeList
+
+As duas listas que os métodos de busca do [[wiki/concepts/dom]] devolvem. Nenhuma é array: as duas são array-like (`length` e índices), como o [[wiki/concepts/arguments-javascript|arguments]]. `[external]` https://developer.mozilla.org/en-US/docs/Web/API/HTMLCollection
+
+| | HTMLCollection | NodeList |
+|---|---|---|
+| Quem devolve | `getElementsByClassName`, `getElementsByTagName`, `children`, `form.elements` | `querySelectorAll` (estática), `getElementsByName` e `childNodes` (vivas) |
+| Contém | só elementos | qualquer nó (texto e comentário também, no `childNodes`) |
+| Atualiza com o DOM | sim (viva) | `querySelectorAll`: não; `getElementsByName` e `childNodes`: sim |
+| `forEach` | não | sim |
+| `for...of`, `item(i)`, `[i]` | sim | sim |
+
+Verificado no navegador do app (Chromium): `getElementsByClassName('my-link')` com 4 elementos passa a 5 depois de inserir um `span.my-link`, enquanto o `querySelectorAll('.my-link')` tirado antes fica em 4; `typeof colecao.forEach` é `'undefined'` na HTMLCollection e `'function'` na NodeList; `Array.isArray` é `false` nas duas.
+
+## Armadilhas
+
+- **Remover dentro do laço:** numa coleção viva, `for (i = 0; i < c.length; i++) c[i].remove()` pula um a cada volta, porque a lista encolhe. Percorrer de trás para frente, ou converter antes.
+- **Chamar método de array:** `c.map` não existe. Converter com `Array.from(c)` ou `[...c]` (ES2015), ou `Array.prototype.slice.call(c)` (ES5) ([[wiki/concepts/metodos-de-array-javascript]]).
+- **Aplicar a todos sem laço:** `c.classList` e `c.addEventListener` não existem na lista, só em cada elemento.
+
+## No JavaScript Ninja, semana 20, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]], `getElementsByClassName` "vai me gerar um array, tecnicamente falando. Ele não é um array, ele é uma HTMLCollection", que "funciona como array e como arguments": dá para "iterar eles com for", mas não tem métodos de array. `getElementsByTagName` traz "aquela mesma HTMLCollection", mesmo com um item só. Converter para array fica para depois. `[external]` A aula não fala de coleção viva nem de NodeList.
+
+## No JavaScript Ninja, semana 20, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]], os três `getElementsBy*` são "dinâmicos": com um input novo na página, `$inputs.length` vai de 2 a 3 sem nova atribuição, o que a aula chama de "efeito colateral". `querySelector`/`querySelectorAll` são "estáticos": continua 2 até reatribuir. A partir daí o curso usa só os dois. Verificado no navegador: `getElementsByName` devolve **NodeList** viva (a aula diz HTMLCollection), e `querySelectorAll` NodeList estática.
+
+## Key sources
+
+- [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: getElementsByClassName/TagName devolvem HTMLCollection array-like
+- [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]]: JavaScript Ninja, semana 20, vídeo 03: getElementsBy* dinâmicos × querySelectorAll estático; getElementsByName é NodeList viva

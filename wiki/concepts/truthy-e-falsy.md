@@ -3,8 +3,8 @@ type: concept
 title: "Truthy e falsy em JavaScript"
 aliases: ["truthy", "falsy", "valores falsos", "ToBoolean", "coerção para booleano", "!!"]
 date_created: 2026-11-16
-date_updated: 2026-11-30
-source_count: 12
+date_updated: 2026-12-01
+source_count: 14
 tags: [javascript, booleano, coercao, condicionais, tipos]
 skill: lang-dynamic
 status: draft
@@ -81,6 +81,14 @@ Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], o `filter` mantém os 
 
 Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], a checagem de existência é `indexOf(x) > -1`, "porque ele pode ser um índice zero". `[external]` `if (arr.indexOf(x))` falha justamente no índice 0, que é falsy (verificado).
 
+## No JavaScript Ninja, semana 20, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], o retorno do `prompt` vai direto num `if`. `[external]` O Cancelar devolve `null` e o OK com campo vazio devolve `""`: os dois falsy, então os dois caem no "resposta não OK" (verificado no Node com os valores). `resposta === null` separa os casos ([[wiki/concepts/alert-confirm-prompt]]).
+
+## No JavaScript Ninja, semana 20, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]], o nome do `prompt` "é um valor truthy" e cai no `if`; o Cancelar (`null`) cai no `else`. `[external]` O `confirm` não depende disso: devolve `true`/`false` de verdade.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-estruturas-condicionais-booleanos-comparadores-javascript]]: FrontPUSH, JavaScript aula 03: string vazia, 0, undefined e NaN como falsos
@@ -95,3 +103,5 @@ Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], a che
 - [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: every e some leem o retorno como truthy
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: filter(Boolean)
 - [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: indexOf > -1, porque 0 é falsy
+- [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]]: JavaScript Ninja, semana 20, vídeo 01: prompt devolve null ou "", ambos falsy
+- [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: resposta do prompt testada como truthy

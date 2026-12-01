@@ -4,7 +4,7 @@ title: "Escopo em JavaScript (global, de função e de bloco)"
 aliases: ["escopo", "scope", "escopo de função", "escopo de bloco", "escopo global", "escopo léxico", "lexical scope", "function scope", "block scope"]
 date_created: 2026-11-24
 date_updated: 2026-12-01
-source_count: 13
+source_count: 14
 tags: [javascript, escopo, funcoes, var, let, const, closure]
 skill: lang-dynamic
 status: stub
@@ -72,6 +72,10 @@ Em [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]], a global impl
 
 Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], o `with` mexe na cadeia de escopo: dentro dele, um nome solto é procurado primeiro no objeto ([[wiki/concepts/with-javascript]]). "Esses caras aqui dentro [...] podem se confundir com variáveis fora do escopo." `[external]` É o único caso em que o escopo de um nome depende de um valor em execução, e por isso o modo estrito o proíbe.
 
+## No JavaScript Ninja, semana 20, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], o que está "fora do nosso alcance local" (um objeto global) entra na [[wiki/concepts/iife|IIFE]] como parâmetro e passa a ser local a ela. O nome solto, sem parâmetro, também funciona: a busca sobe a cadeia de escopo até o global, e o `with` põe um objeto na frente dessa cadeia ([[wiki/concepts/with-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-funcoes]]: var dentro da função não existe fora; o de fora é acessível de dentro
@@ -87,3 +91,4 @@ Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], o `with` 
 - [[wiki/sources/javascript-ninja-objeto-arguments]]: JavaScript Ninja, semana 15, vídeo 03: parâmetro chamado arguments sombreia o objeto
 - [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: use strict barra a global implícita; diretiva com escopo de arquivo ou de função
 - [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: JavaScript Ninja, semana 16, vídeo 02: with põe um objeto na cadeia de escopo
+- [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]]: JavaScript Ninja, semana 20, vídeo 01: global como parâmetro da IIFE; with na cadeia de escopo

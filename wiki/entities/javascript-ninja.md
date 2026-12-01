@@ -4,7 +4,7 @@ title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
 date_updated: 2026-12-01
-source_count: 59
+source_count: 63
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -142,6 +142,13 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]] (vídeo 02): os quatro métodos de string com regex: `match` (array ou `null`), `replace` (fixo ou função), `split(/\D/)` no CPF e o novo `search` (índice ou `-1`, ignora `g`). `search('.')` vira regex e dá 0; `match` sem `g` traz capturas; faltaram `test`, `matchAll` e `replaceAll`.
 - [[wiki/sources/javascript-ninja-objeto-regexp]] (vídeo 03): `new RegExp` e o escape duplo (`'\\d'`); `test` e `exec` como métodos da regex; `exec` com `g` e `lastIndex` num `while` (sem `g`, laço infinito); `\n`, `\t` e aspas escapadas em strings. Desafio da semana 19; "em breve", testes e design patterns. `test` com `g` guarda estado; literal no `while` também trava; `matchAll` e template literals simplificam.
 
+## Semana 20
+
+- [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]] (vídeo 01, depois da revisão do desafio 19): o curso "vai começar de verdade" no browser. Parâmetros da IIFE para globais como `window` (trecho perdido num buraco de 5 min da legenda); `window` como objeto global; `alert` (bloqueia a página) e `prompt`; `with` ("está sendo removido"; na verdade só proibido no estrito); globais sem o prefixo `window`; `if`/`else` sem chaves. O arquivo se chama "Selecionar elementos do DOM", mas o DOM fica para as partes 2 a 4.
+- [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]] (vídeo 02): `prompt` com nome e teste truthy; `confirm` devolve boolean; as três caixinhas. Entra o DOM: `window.document`, a árvore (imagem da W3Schools), nós; `getElementById` (um elemento, id único), `getElementsByClassName` e `getElementsByTagName` (HTMLCollection array-like, como o `arguments`). A HTMLCollection é viva e não tem `forEach`; `querySelector` ainda não aparece.
+- [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]] (vídeo 03): `getElementsByName` num form; prefixo `$` em variável de elemento; os três `getElementsBy*` são "dinâmicos" (o `length` sobe sem reatribuir), o que a aula chama de efeito colateral; `querySelector` e `querySelectorAll` com seletor CSS são estáticos e viram a regra do curso; suporte desde o IE8. `getElementsByName` e `querySelectorAll` devolvem NodeList; seletor inválido lança `SyntaxError`.
+- [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]] (vídeo 04): `value` dos inputs como getter e setter; `method="get"` e a query string; primeira aula de eventos: `addEventListener('click', callback, false)`, objeto de evento, `preventDefault()` no botão de envio, listener em input e no `document`. Desafio da semana 20; a semana 21 promete eventos e manipulação do DOM. O `submit` dispara antes do envio (a aula diz depois) e pega o Enter; senha não vai por GET.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -204,3 +211,7 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-outros-simbolos-regex]]: semana 19, vídeo 01: outros símbolos da regex
 - [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]]: semana 19, vídeo 02: métodos de string com regex
 - [[wiki/sources/javascript-ninja-objeto-regexp]]: semana 19, vídeo 03: o objeto RegExp; desafio 19
+- [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]]: semana 20, vídeo 01: parâmetros da IIFE, window, alert, with, prompt e if de uma linha
+- [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: semana 20, vídeo 02: confirm, document, árvore do DOM e getElement(s)By*
+- [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]]: semana 20, vídeo 03: getElementsByName, coleções vivas, querySelector e querySelectorAll
+- [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]]: semana 20, vídeo 04: formulários (value, GET) e eventos (addEventListener, preventDefault); desafio 20

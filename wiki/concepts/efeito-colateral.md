@@ -3,8 +3,8 @@ type: concept
 title: "Efeito Colateral"
 aliases: ["side effect", "efeitos colaterais", "funções puras"]
 date_created: 2026-04-25
-date_updated: 2026-11-30
-source_count: 9
+date_updated: 2026-12-01
+source_count: 10
 tags: [efeito-colateral, software-design, clean-code, funcional]
 skill: tech-mentor-backend
 status: stub
@@ -77,6 +77,10 @@ Em [[wiki/sources/javascript-ninja-metodos-de-objeto]], `pessoa.aniversario()` n
 
 Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], o critério vai para os métodos de array: `join` "não modificou meu array", enquanto `reverse` e `sort` "têm efeito colateral" porque mudam "o array principal que você está aplicando esse método". `[external]` Como devolvem o próprio array, o efeito atinge toda referência a ele (verificado). `toSorted` e `toReversed` são as versões sem efeito.
 
+## No JavaScript Ninja, semana 20, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]], a coleção viva de `getElementsByTagName` é chamada de efeito colateral: "aquela variável tem dois itens, e depois aquela variável [é] automaticamente alterada", o que "pode ser um problema [em] aplicações grandes". `[external]` O sentido é largo: a variável guarda sempre o mesmo objeto, que é uma vista viva do DOM; ninguém a reatribui. O risco prático é o mesmo do estado compartilhado mutável, e a saída da aula (`querySelectorAll`, estático) é a recomendada hoje ([[wiki/concepts/htmlcollection-e-nodelist]]).
+
 ## Key sources (adição 2026-11-03)
 
 - [[wiki/sources/cinco-design-patterns-strategy-observer-adapter-state-machine-retry-circuit-breaker]] — testar notificações exige não enviar e-mail de verdade ao cliente; Strategy com dependência injetada como solução
@@ -85,3 +89,4 @@ Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], o critério vai p
 - [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]]: JavaScript Ninja, semana 12, vídeo 04: reverse e sort com efeito × join sem
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: concat sem efeito × push, unshift e shift com
 - [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice sem efeito × splice com
+- [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]]: JavaScript Ninja, semana 20, vídeo 03: coleção viva do DOM como "efeito colateral"

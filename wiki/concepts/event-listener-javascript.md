@@ -3,8 +3,8 @@ type: concept
 title: "Event listener (addEventListener)"
 aliases: ["addEventListener", "ouvidor de eventos", "event listener", "event.target", "evento change"]
 date_created: 2026-11-16
-date_updated: 2026-11-16
-source_count: 8
+date_updated: 2026-12-01
+source_count: 9
 tags: [javascript, dom, eventos, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -42,6 +42,10 @@ Em [[wiki/sources/frontpush-dom-parte-3-eventos-addeventlistener-target-keydown]
 
 Em [[wiki/sources/frontpush-desestruturacao-objetos-arrays-mousemove]], `document.documentElement.addEventListener("mousemove", mouseMove)` loga a posição do mouse. O nome do evento é minúsculo (`"mousemove"`), e o handler pode desestruturar o evento no parâmetro: `function mouseMove({ clientX, clientY })`.
 
+## No JavaScript Ninja, semana 20, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]], a primeira aula de eventos do curso: `elemento.addEventListener('click', callback, false)`, com "três parâmetros" (o tipo, o callback e um `false` "por enquanto"). O callback recebe o objeto de evento (`event` ou `evt`). Exemplos: click no botão com `preventDefault()`, click num input, click no `document` com `alert`. `[external]` O terceiro parâmetro é a captura: verificado no navegador, com listeners no `document` em captura e borbulha e um no input, a ordem é `doc-capture > input > doc-bubble` ([[wiki/concepts/propagacao-de-eventos-dom]]).
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-2-media-queries-formulario-javascript-ecoleta]]: change no select de UF, event.target, selectedIndex
@@ -52,3 +56,4 @@ Em [[wiki/sources/frontpush-desestruturacao-objetos-arrays-mousemove]], `documen
 - [[wiki/sources/frontpush-dom-parte-1-arvore-de-elementos-queryselector]]: FrontPUSH, JavaScript aula 08: eventos que modificam a árvore
 - [[wiki/sources/frontpush-dom-parte-3-eventos-addeventlistener-target-keydown]]: FrontPUSH, JavaScript aula 10: click, event, target, keydown, resize no window
 - [[wiki/sources/frontpush-desestruturacao-objetos-arrays-mousemove]]: FrontPUSH, JavaScript aula 18: mousemove e handler desestruturado
+- [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]]: JavaScript Ninja, semana 20, vídeo 04: addEventListener com três parâmetros; click no botão, no input e no document

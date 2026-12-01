@@ -4,7 +4,7 @@ title: "IIFE (Immediately-Invoked Function Expression)"
 aliases: ["IIFE", "IIFEs", "função autoexecutável", "função auto executável", "função autoinvocada", "expressão de função invocada imediatamente", "self-invoking function"]
 date_created: 2026-11-26
 date_updated: 2026-12-01
-source_count: 3
+source_count: 4
 tags: [javascript, funcoes, iife, escopo, function-expression, module-pattern]
 skill: lang-dynamic
 status: stub
@@ -41,8 +41,13 @@ Em [[wiki/sources/javascript-ninja-js-no-browser]], a IIFE vira a regra para o n
 
 Em [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]], a IIFE ganha `'use strict'` como primeira linha, e o curso passa a usar as duas sempre juntas. O motivo de não pôr a diretiva no topo do arquivo: ela valeria para todo o escopo global e poderia quebrar "códigos de terceiros". `[external]` É o problema da concatenação de arquivos da era ES5; a IIFE limita a diretiva ao próprio código ([[wiki/concepts/modo-estrito-javascript]]).
 
+## No JavaScript Ninja, semana 20, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], a IIFE ganha parâmetros: quando o código precisa de "um objeto global, ou algo que está fora do nosso alcance local", ele entra pelos parênteses do fim, "da mesma forma que a gente executa". A demonstração caiu num buraco de 5 minutos da legenda. `[external]` O padrão da época é `(function (win, doc, undefined) { ... })(window, document)`, do jQuery: o minificador encurta `win`, a dependência fica explícita, e o `undefined` não recebido é confiável (no ES3 o global `undefined` era reatribuível). Módulos ES tornam o padrão desnecessário.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-iife]]: JavaScript Ninja, semana 9, vídeo 03: declaração × expressão; parênteses; escopo local; desafios dentro de IIFE
 - [[wiki/sources/javascript-ninja-js-no-browser]]: JavaScript Ninja, semana 15, vídeo 01: IIFE em todo script no browser; exportar como global de propósito
 - [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: use strict dentro da IIFE, nunca no global
+- [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]]: JavaScript Ninja, semana 20, vídeo 01: parâmetros da IIFE para objetos globais (window)

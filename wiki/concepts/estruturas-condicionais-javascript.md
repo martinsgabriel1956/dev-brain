@@ -3,8 +3,8 @@ type: concept
 title: "Estruturas condicionais em JavaScript (if/else, switch)"
 aliases: ["if else", "else if", "switch case", "estrutura encadeada", "operadores lógicos", "&&", "||", "early return"]
 date_created: 2026-11-16
-date_updated: 2026-11-27
-source_count: 12
+date_updated: 2026-12-01
+source_count: 13
 tags: [javascript, condicionais, if-else, switch, operadores-logicos, controle-de-fluxo]
 skill: lang-dynamic
 status: stub
@@ -94,6 +94,10 @@ Em [[wiki/sources/javascript-ninja-hoisting]], a regra "retorne sempre na últim
 
 Em [[wiki/sources/javascript-ninja-saltos]], o early return volta como "salto": `if (num === 10) return true` pula "todo o restante da função". A versão com variável de retorno, `if`/`else` e `return` no fim "vai funcionar exatamente do mesmo jeito", mas "se você não utilizar o else, melhor ainda": "uma variável a menos" e "muito mais visibilidade da função". No `switch`, a demo do `break` esquecido repete o fall-through (10, 2 e `default`), agora descrito certo: "qualquer outro valor aqui embaixo, ele vai imprimir".
 
+## No JavaScript Ninja, semana 20, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], o `if` e o `else` sem chaves pegam só "a próxima linha": um `console.log` logo depois "vai mostrar sempre, porque ele não está dentro do if e nem está dentro do else" (verificado no Node 22). A regra do curso, já cobrada nos desafios: evitar `else`, "no máximo um if" e, sem chaves, "no máximo ifs de uma única linha". O exemplo testa o retorno de `prompt` direto no `if` ([[wiki/concepts/alert-confirm-prompt]]).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-estruturas-condicionais-booleanos-comparadores-javascript]]: FrontPUSH, JavaScript aula 03: if/else if/else, && e ||, switch case
@@ -108,3 +112,4 @@ Em [[wiki/sources/javascript-ninja-saltos]], o early return volta como "salto": 
 - [[wiki/sources/javascript-ninja-estrutura-de-repeticao-while]]: JavaScript Ninja, semana 6, vídeo 02: while como if que repete
 - [[wiki/sources/javascript-ninja-hoisting]]: JavaScript Ninja, semana 9, vídeo 02: return na última linha, exceto dentro do if
 - [[wiki/sources/javascript-ninja-saltos]]: JavaScript Ninja, semana 11, vídeo 02: early return sem else; break e fall-through no switch
+- [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]]: JavaScript Ninja, semana 20, vídeo 01: if/else sem chaves pegam uma linha; evitar else

@@ -91,6 +91,7 @@ Segundo vídeo da semana 16 do [[wiki/entities/javascript-ninja|JavaScript Ninja
 - **"Deixando frente"**: provavelmente "of undefined" da mensagem antiga; literal.
 - **"Dizer o desenvolvimento lindo"**, **"o que ele entende alguns problemas de acontecer"**: literais.
 - O vídeo seguinte virou [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: `delete`, propriedades e parâmetros duplicados.
+- O `with` volta em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]] (semana 20, vídeo 01), descrito como "sendo removido do JavaScript".
 
 ## Raw quotes
 
