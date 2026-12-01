@@ -4,7 +4,7 @@ title: "Métodos de array em JavaScript (forEach, map, filter, reduce...)"
 aliases: ["forEach", "map", "filter", "reduce", "find", "some", "every", "métodos de array", "array methods", "pop", "push"]
 date_created: 2026-11-16
 date_updated: 2026-12-01
-source_count: 17
+source_count: 18
 tags: [javascript, array, foreach, map, filter, reduce, callback, imutabilidade]
 skill: lang-dynamic
 status: stub
@@ -106,6 +106,10 @@ Em [[wiki/sources/javascript-ninja-objeto-string]], os métodos de string com o 
 
 Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], o encadeamento ganha nome: "métodos encadeados", porque cada método "retorna também" um valor com métodos. Vale para o `map(...).filter(...)` da semana 13 e o `split(...).join(...)` da semana 16 ([[wiki/concepts/encadeamento-de-metodos]]).
 
+## No JavaScript Ninja, semana 19, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]], o `split` (método de string) é a porta de entrada para os métodos de array: quebra o CPF com `/\D/` e devolve um array de grupos de números. `[external]` O caminho inverso é `join`; o segundo argumento do `split` limita o número de itens.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-arrays-e-iteracoes-foreach-map-javascript]]: FrontPUSH, JavaScript aula 07: forEach, map e a diferença entre os dois
@@ -125,3 +129,4 @@ Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], o encadeamento ganha
 - [[wiki/sources/javascript-ninja-objeto-arguments]]: JavaScript Ninja, semana 15, vídeo 03: arguments é array-like, sem métodos de array
 - [[wiki/sources/javascript-ninja-objeto-string]]: JavaScript Ninja, semana 16, vídeo 04: métodos homônimos em string; split e join
 - [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: JavaScript Ninja, semana 16, vídeo 05: métodos encadeados
+- [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]]: JavaScript Ninja, semana 19, vídeo 02: split com regex gera o array

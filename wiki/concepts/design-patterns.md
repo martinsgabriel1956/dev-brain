@@ -3,8 +3,8 @@ type: concept
 title: "Design Patterns"
 aliases: ["padrões de projeto", "GoF", "Gang of Four patterns"]
 date_created: 2026-05-16
-date_updated: 2026-11-13
-source_count: 9
+date_updated: 2026-12-01
+source_count: 10
 tags: [design, arquitetura, padroes, programacao]
 skill: tech-mentor-leadership
 status: stable
@@ -62,6 +62,10 @@ Antes de estudar design patterns é obrigatório dominar [[modelagem-orientada-a
 
 O design de interface tem seu próprio catálogo, com a mesma justificativa de linguagem comum: [[wiki/concepts/padroes-de-interface]], catalogados pelo [[wiki/entities/ui-patterns-com]] ([[wiki/sources/ui-patterns-com-biblioteca-de-padroes]]).
 
+## No JavaScript Ninja, semana 19, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-regexp]], o fecho do bloco de regex anuncia: "em breve vamos começar a falar de teste, de design pattern em JavaScript".
+
 ## Key Sources
 
 - [[wiki/sources/akita-como-aprender-programacao]] — quando *não* estudar patterns; origem em Christopher Alexander; relação com GoF e Java; patterns como nomes para o que você já fazia
@@ -73,3 +77,4 @@ O design de interface tem seu próprio catálogo, com a mesma justificativa de l
 - [[wiki/sources/design-pattern-decorator-renato-augusto]] — [[wiki/concepts/decorator-pattern|Decorator]] (estrutural) ensinado via pipeline de `ImageProcessor`, com foco em composição recursiva e Open/Closed
 - [[wiki/sources/cinco-design-patterns-strategy-observer-adapter-state-machine-retry-circuit-breaker]] — recorte prático com cinco padrões; mistura GoF com padrões de resiliência e máquina de estados
 - [[wiki/sources/ui-patterns-com-biblioteca-de-padroes]] — padrões de interface como linguagem comum entre designers, paralelo aos patterns de software
+- [[wiki/sources/javascript-ninja-objeto-regexp]]: JavaScript Ninja, semana 19, vídeo 03: design patterns em JS anunciados

@@ -4,7 +4,7 @@ title: "Backtracking"
 aliases: ["backtracking", "retrocesso", "busca com retrocesso"]
 date_created: 2026-08-12
 date_updated: 2026-12-01
-source_count: 1
+source_count: 2
 tags: [cs-fundamentals, algoritmos, recursao, dfs]
 skill: cs-fundamentals
 status: stub
@@ -23,6 +23,11 @@ Padrão típico de problemas de combinações, permutações, subconjuntos e puz
 - [[wiki/concepts/programacao-dinamica]] — quando subproblemas se repetem, memoização/DP pode substituir o backtracking exponencial
 - [[wiki/concepts/reconhecimento-de-padroes]] — "gerar todas as combinações/permutações válidas" ≈ backtracking
 
+## No JavaScript Ninja, semana 19, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-outros-simbolos-regex]], a diferença entre captura gulosa e não gulosa é, por baixo, ordem de tentativa com retrocesso: o guloso come até o fim e devolve caracteres até o resto casar; o preguiçoso avança um por vez. [skill: cs-fundamentals] A lista negada (`[^<]*`) dispensa esse vaivém ([[wiki/concepts/quantificador-regex]]).
+
 ## Key Sources
 
 - [[wiki/sources/como-ficar-bom-em-leetcode]] — listado entre os padrões prioritários a treinar
+- [[wiki/sources/javascript-ninja-outros-simbolos-regex]]: JavaScript Ninja, semana 19, vídeo 01: guloso × preguiçoso como ordem de backtracking

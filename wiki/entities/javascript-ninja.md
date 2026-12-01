@@ -4,7 +4,7 @@ title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
 date_updated: 2026-12-01
-source_count: 56
+source_count: 59
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -136,6 +136,12 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-regex-negacao]] (vídeo 02): lista negada `[^abc]` e `[^aeiou]`; `\W`, `\D`, `\S`; `[\S\s]` pega tudo; primeiro repetidor, o intervalo `{n,m}` (`\d{2,4}`). A lista negada casa `\n`; `\W` pega `é`; `{n,m}` é guloso e `{0,m}` casa vazio.
 - [[wiki/sources/javascript-ninja-regex-repetidores]] (vídeo 03): `{n,}`, `{n}`, `?`, `+`, `*`; validar URL e e-mail; chave e valor da query string com `replace` e função; painel Match Information do regex101. Desafio da semana 18; depois, "JavaScript no browser". A regex de URL não ancora; `URL`, `URLSearchParams` e `matchAll` fazem melhor.
 
+## Semana 19
+
+- [[wiki/sources/javascript-ninja-outros-simbolos-regex]] (vídeo 01, depois da revisão do desafio 18): "a última parte de expressões regulares": `^` e `$`, flags `g`, `i` e `m`, `?` opcional e não guloso, `(?:)`, `\1`/`\2`, sobre um trecho de HTML. `$` não casa antes de `\n` final; `\2` sem grupo é escape octal; regex não lida com tags aninhadas.
+- [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]] (vídeo 02): os quatro métodos de string com regex: `match` (array ou `null`), `replace` (fixo ou função), `split(/\D/)` no CPF e o novo `search` (índice ou `-1`, ignora `g`). `search('.')` vira regex e dá 0; `match` sem `g` traz capturas; faltaram `test`, `matchAll` e `replaceAll`.
+- [[wiki/sources/javascript-ninja-objeto-regexp]] (vídeo 03): `new RegExp` e o escape duplo (`'\\d'`); `test` e `exec` como métodos da regex; `exec` com `g` e `lastIndex` num `while` (sem `g`, laço infinito); `\n`, `\t` e aspas escapadas em strings. Desafio da semana 19; "em breve", testes e design patterns. `test` com `g` guarda estado; literal no `while` também trava; `matchAll` e template literals simplificam.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -195,3 +201,6 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-continuacao-de-regex]]: semana 18, vídeo 01: continuação de regex
 - [[wiki/sources/javascript-ninja-regex-negacao]]: semana 18, vídeo 02: regex, negação
 - [[wiki/sources/javascript-ninja-regex-repetidores]]: semana 18, vídeo 03: regex, repetidores
+- [[wiki/sources/javascript-ninja-outros-simbolos-regex]]: semana 19, vídeo 01: outros símbolos da regex
+- [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]]: semana 19, vídeo 02: métodos de string com regex
+- [[wiki/sources/javascript-ninja-objeto-regexp]]: semana 19, vídeo 03: o objeto RegExp; desafio 19

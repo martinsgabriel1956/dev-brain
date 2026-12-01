@@ -4,7 +4,7 @@ title: "Métodos de String (JavaScript)"
 aliases: ["métodos de string", "String.prototype", "objeto String", "charAt", "indexOf de string", "replace", "replaceAll", "split", "slice de string", "concat de string"]
 date_created: 2026-12-01
 date_updated: 2026-12-01
-source_count: 7
+source_count: 10
 tags: [javascript, string, metodos-de-string, imutabilidade, string-prototype]
 skill: lang-dynamic
 status: stub
@@ -63,6 +63,18 @@ Em [[wiki/sources/javascript-ninja-regex-parte-3]], `replace` com regex: `/d/` t
 
 Em [[wiki/sources/javascript-ninja-regex-repetidores]], `replace` com `g` e uma função é usado só para percorrer os matches (chave e valor da query string). `[external]` Como a função não retorna nada, o resultado do `replace` é `'undefinedundefinedundefined'`; para iterar, `matchAll` (ES2020) é o método certo: `[...q.matchAll(/[?&](\w+)=(\w+)/g)]` (verificado no Node 22).
 
+## No JavaScript Ninja, semana 19, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-outros-simbolos-regex]], o `$1`/`$2` do `replace` ganha o par dentro da própria regex, `\1`/`\2` ("a gente viu lá no JavaScript que você consegue utilizar o cifrão no replace"). O `match` sem `g` mostra as capturas, e com `(?:)` elas somem do array.
+
+## No JavaScript Ninja, semana 19, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]], os quatro métodos de string que aceitam regex: `match` (array ou `null`), `replace` (texto fixo ou função com as capturas), `split` (`split(/\D/)` quebra o CPF onde não é dígito) e o novo `search` ("como funciona o indexOf", mas com regex, devolvendo o índice ou `-1` e ignorando `g`). `[external]` `search('.')` converte a string em regex e dá `0`; `match` sem `g` traz o primeiro match com capturas; `split` com grupo inclui o separador; `replaceAll` com regex exige `g` (verificado no Node 22).
+
+## No JavaScript Ninja, semana 19, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-regexp]], a fronteira: `match`, `replace`, `split` e `search` são da string; `test` e `exec` são da regex, e `'Fernando'.test(...)` dá `TypeError` ("o test não é uma função"). `[external]` `matchAll` é a versão de string do laço de `exec` com `g`.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-objeto-string]]: JavaScript Ninja, semana 16, vídeo 04: length, charAt, concat, indexOf, lastIndexOf, replace, slice, split; split + join para substituir todas
@@ -72,3 +84,6 @@ Em [[wiki/sources/javascript-ninja-regex-repetidores]], `replace` com `g` e uma 
 - [[wiki/sources/javascript-ninja-regex-parte-3]]: JavaScript Ninja, semana 17, vídeo 03: replace com regex, g, $1 e função
 - [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — 10.5: `substring` do Java criticado; o do JavaScript não lança mas troca os argumentos
 - [[wiki/sources/javascript-ninja-regex-repetidores]]: JavaScript Ninja, semana 18, vídeo 03: replace com função como laço; matchAll
+- [[wiki/sources/javascript-ninja-outros-simbolos-regex]]: JavaScript Ninja, semana 19, vídeo 01: $1 no replace × \1 na regex
+- [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]]: JavaScript Ninja, semana 19, vídeo 02: match, replace, split e search com regex
+- [[wiki/sources/javascript-ninja-objeto-regexp]]: JavaScript Ninja, semana 19, vídeo 03: test e exec são da regex, não da string

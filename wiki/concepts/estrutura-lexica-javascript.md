@@ -4,7 +4,7 @@ title: "Estrutura léxica do JavaScript"
 aliases: ["gramática léxica", "lexical grammar", "estrutura léxica", "case sensitive", "literais JavaScript", "literal", "comentários em JavaScript"]
 date_created: 2026-11-24
 date_updated: 2026-12-01
-source_count: 4
+source_count: 5
 tags: [javascript, estrutura-lexica, case-sensitive, comentarios, literais, tokens, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -66,9 +66,14 @@ Em [[wiki/sources/javascript-ninja-regex-parte-1]], o literal de regex é "duas 
 
 Em [[wiki/sources/javascript-ninja-continuacao-de-regex]], o ponto da regex não casa "quebra de linha". `[external]` Os *line terminators* do JS são `\n`, `\r`, U+2028 e U+2029, e são exatamente o que o ponto exclui sem a flag `s` (verificado no Node 22).
 
+## No JavaScript Ninja, semana 19, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-regexp]], escapes da string: `\n` quebra linha ("precisa estar na string"), `\t` tabula, `\s` "você não consegue utilizar dentro da string", e `\'`/`\"` põem aspas dentro de aspas iguais; sem o escape, a aspa fecha a string e dá erro de sintaxe. `[external]` `'\s' === 's'`: escape desconhecido descarta a barra sem erro (verificado) ([[wiki/concepts/sequencia-de-escape]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-estrutura-lexica]]: JavaScript Ninja, semana 2, vídeo 03: case sensitive, comentários, literais, identificadores, reservadas
 - [[wiki/sources/javascript-ninja-lacos-loops]]: JavaScript Ninja, semana 11, vídeo 01: ; depois do do...while e a inserção automática
 - [[wiki/sources/javascript-ninja-regex-parte-1]]: JavaScript Ninja, semana 17, vídeo 01: literal regex entre barras
 - [[wiki/sources/javascript-ninja-continuacao-de-regex]]: JavaScript Ninja, semana 18, vídeo 01: o ponto e os line terminators
+- [[wiki/sources/javascript-ninja-objeto-regexp]]: JavaScript Ninja, semana 19, vídeo 03: \n, \t e aspas escapadas

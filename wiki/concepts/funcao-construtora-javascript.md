@@ -4,7 +4,7 @@ title: "Função construtora e operador new (JavaScript)"
 aliases: ["função construtora", "construtor", "constructor function", "operador new", "new", "palavra-chave new", "new Object"]
 date_created: 2026-11-30
 date_updated: 2026-12-01
-source_count: 3
+source_count: 4
 tags: [javascript, funcoes, objetos, new, this, prototipo, es5]
 skill: lang-dynamic
 status: stub
@@ -57,8 +57,13 @@ Em [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]], o curso adota
 
 Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], o `Person(name, lastName, age)` do desafio 15: com `new`, objeto novo; sem `new`, "a mesma coisa que eu utilizar window.name, window.lastName, window.age". Com `'use strict'`, a primeira atribuição falha porque `this` é `undefined`. `[external]` É `TypeError: Cannot set properties of undefined (setting 'name')` no Chrome atual; `class` já lança sem `new` mesmo sem a diretiva ([[wiki/concepts/modo-estrito-javascript]]).
 
+## No JavaScript Ninja, semana 19, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-regexp]], `RegExp` "funciona mais ou menos exatamente como os outros construtores": `new RegExp('nando')` equivale ao literal `/nando/`, como `new Object()` a `{}`; o literal é "uma forma mais rápida". `[external]` `RegExp('a', 'g')` sem `new` também cria a regex (verificado no Node 22).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: new Object, construtor próprio com this.prop1/prop2, construtor sem new vaza para o window
 - [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: use strict faz o construtor sem new lançar TypeError
 - [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: JavaScript Ninja, semana 16, vídeo 02: Person sem new vaza para window; com use strict lança TypeError
+- [[wiki/sources/javascript-ninja-objeto-regexp]]: JavaScript Ninja, semana 19, vídeo 03: RegExp como construtor nativo

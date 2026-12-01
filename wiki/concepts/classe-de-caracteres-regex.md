@@ -4,7 +4,7 @@ title: "Classe de caracteres (regex)"
 aliases: ["character class", "classe de caracteres", "lista (regex)", "conjunto de caracteres regex", "intervalo regex", "\\w", "\\d", "[a-z]"]
 date_created: 2026-12-01
 date_updated: 2026-12-01
-source_count: 5
+source_count: 8
 tags: [regex, classe-de-caracteres, javascript, unicode, cs-fundamentals]
 skill: cs-fundamentals
 status: stub
@@ -54,6 +54,18 @@ Em [[wiki/sources/javascript-ninja-regex-negacao]], a lista negada `[^abc]` casa
 
 Em [[wiki/sources/javascript-ninja-regex-repetidores]], o `+` vai dentro da lista do e-mail sem escape: "dentro [...] da lista, os caracteres especiais [...] são ignorados". `[external]` Vale para `+ . * ? ( ) /`; continuam especiais `\`, `]`, `^` no início e `-` no meio (verificado: `/[+]/` e `/[/]/`).
 
+## No JavaScript Ninja, semana 19, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-outros-simbolos-regex]], o circunflexo "precisa estar dentro de uma lista para fazer a negação"; fora dela é [[wiki/concepts/ancora-regex|âncora]] de início de string. A lista negada `[^<]*` aparece como saída para a captura gulosa. A flag `i` equivale a uma lista com as duas caixas (`[tT]`).
+
+## No JavaScript Ninja, semana 19, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]], `\D` vira separador: `'123.456.789-00'.split(/\D/)` quebra "onde não é número" e some com o ponto e o traço (verificado no Node 22).
+
+## No JavaScript Ninja, semana 19, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-regexp]], `new RegExp('\d')` "vai casar simplesmente com o d": a string engole a barra e a classe vira letra. É preciso `'\\d'` ([[wiki/concepts/sequencia-de-escape]]). `[external]` `/\d/.test('Fernando')` é `false`; o `true` da aula vinha de uma variável com números.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-regex-parte-2]]: JavaScript Ninja, semana 17, vídeo 02: \w, \d, colchetes, intervalos com traço, alternância e grupos
@@ -61,3 +73,6 @@ Em [[wiki/sources/javascript-ninja-regex-repetidores]], o `+` vai dentro da list
 - [[wiki/sources/javascript-ninja-continuacao-de-regex]]: JavaScript Ninja, semana 18, vídeo 01: \s, \n, \t e o ponto
 - [[wiki/sources/javascript-ninja-regex-negacao]]: JavaScript Ninja, semana 18, vídeo 02: [^abc], \W, \D, \S e [\s\S]
 - [[wiki/sources/javascript-ninja-regex-repetidores]]: JavaScript Ninja, semana 18, vídeo 03: metacaracteres literais dentro da lista
+- [[wiki/sources/javascript-ninja-outros-simbolos-regex]]: JavaScript Ninja, semana 19, vídeo 01: ^ dentro × fora da lista; [^<]* contra o guloso
+- [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]]: JavaScript Ninja, semana 19, vídeo 02: \D como separador no split
+- [[wiki/sources/javascript-ninja-objeto-regexp]]: JavaScript Ninja, semana 19, vídeo 03: \d no construtor precisa de barra dupla

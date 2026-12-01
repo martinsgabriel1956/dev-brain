@@ -3,8 +3,8 @@ type: concept
 title: "Template literals (template strings) em JavaScript"
 aliases: ["template string", "template strings", "crase", "interpolação de string", "concatenação de strings"]
 date_created: 2026-11-16
-date_updated: 2026-11-24
-source_count: 6
+date_updated: 2026-12-01
+source_count: 7
 tags: [javascript, string, es6, template-literals, concatenacao, interpolacao]
 skill: lang-dynamic
 status: stub
@@ -47,6 +47,10 @@ Em [[wiki/sources/javascript-ninja-metodos-de-objeto-continuacao]], os enunciado
 
 Em [[wiki/sources/javascript-ninja-truthy-e-falsy]], a string vazia é falsy "tanto com aspas simples como com aspas duplas". A template literal vazia (`` `` ``), ausente da aula ES5, também é `''` e também é falsy `[external]`.
 
+## No JavaScript Ninja, semana 19, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-regexp]], a aula escapa aspas com `\'` e `\"`. `[external]` A crase dispensa os dois (`` `it's "x"` ``), e ``String.raw`\d` `` evita a barra dupla no `new RegExp` (verificado no Node 22) ([[wiki/concepts/sequencia-de-escape]]).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-variaveis-tipos-de-dados-operadores-javascript]]: FrontPUSH, JavaScript aula 02: concatenação com + e template string
@@ -55,3 +59,4 @@ Em [[wiki/sources/javascript-ninja-truthy-e-falsy]], a string vazia é falsy "ta
 - [[wiki/sources/javascript-ninja-estrutura-lexica]]: JavaScript Ninja, semana 2, vídeo 03: literais sem template
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-continuacao]]: JavaScript Ninja, semana 3, vídeo 03: [NOME] [SOBRENOME] nos enunciados, resolvidos por concatenação
 - [[wiki/sources/javascript-ninja-truthy-e-falsy]]: JavaScript Ninja, semana 4, vídeo 01: string vazia com crase também é falsy
+- [[wiki/sources/javascript-ninja-objeto-regexp]]: JavaScript Ninja, semana 19, vídeo 03: alternativa a \' e à barra dupla

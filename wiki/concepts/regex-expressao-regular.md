@@ -4,7 +4,7 @@ title: "Regex (Expressões Regulares)"
 aliases: ['regex', 'regexp', 'expressão regular']
 date_created: 2026-10-14
 date_updated: 2026-12-01
-source_count: 8
+source_count: 11
 tags: [regex, texto, cs-fundamentals, perl, javascript]
 skill: tech-mentor-frontend
 status: draft
@@ -44,6 +44,18 @@ Em [[wiki/sources/javascript-ninja-regex-negacao]], a negação: `[^abc]` (circu
 
 Em [[wiki/sources/javascript-ninja-regex-repetidores]], os repetidores fecham a sintaxe básica ([[wiki/concepts/quantificador-regex]]) e entram três usos "mais reais": validar URL (`https?:\/\/\w+\.\w+...`), validar e-mail (`[\w+]+@\w+\.\w+(\.\w+)?`) e extrair chave e valor da query string (`[?&](\w+)=(\w+)` com `replace` e função). `[external]` Sem `^`/`$` a regex só testa se o texto **contém** o padrão; para URL e query string, `URL` e `URLSearchParams` fazem melhor (verificado no Node 22).
 
+## No JavaScript Ninja, semana 19, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-outros-simbolos-regex]], "a última parte de expressões regulares": [[wiki/concepts/ancora-regex|âncoras]] `^` e `$`; flags `g`, `i` ("ignore case", o mesmo que `[tT]`) e `m` (multiline, `^`/`$` por linha); `?` como opcional e como não guloso ([[wiki/concepts/quantificador-regex]]); `(?:...)` e `\1`/`\2` ([[wiki/concepts/grupo-de-captura-regex]]). O texto de teste é HTML. `[external]` Regex não dá conta de tags aninhadas (`<div><div>x</div></div>`); para HTML de verdade, um parser.
+
+## No JavaScript Ninja, semana 19, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]], a regex entra nos quatro [[wiki/concepts/metodos-de-string-javascript|métodos de string]]: `match`, `replace`, `split` e `search`. O construtor `RegExp` fica para o vídeo seguinte. `[external]` `search` não usa `g` nem `lastIndex`; para só testar, `regex.test(texto)`.
+
+## No JavaScript Ninja, semana 19, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-regexp]], o objeto `RegExp`: `new RegExp(string)` cria a mesma regex que o literal, mas a string consome uma barra, então `\d` vira `'\\d'` ("o escape de escape", [[wiki/concepts/sequencia-de-escape]]). Métodos da própria regex: `test` (`true`/`false`; "não é um método de string") e `exec`, que com `g` traz um match por chamada e guarda a posição em `lastIndex` até devolver `null`. Sem `g`, o `while` com `exec` travou o navegador. `[external]` `test` com `g` também guarda estado (`true`, `false`, `true`); `while (/\d/g.exec(s))` com literal recriado nunca termina; `matchAll` substitui o laço (verificado no Node 22).
+
 ## Key sources
 
 - [[wiki/sources/historia-do-front-end-akita-ep4]]
@@ -54,3 +66,6 @@ Em [[wiki/sources/javascript-ninja-regex-repetidores]], os repetidores fecham a 
 - [[wiki/sources/javascript-ninja-continuacao-de-regex]]: JavaScript Ninja, semana 18, vídeo 01: \s, \n, \t, ponto; um token, um caractere
 - [[wiki/sources/javascript-ninja-regex-negacao]]: JavaScript Ninja, semana 18, vídeo 02: [^...], \W/\D/\S, [\s\S], {n,m}
 - [[wiki/sources/javascript-ninja-regex-repetidores]]: JavaScript Ninja, semana 18, vídeo 03: repetidores; URL, e-mail e query string
+- [[wiki/sources/javascript-ninja-outros-simbolos-regex]]: JavaScript Ninja, semana 19, vídeo 01: ^, $, flags g/i/m, ? não guloso, (?:), \1
+- [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]]: JavaScript Ninja, semana 19, vídeo 02: os quatro métodos de string com regex
+- [[wiki/sources/javascript-ninja-objeto-regexp]]: JavaScript Ninja, semana 19, vídeo 03: new RegExp, escape duplo, test, exec e lastIndex
