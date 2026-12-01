@@ -3,8 +3,8 @@ type: entity
 title: "Uncle Bob (Robert C. Martin)"
 aliases: ["uncle bob", "robert c. martin", "robert cecil martin"]
 date_created: 2026-07-03
-date_updated: 2026-11-25
-source_count: 18
+date_updated: 2026-12-01
+source_count: 19
 tags: [clean-code, clean-architecture, solid, autor, quality-gate]
 skill: tech-mentor-backend
 status: stub
@@ -88,6 +88,10 @@ Em [[wiki/sources/agile-a-verdade-por-tras-do-metodo-akita]], [[wiki/entities/fa
 
 No cap. 5 de *A Philosophy of Software Design*, Ousterhout diz que o ocultamento de informação "muitas vezes pode ser melhorado tornando uma classe um pouco maior", e usa como exemplo a fusão de duas classes rasas de um servidor HTTP ([[wiki/sources/filosofia-do-design-de-software-cap-05-ocultacao-de-informacao-e-vazamento]], 5.5). É a primeira aparição, no livro, do desacordo com a regra de classes e funções pequenas que ele explicita no cap. 9.
 
+## A resposta de Ousterhout a *Clean Code* (cap. 9)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] (9.8) cita o cap. 3 de *Clean Code* (funções pequenas, depois menores ainda; blocos de `if` com uma linha; um ou dois níveis de indentação) e responde que, abaixo de algumas dezenas de linhas, encurtar pouco ajuda e cada divisão é mais uma interface: "Não sacrifique a profundidade em prol do tamanho." O livro atribui a Martin "até mesmo 10 linhas é algo longo demais"; a regra das 20 linhas da 9.7 é de sala de aula. Ver [[wiki/concepts/juntar-ou-separar]].
+
 ## Key Sources
 
 
@@ -109,3 +113,4 @@ No cap. 5 de *A Philosophy of Software Design*, Ousterhout diz que o ocultamento
 - [[wiki/sources/agilidade-manifesto-agil-fabio-akita]] — signatário do manifesto de 2001; citação parafraseada "não existe metodologia ágil, existe ser ágil"
 - [[wiki/sources/agile-a-verdade-por-tras-do-metodo-akita]] — entrevista de 2010 sobre certificações e Ágil; teoria sobre Schwaber não conferida
 - [[wiki/sources/filosofia-do-design-de-software-cap-05-ocultacao-de-informacao-e-vazamento]] — "tornar uma classe um pouco maior" contra a regra de classes pequenas
+- [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — 9.8: Ousterhout cita e contesta a regra de funções pequenas de *Clean Code*

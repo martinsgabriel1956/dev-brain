@@ -3,8 +3,8 @@ type: concept
 title: "Carga Cognitiva"
 aliases: []
 date_created: 2026-09-22
-date_updated: 2026-11-27
-source_count: 14
+date_updated: 2026-12-01
+source_count: 15
 tags: [carga-cognitiva]
 skill: tech-mentor-leadership
 status: stub
@@ -74,6 +74,10 @@ O primeiro ganho do [[wiki/concepts/ocultamento-de-informacao]] é a interface m
 
 [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] conta a carga cognitiva por usuário: cada exceção ou [[wiki/concepts/parametro-de-configuracao]] empurrado para cima é mais uma coisa que cada chamador e cada administrador aprende. Absorvida no módulo, é aprendida uma vez por quem o desenvolve. Ver [[wiki/concepts/puxar-complexidade-para-baixo]].
 
+## Dividir também custa (cap. 9)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] conta o custo cognitivo de subdividir: mais componentes para acompanhar, mais interfaces e partes dependentes longe umas das outras, o que obriga a alternar entre elas. Métodos que só se entendem juntos são [[wiki/concepts/metodos-siameses]]. Ver [[wiki/concepts/juntar-ou-separar]].
+
 ## Key sources
 
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-ganhar-dinheiro-erros-e-principais-pontos]]: reduzir carga cognitiva liga a patterns e a componentes reaproveitáveis
@@ -90,3 +94,4 @@ O primeiro ganho do [[wiki/concepts/ocultamento-de-informacao]] é a interface m
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] — muitos métodos especializados aumentam a carga; poucos gerais a reduzem (cap. 6)
 - [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]] — várias implementações da mesma interface reduzem a carga (7.2)
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — cap. 8: complexidade empurrada para cima multiplica a carga por usuário
+- [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — cap. 9: subdividir cria interfaces e distância entre partes dependentes

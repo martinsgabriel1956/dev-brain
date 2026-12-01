@@ -3,7 +3,7 @@ type: source
 title: "A Philosophy of Software Design — Livro Completo"
 aliases: ["philosophy of software design completo", "ousterhout livro completo", "a philosophy of software design full book"]
 date_created: 2026-07-29
-date_updated: 2026-11-27
+date_updated: 2026-12-01
 source_file: /home/nemomartins/Documentos/new/dev-study/raw/a-philosophy-of-software-design.md
 source_url: ""
 author: "John Ousterhout"
@@ -44,7 +44,7 @@ Ingestão do livro inteiro (22 capítulos), lido diretamente do epub original (n
 **Confidence:** alta.
 
 **Claim:** A decisão de juntar ou separar dois pedaços de código deve ser guiada por complexidade total do sistema, não por regras mecânicas de tamanho ("todo método > 20 linhas deve ser quebrado"); Ousterhout discorda explicitamente de Robert Martin (*Clean Code*) nesse ponto.
-**Evidence:** Cap. 9. Critérios dados: juntar se há informação compartilhada, se simplifica a interface, ou se elimina duplicação; separar se as partes são conceitualmente distintas e usadas independentemente. Cita a regra de Martin ("funções devem ser pequenas... a segunda regra é que devem ser menores ainda") e responde: "depth is more important than length: first make functions deep, then try to make them short enough to be easily read. Don't sacrifice depth for length." Introduz o red flag **Conjoined Methods** (métodos que só podem ser entendidos em conjunto).
+**Evidence:** Cap. 9. Critérios dados: juntar se há informação compartilhada, se simplifica a interface, ou se elimina duplicação; separar se as partes são conceitualmente distintas e usadas independentemente. Cita a regra de Martin ("funções devem ser pequenas... a segunda regra é que devem ser menores ainda") e responde: "depth is more important than length: first make functions deep, then try to make them short enough to be easily read. Don't sacrifice depth for length." Introduz o red flag **Conjoined Methods** (métodos que só podem ser entendidos em conjunto). *O texto do cap. 9 ([[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]]) confere, com duas correções: a regra das 20 linhas é critério de sala de aula (9.7), e o que o livro atribui a Martin é "até mesmo 10 linhas é algo longo demais" (9.8); e "separar se conceitualmente distintas e usadas independentemente" é paráfrase deste resumo, porque a regra explícita de separação é a 9.4 (geral × específico) e "usados juntos" aparece como indício de juntar, desde que nos dois sentidos. Acrescenta os custos de dividir, os quatro indícios, cursor e seleção, a classe de *logging* e a Figura 9.3. Ver [[wiki/concepts/juntar-ou-separar]] e [[wiki/concepts/metodos-siameses]].*
 **Confidence:** alta — desacordo explícito e nomeado, não inferido.
 
 **Claim:** "Definir erros para fora da existência" (define errors out of existence) — redesenhar a semântica de uma operação para que a condição de erro deixe de existir — é a técnica mais eficaz para reduzir a complexidade desproporcional causada por exceções.
@@ -128,6 +128,7 @@ O capítulo 1 e a seção 1.1 também existem como tradução do usuário, compa
 - Cap. 6: [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]], com [[wiki/concepts/modulo-de-proposito-geral]], a classe de texto do editor, as três perguntas, a classe `History` e [[wiki/concepts/eliminar-casos-especiais]]
 - Cap. 7: [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]], com [[wiki/concepts/camada-diferente-abstracao-diferente]], [[wiki/concepts/metodo-de-repasse]], decorators, interface vs. implementação e [[wiki/concepts/objeto-de-contexto]]
 - Cap. 8: [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]], com [[wiki/concepts/puxar-complexidade-para-baixo]], a classe de texto por caracteres, [[wiki/concepts/parametro-de-configuracao]] e os limites da 8.3
+- Cap. 9: [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]], com [[wiki/concepts/juntar-ou-separar]], cursor e seleção, a classe de *logging*, a Figura 9.3, [[wiki/concepts/metodos-siameses]] e a resposta a *Clean Code*
 
 ## Open Questions
 

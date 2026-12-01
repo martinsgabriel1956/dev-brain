@@ -3,8 +3,8 @@ type: concept
 title: "Coesão"
 aliases: ["cohesion", "alta coesão", "baixa coesão"]
 date_created: 2026-04-25
-date_updated: 2026-11-16
-source_count: 6
+date_updated: 2026-12-01
+source_count: 7
 tags: [coesao, software-design, clean-code, arquitetura]
 skill: tech-mentor-backend
 status: stub
@@ -62,6 +62,10 @@ O critério de coesão não se limita a funções e módulos. [[wiki/sources/3-d
 
 Em [[wiki/sources/frontpush-modules-js-import-export-default]], `retângulo.js` junta só funções de retângulo e `string.js` só de string: coesão por arquivo, apresentada como "modularização de código JavaScript".
 
+## Os quatro indícios de Ousterhout (cap. 9)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] lista quando dois trechos devem ficar juntos: compartilham informação; são usados juntos, nos dois sentidos (o cache usa *hash table*, mas a tabela serve a muito mais); cabem numa categoria comum; um não se entende sem o outro. O livro não usa a palavra coesão, mas os indícios funcionam como definição operacional dela. Ver [[wiki/concepts/juntar-ou-separar]].
+
 ## Key sources
 
 - [[wiki/sources/acoplamento-abstracao-estado]]
@@ -70,3 +74,4 @@ Em [[wiki/sources/frontpush-modules-js-import-export-default]], `retângulo.js` 
 - [[wiki/sources/bounded-context-contextos-delimitados-bernardo-lobato]] — módulo mantém só o que interessa ao seu contexto
 - [[wiki/sources/vertical-slice-organizar-codigo-por-funcionalidade-bernardo-lobato]] — alta coesão como benefício do Vertical Slice: todo o código de uma funcionalidade agrupado na slice
 - [[wiki/sources/frontpush-modules-js-import-export-default]]: FrontPUSH, JavaScript aula 17: módulos coesos por assunto
+- [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — cap. 9: quatro indícios de que dois trechos pertencem juntos

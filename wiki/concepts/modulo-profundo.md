@@ -3,8 +3,8 @@ type: concept
 title: "Módulo Profundo (Deep Module)"
 aliases: ["deep module", "shallow module", "módulo raso", "caixa cinza"]
 date_created: 2026-07-09
-date_updated: 2026-11-27
-source_count: 12
+date_updated: 2026-12-01
+source_count: 13
 tags: [arquitetura, complexidade, design, ousterhout, interface, encapsulamento]
 skill: tech-mentor-backend
 status: draft
@@ -98,6 +98,10 @@ A regra que sai da 4.7 é **tornar o caso comum simples**: se a maioria só usa 
 
 [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] dá outro caminho para a profundidade: absorver a complexidade inevitável dentro do módulo em vez de passá-la aos usuários ([[wiki/concepts/puxar-complexidade-para-baixo]]). "É mais importante para um módulo ter uma interface simples do que uma implementação simples." A classe de texto por caracteres volta como exemplo: a implementação fica mais complexa, o sistema fica mais simples. Cada [[wiki/concepts/parametro-de-configuracao]] exportado é o movimento contrário, interface maior para a mesma função.
 
+## Cap. 9: profundidade acima do tamanho (2026-12-01)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] leva a profundidade para a pergunta de juntar ou separar ([[wiki/concepts/juntar-ou-separar]]). A conclusão do capítulo é escolher a estrutura com "as interfaces mais profundas". Dois casos: a classe `NetworkErrorLogger`, de métodos de uma linha cada um chamado de um lugar só, é rasa e fica melhor dissolvida (9.6); um método de centenas de linhas é aceitável se a assinatura é simples, porque é profundo (9.7). Contra *Clean Code*: "A profundidade é mais importante do que o tamanho" (9.8). Dividir demais produz [[wiki/concepts/metodos-siameses]].
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -112,3 +116,4 @@ A regra que sai da 4.7 é **tornar o caso comum simples**: se a maioria só usa 
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] — texto do cap. 6: API geral mais profunda e com menos código; corrige "sem alteração" (falta `findNext`)
 - [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]] — 7.4: interface igual à implementação indica classe rasa; repasse e decorators como rasos
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — texto do cap. 8: interface simples acima de implementação simples; complexidade absorvida pelo módulo
+- [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — texto do cap. 9: juntar ou separar pela profundidade; métodos longos e profundos aceitáveis; *logging* raso
