@@ -3,8 +3,8 @@ type: concept
 title: "JavaScript assíncrono"
 aliases: ["JS assíncrono", "assincronia em JavaScript", "síncrono vs assíncrono", "código não bloqueante"]
 date_created: 2026-11-16
-date_updated: 2026-11-17
-source_count: 4
+date_updated: 2026-12-01
+source_count: 7
 tags: [javascript, assincrono, sincrono, event-loop, callback, promise, async-await, nao-bloqueante, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -46,9 +46,24 @@ Em [[wiki/sources/frontpush-ajax-xmlhttprequest-open-send-readystate]], a aula 1
 
 Em [[wiki/sources/frontpush-promises-resolve-reject-then-catch]], o `Promise {<pending>}` no console demonstra o assíncrono: o log roda "imediatamente depois" da chamada, antes de a requisição voltar. O `then` roda quando a Promise assenta, como microtask.
 
+## No JavaScript Ninja, semana 21, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-sync-vs-async]], "a maior parte dos comandos no JavaScript funciona de forma síncrona"; a assincronia vem com eventos, ação do usuário e temporizadores. A demo põe `document.addEventListener('click', ...)` entre `console.log('início')` e `console.log('fim')`: saem início e fim, e o callback só no clique. A aula atribui isso a uma "segunda thread" que guarda o listener; quem espera o clique é o navegador, e o callback volta à thread principal pelo event loop. Verificado no Node 22 com `setTimeout(..., 0)`: `inicio > fim > timeout 0`.
+
+## No JavaScript Ninja, semana 21, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-settimeout]], o `setTimeout` é a primeira forma, além do listener, de "criar eventos assíncronos": entre `console.log('início')` e `console.log('fim')`, o callback de 1 s sai por último (verificado no Node 22: `inicio > fim > executou setTimeout`). Detalhes dos timers em [[wiki/concepts/settimeout-e-setinterval]].
+
+## No JavaScript Ninja, semana 21, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]], 20 voltas de um `setTimeout` recursivo não travam a página ("eu consigo selecionar meu parágrafo"), "porque é um evento assíncrona". O callback do timer é uma task agendada, não um evento do DOM, mas o efeito é o mesmo: a thread fica livre entre as voltas.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-javascript-assincrono-sincrono-vs-assincrono]]: FrontPUSH, JavaScript aula 12: síncrono × assíncrono e as ferramentas que vêm
 - [[wiki/sources/frontpush-ajax-xmlhttprequest-open-send-readystate]]: FrontPUSH, JavaScript aula 14: XHR assíncrono na aba Network
 - [[wiki/sources/frontpush-promises-resolve-reject-then-catch]]: FrontPUSH, JavaScript aula 15: pending como prova do assíncrono
 - [[wiki/sources/frontpush-o-que-preciso-saber-de-javascript-antes-do-react]]: FrontPUSH, React aula 02: JS assíncrono e requisições como pré-requisito
+- [[wiki/sources/javascript-ninja-sync-vs-async]]: JavaScript Ninja, semana 21, vídeo 01: sync × async com console.log e listener de click
+- [[wiki/sources/javascript-ninja-settimeout]]: JavaScript Ninja, semana 21, vídeo 02: setTimeout como evento assíncrono criado à mão
+- [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]]: JavaScript Ninja, semana 21, vídeo 03: timers não travam a página entre as voltas

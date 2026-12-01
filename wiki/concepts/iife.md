@@ -4,7 +4,7 @@ title: "IIFE (Immediately-Invoked Function Expression)"
 aliases: ["IIFE", "IIFEs", "função autoexecutável", "função auto executável", "função autoinvocada", "expressão de função invocada imediatamente", "self-invoking function"]
 date_created: 2026-11-26
 date_updated: 2026-12-01
-source_count: 4
+source_count: 5
 tags: [javascript, funcoes, iife, escopo, function-expression, module-pattern]
 skill: lang-dynamic
 status: stub
@@ -51,3 +51,4 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], a I
 - [[wiki/sources/javascript-ninja-js-no-browser]]: JavaScript Ninja, semana 15, vídeo 01: IIFE em todo script no browser; exportar como global de propósito
 - [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: use strict dentro da IIFE, nunca no global
 - [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]]: JavaScript Ninja, semana 20, vídeo 01: parâmetros da IIFE para objetos globais (window)
+- [[wiki/sources/javascript-ninja-sync-vs-async]]: JavaScript Ninja, semana 21, vídeo 01: a demo começa com a IIFE e o use strict de sempre

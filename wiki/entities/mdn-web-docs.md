@@ -4,7 +4,7 @@ title: "MDN Web Docs"
 aliases: ["MDN", "Mozilla Developer Network", "MDN da Firefox", "developer.mozilla.org"]
 date_created: 2026-11-16
 date_updated: 2026-12-01
-source_count: 11
+source_count: 14
 tags: [documentacao, web, html, css, javascript, referencia, mozilla]
 skill: tech-mentor-frontend
 status: stub
@@ -31,3 +31,6 @@ Em [[wiki/sources/javascript-ninja-estrutura-lexica]], [[wiki/entities/fernando-
 - [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: referência das precisões sobre `confirm`, `getElementById`, HTMLCollection e NodeList
 - [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]]: JavaScript Ninja, semana 20, vídeo 03: referência das precisões sobre `getElementsByName`, `querySelectorAll` e NodeList
 - [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]]: JavaScript Ninja, semana 20, vídeo 04: referência das precisões sobre `value`, eventos `click`/`submit`, `preventDefault` e captura
+- [[wiki/sources/javascript-ninja-sync-vs-async]]: JavaScript Ninja, semana 21, vídeo 01: referência das precisões sobre o modelo de execução (tasks, event loop na thread principal)
+- [[wiki/sources/javascript-ninja-settimeout]]: JavaScript Ninja, semana 21, vídeo 02: referência das precisões sobre o atraso mínimo dos timers e o setInterval
+- [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]]: JavaScript Ninja, semana 21, vídeo 03: referência das precisões sobre ids de timer compartilhados e acesso por nome no window

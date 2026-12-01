@@ -3,8 +3,8 @@ type: concept
 title: "Event Loop e Performance JavaScript"
 aliases: ["event loop js", "bloqueio event loop", "nodejs performance", "single thread js"]
 date_created: 2026-06-02
-date_updated: 2026-11-25
-source_count: 10
+date_updated: 2026-12-01
+source_count: 13
 tags: [javascript, nodejs, event-loop, performance, web-streams, async]
 skill: lang-dynamic
 status: stable
@@ -102,6 +102,18 @@ Em [[wiki/sources/frontpush-otimizacao-de-animacoes-pipeline-renderizacao-transf
 
 Em [[wiki/sources/javascript-ninja-estrutura-de-repeticao-while]], `while (true)` "nunca vai ser falso": "nunca faça isso [...] porque você vai travar o seu navegador. Você vai ter que reiniciar." Trava a aba porque o loop ocupa a única thread do JavaScript da página; o navegador oferece encerrar o script, sem reiniciar.
 
+## No JavaScript Ninja, semana 21, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-sync-vs-async]], o event loop é "um círculo" que "fica rodando numa thread separada", ao lado do retângulo da thread principal; o listener vai "numa fila" ali, e no clique "o event loop joga pra minha thread principal aquela função de callback". A segunda frase está certa; a primeira não: o loop roda na própria thread principal e o listener fica no elemento (o mesmo ajuste feito para o FrontPUSH). A demo de bloqueio é um `for` com 10 mil `console.log` que impede selecionar um parágrafo. No Node 22 o mesmo loop sem log leva ~0,35 ms e com log ~48 ms: o custo está no console, mas a página trava do mesmo jeito enquanto a thread está ocupada.
+
+## No JavaScript Ninja, semana 21, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-settimeout]], o `setInterval` de 100 ms põe a função "mais de 600 vezes" na fila do event loop, o que "pode deixar o teu código mais lento". O loop não acumula voltas atrasadas de um intervalo (verificado no Node 22: intervalo de 100 ms com callback de 250 ms roda 6 vezes em ~1,3 s); o risco é um callback pesado ocupar a thread com frequência. A aula também mostra que o atraso é mínimo, não exato: um `setTimeout` de 100 ms com a thread presa por 300 ms dispara em ~303 ms.
+
+## No JavaScript Ninja, semana 21, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]], o `setInterval` põe o callback no event loop a cada intervalo, "não interessa se tem alguma outra coisa rodando na minha thread", e por isso "a nossa performance vai ser pior". Um intervalo não acumula voltas atrasadas (vídeo 02); o custo real é um callback longo num intervalo curto, que vale para os dois timers. Com 20 voltas de `setTimeout`, a página segue respondendo: dá para selecionar texto e clicar.
+
 ## Key Sources
 
 - [[wiki/sources/5-dicas-performance-javascript]]
@@ -114,3 +126,6 @@ Em [[wiki/sources/javascript-ninja-estrutura-de-repeticao-while]], `while (true)
 - [[wiki/sources/frontpush-promises-resolve-reject-then-catch]]: FrontPUSH, JavaScript aula 15: then como microtask (a bandeirinha)
 - [[wiki/sources/frontpush-otimizacao-de-animacoes-pipeline-renderizacao-transform-opacity-compositor]]: FrontPUSH, otimização aula 07: animação JS disputa a thread principal
 - [[wiki/sources/javascript-ninja-estrutura-de-repeticao-while]]: JavaScript Ninja, semana 6, vídeo 02: while (true) trava o navegador
+- [[wiki/sources/javascript-ninja-sync-vs-async]]: JavaScript Ninja, semana 21, vídeo 01: o loop como "thread separada" (não é) e o for de 10 mil que trava a página
+- [[wiki/sources/javascript-ninja-settimeout]]: JavaScript Ninja, semana 21, vídeo 02: timers na fila; setInterval não empilha; atraso mínimo
+- [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]]: JavaScript Ninja, semana 21, vídeo 03: setInterval "pior para a performance" (é ritmo); página responde durante os timers

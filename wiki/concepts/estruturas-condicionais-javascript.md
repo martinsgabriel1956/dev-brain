@@ -4,7 +4,7 @@ title: "Estruturas condicionais em JavaScript (if/else, switch)"
 aliases: ["if else", "else if", "switch case", "estrutura encadeada", "operadores lógicos", "&&", "||", "early return"]
 date_created: 2026-11-16
 date_updated: 2026-12-01
-source_count: 13
+source_count: 14
 tags: [javascript, condicionais, if-else, switch, operadores-logicos, controle-de-fluxo]
 skill: lang-dynamic
 status: stub
@@ -98,6 +98,10 @@ Em [[wiki/sources/javascript-ninja-saltos]], o early return volta como "salto": 
 
 Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], o `if` e o `else` sem chaves pegam só "a próxima linha": um `console.log` logo depois "vai mostrar sempre, porque ele não está dentro do if e nem está dentro do else" (verificado no Node 22). A regra do curso, já cobrada nos desafios: evitar `else`, "no máximo um if" e, sem chaves, "no máximo ifs de uma única linha". O exemplo testa o retorno de `prompt` direto no `if` ([[wiki/concepts/alert-confirm-prompt]]).
 
+## No JavaScript Ninja, semana 21, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-settimeout]], a condição de parada do `setTimeout` recursivo é um `if` de uma linha, sem chaves, "que na última aula a gente viu": se o contador for maior que 10, a função não agenda a próxima volta.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-estruturas-condicionais-booleanos-comparadores-javascript]]: FrontPUSH, JavaScript aula 03: if/else if/else, && e ||, switch case
@@ -113,3 +117,4 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], o `
 - [[wiki/sources/javascript-ninja-hoisting]]: JavaScript Ninja, semana 9, vídeo 02: return na última linha, exceto dentro do if
 - [[wiki/sources/javascript-ninja-saltos]]: JavaScript Ninja, semana 11, vídeo 02: early return sem else; break e fall-through no switch
 - [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]]: JavaScript Ninja, semana 20, vídeo 01: if/else sem chaves pegam uma linha; evitar else
+- [[wiki/sources/javascript-ninja-settimeout]]: JavaScript Ninja, semana 21, vídeo 02: if de uma linha como condição de parada

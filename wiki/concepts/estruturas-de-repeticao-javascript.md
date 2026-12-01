@@ -3,8 +3,8 @@ type: concept
 title: "Estruturas de repetição em JavaScript (for, while, for...of, forEach)"
 aliases: ["loop", "loops", "for", "while", "do...while", "for...of", "for...in", "forEach", "loop infinito", "off-by-one", "iteração"]
 date_created: 2026-11-16
-date_updated: 2026-11-30
-source_count: 11
+date_updated: 2026-12-01
+source_count: 12
 tags: [javascript, loops, for, while, iteracao, array, controle-de-fluxo]
 skill: lang-dynamic
 status: stub
@@ -93,6 +93,10 @@ Em [[wiki/sources/javascript-ninja-arrays-foreach-every-some]], `forEach` como s
 
 Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], o mesmo array de objetos feito de dois jeitos: `map` devolvendo `{ index, item }`, ou `forEach` com um array vazio e `push` em cada volta (verificado: mesmo resultado). Regra da aula: `forEach` para fazer algo com cada item, `map` para gerar um array.
 
+## No JavaScript Ninja, semana 21, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-sync-vs-async]], o `for` vira exemplo de código síncrono: o log antes do loop, o loop inteiro, depois o próximo log, sem pular nada (com `<` o 10 não sai, com `<=` sai). Com 10 mil voltas e um `console.log` em cada, a página trava; "o for é o método síncrono" (é instrução, não método).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-arrays-e-loops-for-while-javascript]]: FrontPUSH, JavaScript aula 06: for, while, loop infinito ao vivo, i < length
@@ -106,3 +110,4 @@ Em [[wiki/sources/javascript-ninja-arrays-map-e-filter]], o mesmo array de objet
 - [[wiki/sources/javascript-ninja-saltos]]: JavaScript Ninja, semana 11, vídeo 02: break e continue no for; ímpares com continue
 - [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: forEach × for; sem break no forEach
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: map × forEach com push
+- [[wiki/sources/javascript-ninja-sync-vs-async]]: JavaScript Ninja, semana 21, vídeo 01: for como exemplo de código síncrono que bloqueia
