@@ -3,8 +3,8 @@ type: concept
 title: "Eliminar Casos Especiais"
 aliases: ["eliminate special cases", "elimine casos especiais", "casos especiais", "special cases", "caso normal trata o contorno"]
 date_created: 2026-11-26
-date_updated: 2026-11-26
-source_count: 2
+date_updated: 2026-12-01
+source_count: 3
 tags: [design, ousterhout, casos-especiais, simplicidade, especializacao]
 skill: tech-mentor-backend
 status: draft
@@ -35,7 +35,12 @@ A correção: a seleção sempre existe. Quando nada está selecionado, ela é v
 - [[wiki/concepts/definir-erros-para-fora-da-existencia]]: a versão da técnica para erros e exceções.
 - O padrão Null Object, que troca a verificação de `null` por um objeto que não faz nada, segue a mesma lógica. Fowler o generaliza como *Special Case* ([external] https://martinfowler.com/eaaCatalog/specialCase.html). O nome é o oposto, mas a ideia é igual: o caso especial vira um objeto que o código normal trata sem `if`. O livro não cita nenhum dos dois (leitura da wiki).
 
+## O cap. 10 fecha o arco (2026-12-01)
+
+A conclusão do cap. 10 ([[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]]) generaliza: "Casos especiais de qualquer tipo tornam o código mais difícil de entender e aumentam a probabilidade de *bugs*", e exceções são uma das maiores fontes deles. O `substring` proposto na 10.5 é a seleção vazia do cap. 6 aplicada a índices: o intervalo sem sobreposição com a string dá resultado vazio, sem verificação no chamador.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]]: 6.8, a seleção vazia, em primeira mão
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]]: casos especiais no cap. 10 e fora do caminho crítico no cap. 20
+- [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — 10.10: casos especiais de qualquer tipo; o `substring` sem exceção como a seleção vazia aplicada a índices

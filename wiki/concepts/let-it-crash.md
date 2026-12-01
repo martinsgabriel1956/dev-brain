@@ -3,8 +3,8 @@ type: concept
 title: "Let It Crash"
 aliases: ["deixa quebrar", "let it crash philosophy", "crash-first design"]
 date_created: 2026-06-01
-date_updated: 2026-06-01
-source_count: 1
+date_updated: 2026-12-01
+source_count: 2
 tags: [resiliencia, arquitetura, backend, erlang, nodejs, excecao, orquestrador]
 skill: tech-mentor-backend
 status: draft
@@ -71,6 +71,13 @@ Ver [[graceful-shutdown]] para a implementação detalhada desta sequência.
 - [[robustez-de-sistemas]] — Let it Crash como estratégia de robustez sistêmica
 - [[era-agentica]] — relevância crescente: sistemas gerados por IA precisam de estratégias de recuperação robustas
 
+## Ousterhout: "Simplesmente travar?" (2026-12-01)
+
+O cap. 10 de *A Philosophy of Software Design* ([[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]]) chega à mesma conclusão por outro caminho. A 10.8 recomenda abortar com diagnóstico para erros difíceis de tratar e raros: falta de memória (o `ckalloc`, que envolve `malloc` e aborta), erro de E/S em arquivo aberto, *socket* que não abre, estrutura interna inconsistente. A 10.7 descreve o RAMCloud, que derruba o servidor inteiro ao achar um objeto corrompido para reaproveitar a recuperação de *crash*; a recuperação passa a rodar mais, e seus *bugs* aparecem ([[wiki/concepts/agregacao-de-excecoes]]).
+
+Duas diferenças de enquadramento. O livro não pressupõe orquestrador nem supervisor: o objetivo é tirar código de tratamento do programa. E põe um limite que esta página não tinha: depende da aplicação, e um armazenamento replicado não deve abortar por erro de E/S, porque recuperar com as réplicas é o valor que ele entrega.
+
 ## Key sources
 
 - [[wiki/sources/let-it-crash-nodejs-asynclocalstorage]] — implementação em Node.js sem try/catch com AsyncLocalStorage
+- [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — 10.8 (abortar com diagnóstico, `ckalloc`) e 10.7 (RAMCloud promove objeto corrompido a *crash* de servidor)

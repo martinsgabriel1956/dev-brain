@@ -3,8 +3,8 @@ type: concept
 title: "Exceção vs. Erro"
 aliases: ["erro vs exceção", "exception vs error", "erro de domínio", "exceção de sistema"]
 date_created: 2026-06-01
-date_updated: 2026-11-27
-source_count: 3
+date_updated: 2026-12-01
+source_count: 4
 tags: [fundamentos, backend, resiliencia, dominio, excecao, nodejs]
 skill: tech-mentor-backend
 status: draft
@@ -76,8 +76,15 @@ A última linha mostra que o mesmo tipo de evento pode ser erro ou exceção dep
 
 [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] lembra que lançar uma exceção por não saber tratar a condição passa o problema para todos os chamadores. Não contradiz a distinção desta página: o capítulo fala de condições que o módulo poderia resolver sozinho, não de falhas de ambiente. Ver [[wiki/concepts/puxar-complexidade-para-baixo]] e [[wiki/concepts/definir-erros-para-fora-da-existencia]].
 
+## A definição de Ousterhout é mais larga (2026-12-01)
+
+O cap. 10 de *A Philosophy of Software Design* ([[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]]) chama de exceção "qualquer condição incomum que altere o fluxo normal de controle", com ou sem `throw`: argumentos inválidos do chamador, E/S que falha, rede, *bugs*. Cobre as duas categorias desta página. O `NoSuchParameter` da 10.7 seria erro de domínio aqui; lá é exceção, agregada num tratador de topo ([[wiki/concepts/agregacao-de-excecoes]]).
+
+O livro também separa as duas categorias, com outras palavras: a exceção que aborta a requisição atual e segue para a próxima deve ser "claramente diferenciada das exceções que são fatais para todo o sistema" (10.7). E "mascarar" tem outro sentido lá: resolver a condição embaixo, como o TCP reenviando pacotes ([[wiki/concepts/mascaramento-de-excecoes]]). O "mascarar o problema" desta página, engolir a falha e seguir, é o que a 10.9 chama de ir longe demais.
+
 ## Key sources
 
 - [[wiki/sources/let-it-crash-nodejs-asynclocalstorage]] — distinção central da estratégia; exemplos concretos de cada categoria
 - [[wiki/sources/design-by-contract-video]] — violação de pré-condição tratada como exceção/asserção ("remédio" do contrato)
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — cap. 8: exceção lançada por comodidade como complexidade empurrada para cima
+- [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — cap. 10: definição larga de exceção, exceção que aborta a requisição vs. fatal, e o outro sentido de "mascarar"

@@ -3,8 +3,8 @@ type: concept
 title: "Unix"
 aliases: ["UNIX"]
 date_created: 2026-07-20
-date_updated: 2026-11-25
-source_count: 6
+date_updated: 2026-12-01
+source_count: 7
 tags: [sistema-operacional, unix, servidor, cs-fundamentals, comunidade, open-source]
 skill: cs-fundamentals
 status: stub
@@ -40,6 +40,10 @@ Os primeiros Unix rodavam em computadores enormes ligados a teletypes com vária
 
 A seção acima cita a filosofia Unix de "pequenas funções reutilizáveis e combináveis". Não contradiz o livro, mas "pequeno" muda de sentido: para Ousterhout, o que é pequeno é a interface, e a funcionalidade atrás dela é enorme.
 
+## Exclusão de arquivo aberto (Ousterhout, cap. 10)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] (10.4) usa a exclusão de arquivos do Unix como exemplo de erro definido para fora da existência ([[wiki/concepts/definir-erros-para-fora-da-existencia]]). Excluir um arquivo aberto retorna sucesso: o nome sai do diretório, os processos que já o têm aberto seguem lendo e gravando, e os dados são liberados quando o último fecha. Dois erros somem: a exclusão não falha, e os processos que usam o arquivo não recebem exceção. Contraste com [[wiki/concepts/windows]].
+
 ## Key Sources
 
 - [[wiki/sources/omxterm-terminal-web-pty-websocket-ssh-deploy-docker-traefik-otavio-miranda]] — origem TTY e sobrevivência como PTY
@@ -48,3 +52,4 @@ A seção acima cita a filosofia Unix de "pequenas funções reutilizáveis e co
 - [[wiki/sources/comandos-basicos-linux-todo-dev-precisa-conhecer-galego]] — o `grep` criado por Thompson em uso cotidiano; conjunto de comandos Unix que devs e harnesses de IA rodam
 - [[wiki/sources/historia-e-evolucao-das-apis-bernardo-lobato]] — chamada de sistema como API padronizada entre programa e kernel (anos 70) e sua influência de design sobre REST+JSON; POSIX como padronização de portabilidade (anos 80)
 - [[wiki/sources/filosofia-do-design-de-software-cap-04-modulos-devem-ser-profundos]] — as cinco chamadas de E/S como exemplo canônico de interface profunda (4.4) e de caso comum simples (4.7)
+- [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — 10.4: exclusão de arquivo aberto como erro eliminado por definição

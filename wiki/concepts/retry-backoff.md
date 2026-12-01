@@ -3,8 +3,8 @@ type: concept
 title: "Retry com Backoff Exponencial e Jitter"
 aliases: ["retry backoff", "exponential backoff", "jitter retry", "retry pattern"]
 date_created: 2026-04-22
-date_updated: 2026-11-27
-source_count: 7
+date_updated: 2026-12-01
+source_count: 8
 tags: [resiliencia, retry, backoff, jitter, thundering-herd, network, idempotencia]
 skill: tech-mentor-system-design
 status: stable
@@ -139,6 +139,10 @@ Rate limit altera o comportamento do cliente: ao receber [[wiki/concepts/http-42
 
 [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] (8.2) usa o intervalo de retentativa como exemplo de [[wiki/concepts/parametro-de-configuracao]] evitável: o protocolo mede o tempo de resposta das requisições bem-sucedidas e usa um múltiplo disso, que ainda se ajusta quando a rede muda. É o RTO do TCP, calculado a partir do RTT suavizado e da variação [external: RFC 6298, https://www.rfc-editor.org/rfc/rfc6298]. **Tensão com a tabela "Parâmetros Práticos" acima:** os atrasos fixos (100 ms, 500 ms) são o tipo de valor que o capítulo sugere calcular. Servem como padrão inicial, não como valor definitivo. `[skill: tech-mentor-backend]` `references/resilience-tail-latency.md` faz o mesmo no atraso do *hedge* (percentil medido continuamente) e nos limites de concorrência adaptativos.
 
+## Retry como mascaramento (Ousterhout, cap. 10)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] trata o reenvio como forma de [[wiki/concepts/mascaramento-de-excecoes]]: o TCP reenvia pacotes perdidos e a aplicação não vê a perda; o NFS reenvia indefinidamente e trava a aplicação até o servidor voltar, em vez de lançar erro (10.6). A 10.1 aponta o custo: reenviar um pacote que só estava atrasado gera duplicata, uma exceção secundária para o destino, que é o motivo de [[wiki/concepts/idempotencia]] ser pré-requisito aqui. O argumento a favor de repetir num lugar só (a camada NFS) e não em toda chamada de toda aplicação vale para bibliotecas de cliente HTTP.
+
 ## Key Sources
 
 - [[wiki/sources/retry-backoff]]
@@ -148,3 +152,4 @@ Rate limit altera o comportamento do cliente: ao receber [[wiki/concepts/http-42
 - [[wiki/sources/rate-limit-estrategias-fixed-sliding-token-leaky-bernardo-lobato]] — clientes que paralelizam sincronização e recebem 429 precisam ajustar o processo; também no [[wiki/concepts/client-rate-limit]]
 - [[wiki/sources/cinco-design-patterns-strategy-observer-adapter-state-machine-retry-circuit-breaker]] — progressão do `while true` ao backoff com jitter, aplicada a provedores de pagamento e de IA; não menciona idempotência
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — 8.2: intervalo de retentativa medido em vez de configurado; tensão com os atrasos fixos da tabela
+- [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — 10.1 e 10.6: retry como mascaramento (TCP, NFS) e a duplicata como exceção secundária
