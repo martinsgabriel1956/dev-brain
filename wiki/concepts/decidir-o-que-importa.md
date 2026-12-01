@@ -4,7 +4,7 @@ title: "Decidir O Que Importa"
 aliases: ["decide what matters", "separar o que importa do que não importa"]
 date_created: 2026-07-29
 date_updated: 2026-12-01
-source_count: 2
+source_count: 3
 tags: [design, ousterhout, abstracao, performance, taste-dev]
 skill: tech-mentor-backend
 status: draft
@@ -48,7 +48,12 @@ O capítulo fecha definindo **bom gosto** (good taste) como a capacidade de dist
 
 [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] fecha a 10.9 com a mesma regra e a remissão explícita ao cap. 21: o que não importa deve ser escondido, "quanto mais delas, melhor"; o que importa deve ser exposto. O caso concreto é um módulo de rede que descartava todo erro, deixando as aplicações sem saber de mensagens perdidas ou servidores caídos.
 
+## Cap. 11: critérios diferentes por nível (2026-12-01)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] diz o que importa em cada nível: na interface, a facilidade de uso para quem chama; na implementação, simplicidade e desempenho. Comparar alternativas é como se descobre o resto. Ver [[wiki/concepts/projetar-duas-vezes]].
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — Cap. 21 (fechamento) e Cap. 20 (performance como caso concreto de "decidir o que importa" no caminho crítico)
 - [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — 10.9: o limite de mascarar exceções como aplicação da regra, com remissão ao cap. 21
+- [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] — o que importa muda entre interface e implementação

@@ -3,8 +3,8 @@ type: concept
 title: "Trade-off Arquitetural"
 aliases: ["trade-off", "tradeoff de arquitetura", "troca arquitetural"]
 date_created: 2026-10-07
-date_updated: 2026-11-10
-source_count: 4
+date_updated: 2026-12-01
+source_count: 5
 tags: [arquitetura, decisao-arquitetural, trade-off]
 skill: tech-mentor-system-design
 status: draft
@@ -36,3 +36,7 @@ Pergunta de trabalho: *qual característica quero melhorar e quais consequência
 
 - [[wiki/sources/polling-sse-websocket-comunicacao-em-tempo-real]] — polling, SSE e WebSocket como três respostas válidas; a certa depende de quais problemas você aceita
 - [[wiki/sources/lazy-load-eager-load-economia-dados-react-trpc]] — lazy troca volume lido por número de requisições
+
+## Key sources (adição 2026-12-01)
+
+- [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] — prós e contras de alternativas radicalmente diferentes, com critérios por nível (interface: facilidade de uso; implementação: simplicidade e desempenho)
