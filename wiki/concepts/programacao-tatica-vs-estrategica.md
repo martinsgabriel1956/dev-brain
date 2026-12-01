@@ -3,8 +3,8 @@ type: concept
 title: "Programação Tática vs. Estratégica"
 aliases: ["programação tática", "programação estratégica", "tactical programming", "strategic programming", "tactical vs strategic programming", "mentalidade de investimento"]
 date_created: 2026-11-25
-date_updated: 2026-11-26
-source_count: 3
+date_updated: 2026-12-01
+source_count: 4
 tags: [design, ousterhout, tech-debt, programacao-tatica, programacao-estrategica, cultura-de-engenharia]
 skill: tech-mentor-backend
 status: draft
@@ -53,8 +53,13 @@ Exige **mentalidade de investimento**, em doses pequenas e contínuas (não um p
 
 [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] compara a abordagem de uso geral com a mentalidade de investimento do cap. 3: um pouco mais de tempo agora para economizar depois (6.1). O autor acrescenta que, no caso da classe de texto, a versão geral nem custa mais: dá menos trabalho e tem menos código. Ver [[wiki/concepts/modulo-de-proposito-geral]].
 
+## Cap. 11: o custo do investimento proativo (2026-12-01)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] dá o preço de um dos investimentos proativos da tabela acima: uma ou duas horas para comparar alternativas de uma classe, pouco perto dos dias ou semanas de implementação. O aparte sobre pessoas inteligentes que implementam a primeira ideia descreve o hábito tático por outro ângulo. Ver [[wiki/concepts/projetar-duas-vezes]].
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: texto do cap. 3, primeira mão
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]]: resumo do cap. 3 e as retomadas nos caps. 16 e 19
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] — 6.1: uso geral comparado à mentalidade de investimento
+- [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] — custo de projetar duas vezes (uma ou duas horas por classe) como investimento proativo

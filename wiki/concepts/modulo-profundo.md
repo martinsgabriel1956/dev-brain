@@ -4,7 +4,7 @@ title: "Módulo Profundo (Deep Module)"
 aliases: ["deep module", "shallow module", "módulo raso", "caixa cinza"]
 date_created: 2026-07-09
 date_updated: 2026-12-01
-source_count: 14
+source_count: 15
 tags: [arquitetura, complexidade, design, ousterhout, interface, encapsulamento]
 skill: tech-mentor-backend
 status: draft
@@ -106,6 +106,10 @@ A regra que sai da 4.7 é **tornar o caso comum simples**: se a maioria só usa 
 
 [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] (10.2): as exceções lançadas por uma classe fazem parte da interface, e classes com muitas exceções são mais rasas. A exceção é um elemento de interface especialmente caro porque se propaga e atinge os chamadores dos chamadores. O `substring` que aceita índices fora do limite (10.5) e o mascaramento (10.6) são descritos como formas de tornar a classe mais profunda: interface menor e mais funcionalidade dentro.
 
+## Cap. 11: comparar interfaces (2026-12-01)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] lista "qual alternativa tem interface mais simples" entre os fatores para escolher um design, abaixo da facilidade de uso para o código de cima. O capítulo não fala em profundidade; ligar o exercício de comparar alternativas a módulos mais profundos é leitura da wiki. Ver [[wiki/concepts/projetar-duas-vezes]].
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -122,3 +126,4 @@ A regra que sai da 4.7 é **tornar o caso comum simples**: se a maioria só usa 
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — texto do cap. 8: interface simples acima de implementação simples; complexidade absorvida pelo módulo
 - [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — texto do cap. 9: juntar ou separar pela profundidade; métodos longos e profundos aceitáveis; *logging* raso
 - [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — 10.2: exceções como parte da interface; 10.5 e 10.6: menos exceções, classe mais profunda
+- [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] — interface mais simples como critério de comparação entre alternativas

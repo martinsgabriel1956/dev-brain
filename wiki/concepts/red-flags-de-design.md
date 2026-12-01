@@ -4,7 +4,7 @@ title: "Red Flags de Design"
 aliases: ["design red flags", "sinais de alerta de design", "code smell (ousterhout)"]
 date_created: 2026-07-10
 date_updated: 2026-12-01
-source_count: 10
+source_count: 11
 tags: [design, code-review, ousterhout, complexidade, qualidade]
 skill: tech-mentor-backend
 status: draft
@@ -94,6 +94,10 @@ Todo red flag e todo princípio de design tem exceções — levar qualquer idei
 
 [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] traz os três quadros que a tabela acima atribui ao cap. 9: **Repetição** (o mesmo trecho várias vezes indica que as abstrações certas não foram achadas), **Mistura de Específico com Geral** (mecanismo geral com código especializado vaza para o caso de uso) e **Métodos Siameses** ([[wiki/concepts/metodos-siameses]]). Na tradução, os dois primeiros saem uma seção depois do tema (9.4 e 9.5), o mesmo deslocamento do cap. 5. A tradução chama *Conjoined* de "Siameses" na 9.7 e "unidas" na 9.8.
 
+## Cap. 11: sinal de alerta sem quadro (2026-12-01)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] chama de "sinal de alerta (*red flag*)" o fato de as interfaces por linhas e por caracteres exigirem manipulação de texto extra no chamador. Não há quadro nem item no catálogo; o raciocínio é o de [[wiki/concepts/puxar-complexidade-para-baixo]]. O último parágrafo repete o argumento do ciclo de aprendizado acima: comparar alternativas ensina quais fatores tornam um design melhor. Ver [[wiki/concepts/projetar-duas-vezes]].
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-introducao]]
@@ -106,3 +110,4 @@ Todo red flag e todo princípio de design tem exceções — levar qualquer idei
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] — método de uso único como sinal de alerta; origem da *Special-General Mixture*
 - [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]] — quadro Método de Repasse (7.1); camadas semelhantes como sinal sem quadro
 - [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — texto dos quadros Repetição, Mistura de Específico com Geral e Métodos Siameses
+- [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] — complexidade deixada para o chamador como sinal de alerta sem quadro; comparar alternativas como aprendizado

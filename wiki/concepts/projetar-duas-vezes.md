@@ -1,38 +1,63 @@
 ---
 type: concept
 title: "Projetar Duas Vezes (Design It Twice)"
-aliases: ["design it twice", "design duas vezes"]
+aliases: ["design it twice", "design duas vezes", "projete duas vezes"]
 date_created: 2026-07-29
-date_updated: 2026-11-25
-source_count: 2
+date_updated: 2026-12-01
+source_count: 3
 tags: [design, ousterhout, processo, decisao-tecnica]
 skill: tech-mentor-backend
-status: draft
+status: stable
 ---
 
 # Projetar Duas Vezes (Design It Twice)
 
 ## TL;DR
 
-Princípio de [[wiki/entities/john-ousterhout]] (*A Philosophy of Software Design*, Cap. 11): considerar pelo menos duas alternativas radicalmente diferentes antes de escolher uma interface ou implementação — mesmo quando a primeira ideia parece obviamente a certa. Comparar explicitamente os prós e contras de cada alternativa revela problemas que não aparecem ao avaliar uma única opção isoladamente, e frequentemente leva a uma terceira alternativa, melhor que as duas primeiras, construída a partir dos defeitos identificados em ambas.
+Princípio de [[wiki/entities/john-ousterhout]] (*A Philosophy of Software Design*, cap. 11): para cada decisão de design importante, considerar várias alternativas radicalmente diferentes antes de escolher, mesmo quando só uma parece razoável ([[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]]). Esboçar os métodos principais de cada uma basta; depois, listar prós e contras. A melhor pode ser uma das alternativas ou uma combinação delas; quando nenhuma serve, os defeitos achados guiam um design novo.
 
-## Exemplo recorrente do livro
+## O procedimento
 
-A classe de texto de um editor GUI (usada em vários capítulos do livro) é o exemplo mais citado: comparar explicitamente uma interface *line-oriented* (métodos por linha inteira), uma *character-oriented* (inserir/deletar caractere a caractere) e uma *range-oriented* (inserir/deletar um intervalo arbitrário de caracteres, que pode cruzar linhas) lado a lado expõe que as duas primeiras forçam código adicional em quem usa a classe (dividir/juntar linhas, ou fazer loop caractere a caractere) — o que leva à terceira opção, superior às duas.
+1. **Esboçar alternativas radicalmente diferentes.** Só os métodos mais importantes. Incluir uma segunda mesmo que pareça ruim: os pontos fracos dela, contrastados com os outros, ensinam.
+2. **Listar prós e contras.** Para interfaces, o critério principal é a facilidade de uso para o código de cima. Depois: qual interface é mais simples, qual é de uso mais geral, qual permite implementação mais eficiente.
+3. **Escolher, combinar ou recomeçar.** A melhor pode ser uma das alternativas ou uma combinação melhor que todas. Se nenhuma é atraente, use os problemas identificados para propor esquemas novos.
 
-## Por que isso é difícil para gente inteligente
+## O exemplo do livro: a classe de texto
 
-O autor nota que pessoas muito inteligentes tendem a resistir ao hábito: cresceram descobrindo que a primeira ideia já bastava para uma boa nota, então nunca desenvolveram o hábito de considerar uma segunda alternativa. Isso os torna mais lentos para chegar em designs realmente bons em problemas difíceis o suficiente — que é exatamente onde projetar duas vezes compensa mais. Custo típico: 1–2 horas para um módulo pequeno, insignificante frente às semanas de implementação que seguem.
+A classe de texto do editor (a mesma dos caps. 6 a 9) tem três interfaces candidatas: por linhas, por caracteres individuais e por intervalos (*strings*) que cruzam linhas. A por linhas obriga o chamador a dividir e juntar linhas; a por caracteres obriga a escrever laços e provavelmente é bem mais lenta, com uma chamada por caractere. As duas compartilham um defeito, e o livro o chama de sinal de alerta: deixam manipulação de texto para o chamador, quando "se vai haver uma classe de texto, ela deve lidar com toda a manipulação de texto". Daí a API por intervalos, que corresponde às operações da UI ([[wiki/concepts/puxar-complexidade-para-baixo]]).
+
+Atenção ao rótulo: nos caps. 7 e 8 desta tradução, "orientada a caracteres" é justamente a API por intervalos; no cap. 11, é a de um caractere por vez ([[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]], Contradições).
 
 ## Onde aplicar
 
-O princípio se aplica em múltiplos níveis: ao escolher a **interface** de um módulo (foco: facilidade de uso para quem chama), ao escolher sua **implementação** (foco: simplicidade e performance), e em decisões de nível mais alto, como decompor um sistema em módulos principais ou escolher funcionalidades de uma interface de usuário.
+Em vários níveis, com objetivos diferentes:
+
+| Nível | O que comparar | Critério principal |
+|---|---|---|
+| Interface de um módulo | linhas, caracteres, intervalos | facilidade de uso para quem chama |
+| Implementação | lista encadeada de linhas, blocos de tamanho fixo, *gap buffer* | simplicidade e desempenho |
+| Sistema | recursos de uma interface de usuário, decomposição em módulos principais | (não especificado) |
+
+No nível de sistema, o exercício é a seção "Alternativas consideradas" de um [[wiki/concepts/adr-architecture-decision-record]] [skill: tech-mentor-backend, `references/architecture/c4-adr.md`]; leitura da wiki.
+
+## Quanto custa
+
+Para uma classe, talvez uma ou duas horas, pouco perto dos dias ou semanas de implementação. Para módulos maiores, a exploração leva mais tempo, mas o benefício cresce junto. É estimativa do autor, sem dado.
+
+## Por que isso é difícil para gente inteligente
+
+O autor nota que pessoas muito inteligentes resistem ao hábito: cresceram descobrindo que a primeira ideia bastava para uma boa nota. Quando os problemas ficam difíceis o bastante, a primeira ideia não serve mais, e no design de grandes sistemas "ninguém é bom o suficiente para acertar na primeira tentativa". Quem insiste na primeira ideia rende abaixo do potencial e é frustrante de se trabalhar junto. Talvez acredite que tentar vários designs provaria que não é inteligente; para o autor, o problema é que os problemas são difíceis. É observação pessoal, sem dado.
+
+## Efeito no designer
+
+Além do design, melhora a habilidade de design: comparar abordagens ensina quais fatores tornam um design melhor, e com o tempo fica mais fácil descartar os ruins. É o mesmo argumento do ciclo de aprendizado de [[wiki/concepts/red-flags-de-design]].
 
 ## Relação com outros conceitos
 
-- [[wiki/concepts/decidir-o-que-importa]] — comparar alternativas explicitamente é uma das formas citadas no livro para descobrir o que realmente importa em uma decisão (ex.: ao escolher nome de variável, listar várias opções antes de escolher a mais informativa).
-- [[wiki/concepts/programacao-tatica-vs-estrategica]] e [[wiki/concepts/tech-debt-como-ferramenta]] — projetar duas vezes é um dos investimentos proativos da programação estratégica (Cap. 3): gastar um pouco mais de tempo agora para produzir um design melhor.
-- [[wiki/concepts/modulo-profundo]] — o exercício de comparar alternativas é o mecanismo prático mais citado no livro para chegar a interfaces mais profundas.
+- [[wiki/concepts/decidir-o-que-importa]] — comparar alternativas explicitamente ajuda a revelar o que realmente importa em uma decisão de design.
+- [[wiki/concepts/programacao-tatica-vs-estrategica]] e [[wiki/concepts/tech-debt-como-ferramenta]] — projetar duas vezes é um dos investimentos proativos da programação estratégica (cap. 3).
+- [[wiki/concepts/modulo-profundo]] e [[wiki/concepts/modulo-de-proposito-geral]] — os fatores de comparação (interface simples, uso geral) são os critérios dos caps. 4 e 6. Que comparar alternativas seja o caminho para interfaces mais profundas é leitura da wiki; o cap. 11 não usa a palavra.
+- [[wiki/concepts/tradeoff-arquitetural]] — a lista de prós e contras é a forma local da análise de trade-off.
 
 ## Primeira menção: cap. 3
 
@@ -40,5 +65,6 @@ A 3.2 já pede o exercício antes do cap. 11, como exemplo de investimento proat
 
 ## Key Sources
 
-- [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — Cap. 11 completo
+- [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] — texto do cap. 11, primeira mão; corrige "frequentemente leva a uma terceira alternativa"
+- [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — resumo do cap. 11
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: 3.2, alternativas de design como investimento proativo
