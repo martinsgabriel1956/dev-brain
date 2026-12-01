@@ -3,8 +3,8 @@ type: concept
 title: "Ocultamento de Informação (Information Hiding)"
 aliases: ["information hiding", "ocultação de informação", "information leakage", "vazamento de informação", "back-door leakage", "vazamento pela porta dos fundos"]
 date_created: 2026-07-29
-date_updated: 2026-11-27
-source_count: 6
+date_updated: 2026-12-01
+source_count: 7
 tags: [arquitetura, complexidade, design, ousterhout, information-hiding, parnas]
 skill: tech-mentor-backend
 status: stable
@@ -82,6 +82,10 @@ A seção acima segue o podcast, que descreve a amplificação de mudanças como
 
 [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] (8.3) mostra que absorver complexidade no módulo errado é vazamento: o método `backspace` na classe de texto põe conhecimento da UI numa classe que não tem nada a ver com ele, sem simplificar muito o código de cima. Puxar para baixo só vale quando a complexidade é da função da classe ([[wiki/concepts/puxar-complexidade-para-baixo]]).
 
+## Informação compartilhada pede código junto (cap. 9)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] (9.1) volta ao servidor HTTP do cap. 5: ler e analisar a requisição compartilham o conhecimento do formato, então devem ficar no mesmo lugar. A conclusão do capítulo põe o ocultamento como primeiro critério de juntar ou separar: "o melhor ocultamento de informação, o menor número de dependências e as interfaces mais profundas". Ver [[wiki/concepts/juntar-ou-separar]].
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — Cap. 5, exemplos de servidor HTTP (leitura+parsing, parâmetros, defaults em respostas)
@@ -91,3 +95,4 @@ A seção acima segue o podcast, que descreve a amplificação de mudanças como
 - [[wiki/sources/filosofia-do-design-de-software-cap-04-modulos-devem-ser-profundos]] — 4.1: interface diz o quê, não o como; mudança que não toca a interface não afeta ninguém
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] — 6.4: generalidade melhora o ocultamento; esconder o que a UI precisa é falsa abstração
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — 8.3: `backspace` na classe de texto como vazamento causado por puxar complexidade para baixo demais
+- [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — 9.1: informação compartilhada como motivo para juntar; ocultamento como critério da 9.9

@@ -3,8 +3,8 @@ type: concept
 title: "Single Responsibility Principle (SRP)"
 aliases: ["SRP", "single responsibility", "responsabilidade única"]
 date_created: 2026-05-01
-date_updated: 2026-09-08
-source_count: 6
+date_updated: 2026-12-01
+source_count: 7
 tags: [solid, oop, architecture]
 skill: tech-mentor-backend
 status: stub
@@ -38,6 +38,10 @@ Via [[wiki/sources/solid-principles-in-pictures-ugonna-thelma]]: "uma classe dev
 
 [[wiki/sources/clean-architecture-frontend-vue-diagrama-camadas-login]] dá um exemplo end-to-end de SRP aplicado a um componente de UI (login, Vue.js), não a uma classe de backend. O componente inicial acumula: validação de campo, gravação em cache/local storage, navegação, regra de negócio (autenticação), comunicação com API, tratamento de resposta/erro, renderização de UI e controle de estado — cerca de dez responsabilidades. Extraindo cada uma para sua própria camada (Domínio, Data, Infraestrutura, Validation), sobram só quatro no componente: renderizar UI, controlar estado, navegação e (deliberadamente, por ora) acesso ao local storage. É um exemplo raro na wiki de SRP sendo aplicado camada-a-camada num componente de frontend inteiro, em vez de uma classe isolada.
 
+## Ousterhout: uma coisa, por completo
+
+[[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] (9.7) diz "Cada método deve fazer uma coisa e fazê-la por completo" e recusa o tamanho como critério para dividir, contra *Clean Code* (9.8). Não briga com o SRP como "uma razão para mudar" [skill: tech-mentor-backend, `references/architecture-evolutionary.md`]: o SRP diz onde cortar, Ousterhout diz para não cortar abaixo do ponto em que a peça se entende sozinha. A leitura que Ousterhout ataca é a de "faz só uma ação", a mesma que a seção "Razão para mudar vs. faz só uma coisa" acima já chama de má interpretação. Leitura da wiki. Ver [[wiki/concepts/juntar-ou-separar]].
+
 ## Key Sources
 
 - [[wiki/sources/design-pattern-proxy]]
@@ -46,3 +50,4 @@ Via [[wiki/sources/solid-principles-in-pictures-ugonna-thelma]]: "uma classe dev
 - [[wiki/sources/solid-principles-in-pictures-ugonna-thelma]]
 - [[wiki/sources/design-pattern-facade-codigo-fonte-tv]] — posição contrária: Facade que orquestra múltiplos serviços fere SRP, mesmo sem lógica de negócio própria
 - [[wiki/sources/clean-architecture-frontend-vue-diagrama-camadas-login]] — componente de login (Vue.js) reduzido de ~10 para 4 responsabilidades via separação em camadas de Clean Architecture
+- [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — 9.7: "uma coisa por completo" ao lado do SRP; tamanho não é critério

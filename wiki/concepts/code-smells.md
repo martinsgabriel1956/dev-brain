@@ -3,8 +3,8 @@ type: concept
 title: "Code Smells"
 aliases: ["code smell", "cheiro de código", "sinais de código ruim"]
 date_created: 2026-08-18
-date_updated: 2026-10-30
-source_count: 6
+date_updated: 2026-12-01
+source_count: 7
 tags: [code-smells, clean-code, refactoring, craftsmanship]
 skill: tech-mentor-backend
 status: draft
@@ -50,6 +50,10 @@ O catálogo de Meszaros divide "Test Smells" em três subcategorias: **Code Smel
 
 `[external]` O catálogo do Spec2COBOLRot ([[wiki/sources/spec2cobolrot-envelhecer-cobol-com-ia-complexidade-vs-entropia-historica]]) separa 15 *smells* (GO TO não estruturado, working-storage inchada, I/O misturado com regra) de 8 *idioms* (padrões normais da plataforma, como laço por fim de arquivo) e 3 *mismatches* (REDEFINES, decimal compactado). Lição: nem tudo que parece estranho num legado é smell; parte é idioma da plataforma.
 
+## Repetição e `goto` em Ousterhout (cap. 9)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] tem o quadro **Repetição**, equivalente ao *smell* de código duplicado. Também defende um uso restrito de `goto`: saltar para uma limpeza única no fim do método (9.3), o padrão de saída centralizada do kernel Linux [external: https://www.kernel.org/doc/html/latest/process/coding-style.html]. Não contradiz o `GO TO` não estruturado do catálogo de COBOL acima: é o caso estruturado contra o caótico.
+
 ## Key Sources
 
 - [[wiki/sources/9-code-smells-como-identificar-codigo-ruim]]
@@ -61,3 +65,4 @@ O catálogo de Meszaros divide "Test Smells" em três subcategorias: **Code Smel
 ## Key sources (adição 2026-10-30)
 
 - [[wiki/sources/spec2cobolrot-envelhecer-cobol-com-ia-complexidade-vs-entropia-historica]] — smells vs. idioms no catálogo de envelhecimento de COBOL
+- [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — Repetição como sinal de alerta; `goto` restrito para limpeza única

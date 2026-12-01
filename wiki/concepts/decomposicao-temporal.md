@@ -3,8 +3,8 @@ type: concept
 title: "Decomposição Temporal"
 aliases: ["temporal decomposition", "decomposição temporal", "decomposicao temporal"]
 date_created: 2026-11-25
-date_updated: 2026-11-25
-source_count: 2
+date_updated: 2026-12-01
+source_count: 3
 tags: [design, ousterhout, information-hiding, vazamento-de-informacao, modularizacao, red-flag]
 skill: tech-mentor-backend
 status: draft
@@ -35,7 +35,12 @@ A ordem das operações está na cabeça de quem programa. Mas a maioria das dec
 - [[wiki/concepts/ocultamento-de-informacao]]: o vazamento que a decomposição temporal causa.
 - [[wiki/concepts/causas-de-complexidade-ousterhout]]: o formato de arquivo dividido entre leitor e escritor é uma dependência sem estar na interface, ou seja, também obscuridade.
 
+## Retomada no cap. 9 (2026-12-01)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] (9.1) usa o mesmo exemplo HTTP como primeira regra de agrupamento: "Reúna o código se a informação for compartilhada". Combinadas, as duas classes deram código mais curto e mais simples; a 9.2 acrescenta que a interface que passava a *string* da requisição desapareceu. Ver [[wiki/concepts/juntar-ou-separar]].
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-05-ocultacao-de-informacao-e-vazamento]]: definição (5.3), exemplo HTTP (5.5) e conclusão (5.10), em primeira mão
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]]: resumo do cap. 5 e o red flag no apêndice
+- [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — 9.1 e 9.2: o exemplo HTTP como regra de juntar código com informação compartilhada

@@ -3,8 +3,8 @@ type: concept
 title: "Red Flags de Design"
 aliases: ["design red flags", "sinais de alerta de design", "code smell (ousterhout)"]
 date_created: 2026-07-10
-date_updated: 2026-11-27
-source_count: 9
+date_updated: 2026-12-01
+source_count: 10
 tags: [design, code-review, ousterhout, complexidade, qualidade]
 skill: tech-mentor-backend
 status: draft
@@ -90,6 +90,10 @@ Todo red flag e todo princípio de design tem exceções — levar qualquer idei
 
 [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]] traz o quadro: método que não faz nada além de passar os argumentos para outro, geralmente com a mesma API, sinal de divisão de responsabilidade pouco clara. Ver [[wiki/concepts/metodo-de-repasse]]. A introdução do capítulo também chama de *red flag* camadas adjacentes com abstrações semelhantes ([[wiki/concepts/camada-diferente-abstracao-diferente]]), mas sem quadro próprio; decorators em excesso e variáveis de passagem são tratados como formas do mesmo problema, também sem quadro.
 
+## Cap. 9: três quadros (2026-12-01)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] traz os três quadros que a tabela acima atribui ao cap. 9: **Repetição** (o mesmo trecho várias vezes indica que as abstrações certas não foram achadas), **Mistura de Específico com Geral** (mecanismo geral com código especializado vaza para o caso de uso) e **Métodos Siameses** ([[wiki/concepts/metodos-siameses]]). Na tradução, os dois primeiros saem uma seção depois do tema (9.4 e 9.5), o mesmo deslocamento do cap. 5. A tradução chama *Conjoined* de "Siameses" na 9.7 e "unidas" na 9.8.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-introducao]]
@@ -101,3 +105,4 @@ Todo red flag e todo princípio de design tem exceções — levar qualquer idei
 - [[wiki/sources/filosofia-do-design-de-software-cap-05-ocultacao-de-informacao-e-vazamento]] — texto dos quadros Vazamento de Informação, Decomposição Temporal e Superexposição
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] — método de uso único como sinal de alerta; origem da *Special-General Mixture*
 - [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]] — quadro Método de Repasse (7.1); camadas semelhantes como sinal sem quadro
+- [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — texto dos quadros Repetição, Mistura de Específico com Geral e Métodos Siameses

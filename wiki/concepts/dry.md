@@ -3,8 +3,8 @@ type: concept
 title: "DRY (Don't Repeat Yourself)"
 aliases: ["dry principle", "não se repita", "duplicação de código"]
 date_created: 2026-08-18
-date_updated: 2026-11-24
-source_count: 7
+date_updated: 2026-12-01
+source_count: 8
 tags: [dry, code-smells, duplicacao, abstracao, under-engineering, yagni]
 skill: tech-mentor-backend
 status: stub
@@ -61,6 +61,10 @@ Em [[wiki/sources/frontpush-mixin-e-content-sass]]: "um trecho de código que eu
 
 Em [[wiki/sources/javascript-ninja-funcoes]], a motivação de função é reuso: "você não vai precisar ficar digitando milhões de códigos aleatórios, você vai poder reutilizar o código que você tem através de uma função". É o DRY no nível mais básico, sem a discussão desta página sobre quando não abstrair.
 
+## Ousterhout, cap. 9: quando extrair compensa
+
+[[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] (9.3) dá o critério que esta página pedia. Extrair o trecho repetido vale quando ele é longo e o método novo tem assinatura simples; com uma ou duas linhas o ganho é pequeno, e se o trecho mexe em muitas variáveis locais a assinatura fica complexa e "reduziria o seu valor". A alternativa é fazer o trecho rodar num lugar só (no exemplo, um `goto` para uma limpeza única no fim do método). O quadro **Repetição** diz que código repetido é sinal de abstração errada ([[wiki/concepts/red-flags-de-design]]). O contrapeso está no mesmo capítulo: a classe de *logging* da 9.6 eliminou repetição com métodos rasos e piorou o código ([[wiki/concepts/juntar-ou-separar]]).
+
 ## Key Sources
 
 - [[wiki/sources/9-code-smells-como-identificar-codigo-ruim]]
@@ -70,3 +74,4 @@ Em [[wiki/sources/javascript-ninja-funcoes]], a motivação de função é reuso
 - [[wiki/sources/nlw-1-dia-4-back-end-node-express-nunjucks-ecoleta]]: partials e layout no Nunjucks
 - [[wiki/sources/frontpush-mixin-e-content-sass]]: mixins do Sass como reaproveitamento
 - [[wiki/sources/javascript-ninja-funcoes]]: JavaScript Ninja, aula 04: função como reuso de código
+- [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — 9.3: extrair só quando o trecho é longo e a assinatura sai simples; quadro Repetição
