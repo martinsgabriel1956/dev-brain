@@ -3,7 +3,7 @@ type: source
 title: "Objeto arguments (JavaScript Ninja, semana 15, vídeo 03)"
 aliases: ["JavaScript Ninja arguments", "JS Ninja objeto arguments", "03 - Objeto arguments"]
 date_created: 2026-11-30
-date_updated: 2026-11-30
+date_updated: 2026-12-01
 source_count: 0
 tags: [javascript, arguments, funcoes, parametros, array-like, identificadores, es5]
 skill: lang-dynamic
@@ -93,6 +93,7 @@ Terceiro e último vídeo da semana 15 do [[wiki/entities/javascript-ninja|JavaS
 - **"Porque ele escreve o arguments"** e **"porque você escreveu ele"**: provavelmente "sobrescreve"/"sobrescreveu"; literais.
 - **"Mandei um email [...] abro uma roda de comentários sobre uma enquete"**: provavelmente "mande um email, abra uma issue"; literal.
 - O vídeo promete as "vantagens de utilizar" o `arguments` e o motivo de ele não ser array para mais tarde.
+- O vídeo seguinte do curso, já na semana 16, é [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]], onde o modo estrito confirma o erro que a aula intuiu.
 
 ## Raw quotes
 

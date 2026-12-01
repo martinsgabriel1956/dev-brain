@@ -3,8 +3,8 @@ type: concept
 title: "Protótipos e cadeia de protótipos (JavaScript)"
 aliases: ["prototype", "Object.prototype", "cadeia de protótipos", "encadeamento de protótipos", "prototype chain", "herança prototípica", "prototypal inheritance", "Object.create", "__proto__", "Object.getPrototypeOf", "hasOwnProperty", "shadowing", "herança pai e filho"]
 date_created: 2026-11-27
-date_updated: 2026-11-30
-source_count: 5
+date_updated: 2026-12-01
+source_count: 6
 tags: [javascript, objetos, prototipo, heranca, object-create]
 skill: lang-dynamic
 status: stub
@@ -61,6 +61,10 @@ Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], "uma 
 
 Em [[wiki/sources/javascript-ninja-o-objeto-this]], o construtor com `new` aparece sem o `prototype`. `[external]` O `new` liga a instância a `Construtor.prototype`, que é onde os métodos compartilhados devem ficar ([[wiki/concepts/funcao-construtora-javascript]]).
 
+## No JavaScript Ninja, semana 16, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-string]], `length` é chamada de "a única propriedade" do objeto `String`. `[external]` Os métodos (`charAt`, `replace`, `split`...) não estão na string: ficam em `String.prototype`, alcançado pelo wrapper ([[wiki/concepts/metodos-de-string-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: Object.create sem argumento, Object.prototype, encadeamento de protótipos
@@ -68,3 +72,4 @@ Em [[wiki/sources/javascript-ninja-o-objeto-this]], o construtor com `new` apare
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: isPrototypeOf em qualquer elo; "protótipo é sempre o principal" é erro
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: Array.prototype.toString esconde o de Object.prototype
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: new sem prototype (a aula não mostra a ligação)
+- [[wiki/sources/javascript-ninja-objeto-string]]: JavaScript Ninja, semana 16, vídeo 04: métodos de string em String.prototype

@@ -3,8 +3,8 @@ type: concept
 title: "Tipos Primitivos em JavaScript"
 aliases: ["8 tipos de javascript", "typeof javascript", "primitive types javascript", "Object.prototype.toString"]
 date_created: 2026-07-10
-date_updated: 2026-11-30
-source_count: 23
+date_updated: 2026-12-01
+source_count: 24
 tags: [javascript, tipagem, type-checking, fundamentos]
 skill: lang-dynamic
 status: draft
@@ -133,6 +133,10 @@ Em [[wiki/sources/javascript-ninja-criacao-de-objetos]], o contraste com objeto:
 
 Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: o `typeof` "consegue verificar o tipo de valores primitivos [...] sem problema nenhum", mas não distingue objetos de arrays.
 
+## No JavaScript Ninja, semana 16, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-string]], a string primitiva usa os métodos de `String.prototype` sem deixar de ser primitiva: `concat`, `replace` e `slice` devolvem strings novas e a variável "continua com o mesmo valor" ([[wiki/concepts/metodos-de-string-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/8-tipos-de-javascript]]
@@ -158,3 +162,4 @@ Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: o `ty
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: typeof confiável só para primitivos
 - [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: string imutável × objeto mutável
 - [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: typeof serve para primitivos
+- [[wiki/sources/javascript-ninja-objeto-string]]: JavaScript Ninja, semana 16, vídeo 04: string primitiva e métodos que devolvem valor novo

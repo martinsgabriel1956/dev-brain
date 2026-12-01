@@ -3,8 +3,8 @@ type: concept
 title: "Operadores unários em JavaScript"
 aliases: ["operador unário", "unary operators", "mais unário", "menos unário", "unary plus", "unary minus", "+x", "-x", "typeof", "void", "delete"]
 date_created: 2026-11-24
-date_updated: 2026-11-27
-source_count: 5
+date_updated: 2026-12-01
+source_count: 6
 tags: [javascript, operadores, operadores-unarios, coercao, efeito-colateral, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -57,6 +57,10 @@ Em [[wiki/sources/javascript-ninja-wrapper-objects]], `Boolean(valor)` é "o mes
 
 Em [[wiki/sources/javascript-ninja-typeof]], o [[wiki/concepts/typeof-javascript|typeof]] é "um operador unário [...] só [com] um operando", que devolve "o tipo desse operando". A aula lista os resultados e o caso `typeof null`.
 
+## No JavaScript Ninja, semana 16, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], o `delete` em detalhe: apaga propriedade, devolve `false` para variável no modo normal e dá erro no estrito ([[wiki/concepts/operador-delete-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-operadores-unarios]]: JavaScript Ninja, semana 2, vídeo 02: + e - unários, concatenação, ++/-- com efeito colateral
@@ -64,3 +68,4 @@ Em [[wiki/sources/javascript-ninja-typeof]], o [[wiki/concepts/typeof-javascript
 - [[wiki/sources/javascript-ninja-truthy-e-falsy]]: JavaScript Ninja, semana 4, vídeo 01: `!` e dupla negação `!!`
 - [[wiki/sources/javascript-ninja-wrapper-objects]]: JavaScript Ninja, semana 10, vídeo 01: Boolean() = !!; Number() = + unário
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: typeof como operador unário
+- [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: JavaScript Ninja, semana 16, vídeo 03: delete

@@ -3,8 +3,8 @@ type: concept
 title: "Poluição do escopo global (JavaScript)"
 aliases: ["poluição do escopo global", "global namespace pollution", "variável global implícita", "implicit global", "global leak", "globais acidentais"]
 date_created: 2026-11-24
-date_updated: 2026-11-30
-source_count: 7
+date_updated: 2026-12-01
+source_count: 10
 tags: [javascript, escopo, escopo-global, var, modo-estrito, memoria, boas-praticas]
 skill: lang-dynamic
 status: stub
@@ -60,6 +60,18 @@ Em [[wiki/sources/javascript-ninja-js-no-browser]], a demonstração concreta do
 
 Em [[wiki/sources/javascript-ninja-o-objeto-this]], outra porta para o global: um construtor chamado sem `new` tem `this` igual ao `window`, e `this.prop1 = ...` cria `window.prop1`. A aula liga isso à variável sem `var` da aula anterior. `[external]` Modo estrito transforma os dois casos em erro (`TypeError` no construtor, `ReferenceError` na atribuição sem declaração) ([[wiki/concepts/funcao-construtora-javascript]]).
 
+## No JavaScript Ninja, semana 16, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]], o remédio que faltava na semana 4: `'use strict'` transforma a variável sem `var` em `ReferenceError` dentro da função ([[wiki/concepts/modo-estrito-javascript]]). O curso junta os dois remédios da era ES5, IIFE e diretiva dentro dela. `[external]` Verificado no Node 22: sem a diretiva `typeof myName` dá `'string'` fora da função; com ela, o erro sai na atribuição.
+
+## No JavaScript Ninja, semana 16, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], a segunda porta para o global fechada pelo modo estrito: o construtor chamado sem `new` deixa de criar `window.name`, `window.lastName` e `window.age` e passa a lançar erro ([[wiki/concepts/modo-estrito-javascript]]). "Esse é um problema bem grande que a gente tem."
+
+## No JavaScript Ninja, semana 16, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], `delete` não apaga variável declarada. `[external]` A global implícita é exceção: é propriedade configurável do objeto global, e `delete` a remove (verificado). Mais uma diferença entre esquecer o `var` e declarar ([[wiki/concepts/operador-delete-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-escopo-de-variaveis-e-funcoes]]: JavaScript Ninja, semana 4, vídeo 03: global como erro de design; variável sem var; conflito de nomes e memória
@@ -69,3 +81,6 @@ Em [[wiki/sources/javascript-ninja-o-objeto-this]], outra porta para o global: u
 - [[wiki/sources/javascript-ninja-iife]]: JavaScript Ninja, semana 9, vídeo 03: IIFE contra o global; 30 arquivos no mesmo escopo
 - [[wiki/sources/javascript-ninja-js-no-browser]]: JavaScript Ninja, semana 15, vídeo 01: main.js e main2.js dividem o global; window.name sobrevive ao reload
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: construtor chamado sem new pendura as propriedades no window
+- [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: use strict transforma global implícita em ReferenceError
+- [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: JavaScript Ninja, semana 16, vídeo 02: use strict impede o construtor sem new de pendurar propriedades no window
+- [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: JavaScript Ninja, semana 16, vídeo 03: global implícita é apagável com delete, var não

@@ -86,6 +86,7 @@ Quarto e último vídeo da semana 13 do [[wiki/entities/javascript-ninja|JavaScr
 
 ## Concepts
 
+- [[wiki/concepts/encadeamento-de-metodos]]
 - [[wiki/concepts/metodos-de-array-javascript]]
 - [[wiki/concepts/array]]
 - [[wiki/concepts/funcao-de-ordem-superior]]

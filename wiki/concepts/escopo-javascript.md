@@ -3,8 +3,8 @@ type: concept
 title: "Escopo em JavaScript (global, de função e de bloco)"
 aliases: ["escopo", "scope", "escopo de função", "escopo de bloco", "escopo global", "escopo léxico", "lexical scope", "function scope", "block scope"]
 date_created: 2026-11-24
-date_updated: 2026-11-30
-source_count: 11
+date_updated: 2026-12-01
+source_count: 13
 tags: [javascript, escopo, funcoes, var, let, const, closure]
 skill: lang-dynamic
 status: stub
@@ -64,6 +64,14 @@ Em [[wiki/sources/javascript-ninja-js-no-browser]], o escopo global do navegador
 
 Em [[wiki/sources/javascript-ninja-objeto-arguments]], um parâmetro chamado `arguments` "vai virar local" e esconde o objeto implícito da função: o mesmo sombreamento de [[wiki/sources/javascript-ninja-js-no-browser]], agora entre um parâmetro e um nome que a linguagem cria ([[wiki/concepts/arguments-javascript]]).
 
+## No JavaScript Ninja, semana 16, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]], a global implícita da semana 4 deixa de existir dentro de uma função com `'use strict'`: a atribuição sem `var` lança `ReferenceError` na própria linha. A diretiva também tem escopo: no topo do arquivo vale para todo o script, dentro da função só para ela ([[wiki/concepts/modo-estrito-javascript]]).
+
+## No JavaScript Ninja, semana 16, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], o `with` mexe na cadeia de escopo: dentro dele, um nome solto é procurado primeiro no objeto ([[wiki/concepts/with-javascript]]). "Esses caras aqui dentro [...] podem se confundir com variáveis fora do escopo." `[external]` É o único caso em que o escopo de um nome depende de um valor em execução, e por isso o modo estrito o proíbe.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-funcoes]]: var dentro da função não existe fora; o de fora é acessível de dentro
@@ -77,3 +85,5 @@ Em [[wiki/sources/javascript-ninja-objeto-arguments]], um parâmetro chamado `ar
 - [[wiki/sources/javascript-ninja-iife]]: JavaScript Ninja, semana 9, vídeo 03: IIFE como escopo local; nome da função só dentro dela
 - [[wiki/sources/javascript-ninja-js-no-browser]]: JavaScript Ninja, semana 15, vídeo 01: global compartilhado entre scripts; sem var muda a global, com var sombreia
 - [[wiki/sources/javascript-ninja-objeto-arguments]]: JavaScript Ninja, semana 15, vídeo 03: parâmetro chamado arguments sombreia o objeto
+- [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: use strict barra a global implícita; diretiva com escopo de arquivo ou de função
+- [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: JavaScript Ninja, semana 16, vídeo 02: with põe um objeto na cadeia de escopo

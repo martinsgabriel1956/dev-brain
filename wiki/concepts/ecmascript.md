@@ -3,8 +3,8 @@ type: concept
 title: "ECMAScript (ES6, ES2015 e as edições anuais)"
 aliases: ["ES", "ES6", "ES2015", "ES6+", "ECMA-262", "TC39"]
 date_created: 2026-11-16
-date_updated: 2026-11-25
-source_count: 8
+date_updated: 2026-12-01
+source_count: 9
 tags: [ecmascript, javascript, es6, es2015, tc39, especificacao]
 skill: lang-dynamic
 status: stub
@@ -50,6 +50,10 @@ Em [[wiki/sources/frontpush-objetos-javascript-atributos-metodos-this]], o *meth
 
 Em [[wiki/sources/javascript-ninja-a-importancia-de-nomear-funcoes]], a aula mostra `func.name` vazio para `var func = function () {}`. `[external]` O ES2015 mudou isso: a especificação passou a inferir o nome de funções anônimas a partir da variável, propriedade ou parâmetro padrão que as recebe, e no Node 22 o resultado é `'func'` (verificado). Exemplo de como uma edição muda o que uma aula antiga mostra.
 
+## No JavaScript Ninja, semana 16, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]], o `'use strict'` é apresentado como novidade do ES5 para corrigir "problemas" do ES3. A aula chama o ECMAScript de "consórcio" que cria os padrões; `[external]` é a especificação (ECMA-262), publicada pela Ecma International via TC39. Também diz que o IE 8 já roda ES5: o IE 8 tinha só partes, o ES5 completo veio no IE 9 e o modo estrito no IE 10 ([[wiki/concepts/modo-estrito-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, módulo de JavaScript, aula 01: ES vem de ECMAScript; versões por ano
@@ -60,3 +64,4 @@ Em [[wiki/sources/javascript-ninja-a-importancia-de-nomear-funcoes]], a aula mos
 - [[wiki/sources/frontpush-o-que-preciso-saber-de-javascript-antes-do-react]]: FrontPUSH, React aula 02: JS "ganhou muita força" depois das atualizações do ECMAScript
 - [[wiki/sources/frontpush-jsx-webpack-babel-react-createelement-create-react-app]]: FrontPUSH, React aula 06: novas sintaxes do ECMAScript que o browser "demora para poder entender"
 - [[wiki/sources/javascript-ninja-a-importancia-de-nomear-funcoes]]: JavaScript Ninja, semana 8, vídeo 01: inferência de Function.name no ES2015 desatualiza a demonstração
+- [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: use strict como novidade do ES5; ECMAScript chamado de consórcio; IE 8 × ES5

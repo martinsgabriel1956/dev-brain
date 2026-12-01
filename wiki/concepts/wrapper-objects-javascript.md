@@ -3,8 +3,8 @@ type: concept
 title: "Wrapper Objects em JavaScript (autoboxing)"
 aliases: ["wrapper objects", "wrapper object", "objeto envoltório", "objetos wrapper", "autoboxing javascript", "new String", "new Number", "new Boolean", "primitive wrapper"]
 date_created: 2026-11-27
-date_updated: 2026-11-27
-source_count: 3
+date_updated: 2026-12-01
+source_count: 4
 tags: [javascript, wrapper-objects, autoboxing, tipos-primitivos, construtores, conversao-de-tipos]
 skill: lang-dynamic
 status: stub
@@ -66,8 +66,13 @@ Em [[wiki/sources/javascript-ninja-typeof]], verificado: `typeof new String('a')
 
 Em [[wiki/sources/javascript-ninja-criacao-de-objetos]], `new Object()` entra como a forma construtora de criar objeto, ao lado do literal, e "os objetos padrão de JavaScript" (String entre eles) herdam de `Object.prototype` ([[wiki/concepts/prototipos-javascript]]). `String.prototype`, que o autoboxing usa, é um elo dessa cadeia.
 
+## No JavaScript Ninja, semana 16, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-string]], o wrapper reaparece para explicar o `length` do literal: "é como se ele criasse uma variável lá com new String('Fernando')", e o objeto "tem a propriedade". Todos os métodos de string funcionam pelo mesmo mecanismo ([[wiki/concepts/metodos-de-string-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-wrapper-objects]]: JavaScript Ninja, semana 10, vídeo 01: wrapper como envoltório; new × sem new; valueOf
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: typeof de wrapper é object
 - [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: new Object; construtores embutidos herdam de Object.prototype
+- [[wiki/sources/javascript-ninja-objeto-string]]: JavaScript Ninja, semana 16, vídeo 04: new String explica length e métodos no literal

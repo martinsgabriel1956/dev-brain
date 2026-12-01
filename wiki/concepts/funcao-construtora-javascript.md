@@ -3,8 +3,8 @@ type: concept
 title: "Função construtora e operador new (JavaScript)"
 aliases: ["função construtora", "construtor", "constructor function", "operador new", "new", "palavra-chave new", "new Object"]
 date_created: 2026-11-30
-date_updated: 2026-11-30
-source_count: 1
+date_updated: 2026-12-01
+source_count: 3
 tags: [javascript, funcoes, objetos, new, this, prototipo, es5]
 skill: lang-dynamic
 status: stub
@@ -49,6 +49,16 @@ Sem `new`, é uma função comum: devolve `undefined` (ou o que retornar), e `th
 
 Em [[wiki/sources/javascript-ninja-o-objeto-this]], `new Object()` "é na verdade um objeto vazio", e dois deles comparados dão `false`. O construtor próprio atribui `this.prop1` e `this.prop2`, com "a primeira letra maiúscula" por convenção, e é chamado com `new`: "o this vai apontar para o que tiver em construção". Sem `new`, retorna `undefined` e pendura `prop1` e `prop2` no `window`. `[external]` A aula diz que um `return` de qualquer coisa seria devolvido; com `new`, só um objeto retornado substitui a instância. `prototype`, modo estrito e `class` não aparecem.
 
+## No JavaScript Ninja, semana 16, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]], o curso adota `'use strict'`. `[external]` Com ele, o construtor chamado sem `new` da semana 15 para de vazar para o `window`: `this` é `undefined` e `this.p = 1` lança `TypeError: Cannot set properties of undefined` (verificado no Node 22) ([[wiki/concepts/modo-estrito-javascript]]).
+
+## No JavaScript Ninja, semana 16, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], o `Person(name, lastName, age)` do desafio 15: com `new`, objeto novo; sem `new`, "a mesma coisa que eu utilizar window.name, window.lastName, window.age". Com `'use strict'`, a primeira atribuição falha porque `this` é `undefined`. `[external]` É `TypeError: Cannot set properties of undefined (setting 'name')` no Chrome atual; `class` já lança sem `new` mesmo sem a diretiva ([[wiki/concepts/modo-estrito-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: new Object, construtor próprio com this.prop1/prop2, construtor sem new vaza para o window
+- [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: use strict faz o construtor sem new lançar TypeError
+- [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: JavaScript Ninja, semana 16, vídeo 02: Person sem new vaza para window; com use strict lança TypeError

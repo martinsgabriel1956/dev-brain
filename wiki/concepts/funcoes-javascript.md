@@ -3,8 +3,8 @@ type: concept
 title: "Funções em JavaScript"
 aliases: ["função", "function", "arrow function", "função anônima", "callback", "argumento", "parâmetro", "return"]
 date_created: 2026-11-16
-date_updated: 2026-11-30
-source_count: 37
+date_updated: 2026-12-01
+source_count: 38
 tags: [javascript, funcoes, arrow-function, callback, lang-dynamic]
 skill: tech-mentor-frontend
 status: stub
@@ -153,6 +153,10 @@ Em [[wiki/sources/javascript-ninja-o-objeto-this]], a mesma função muda de pap
 
 Em [[wiki/sources/javascript-ninja-objeto-arguments]], toda função recebe um `arguments` implícito com "todos os argumentos passados para a função", declarados ou não. Parâmetro sem argumento correspondente vale `undefined` ([[wiki/concepts/arguments-javascript]]).
 
+## No JavaScript Ninja, semana 16, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], `myFunction(a, a, b)` com `(1, 2, 3)` ignora o primeiro `a` e devolve 5; com `'use strict'`, `SyntaxError: Duplicate parameter name not allowed in this context` ([[wiki/concepts/modo-estrito-javascript]]). `[external]` Arrow functions e funções com parâmetro padrão, rest ou desestruturação proíbem duplicados mesmo sem a diretiva.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-2-media-queries-formulario-javascript-ecoleta]]: registrar x executar, argumento, anônima, arrow, referência
@@ -192,3 +196,4 @@ Em [[wiki/sources/javascript-ninja-objeto-arguments]], toda função recebe um `
 - [[wiki/sources/javascript-ninja-saltos]]: JavaScript Ninja, semana 11, vídeo 02: return como salto, só dentro de função
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: a mesma função como função, método ou construtor
 - [[wiki/sources/javascript-ninja-objeto-arguments]]: JavaScript Ninja, semana 15, vídeo 03: arguments implícito; parâmetro sem argumento é undefined
+- [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: JavaScript Ninja, semana 16, vídeo 03: parâmetros duplicados; SyntaxError no modo estrito

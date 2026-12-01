@@ -3,8 +3,8 @@ type: concept
 title: "String"
 aliases: ["string", "cadeia de caracteres", "string internals", "strings imutáveis"]
 date_created: 2026-06-10
-date_updated: 2026-11-30
-source_count: 15
+date_updated: 2026-12-01
+source_count: 17
 tags: [strings, encoding, cs-fundamentals, imutabilidade, charset, utf-8, decode]
 skill: cs-fundamentals
 status: stable
@@ -122,6 +122,14 @@ Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], o `slice` de array. 
 
 Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], `reduce((a, b) => a + b)` sobre letras concatena o nome, e `reduceRight` o inverte. `[external]` Um inicial 0 vira texto: dá `'0Fernando'` (verificado).
 
+## No JavaScript Ninja, semana 16, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-string]], o objeto `String` com `'Fernando'`: `length`, `charAt`, `concat`, `indexOf`/`lastIndexOf`, `replace`, `slice` e `split` ([[wiki/concepts/metodos-de-string-javascript]]). `[external]` O `length` conta unidades UTF-16 (`'😀'.length` é 2, verificado no Node 22), o mesmo problema de "indexar por unidade" descrito acima para bytes.
+
+## No JavaScript Ninja, semana 16, vídeo 05 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], `substring`, `toLowerCase`/`toUpperCase` e a primeira letra maiúscula ([[wiki/concepts/metodos-de-string-javascript]]). `[external]` A caixa depende do idioma: `'ß'.toUpperCase()` vira `'SS'` e muda o tamanho (verificado no Node 22).
+
 ## Key Sources
 
 - [[wiki/sources/como-strings-realmente-funcionam]]
@@ -139,3 +147,5 @@ Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], `reduce((a, b)
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: toString de array e de objeto; conversão implícita
 - [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: String.prototype.slice existe, splice não
 - [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: reduce concatena strings
+- [[wiki/sources/javascript-ninja-objeto-string]]: JavaScript Ninja, semana 16, vídeo 04: métodos do objeto String; length em UTF-16
+- [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: JavaScript Ninja, semana 16, vídeo 05: substring e caixa alta/baixa

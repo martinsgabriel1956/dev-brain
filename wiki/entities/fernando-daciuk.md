@@ -3,8 +3,8 @@ type: entity
 title: "Fernando Daciuk"
 aliases: ["Daciuk", "da2k"]
 date_created: 2026-11-24
-date_updated: 2026-11-30
-source_count: 45
+date_updated: 2026-12-01
+source_count: 50
 tags: [pessoa, instrutor, javascript, educacao]
 skill: lang-dynamic
 status: stub
@@ -172,6 +172,26 @@ Em [[wiki/sources/javascript-ninja-o-objeto-this]], apresenta o `this` com `myOb
 
 Em [[wiki/sources/javascript-ninja-objeto-arguments]], mostra o `arguments` numa `myFunction` sem parâmetros e avisa para nunca usar "qualquer nome explícito de JavaScript" como nome de parâmetro. Fecha a semana 15 com o desafio.
 
+## Semana 16, vídeo 01
+
+Em [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]], apresenta o `'use strict'` com `name`, `myName` e `name2` numa IIFE e fixa a regra de usar a diretiva sempre dentro da IIFE, por causa de código de terceiros. Diz que o IE 8 já roda ES5 (o modo estrito só veio no IE 10).
+
+## Semana 16, vídeo 02
+
+Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], mostra o `with` com um objeto `obj.prop1.prop2.prop3` e retoma o construtor `Person` do desafio 15 para mostrar o `this` virando `undefined` com `'use strict'`.
+
+## Semana 16, vídeo 03
+
+Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], mostra `delete` em propriedade, variável e objeto, e propriedades e parâmetros duplicados. Lê a MDN para dizer que propriedade duplicada é erro no modo estrito e chama de "bug do Chrome" a falta do erro (`[external]` a regra caiu no ES2015).
+
+## Semana 16, vídeo 04
+
+Em [[wiki/sources/javascript-ninja-objeto-string]], apresenta o objeto `String` com o próprio nome (`'Fernando'` vira "Fernanda" e "Ferzando" no `replace`) e ensina o `split`/`join` para substituir todas as ocorrências.
+
+## Semana 16, vídeo 05
+
+Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], mostra `substring`, `toLowerCase`/`toUpperCase` e como deixar só a primeira letra de "fernando" maiúscula, chamando isso de "métodos encadeados". Fecha a semana 16 com o desafio.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis com `var` e os tipos de dados
@@ -219,3 +239,8 @@ Em [[wiki/sources/javascript-ninja-objeto-arguments]], mostra o `arguments` numa
 - [[wiki/sources/javascript-ninja-js-no-browser]]: semana 15, vídeo 01: JS no browser
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: semana 15, vídeo 02: o objeto this
 - [[wiki/sources/javascript-ninja-objeto-arguments]]: semana 15, vídeo 03: objeto arguments
+- [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: semana 16, vídeo 01: use strict
+- [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: semana 16, vídeo 02: with e this undefined
+- [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: semana 16, vídeo 03: delete, objetos e funções
+- [[wiki/sources/javascript-ninja-objeto-string]]: semana 16, vídeo 04: objeto String
+- [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: semana 16, vídeo 05: objeto String, parte 2

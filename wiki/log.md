@@ -17397,3 +17397,118 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 1. **"Acho que vai gerar um erro":** só em modo estrito; fora dele, o parâmetro `arguments` só esconde o objeto. Registrado na source, em arguments-javascript e em identificadores-javascript.
 2. **Rest parameter ausente:** a aula é ES5. Registrado em arguments-javascript e desestruturacao-javascript.
 3. **Semana 15 confirmada** pelo desafio lançado no fecho.
+
+## [2026-12-01] ingest | use strict: criação de variáveis sem o var (JavaScript Ninja, semana 16, vídeo 01)
+
+**Fonte:** [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]] (raw: `raw/javascript-ninja-use-strict-variaveis-sem-var.md`, limpo com text-cleaner a partir de `transcricoes/Javascript Ninja/01 - use strict - Criação de variáveis sem o "var".srt`). Vídeo em português, sem tradução. O diff palavra por palavra contra o SRT deixou só correções de legenda e as inserções `[você]`, `[que]` e `[use strict]`. A primeira passada tinha engolido palavras ("que", "eu", "ele", "você", "quem", "e", "sabia que") e trocado incertos ("parte"→versão, "Radio"→versão, "te viu"→não viu, "magia"→mágica); tudo voltou ao literal.
+
+**Skill:** lang-dynamic (sem arquivo de referência para modo estrito; o *strict mode* de typescript-core é a flag do tsc). Precisões `[external]` com demos no Node 22.23 via `vm.runInNewContext`: global implícita × `ReferenceError`; diretiva fora da primeira posição ignorada; `with` e `delete x` dão `SyntaxError`; `eval` isolado; `this` solto `undefined`; construtor sem `new` dá `TypeError`; `Object.freeze` com escrita dá `TypeError`; parâmetro duplicado e octal `010` dão `SyntaxError`.
+
+**Criados:** [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]], [[wiki/concepts/modo-estrito-javascript]].
+
+**Tocadas (14 existentes):**
+- **Entities:** javascript-ninja (Semana 16), fernando-daciuk, javascript.
+- **Concepts:** escopo-javascript, poluicao-do-escopo-global, iife, var-let-const, ecmascript, this-javascript, arguments-javascript, identificadores-javascript, funcao-construtora-javascript, pitfalls-de-linguagem.
+- **Também:** sources/javascript-ninja-objeto-arguments (aponta para este vídeo como o seguinte), index.md e log.md.
+
+**Correções de ASR:** "na índia"→Ninja; "da Silva"→Daciuk (3×); "e uso esse tal que usa esse tweet"→use strict, esse tal de use strict; "daí com uma escolha de 5 Way como script"→do ECMAScript 5. O ECMAScript; "Java Script"→JavaScript; "script"/"escolhido"→ECMAScript; "com este tipo de metros"→que tipo de métodos; "grupo de cinco"/"equipe de cinco"/"meus filhos de cinco"/"com escrever de cinco"/"script de cinco"→ECMAScript 5; "meus filhos de três"/"escolha dos três"→ECMAScript 3; "dia 8"→IE 8; "um deles mais moderno Estado e oito"→um dos IEs mais modernos, IE 8; "metros"→métodos; "iOS e Swift"/"uso e sei"/"uso suíte"/"uso histórico"/"existente"/"existe"/"da Intel"→use strict; "Evaldo e Wi-Fi"→eval e with; "Tem uma ideia"/"na indexa"→Tenho um index/no index; "meio de JS"→main.js; "Brasil"/"Bráulio"→browser; "baile"→body; "incerta"→inserida; "f"/"e e f"/"FIA"/"fila"/"F"→IIFE; "anime"/"game"/"meme"→name; "meme 2"/"nem me 2"→name2; "mínimo"/"menino"/"minha menino"/"May Need"→myName; "Fotolog"/"apontou logo"/"pontuou"/"Conselho logo"/"conselho logo"→console.log; "Is Not Found"/"is not funny"→is not defined; "vai"/"barulho"/"baixo"→var; "referência erro"/"cargo referência"/"refrão"→ReferenceError; "vai faltar"→sem o var; "uma inimizade diferente"→myName is not defined; "historinha suingue"→stringzinha, string; "escrito"→script; "atual função"→tua função; "inscrever"/"resolveu"→escreveu/resolver; "vara"→var; "variado"→variável; "hora"→fora; "em baixo"→embaixo.
+
+**Ambíguos (literais no raw):** "não deveria usar mais íntima e conhecer"; "quem te viu"; "como a Radio antiga"; "vou subir os servidores que completam"; "foi aqui"; "esse é outro, fiquei por causa"; "O quem inseriu foi até que isso foi até o meio dia"; "Alice completou Baltar"; "o que isso tem de diferente, bom"; "A ti ti ti ti lança"; "declara com valentia"; "aquilo tudo leva a nada como var"; "nem mesmo a Tiffany está"; "o bom líquido use strict"; "escopo estrito, mas tem escopo restrito"; "o myName falha"; "eu mais nem menos nada de dentro da função pública"; "mostrar o eu"; "no escopo de você"; "do meu estúdio script"; "se eu sabia que".
+
+**Notas:**
+1. **Numeração:** "após fazer a revisão do desafio da semana 15" situa o vídeo na semana 16.
+2. **IE 8 × ES5:** a aula diz que o IE 8 já roda ES5; o modo estrito só existe a partir do IE 10. Registrado na source, em modo-estrito-javascript e em ecmascript.
+3. **Concatenação:** o argumento "não usar no global por causa de terceiros" é o problema de concatenar scripts; registrado em iife e modo-estrito-javascript.
+4. **Ecos da semana 15:** this solto, construtor sem `new` e parâmetro `arguments` mudam com a diretiva; registrado em this-javascript, funcao-construtora-javascript e arguments-javascript.
+
+## [2026-12-01] ingest | use strict: uso do with e global this === undefined (JavaScript Ninja, semana 16, vídeo 02)
+
+**Fonte:** [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]] (raw: `raw/javascript-ninja-use-strict-with-e-this-undefined.md`, limpo com text-cleaner a partir de `transcricoes/Javascript Ninja/02 - use strict - uso do with e global this === undefined.srt`). Vídeo em português, sem tradução. O diff palavra por palavra contra o SRT deixou só correções de legenda e as inserções `[ser]`, `[o]` (2×), `[e age]`, `[new]`, `[no]` e `[a]`. A primeira passada tinha engolido um "em", inserido "a"/"o" sem colchete, colocado um "de" a mais e trocado "Ponto 3" por `.prop31`; tudo corrigido.
+
+**Skill:** lang-dynamic (sem arquivo de referência para `with` nem modo estrito). Precisões `[external]` com demos no Node 22.23 via `vm.runInNewContext`: `with (obj.prop1.prop2.prop3)` lê `31,32,33`; `with ({})` lê o `x` de fora e `with ({ x })` lê a propriedade; `var y` dentro de `with ({})` cria `y` fora; `this === undefined` é `false` sem diretiva e `true` com ela; `Person` sem `new` cria `name` global, com a diretiva lança `TypeError: Cannot set properties of undefined (setting 'name')`; `f.call(5)` estrito devolve `5`.
+
+**Criados:** [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], [[wiki/concepts/with-javascript]].
+
+**Tocadas (13 existentes):**
+- **Entities:** javascript-ninja (Semana 16), fernando-daciuk, javascript.
+- **Concepts:** modo-estrito-javascript, this-javascript, funcao-construtora-javascript, poluicao-do-escopo-global, escopo-javascript, objetos-javascript, window-e-bom, desestruturacao-javascript, pitfalls-de-linguagem.
+- **Também:** sources/javascript-ninja-use-strict-variaveis-sem-var (aponta para este vídeo), index.md e log.md.
+
+**Correções de ASR:** "da Silva"→Daciuk (2×); "e isso tudo"/"ISIS"/"sua equipe"/"diretivo e uso District"/"usa"/"eu uso e sei que"/"uso histórico"→use strict; "Street"→strict; "IP"/"IFE"/"infeliz"/"wi fi"/"Wi"/"Wi-Fi"→with; "objeto"/"bilhete"→obj; "o tio"/"proprio"/"próprio um"→prop1; "próprio 2"/"Pop 2"→prop2; "próprio 3"/"POP3"/"portas"/"top 3"→prop3; "próprio 3 1"/"3 1"→prop31; "3 2"→prop32; "próprio 3 3"/"33"/"3 3"→prop33; "venceu o Big Jato é"→vai ser objeto e; "logo"/"conselho logo"/"conselho apontou logo"/"pontual"/"pronto logo"→console.log/log; "Brasil"→browser; "entornar"→retornar; "sintaxe"→SyntaxError; "equipe de 5"→ECMAScript 5; "dança"→lança; "diz"/"disse"/"eu disse"/"eu dizer"→this/o this; "definitivo"/"default"/"um default"/"ela define"→undefined/é undefined; "Windows"→window; "consultor"→construtor; "pessoal"/"pessoas"→Person; "nem me lesionei me"/"nem me lesionei e aí"→name, lastName [e age]/name, lastName e age; "nem me"→name; "ID"→age; "mil"/"rio"/"uniu"→new; "achar"→chamar; "distanciando"→instanciando; "campo global"→escopo global; "aceitar"→setar; "ponto nem me indo ao ponto do leste nem indo ao ponto de"→name, window.lastName, window.age; "boa"→bom, a; "porque"→por que (pergunta); "mais"→mas.
+
+**Ambíguos (literais no raw):** "a declaração de Baghdadi seu estado"; "quem te nem viu ainda"; "o que é bom"; "3 1 3 2 4 3 2 3 3 3 3"; "O mover primeiro"; "esse cara está mais competitivo"; "vão pensar que são as três e aqui"; "O chamado salto proferido aqui pra você"; "vai dizendo que de molde. O código não pode ser incluído com um estreitamento"; "o with aqui é o estritamente do JavaScript"; "lembra do time do último desafio"; "em João Pessoa"; "a gente colocou um ponto que colocou aqui"; "nem me leve nem cliente"; "o próximo como uma função da física"; "um empréstimo"; "ou não, pois estão sendo objeto"; "A função retornando eu faria a função peça"; "dá que eu tenha a propriedade de 30"; "e que name parece nem"; "nem é porque"; "quem tinha carrega a tela"; "o cinema" (3×); "a partir cima"; "o preço"; "deixando frente"; "dizer o desenvolvimento lindo"; "o que ele entende alguns problemas de acontecer".
+
+**Notas:**
+1. **"with diminui o tamanho de um objeto":** impreciso; ele muda a cadeia de escopo, não o objeto. Registrado na source e em with-javascript.
+2. **"No escopo global":** a aula atrela o `this` undefined a funções no escopo global; a regra é da forma da chamada. Registrado em this-javascript e modo-estrito-javascript.
+3. **Erro do construtor:** é `TypeError`, não `ReferenceError`. Registrado em funcao-construtora-javascript.
+
+## [2026-12-01] ingest | use strict: o operador delete, objetos e funções (JavaScript Ninja, semana 16, vídeo 03)
+
+**Fonte:** [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]] (raw: `raw/javascript-ninja-use-strict-delete-objetos-e-funcoes.md`, limpo com text-cleaner a partir de `transcricoes/Javascript Ninja/03 - use strict - o operador delete, objetos e funções.srt`). Vídeo em português, sem tradução. O diff palavra por palavra contra o SRT deixou só correções de legenda e as inserções `[você]`, `[o que]`, `[o]` e `[a gente]`. A primeira passada tinha trocado "lançou"→lança (2×), "avaliada"→avaliado, "delete"→deleta, o gênero de "a segunda/a própria", "mudada"→mudado e "quem"→que, engolido um "e" e inserido um "a" sem colchete; tudo voltou ao literal.
+
+**Skill:** lang-dynamic (sem arquivo de referência para `delete` nem modo estrito). Precisões `[external]` com demos no Node 22.23 via `vm.runInNewContext`: `delete obj.prop1` dá `true`; `delete myVar` dá `false` e mantém 2; no estrito, `delete myVar` e `delete obj` dão `SyntaxError: Delete of an unqualified identifier in strict mode`; `delete Object.prototype`/`[].length` dão `false` no normal e `TypeError` no estrito; global implícita é apagável; literal com `prop1` duplicado não dá erro no estrito (ES2015); `(a, a, b)` com `(1, 2, 3)` dá 5 e `SyntaxError: Duplicate parameter name not allowed in this context` no estrito; `delete arr[1]` deixa buraco; `delete` de herdada dá `true` e mantém o valor.
+
+**Criados:** [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], [[wiki/concepts/operador-delete-javascript]].
+
+**Tocadas (13 existentes):**
+- **Entities:** javascript-ninja (Semana 16), fernando-daciuk, javascript.
+- **Concepts:** modo-estrito-javascript, objetos-javascript, funcoes-javascript, var-let-const, operadores-unarios-javascript, gerenciamento-de-memoria, poluicao-do-escopo-global, pitfalls-de-linguagem.
+- **Sources:** javascript-ninja-use-strict-with-e-this-undefined (aponta para este vídeo), javascript-ninja-criacao-de-objetos (liga ao novo conceito de delete).
+- **Também:** index.md e log.md.
+
+**Correções de ASR:** "da Silva"→Daciuk; "diretiva e"→diretiva use strict; "White"→with; "disse"→this; "diferente"→undefined; "de elite"/"demitiu"/"de lixo"/"delito" (2×)/"modelo restrito de elite"→delete/modo estrito, o delete; "próprio um apelido dois"/"propio P2"→prop1, prop2; "três"→3; "própria"/"próprio"/"a própria"→prop1; "próprio dono"→prop2; "próprio Trey"/"a própria Teresa"→prop3; "próprio 2"→prop2; "duas propio um"→duas prop1; "a segunda própria"→a segunda prop1; "sobre escrever"→sobrescrever; "um valor"/"uma vara"→myVar; "variada"/"variado"→variável; "vai"→var; "tornar falso"/"se torna falso"→retornar/retorna false; "falso"/"falsa"/"Fauci"→false; "tu"→true; "em seu"→sem o; "iOS e suíte"/"switch"/"iOS eu sei que"/"iOS é citado"/"iOS e Switch"/"iOS e Swift"→use strict; "bilhete"→obj; "conselho logo"/"conselho fotolog"/"logo"→console.log/log; "banco"→bug; "e objetos literais"→em objetos literais; "confusões"→com funções; "estão basicamente"→então, basicamente; "ou ali"→a, a e; "cedo"→b; "meu iPhone"→myFunction; "apps"→a; "que um"→a; "ou algum"→o a com; "Video"→vídeo.
+
+**Ambíguos (literais no raw):** "olhando undefined"; "Quem te viu algum, algumas horas atrás"; "Ele, basicamente, outro"; "ou com sucesso"; "mas var"; "aumentando a propriedade"; "Ele só retorna e então delitos"; "ele inventou a propriedade do Estado"; "as propriedades do evento"; "um pouquinho"; "Seus filhos dessa forma"; "ele não estava onde eu estava"; "É um esquema só para se saber, guardando documentação"; "qual o próprio cinema"; "para a Band"; "um bandido, um bandido no Firefox"; "como esquisitices"; "algum blogueiro também do Chrome"; "não, não devem ter nome diferente"; "retornar para 25"; "sem usar o use strict"; "um eu pra gente"; "no ano na função [...] mas Timóteo esse tipo no chão"; "Comparando minha função"; "sobre, digamos".
+
+**Notas:**
+1. **Propriedade duplicada não é bug do Chrome:** o ES2015 removeu a restrição; a MDN lida na aula descrevia o ES5. Registrado na source, em modo-estrito-javascript, objetos-javascript e pitfalls-de-linguagem.
+2. **`delete` de variável é `SyntaxError`** (análise), não erro "se não puder deletar" em execução; o `TypeError` é para propriedade não configurável. Registrado em operador-delete-javascript.
+3. **"Deletar o objeto inteiro"** é o mesmo caso de `delete myVar`. Registrado na source e em gerenciamento-de-memoria.
+
+## [2026-12-01] ingest | Objeto String (JavaScript Ninja, semana 16, vídeo 04)
+
+**Fonte:** [[wiki/sources/javascript-ninja-objeto-string]] (raw: `raw/javascript-ninja-objeto-string.md`, limpo com text-cleaner a partir de `transcricoes/Javascript Ninja/04 - Objeto String.srt`). Vídeo em português, sem tradução. O diff palavra por palavra contra o SRT (ignorando colchetes) deixou só correções de legenda e as inserções `[String]` (2×), `[length]`, `[a]` (2×), `[do]`/`[no]` Array, `[é o]`, `[que]`, `[por]`, `[a gente]`. A primeira passada tinha engolido "se", "desse", "de", "ao", "ela", "é" e um "o", trocado tempos e gêneros ("recebeu", "substituiu", "modificada", "vá", "daqueles", "na"), reescrito "ou passar" e "Vai, se lembra", e inserido um "replace" onde a fala diz "ponto"; tudo voltou ao literal.
+
+**Skill:** lang-dynamic (sem arquivo de referência para métodos de String). Precisões `[external]` com demos no Node 22.23: `length` 8; `charAt(0)` e `[0]` dão `'F'`; `charAt(20)` dá `''` e `[20]` dá `undefined`; `concat(2, 3)` dá `'Fernando23'` e a original fica; `indexOf('o')` 7, `('z')` -1, `('n')` 3, `('n', 4)` 5, `('ando')` 4, `('anda')` -1; `lastIndexOf('n')` 5; `replace('o','a')` "Fernanda", `replace('n','z')` "Ferzando"; `replaceAll` e `/n/g` "Ferzazdo"; `slice(3)` "nando", `slice(3, 6)` "nan", `slice(-3)` "ndo", `substring(6, 3)` "nan"; `split()` `['Fernando']`, `split('n')` `['Fer','a','do']`; `split('n').join('z')` "Ferzazdo"; `'😀'.length` 2; `replace('n', '$&$&')` "Fernnando"; escrita em índice no modo estrito dá `TypeError`; `includes` e `at(-1)`.
+
+**Criados:** [[wiki/sources/javascript-ninja-objeto-string]], [[wiki/concepts/metodos-de-string-javascript]].
+
+**Tocadas (12 existentes):**
+- **Entities:** javascript-ninja (Semana 16), fernando-daciuk, javascript.
+- **Concepts:** string, wrapper-objects-javascript, tipos-primitivos-javascript, imutabilidade, metodos-de-array-javascript, regex-expressao-regular, prototipos-javascript, unicode.
+- **Sources:** javascript-ninja-use-strict-delete-objetos-e-funcoes (aponta para este vídeo).
+- **Também:** index.md e log.md.
+
+**Correções de ASR:** "Rei"/"Harry"/"Larry"/"Arrelia"/"Rui"/"ar Rei"/"é rei"→Array/array; "raiz"→arrays (nos arrays); "objeto objeto"→objeto Object; "própria lei"→propriedade length; "lei"/"lixo"/"ponto lei"/"lay off"→length/.length; "Brasil"→browser; "mais tenho a"/"mais suingue"→minha string; "mistura"/"historinha(s)"/"esfinge"/"suíte"/"extinguido"/"singular"/"estrovenga"/"etapa"/"missiva"/"missão"→string(s); "daquele suingue específico"→daquela string específica; "o estilingue eu"→a string é; "uniu isso sim"→new String; "objecto"→objeto; "ET"/"tirar et"/"chá"→charAt; "cara até"→caractere; "anotação Rei"/"e diarreia"→notação array/de array; "será"→se for; "com Cat"/"com Kate"/"ponto com Cat"→concat/.concat; "audacioso"→o Daciuk; "concatenar mais"→concatena, mas; "Index of"/"indexador"→indexOf; "um lance que só"→o lastIndexOf; "ou" (letra)→o; "tapa"→tá; "replay (se)"/"replays"/"latino replays ponto replay"→replace/replaces/replace .replace; "eu fico feliz dando a"→Ferzando; "diz" (método)/"os slides"→slice; "arrisca quem te"→arrays, que; "Espírito"/"explica"/"ex-político"/"ponto explica"/"ponto explicou"/"explico"→split/.split; "se no Harry"→ela num array; "Enem"→n; "fé a dor"→Fer, a, do; "queria"→cria; "John"→join; "Zé"→z; "porque"→por que (pergunta); "pára"→para.
+
+**Ambíguos (literais no raw):** "Isso é, bom"; "no México"; "estão de fato"; "o Chico Fernando"; "Agora eu tenho mais sei"; "faz o ópera aqui nesse cara com o bisturi"; "pegar para a verdade lá dentro"; "o Ney fino"; "o livro que a gente vai utilizar"; "Fernando Pinto tinha diesel"; "um amigo aí"; "eu poder espelhar"; "Ele vai trazer, ué"; "um índice que não incide"; "feira porque la"; "Seu uso foi"; "India que sofrem desvio também dá Lusa"; "viu que ele pegou muita gente"; "no caso do Davi tinha"; "a partir do 22 ou 23"; "fé ponto"; "isso tinha que se perguntar aqui sobre quando"; "ele começa no 24"; "colocar à venda"; "como diz a raiz"; "fui o ponto"; "trocar todos os outros [...] trocar o ovo por ele"; "Eu falei, se ele fala"; "troca o pelo ato de trocar o n"; "e bota"; "para o próximo Metro visuais"; "que o amigo Fernando"; "quero começar no 22"; "saudando Aline"; "a partir do 23"; "Na transição só o n, n, aquilo"; "o próximo link, que é o que ele, o"; "no ensino D"; "do 23 até o 26"; "nova sintaxe"; "essa minha língua"; "para muito frio"; "só se Bruno ele"; "tal de áudio"; "O prazo é um parâmetro"; "o principal altar"; "um novo mandou, um novo Rita"; "nem chamar o RR"; "um método idiota"; "o array fé"; "Domenico"; "Fiz um treino de hoje"; "Wayne"/"Wayne Z"; "defende Fernanda filha de André"; "um símbolo aparente"; "não ele"; "uso de homem"; "métodos de beleza".
+
+**Notas:**
+1. **Numeração:** o arquivo é `04` e vem logo depois dos três vídeos de use strict, sem revisão de desafio no início; tratado como semana 16, vídeo 04. Não há `05` na pasta; o próximo é `06 - Objeto String - parte 2`.
+2. **Imutabilidade:** a aula diz que `concat` é "a única coisa que ele não modifica"; nenhum método de string modifica. Registrado na source, em imutabilidade e metodos-de-string-javascript.
+3. **`replaceAll`:** o truque `split`/`join` é da era ES5; registrado em regex-expressao-regular e metodos-de-string-javascript.
+4. **`length` em UTF-16:** registrado em unicode e string.
+
+## [2026-12-01] ingest | Objeto String, parte 2 (JavaScript Ninja, semana 16, vídeo 05)
+
+**Fonte:** [[wiki/sources/javascript-ninja-objeto-string-parte-2]] (raw: `raw/javascript-ninja-objeto-string-parte-2.md`, limpo com text-cleaner a partir de `transcricoes/Javascript Ninja/05 - Objeto String - parte 2.srt`). Vídeo em português, sem tradução. O diff palavra por palavra contra o SRT (ignorando colchetes) deixou só correções de legenda e as inserções `[vê]` e `[que a]`. A primeira passada tinha engolido dois "que" e um "de" e trocado "faz"→fazem e "baixá-la"→baixá-lo; tudo voltou ao literal.
+
+**Skill:** lang-dynamic (sem arquivo de referência para métodos de String). Precisões `[external]` com demos no Node 22.23: `substring(2, 5)` e `slice(2, 5)` dão "rna"; `substring(3)` "nando"; `substring(6, 2)` "rnan" e `slice(6, 2)` ""; `substring(-3)` "Fernando" e `slice(-3)` "ndo"; `substring(2, -1)` "Fe"; `toLowerCase`/`toUpperCase` não mudam a original; `fer[0].toUpperCase() + fer.slice(1)` dá "Fernando"; `'ß'.toUpperCase()` "SS"; `'i'.toLocaleUpperCase('tr')` "İ"; capitalizar várias palavras com `split`/`map`/`join`.
+
+**Criados:** [[wiki/sources/javascript-ninja-objeto-string-parte-2]], [[wiki/concepts/encadeamento-de-metodos]].
+
+**Tocadas (11 existentes):**
+- **Entities:** javascript-ninja (Semana 16), fernando-daciuk, javascript.
+- **Concepts:** metodos-de-string-javascript, string, imutabilidade, metodos-de-array-javascript, builder-pattern, unicode.
+- **Sources:** javascript-ninja-objeto-string (aponta para este vídeo; corrige a nota do arquivo `06`), javascript-ninja-arrays-map-e-filter (liga ao novo conceito de encadeamento).
+- **Também:** index.md e log.md.
+
+**Correções de ASR:** "os jovens que já"→JavaScript Ninja; "da Silva que"→Daciuk, e; "juntar"→string; "sabe"/"subissem"/"Bisping"/"sobrinho"/"substituindo"→substring; "Islã"→slice; "Index off"→indexOf; "título ok"/"ponto tu lá ok"→toLowerCase/.toLowerCase; "Ministro"→mim o; "mistura"/"esfinge"/"historinha"→string; "fé"/"Fed"→fer; "vai meu Fed"→var fer; "avariado fé"→a variável fer; "il"→o; "encalhados"/"cadeado"/"um cadeado"→encadeados/encadeado; "charrete"→charAt; "Metro"→método; "porque"→por que (pergunta).
+
+**Ambíguos (literais no raw):** "o que faz o método de?"; "o mesmo que vai estar lá"; "minha variável fui"/"fui, fui ponto"; "tirar o fundo do meu peso 2 até o 5"; "do meu misto"; "pontos em três"; "o bichinho"; "8, 7, 6, que é o n, 6, 5, 4, 3, 2, 2"; "pegar no final por início"; "o Tinder que sofre o indexOf"; "O professor"; "o show lá"; "o título é atribuído novamente"; "Lá, o que é isso?"; "um método porque é isso"; "Ele é muito eficaz, tinha o principal também"; "esse ponto zero"; "mil fera"; "mais time"; "dar um tiro nele"; "o fer pouco usuais"; "vai ao volante"; "eu só fui chamado"; "como eu tive na última aula"; "o método disse ela"; "me disse"; "já está no 29"; "mandei email pra mim"; "Crio uma xingando ou comentando seu poder quartinho"; "Pode te comentá-la".
+
+**Notas:**
+1. **Renomeação:** o arquivo `06 - Objeto String - parte 2` da ingestão anterior agora é `05`; a nota na source do vídeo 04 foi corrigida (a entrada de log anterior fica como registro).
+2. **substring × slice:** a aula diz que a inversão é a única diferença; negativos também diferem. Registrado na source e em metodos-de-string-javascript.
+3. **Semana 16 confirmada** pelo desafio lançado no fecho.
