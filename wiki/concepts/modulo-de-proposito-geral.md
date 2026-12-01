@@ -4,7 +4,7 @@ title: "Módulo de Propósito Geral (Um Tanto de Uso Geral)"
 aliases: ["somewhat general-purpose", "um tanto de uso geral", "general-purpose module", "módulo de uso geral", "generalidade moderada", "empurrar especialização para cima", "push specialization up", "push specialization down"]
 date_created: 2026-11-26
 date_updated: 2026-12-01
-source_count: 5
+source_count: 6
 tags: [design, ousterhout, general-purpose, especializacao, api-design, modulo-profundo]
 skill: tech-mentor-backend
 status: draft
@@ -69,6 +69,10 @@ A separação vale dentro de cada mecanismo. A classe de texto é geral para tex
 
 [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] (9.4) transforma o princípio em regra de agrupamento: um módulo com mecanismo geral oferece só esse mecanismo, e o código que o especializa vai para o módulo do propósito. O exemplo é o editor do cap. 6. O quadro **Mistura de Específico com Geral** sai na 9.5 da tradução. A 9.5 também mostra o ganho lateral: a classe `Position`, criada ao separar cursor e seleção, foi reaproveitada em outras partes do projeto. Ver [[wiki/concepts/juntar-ou-separar]].
 
+## Cap. 11: "uso mais geral" como critério de comparação (2026-12-01)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] põe a generalidade entre os fatores para comparar alternativas de interface, ao lado de simplicidade e eficiência, abaixo da facilidade de uso para quem chama. A classe de texto volta com três candidatas; a de um caractere por vez é descartada pelos laços que impõe ao chamador e pela lentidão de uma chamada por caractere, o mesmo limite da 6.5. Ver [[wiki/concepts/projetar-duas-vezes]].
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]]: texto do cap. 6 em primeira mão: definição, editor, três perguntas, para cima e para baixo, `History`
@@ -76,3 +80,4 @@ A separação vale dentro de cada mecanismo. A classe de texto é geral para tex
 - [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]] — drivers e classe de texto retomados (7.2 e 7.4)
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — 8.3: o `backspace` como contraexemplo de puxar para baixo; especialização sobe, complexidade desce
 - [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — 9.4: regra de separar o geral do específico; quadro Mistura de Específico com Geral; `Position`
+- [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] — a classe de texto comparada em três interfaces; uso geral como um dos fatores de comparação

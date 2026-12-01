@@ -56,7 +56,7 @@ Ingestão do livro inteiro (22 capítulos), lido diretamente do epub original (n
 **Confidence:** alta.
 
 **Claim:** "Projetar duas vezes" (design it twice) — considerar ao menos duas alternativas radicalmente diferentes antes de escolher uma interface ou implementação — produz designs melhores mesmo quando a primeira ideia parece obviamente correta, e o hábito de nunca considerar uma segunda alternativa é uma armadilha comum de pessoas muito inteligentes.
-**Evidence:** Cap. 11. Exemplo recorrente do livro (classe de texto de editor): comparar interface line-oriented, character-oriented e range-oriented explicitamente lado a lado leva a identificar os defeitos de cada uma e chegar à terceira, superior. O autor estima que o exercício raramente custa mais que 1–2 horas para uma classe pequena.
+**Evidence:** Cap. 11. Exemplo recorrente do livro (classe de texto de editor): comparar interface line-oriented, character-oriented e range-oriented explicitamente lado a lado leva a identificar os defeitos de cada uma e chegar à terceira, superior. O autor estima que o exercício raramente custa mais que 1–2 horas para uma classe pequena. *O texto do cap. 11 ([[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]]) confere: "talvez você não precise de mais do que uma ou duas horas". Acrescenta os fatores de comparação (facilidade de uso para quem chama acima de simplicidade, generalidade e eficiência), o sinal de alerta que leva à API por intervalos, as implementações candidatas (lista de linhas, blocos fixos, *gap buffer*) e o efeito no aprendizado do designer. Ver [[wiki/concepts/projetar-duas-vezes]].*
 **Confidence:** alta.
 
 **Claim:** Comentários não são um "mal necessário" (discordância explícita de *Clean Code*) — são a única forma de capturar a parte informal de uma abstração (o que não pode ser expresso em código), e por isso são fundamentais, não um sintoma de fracasso de design.
@@ -130,6 +130,7 @@ O capítulo 1 e a seção 1.1 também existem como tradução do usuário, compa
 - Cap. 8: [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]], com [[wiki/concepts/puxar-complexidade-para-baixo]], a classe de texto por caracteres, [[wiki/concepts/parametro-de-configuracao]] e os limites da 8.3
 - Cap. 9: [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]], com [[wiki/concepts/juntar-ou-separar]], cursor e seleção, a classe de *logging*, a Figura 9.3, [[wiki/concepts/metodos-siameses]] e a resposta a *Clean Code*
 - Cap. 10: [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]], com [[wiki/concepts/definir-erros-para-fora-da-existencia]], [[wiki/concepts/mascaramento-de-excecoes]], [[wiki/concepts/agregacao-de-excecoes]], o `unset` do Tcl, Unix vs. Windows, `substring`, NFS, RAMCloud e `ckalloc`
+- Cap. 11: [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]], com [[wiki/concepts/projetar-duas-vezes]], a classe de texto em três interfaces, implementações candidatas e o aparte sobre pessoas inteligentes
 
 ## Open Questions
 
