@@ -3,8 +3,8 @@ type: entity
 title: "MDN Web Docs"
 aliases: ["MDN", "Mozilla Developer Network", "MDN da Firefox", "developer.mozilla.org"]
 date_created: 2026-11-16
-date_updated: 2026-11-24
-source_count: 4
+date_updated: 2026-12-01
+source_count: 7
 tags: [documentacao, web, html, css, javascript, referencia, mozilla]
 skill: tech-mentor-frontend
 status: stub
@@ -24,3 +24,6 @@ Em [[wiki/sources/javascript-ninja-estrutura-lexica]], [[wiki/entities/fernando-
 - [[wiki/sources/frontpush-seletores-css-filho-irmao-atributo-nth-child-pseudo-elements]]: lista de seletores ("MDN Firefox") e o recado de "sempre estar perto da documentação"
 - [[wiki/sources/frontpush-conclusao-modulo-css-estilo-layout-animacao-documentacao]]: "seletores na MDN" como caminho para tirar dúvida
 - [[wiki/sources/javascript-ninja-estrutura-lexica]]: JavaScript Ninja, semana 2, vídeo 03: lista de palavras reservadas
+- [[wiki/sources/javascript-ninja-outros-simbolos-regex]]: JavaScript Ninja, semana 19, vídeo 01: referência das precisões sobre âncoras, `?` preguiçoso, `(?:)` e `\k<nome>` (Assertions, Quantifiers, Groups and backreferences)
+- [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]]: JavaScript Ninja, semana 19, vídeo 02: referência das precisões sobre `match`, `search`, `split`, `matchAll` e `replaceAll`
+- [[wiki/sources/javascript-ninja-objeto-regexp]]: JavaScript Ninja, semana 19, vídeo 03: referência das precisões sobre `RegExp`, `test`, `exec`, `lastIndex` e escapes de string

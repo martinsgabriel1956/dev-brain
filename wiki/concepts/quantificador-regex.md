@@ -4,7 +4,7 @@ title: "Quantificador (regex)"
 aliases: ["quantifier", "quantificador", "repetidor (regex)", "repetidores", "intervalo regex", "{n,m}", "guloso", "greedy", "lazy"]
 date_created: 2026-12-01
 date_updated: 2026-12-01
-source_count: 2
+source_count: 3
 tags: [regex, quantificador, javascript, cs-fundamentals]
 skill: cs-fundamentals
 status: draft
@@ -44,7 +44,12 @@ Em [[wiki/sources/javascript-ninja-regex-negacao]], os quantificadores aparecem 
 
 Em [[wiki/sources/javascript-ninja-regex-repetidores]], os outros repetidores: `{n,}` ("intervalo aberto", "n ou mais vezes"), `{n}` ("sem a vírgula", exatamente), `?` ("zero ou uma ocorrência"), `+` ("uma ou mais") e `*` ("zero ou mais"); "sempre os caracteres repetidores vão estar relacionados ao item anterior". `\w+` casa palavras; `https?` deixa o s opcional; `(\.\w+)?` deixa um grupo inteiro opcional. `[external]` `{n}` não isola o número (`\d{4}` casa `1234` em `123456`; use `\b`); `{0,}`/`*` casam vazio (verificado no Node 22).
 
+## No JavaScript Ninja, semana 19, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-outros-simbolos-regex]], "o caractere de interrogação, ele tem dois usos": depois de um caractere, "um ou zero"; "após [...] um repetidor", repetição "não gulosa". A regex de tags gulosa vai do `<h1>` até "o último sinal de menor do footer"; com `.*?` faz o match "com o mínimo de caracteres necessários"; a lista negada (`[^<]*`) é a alternativa. `[external]` `+?`, `??` e `{n,m}?` também existem; na demo, `.*?` e `[^<]*` dão o mesmo resultado (verificado).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-regex-negacao]]: JavaScript Ninja, semana 18, vídeo 02: repetidores; intervalo {n,m}
 - [[wiki/sources/javascript-ninja-regex-repetidores]]: JavaScript Ninja, semana 18, vídeo 03: {n,}, {n}, ?, +, * e exemplos
+- [[wiki/sources/javascript-ninja-outros-simbolos-regex]]: JavaScript Ninja, semana 19, vídeo 01: ? opcional e não guloso; guloso × lista negada

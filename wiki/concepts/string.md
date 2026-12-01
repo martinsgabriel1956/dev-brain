@@ -4,7 +4,7 @@ title: "String"
 aliases: ["string", "cadeia de caracteres", "string internals", "strings imutáveis"]
 date_created: 2026-06-10
 date_updated: 2026-12-01
-source_count: 18
+source_count: 19
 tags: [strings, encoding, cs-fundamentals, imutabilidade, charset, utf-8, decode]
 skill: cs-fundamentals
 status: stable
@@ -134,6 +134,10 @@ Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], `substring`, `toLowe
 
 Em [[wiki/sources/javascript-ninja-regex-parte-1]], as expressões regulares "servem basicamente para manipular strings": substituir e extrair partes com menos código que loops ([[wiki/concepts/regex-expressao-regular]]).
 
+## No JavaScript Ninja, semana 19, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-regexp]], aspas dentro da string: "o ideal mesmo é você utilizar simples, e dentro [...] as aspas duplas quando necessário"; quando a aspa é a mesma do delimitador, `\'`. E a string como embalagem do padrão de `new RegExp`, que exige barra dupla ([[wiki/concepts/sequencia-de-escape]]).
+
 ## Key Sources
 
 - [[wiki/sources/como-strings-realmente-funcionam]]
@@ -154,3 +158,4 @@ Em [[wiki/sources/javascript-ninja-regex-parte-1]], as expressões regulares "se
 - [[wiki/sources/javascript-ninja-objeto-string]]: JavaScript Ninja, semana 16, vídeo 04: métodos do objeto String; length em UTF-16
 - [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: JavaScript Ninja, semana 16, vídeo 05: substring e caixa alta/baixa
 - [[wiki/sources/javascript-ninja-regex-parte-1]]: JavaScript Ninja, semana 17, vídeo 01: regex para manipular strings
+- [[wiki/sources/javascript-ninja-objeto-regexp]]: JavaScript Ninja, semana 19, vídeo 03: aspas na string; padrão de regex dentro de string

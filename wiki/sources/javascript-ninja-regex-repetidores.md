@@ -66,7 +66,7 @@ Terceiro e último vídeo da semana 18 do [[wiki/entities/javascript-ninja|JavaS
 
 ### Fecho
 
-- "O desafio da semana 18 já está lançado." Na semana seguinte, mais regex com "exemplos um pouco mais reais"; depois, "falar sobre [...] JavaScript no browser mesmo". "Estamos em 18 semanas falando de JavaScript."
+- "O desafio da semana 18 já está lançado." Na semana seguinte, mais regex com "exemplos um pouco mais reais"; depois, "falar sobre [...] JavaScript no browser mesmo". "Estamos em 18 semanas falando de JavaScript." A semana 19 abre com [[wiki/sources/javascript-ninja-outros-simbolos-regex]] (âncoras, flags, `?` não guloso, `(?:)`, `\1`).
 
 ## Precisões e tensões com a wiki
 

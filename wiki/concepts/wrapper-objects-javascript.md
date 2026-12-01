@@ -4,7 +4,7 @@ title: "Wrapper Objects em JavaScript (autoboxing)"
 aliases: ["wrapper objects", "wrapper object", "objeto envoltório", "objetos wrapper", "autoboxing javascript", "new String", "new Number", "new Boolean", "primitive wrapper"]
 date_created: 2026-11-27
 date_updated: 2026-12-01
-source_count: 4
+source_count: 5
 tags: [javascript, wrapper-objects, autoboxing, tipos-primitivos, construtores, conversao-de-tipos]
 skill: lang-dynamic
 status: stub
@@ -70,9 +70,14 @@ Em [[wiki/sources/javascript-ninja-criacao-de-objetos]], `new Object()` entra co
 
 Em [[wiki/sources/javascript-ninja-objeto-string]], o wrapper reaparece para explicar o `length` do literal: "é como se ele criasse uma variável lá com new String('Fernando')", e o objeto "tem a propriedade". Todos os métodos de string funcionam pelo mesmo mecanismo ([[wiki/concepts/metodos-de-string-javascript]]).
 
+## No JavaScript Ninja, semana 19, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-regexp]], o paralelo do construtor de regex é `new String('Fernando')`: "quando você cria com um construtor, você automaticamente cria um novo objeto", com o valor primitivo dentro. `[external]` Diferente de `String`, a regex não tem versão primitiva: literal e construtor dão o mesmo tipo de objeto.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-wrapper-objects]]: JavaScript Ninja, semana 10, vídeo 01: wrapper como envoltório; new × sem new; valueOf
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: typeof de wrapper é object
 - [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: new Object; construtores embutidos herdam de Object.prototype
 - [[wiki/sources/javascript-ninja-objeto-string]]: JavaScript Ninja, semana 16, vídeo 04: new String explica length e métodos no literal
+- [[wiki/sources/javascript-ninja-objeto-regexp]]: JavaScript Ninja, semana 19, vídeo 03: new String como paralelo do new RegExp

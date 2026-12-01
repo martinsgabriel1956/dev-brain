@@ -3,8 +3,8 @@ type: concept
 title: "HTML e Hipertexto"
 aliases: ['HTML', 'hipertexto', 'href']
 date_created: 2026-10-14
-date_updated: 2026-11-20
-source_count: 12
+date_updated: 2026-12-01
+source_count: 13
 tags: [html, web, hipertexto, historia, html5, html-semantico]
 skill: tech-mentor-frontend
 status: draft
@@ -51,6 +51,10 @@ Em [[wiki/sources/frontpush-dom-parte-1-arvore-de-elementos-queryselector]], `do
 
 Em [[wiki/sources/frontpush-introducao-motion-design-css-animations-grade-do-curso]], o recorte do mini curso é motion feito com "as tecnologias que o browser entende, que é HTML, CSS e JavaScript" ([[wiki/concepts/motion-design]]).
 
+## Regex sobre tags (JavaScript Ninja, semana 19, vídeo 01)
+
+Em [[wiki/sources/javascript-ninja-outros-simbolos-regex]], o texto de teste das regex é um trecho de HTML (`h1`, `p`, `footer`): `^<` e `>$` conferem abertura e fechamento, `.*?` separa as tags e `<(\w+)>.*<\/\1>` exige fechamento com o mesmo nome. `[external]` Funciona para trechos simples; tags aninhadas quebram (`<div><div>x</div></div>` casa só até o primeiro `</div>`, verificado). Para HTML de verdade, `DOMParser` no navegador ou um parser no Node, não [[wiki/concepts/regex-expressao-regular|regex]].
+
 ## Key sources
 
 - [[wiki/sources/historia-do-front-end-akita-ep4]]
@@ -65,3 +69,4 @@ Em [[wiki/sources/frontpush-introducao-motion-design-css-animations-grade-do-cur
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, JavaScript aula 01: marcação sem inteligência, JS como programação
 - [[wiki/sources/frontpush-dom-parte-1-arvore-de-elementos-queryselector]]: FrontPUSH, JavaScript aula 08: html/head/body como árvore de objetos
 - [[wiki/sources/frontpush-introducao-motion-design-css-animations-grade-do-curso]]: FrontPUSH, mini curso de CSS Animations, aula 01: HTML, CSS e JavaScript como base do motion para web
+- [[wiki/sources/javascript-ninja-outros-simbolos-regex]]: JavaScript Ninja, semana 19, vídeo 01: regex sobre tags HTML e o limite do aninhamento
