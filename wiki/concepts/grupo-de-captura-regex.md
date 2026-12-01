@@ -4,7 +4,7 @@ title: "Grupo de captura (regex)"
 aliases: ["capture group", "grupo de captura", "$1", "backreference", "replace com função", "grupo nomeado"]
 date_created: 2026-12-01
 date_updated: 2026-12-01
-source_count: 1
+source_count: 3
 tags: [regex, grupo-de-captura, replace, javascript, cs-fundamentals]
 skill: cs-fundamentals
 status: stub
@@ -39,6 +39,16 @@ Verificado no Node 22.23 (as duas últimas linhas).
 
 Em [[wiki/sources/javascript-ninja-regex-parte-3]], o agrupamento da aula anterior vira "grupo de captura": `$1` é "a primeira captura", `$2` a segunda, e o "cifrão e comercial" é tudo. `'$1'.toUpperCase()` "não funciona" porque `$1` "não é uma variável"; a saída é passar uma função ao `replace`, cujos argumentos aparecem com `console.log(arguments)` ([[wiki/concepts/arguments-javascript]]). `[external]` A função recebe também a posição e a string inteira, e `$&` é o match inteiro, não "as capturas juntas".
 
+## No JavaScript Ninja, semana 18, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-continuacao-de-regex]], a revisão lembra que os parênteses "consegue[m] agrupar itens e também [...] fazer captura de trechos específicos"; "mais para frente" o curso volta ao tema.
+
+## No JavaScript Ninja, semana 18, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-repetidores]], o grupo serve para tornar um trecho inteiro opcional (`(\.\w+)?` para o `.br`) e para extrair chave e valor de cada par da query string: `[?&](\w+)=(\w+)` com `g` e função no `replace`. O painel "Match Information" do [[wiki/entities/regex101]] mostra os grupos de cada match. `[external]` `matchAll` dá o mesmo sem usar o `replace` como laço.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-regex-parte-3]]: JavaScript Ninja, semana 17, vídeo 03: $1, $2, $&, replace com função
+- [[wiki/sources/javascript-ninja-continuacao-de-regex]]: JavaScript Ninja, semana 18, vídeo 01: revisão de grupo e captura
+- [[wiki/sources/javascript-ninja-regex-repetidores]]: JavaScript Ninja, semana 18, vídeo 03: grupo opcional; chave e valor da query string

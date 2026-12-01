@@ -3,7 +3,7 @@ type: concept
 title: "Backtracking"
 aliases: ["backtracking", "retrocesso", "busca com retrocesso"]
 date_created: 2026-08-12
-date_updated: 2026-08-12
+date_updated: 2026-12-01
 source_count: 1
 tags: [cs-fundamentals, algoritmos, recursao, dfs]
 skill: cs-fundamentals
@@ -18,6 +18,7 @@ Padrão típico de problemas de combinações, permutações, subconjuntos e puz
 
 ## Relação com outros conceitos
 
+- [[wiki/concepts/quantificador-regex]]: motores de regex como o do JS testam quantificadores por backtracking; quantificador aninhado pode explodir (ReDoS).
 - [[wiki/concepts/busca-em-profundidade]] — backtracking é DFS na árvore de decisões, com desfazer explícito da escolha
 - [[wiki/concepts/programacao-dinamica]] — quando subproblemas se repetem, memoização/DP pode substituir o backtracking exponencial
 - [[wiki/concepts/reconhecimento-de-padroes]] — "gerar todas as combinações/permutações válidas" ≈ backtracking

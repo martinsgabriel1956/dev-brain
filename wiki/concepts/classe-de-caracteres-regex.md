@@ -4,7 +4,7 @@ title: "Classe de caracteres (regex)"
 aliases: ["character class", "classe de caracteres", "lista (regex)", "conjunto de caracteres regex", "intervalo regex", "\\w", "\\d", "[a-z]"]
 date_created: 2026-12-01
 date_updated: 2026-12-01
-source_count: 2
+source_count: 5
 tags: [regex, classe-de-caracteres, javascript, unicode, cs-fundamentals]
 skill: cs-fundamentals
 status: stub
@@ -42,7 +42,22 @@ Em [[wiki/sources/javascript-ninja-regex-parte-2]], a "classe de caracteres ou l
 
 Em [[wiki/sources/javascript-ninja-regex-parte-3]], `[a-g]` dá os mesmos 211 matches que `[abcdefg]`; `[A-z]` "vai estar pegando caracteres que você não quer" (os seis entre Z e a), então `[A-Za-z]`; `[0-9]` e `\d` dão os mesmos 608. O traço dentro da classe forma intervalo, "então eu preciso escapá-lo". `[external]` `[a-z-]` também resolve; e o traço do texto era U+2013, que nenhum dos dois casa.
 
+## No JavaScript Ninja, semana 18, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-continuacao-de-regex]], a aula soma à tabela `\s` (47 matches no texto, também tabulação e quebra de linha), `\n`, `\t` e o ponto, que "significa qualquer caractere exceto quebra de linha" e por isso "pega novamente espaço em branco". `[external]` O ponto exclui também `\r`, U+2028 e U+2029, e com `s` casa tudo; `\s` em JS inclui NBSP (U+00A0) e U+FEFF, mais do que o `[\t\n\r\f\v ]` da skill (verificado no Node 22).
+
+## No JavaScript Ninja, semana 18, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-negacao]], a lista negada `[^abc]` casa "qualquer coisa que não seja nem a, nem b e nem c", com o circunflexo "dentro da lista"; a maiúscula nega os atalhos (`\W`, `\D`, `\S`); e `[\S\s]` pega tudo. `[external]` A lista negada casa `\n` (o ponto não); `[a^]` tem `^` literal; `[^aeiou]` pega `Á` e `é`; `\W` pega `é` e `\D` pega `٣`, porque `\w` e `\d` são ASCII; `[\s\S]`, `[\w\W]`, `[^]` e `.` com `s` são equivalentes (verificado no Node 22).
+
+## No JavaScript Ninja, semana 18, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-repetidores]], o `+` vai dentro da lista do e-mail sem escape: "dentro [...] da lista, os caracteres especiais [...] são ignorados". `[external]` Vale para `+ . * ? ( ) /`; continuam especiais `\`, `]`, `^` no início e `-` no meio (verificado: `/[+]/` e `/[/]/`).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-regex-parte-2]]: JavaScript Ninja, semana 17, vídeo 02: \w, \d, colchetes, intervalos com traço, alternância e grupos
 - [[wiki/sources/javascript-ninja-regex-parte-3]]: JavaScript Ninja, semana 17, vídeo 03: [a-g], [A-z] e o traço na classe
+- [[wiki/sources/javascript-ninja-continuacao-de-regex]]: JavaScript Ninja, semana 18, vídeo 01: \s, \n, \t e o ponto
+- [[wiki/sources/javascript-ninja-regex-negacao]]: JavaScript Ninja, semana 18, vídeo 02: [^abc], \W, \D, \S e [\s\S]
+- [[wiki/sources/javascript-ninja-regex-repetidores]]: JavaScript Ninja, semana 18, vídeo 03: metacaracteres literais dentro da lista

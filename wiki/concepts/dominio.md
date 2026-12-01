@@ -3,8 +3,8 @@ type: concept
 title: "Domínio (nome + TLD)"
 aliases: ["domínio", "domain", "TLD", "top level domain", "nome de domínio"]
 date_created: 2026-08-12
-date_updated: 2026-11-21
-source_count: 4
+date_updated: 2026-12-01
+source_count: 5
 tags: [rede, dominio, dns, tld, web]
 skill: tech-mentor-networking
 status: stub
@@ -42,8 +42,13 @@ Em [[wiki/sources/frontpush-ip-e-dns-ipv4-ipv6-ip-publico-privado-registro-br]],
 
 Em [[wiki/sources/frontpush-hostgator-parte-1-plano-turbo-name-servers-registro-br]]: o autor prefere "sempre pagar o meu domínio na Registro.br" (R$ 40/ano na tela), com titularidade por CPF ou CNPJ, e aponta os servidores DNS para o host. Domínio grátis do host: conferir titular e preço de renovação ([[wiki/concepts/name-server]]).
 
+## No JavaScript Ninja, semana 18, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-repetidores]], a regex de URL trata o domínio como `\w+` separados por pontos, com sufixo de "até três caracteres" (".com", ".org") e um `.br` opcional. `[external]` `\w` não tem hífen nem acento, e há TLDs longos (`.museum`); formato válido não diz se o domínio existe (isso é DNS).
+
 ## Key sources
 - [[wiki/sources/enderecos-ip-dns-dominios-https-aws-fernanda-kipper]] — domínio como tradução de IP; composição nome + TLD; TLD diferente = domínio diferente
 - [[wiki/sources/frontpush-introducao-hospedagem-de-websites-url-localhost-porta]]: FrontPUSH, hospedagem aula 01: três domínios no mesmo servidor
 - [[wiki/sources/frontpush-ip-e-dns-ipv4-ipv6-ip-publico-privado-registro-br]]: FrontPUSH, hospedagem aula 02: Registro.br para domínios .br
 - [[wiki/sources/frontpush-hostgator-parte-1-plano-turbo-name-servers-registro-br]]: FrontPUSH, hospedagem aula 04: registrar direto e delegar ao host
+- [[wiki/sources/javascript-ninja-regex-repetidores]]: JavaScript Ninja, semana 18, vídeo 03: domínio por regex

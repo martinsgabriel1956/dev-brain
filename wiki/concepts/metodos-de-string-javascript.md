@@ -4,7 +4,7 @@ title: "Métodos de String (JavaScript)"
 aliases: ["métodos de string", "String.prototype", "objeto String", "charAt", "indexOf de string", "replace", "replaceAll", "split", "slice de string", "concat de string"]
 date_created: 2026-12-01
 date_updated: 2026-12-01
-source_count: 6
+source_count: 7
 tags: [javascript, string, metodos-de-string, imutabilidade, string-prototype]
 skill: lang-dynamic
 status: stub
@@ -59,6 +59,10 @@ Em [[wiki/sources/javascript-ninja-regex-parte-3]], `replace` com regex: `/d/` t
 
 [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] (10.5) critica o `substring` do Java, que lança exceção para índices fora do limite, e propõe: "retorna os caracteres da *string* (se houver) com índice maior ou igual a `beginIndex` e menor que `endIndex`". O `substring` do JavaScript também não lança (ajusta negativos para 0 e o fim para o tamanho), mas troca os argumentos quando `a > b`, onde a proposta devolveria vazio. O `slice` devolve vazio nesse caso, mas conta negativos a partir do fim. Nenhum dos dois implementa exatamente a semântica proposta. Leitura da wiki. Ver [[wiki/concepts/definir-erros-para-fora-da-existencia]].
 
+## No JavaScript Ninja, semana 18, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-repetidores]], `replace` com `g` e uma função é usado só para percorrer os matches (chave e valor da query string). `[external]` Como a função não retorna nada, o resultado do `replace` é `'undefinedundefinedundefined'`; para iterar, `matchAll` (ES2020) é o método certo: `[...q.matchAll(/[?&](\w+)=(\w+)/g)]` (verificado no Node 22).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-objeto-string]]: JavaScript Ninja, semana 16, vídeo 04: length, charAt, concat, indexOf, lastIndexOf, replace, slice, split; split + join para substituir todas
@@ -67,3 +71,4 @@ Em [[wiki/sources/javascript-ninja-regex-parte-3]], `replace` com regex: `/d/` t
 - [[wiki/sources/javascript-ninja-regex-parte-2]]: JavaScript Ninja, semana 17, vídeo 02: match com número; null sem match
 - [[wiki/sources/javascript-ninja-regex-parte-3]]: JavaScript Ninja, semana 17, vídeo 03: replace com regex, g, $1 e função
 - [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — 10.5: `substring` do Java criticado; o do JavaScript não lança mas troca os argumentos
+- [[wiki/sources/javascript-ninja-regex-repetidores]]: JavaScript Ninja, semana 18, vídeo 03: replace com função como laço; matchAll

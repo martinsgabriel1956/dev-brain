@@ -4,7 +4,7 @@ title: "Unicode"
 aliases: ["unicode", "codepoint", "unicode charset", "universal character set"]
 date_created: 2026-06-10
 date_updated: 2026-12-01
-source_count: 10
+source_count: 12
 tags: [unicode, charset, utf-8, strings, cs-fundamentals, internacionalização, surrogate-pair, codepoint-maximo, iso-8859-1]
 skill: cs-fundamentals
 status: stable
@@ -82,6 +82,14 @@ Em [[wiki/sources/javascript-ninja-regex-parte-2]], o intervalo `[a-z]` de uma r
 
 Em [[wiki/sources/javascript-ninja-regex-parte-3]], a "tabela Unicode" mostrada é a primeira página, o bloco que coincide com o [[wiki/concepts/ascii|ASCII]]; dela vem a ordem dos intervalos de regex. Um traço copiado da Wikipédia não casa com o do teclado: "são dois traços". `[external]` Provavelmente o meia-risca U+2013 contra o hífen U+002D; `'1–2'.match(/[\w-]/g)` dá `['1', '2']` (verificado no Node 22).
 
+## No JavaScript Ninja, semana 18, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-continuacao-de-regex]], `\s` é apresentado como espaço, tabulação e quebra de linha. `[external]` Em JS, `\s` segue o Unicode: inclui NBSP (U+00A0), U+2028/U+2029, U+FEFF e a categoria Zs, mas não U+200B (*zero width space*); verificado no Node 22. Texto copiado da web costuma trazer NBSP, que `/ /` não casa.
+
+## No JavaScript Ninja, semana 18, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-negacao]], `[^aeiou]` nega as vogais. `[external]` Sem `i` e sem as acentuadas, `'Água é'.match(/[^aeiou]/g)` dá `['Á', 'g', ' ', 'é']`; e `\W` conta `é` como não alfanumérico. Saídas: listar as acentuadas, `normalize('NFD')` antes, ou `\p{L}` com `u` (verificado no Node 22).
+
 ## Key Sources
 
 - [[wiki/sources/como-strings-realmente-funcionam]]
@@ -92,6 +100,8 @@ Em [[wiki/sources/javascript-ninja-regex-parte-3]], a "tabela Unicode" mostrada 
 - [[wiki/sources/javascript-ninja-regex-parte-1]]: JavaScript Ninja, semana 17, vídeo 01: flag i; \p{L} com u para letras acentuadas
 - [[wiki/sources/javascript-ninja-regex-parte-2]]: JavaScript Ninja, semana 17, vídeo 02: intervalos de regex pela tabela Unicode
 - [[wiki/sources/javascript-ninja-regex-parte-3]]: JavaScript Ninja, semana 17, vídeo 03: tabela Unicode; meia-risca × hífen
+- [[wiki/sources/javascript-ninja-continuacao-de-regex]]: JavaScript Ninja, semana 18, vídeo 01: \s inclui espaços Unicode (NBSP)
+- [[wiki/sources/javascript-ninja-regex-negacao]]: JavaScript Ninja, semana 18, vídeo 02: [^aeiou] e \W com acentuadas
 
 ## No JavaScript Ninja, semana 16, vídeo 04 (Fernando Daciuk)
 
