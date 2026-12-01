@@ -3,8 +3,8 @@ type: concept
 title: "Naming"
 aliases: ["nomeação", "naming things", "nomear variáveis", "nomes ruins"]
 date_created: 2026-04-26
-date_updated: 2026-11-25
-source_count: 11
+date_updated: 2026-12-01
+source_count: 12
 tags: [naming, clean-code, craftsmanship, legibilidade, carreira]
 skill: tech-mentor-leadership
 status: draft
@@ -72,6 +72,10 @@ Em [[wiki/sources/javascript-ninja-programacao-funcional-parte-2]], a função i
 
 Em [[wiki/sources/javascript-ninja-programacao-funcional-parte-3]], o callback passado direto pode ter nome "ou não, tanto faz", e a aula usa anônima "só para ficar menos coisa escrita". É a terceira exceção à regra de nomear em três vídeos. `[external]` O callback passado direto é o caso em que a falta de nome mais pesa no stack trace.
 
+## Nomes não substituem comentários (cap. 12)
+
+A 12.1 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]]) admite que bons nomes reduzem a necessidade de comentários, mas não a eliminam. A 12.6 critica a troca de comentário por nome de método longo, como `isLeastRelevantMultipleOfNextLargerPrimeFactor` em *Clean Code*: mesmo com tantas palavras, o nome é enigmático, informa menos que um comentário, e o leitor "redigita a documentação" a cada chamada. O cap. 14 trata dos nomes.
+
 ## Key Sources
 
 - [[wiki/sources/two-hard-things-martin-fowler]] — origem (incerta) e curadoria da citação de Phil Karlton sobre naming como um dos dois problemas difíceis
@@ -85,3 +89,4 @@ Em [[wiki/sources/javascript-ninja-programacao-funcional-parte-3]], o callback p
 - [[wiki/sources/javascript-ninja-a-importancia-de-nomear-funcoes]]: JavaScript Ninja, semana 8, vídeo 01: nomear funções, de preferência com o nome da variável
 - [[wiki/sources/javascript-ninja-programacao-funcional-parte-2]]: JavaScript Ninja, semana 8, vídeo 03: função retornada sem nome, contra a regra de dois vídeos antes
 - [[wiki/sources/javascript-ninja-programacao-funcional-parte-3]]: JavaScript Ninja, semana 8, vídeo 04: callback anônimo, "tanto faz" o nome
+- [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.1 e 12.6: nomes reduzem, mas não substituem, comentários

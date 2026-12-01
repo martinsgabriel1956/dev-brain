@@ -3,8 +3,8 @@ type: concept
 title: "Sintomas de Complexidade (Ousterhout)"
 aliases: ["change amplification", "amplificação de mudanças", "cognitive load burden", "unknown unknowns", "incógnitas desconhecidas", "sintomas de complexidade de software", "sistema óbvio"]
 date_created: 2026-09-08
-date_updated: 2026-11-25
-source_count: 4
+date_updated: 2026-12-01
+source_count: 5
 tags: [complexidade, design, ousterhout, arquitetura, deteccao]
 skill: tech-mentor-backend
 status: draft
@@ -55,9 +55,14 @@ Um dos objetivos mais importantes do design é que o sistema seja óbvio: o dese
 
 A 5.1 dá os dois benefícios do [[wiki/concepts/ocultamento-de-informacao]] em termos de sintomas: interface mais simples, menos carga cognitiva; nenhuma dependência fora do módulo, então uma mudança de design afeta só ele, sem amplificação de mudanças ([[wiki/sources/filosofia-do-design-de-software-cap-05-ocultacao-de-informacao-e-vazamento]]). O vazamento pela porta dos fundos é a fonte típica de incógnita desconhecida: ninguém sabe que as duas classes dependem do mesmo formato.
 
+## O que a documentação resolve (cap. 12)
+
+A 12.5 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]]) diz que boa documentação ajuda com os dois últimos sintomas: reduz a carga cognitiva, ao entregar a informação necessária e deixar ignorar o resto, e reduz as incógnitas desconhecidas, ao esclarecer a estrutura do sistema e o que é relevante para uma mudança. O texto não diz que ajuda com a amplificação de mudanças; para essa, o remédio continua sendo o design (ocultamento, menos dependências).
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]]: texto do cap. 2.2, com a Figura 2.1, a comparação entre os sintomas e o objetivo de sistema óbvio
 - [[wiki/sources/filosofia-design-software-podcast-eduardo-matos-otavio-santana-mauricio-linhares]]: amplificação de mudanças e incógnitas desconhecidas como os primeiros sinais práticos de complexidade, com exemplos de onboarding
 - [[wiki/sources/filosofia-do-design-de-software-cap-04-modulos-devem-ser-profundos]] — interface claramente especificada contra incógnitas desconhecidas (4.2)
 - [[wiki/sources/filosofia-do-design-de-software-cap-05-ocultacao-de-informacao-e-vazamento]]: ocultamento reduz carga cognitiva e amplificação; vazamento oculto gera incógnita desconhecida
+- [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.5: documentação reduz carga cognitiva e incógnitas desconhecidas

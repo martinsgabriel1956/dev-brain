@@ -3,8 +3,8 @@ type: concept
 title: "Comentários Como Ferramenta de Design"
 aliases: ["write the comments first", "escrever comentários primeiro", "comments as design tool", "interface comment", "implementation comment"]
 date_created: 2026-07-29
-date_updated: 2026-11-25
-source_count: 5
+date_updated: 2026-12-01
+source_count: 6
 tags: [comentarios, documentacao, design, ousterhout, clean-code, abstracao]
 skill: tech-mentor-backend
 status: draft
@@ -25,8 +25,8 @@ Ousterhout rebate: código não consegue expressar tudo que importa (por que uma
 ## Quatro desculpas para não escrever comentários (Cap. 12) — e por que não seguram
 
 1. **"Código bom se autodocumenta"** — falso para a parte informal da interface (nem tudo que importa é dedutível lendo o corpo do método).
-2. **"Não tenho tempo"** — comentários raramente passam de ~5% do tempo total de desenvolvimento, mesmo assumindo metade das linhas sendo comentário.
-3. **"Comentários ficam desatualizados"** — mitigável com disciplina (ver seção de manutenção abaixo), não motivo para não escrever.
+2. **"Não tenho tempo"** — digitar código provavelmente não passa de ~10% do tempo de desenvolvimento; supondo que comentar leve o mesmo tempo, os comentários acrescentam no máximo ~10% (corrigido em 2026-12-01; a wiki dizia ~5%).
+3. **"Comentários ficam desatualizados"** — grandes mudanças na documentação só acompanham grandes mudanças no código, que custam mais; a revisão de código pega os obsoletos (ver seção de manutenção abaixo).
 4. **"Todo comentário que já vi é ruim"** — a única desculpa com algum mérito real, segundo o autor; solução é aprender a escrever bem, não desistir.
 
 ## Duas categorias que não devem se misturar
@@ -71,6 +71,10 @@ No cap. 2.3, Ousterhout diz que "a necessidade de documentação extensa costuma
 
 A 3.2 lista "escrever uma boa documentação" entre os investimentos proativos da programação estratégica, ao lado de testar alternativas de design ([[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]], [[wiki/concepts/programacao-tatica-vs-estrategica]]). Os caps. 12 a 16 desenvolvem a ideia.
 
+## Cap. 12 em primeira mão (2026-12-01)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] traz o texto do cap. 12 e corrige dois pontos da lista acima. O custo: o autor estima que digitar código não passa de ~10% do tempo de desenvolvimento e que comentar, no limite superior, acrescenta outros ~10% (12.2); a wiki dizia ~5%, número que não está no texto. A desatualização (12.3) vem com um argumento, não só com disciplina: grandes mudanças na documentação só acompanham grandes mudanças no código, que custam mais, e a revisão de código pega comentários obsoletos. O capítulo também dá a razão de fundo: "sem comentários, não é possível ocultar a complexidade", porque a declaração de um método não diz, por exemplo, se o `end` de um `substring` está incluído (12.1). A documentação reduz carga cognitiva e incógnitas desconhecidas, não amplificação de mudanças (12.5). Na 12.6, Ousterhout concede que bom design reduz os comentários dentro do corpo dos métodos, o que fecha a conciliação com o cap. 2.3 feita acima.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — Caps. 12, 13 e 15 (as quatro desculpas, interface vs. implementação, escrever comentários primeiro, discordância com Clean Code)
@@ -78,3 +82,4 @@ A 3.2 lista "escrever uma boa documentação" entre os investimentos proativos d
 - [[wiki/sources/filosofia-design-software-podcast-eduardo-matos-otavio-santana-mauricio-linhares]] — Cap. 15 escolhido como o trecho mais importante do livro; projetos open source de referência (Google, Linux, JVM, Spring) como contra-exemplo prático da "utopia do código autodocumentado"
 - [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]] — documentação extensa como sinal de design inadequado
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: 3.2, documentação como investimento proativo
+- [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — texto do cap. 12: as quatro desculpas, comentários e abstração, custo de ~10% (corrige ~5%), resposta a *Clean Code*

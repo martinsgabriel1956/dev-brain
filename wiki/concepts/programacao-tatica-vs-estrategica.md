@@ -4,7 +4,7 @@ title: "Programação Tática vs. Estratégica"
 aliases: ["programação tática", "programação estratégica", "tactical programming", "strategic programming", "tactical vs strategic programming", "mentalidade de investimento"]
 date_created: 2026-11-25
 date_updated: 2026-12-01
-source_count: 4
+source_count: 5
 tags: [design, ousterhout, tech-debt, programacao-tatica, programacao-estrategica, cultura-de-engenharia]
 skill: tech-mentor-backend
 status: draft
@@ -57,9 +57,14 @@ Exige **mentalidade de investimento**, em doses pequenas e contínuas (não um p
 
 [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] dá o preço de um dos investimentos proativos da tabela acima: uma ou duas horas para comparar alternativas de uma classe, pouco perto dos dias ou semanas de implementação. O aparte sobre pessoas inteligentes que implementam a primeira ideia descreve o hábito tático por outro ângulo. Ver [[wiki/concepts/projetar-duas-vezes]].
 
+## Comentários como investimento (cap. 12)
+
+A 12.2 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]]) aplica a mentalidade de investimento à documentação: se ela puder perder prioridade, nunca será escrita, porque sempre haverá algo que parece mais urgente. O custo estimado é de no máximo ~10% do tempo de desenvolvimento (digitar comentários no mesmo tempo que digitar código), e os comentários de alto nível escritos durante o design "se pagam imediatamente". É estimativa do autor, sem dado.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: texto do cap. 3, primeira mão
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]]: resumo do cap. 3 e as retomadas nos caps. 16 e 19
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] — 6.1: uso geral comparado à mentalidade de investimento
 - [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] — custo de projetar duas vezes (uma ou duas horas por classe) como investimento proativo
+- [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.2: comentários como investimento, custo de ~10%
