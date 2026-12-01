@@ -4,7 +4,7 @@ title: "String"
 aliases: ["string", "cadeia de caracteres", "string internals", "strings imutáveis"]
 date_created: 2026-06-10
 date_updated: 2026-12-01
-source_count: 17
+source_count: 18
 tags: [strings, encoding, cs-fundamentals, imutabilidade, charset, utf-8, decode]
 skill: cs-fundamentals
 status: stable
@@ -130,6 +130,10 @@ Em [[wiki/sources/javascript-ninja-objeto-string]], o objeto `String` com `'Fern
 
 Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], `substring`, `toLowerCase`/`toUpperCase` e a primeira letra maiúscula ([[wiki/concepts/metodos-de-string-javascript]]). `[external]` A caixa depende do idioma: `'ß'.toUpperCase()` vira `'SS'` e muda o tamanho (verificado no Node 22).
 
+## No JavaScript Ninja, semana 17, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-parte-1]], as expressões regulares "servem basicamente para manipular strings": substituir e extrair partes com menos código que loops ([[wiki/concepts/regex-expressao-regular]]).
+
 ## Key Sources
 
 - [[wiki/sources/como-strings-realmente-funcionam]]
@@ -149,3 +153,4 @@ Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], `substring`, `toLowe
 - [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: reduce concatena strings
 - [[wiki/sources/javascript-ninja-objeto-string]]: JavaScript Ninja, semana 16, vídeo 04: métodos do objeto String; length em UTF-16
 - [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: JavaScript Ninja, semana 16, vídeo 05: substring e caixa alta/baixa
+- [[wiki/sources/javascript-ninja-regex-parte-1]]: JavaScript Ninja, semana 17, vídeo 01: regex para manipular strings

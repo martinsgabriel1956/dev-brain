@@ -4,7 +4,7 @@ title: "Métodos de String (JavaScript)"
 aliases: ["métodos de string", "String.prototype", "objeto String", "charAt", "indexOf de string", "replace", "replaceAll", "split", "slice de string", "concat de string"]
 date_created: 2026-12-01
 date_updated: 2026-12-01
-source_count: 3
+source_count: 6
 tags: [javascript, string, metodos-de-string, imutabilidade, string-prototype]
 skill: lang-dynamic
 status: stub
@@ -43,6 +43,18 @@ Em [[wiki/sources/javascript-ninja-objeto-string]], com `'Fernando'`: `length` "
 
 Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], `substring` ("se eu inverter os números [...] ele simplesmente faz essa inversão"), `toLowerCase`/`toUpperCase` e a primeira letra maiúscula com `fer[0].toUpperCase() + fer.slice(1)`, apresentada como exemplo de métodos encadeados ([[wiki/concepts/encadeamento-de-metodos]]). `[external]` A inversão não é a única diferença para o `slice`: `substring` trata negativos como 0 (`substring(-3)` dá a string inteira, verificado).
 
+## No JavaScript Ninja, semana 17, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-parte-1]], entra o `match`: "tenta fazer o match do nosso texto com uma expressão regular". `texto.match(/m/)` traz o primeiro, `texto.match(/m/g)`, todos ([[wiki/concepts/regex-expressao-regular]]). `[external]` Sem resultado devolve `null`, então `(texto.match(re) || []).length` para contar; sem `g`, o array traz `index`, `input` e `groups`; com string no argumento, ela vira regex (`'a.b'.match('.')` casa o `'a'`). Para todas as posições, `matchAll` (ES2020). Verificado no Node 22.
+
+## No JavaScript Ninja, semana 17, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-parte-2]], `match` com número (`texto.match(1935)`), com regex de dígitos (`/\d/`, `/\d\d/g`) e sem resultado: "ele vai retornar null". `[external]` O argumento que não é regex passa por `new RegExp`; com `g` os pares não se sobrepõem (`'1835'.match(/\d\d/g)` dá `['18', '35']`, verificado no Node 22).
+
+## No JavaScript Ninja, semana 17, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-parte-3]], `replace` com regex: `/d/` troca só o primeiro como a string, `/d/g` troca todos; o segundo argumento aceita `$1`, `$2`, `$&` ou uma função que recebe match e capturas ([[wiki/concepts/grupo-de-captura-regex]]). `[external]` `replaceAll` (ES2021) com regex exige `g`, senão `TypeError` (verificado no Node 22).
+
 ## `substring` e o cap. 10 de Ousterhout
 
 [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] (10.5) critica o `substring` do Java, que lança exceção para índices fora do limite, e propõe: "retorna os caracteres da *string* (se houver) com índice maior ou igual a `beginIndex` e menor que `endIndex`". O `substring` do JavaScript também não lança (ajusta negativos para 0 e o fim para o tamanho), mas troca os argumentos quando `a > b`, onde a proposta devolveria vazio. O `slice` devolve vazio nesse caso, mas conta negativos a partir do fim. Nenhum dos dois implementa exatamente a semântica proposta. Leitura da wiki. Ver [[wiki/concepts/definir-erros-para-fora-da-existencia]].
@@ -51,4 +63,7 @@ Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], `substring` ("se eu 
 
 - [[wiki/sources/javascript-ninja-objeto-string]]: JavaScript Ninja, semana 16, vídeo 04: length, charAt, concat, indexOf, lastIndexOf, replace, slice, split; split + join para substituir todas
 - [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: JavaScript Ninja, semana 16, vídeo 05: substring, toLowerCase, toUpperCase, primeira maiúscula
+- [[wiki/sources/javascript-ninja-regex-parte-1]]: JavaScript Ninja, semana 17, vídeo 01: match com e sem g; null sem resultado
+- [[wiki/sources/javascript-ninja-regex-parte-2]]: JavaScript Ninja, semana 17, vídeo 02: match com número; null sem match
+- [[wiki/sources/javascript-ninja-regex-parte-3]]: JavaScript Ninja, semana 17, vídeo 03: replace com regex, g, $1 e função
 - [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — 10.5: `substring` do Java criticado; o do JavaScript não lança mas troca os argumentos

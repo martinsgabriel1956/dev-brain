@@ -3,8 +3,8 @@ type: concept
 title: "Operador typeof em JavaScript"
 aliases: ["typeof", "operador typeof", "typeof null", "typeof operator", "checagem de tipo em tempo de execução", "type guard typeof"]
 date_created: 2026-11-27
-date_updated: 2026-11-30
-source_count: 2
+date_updated: 2026-12-01
+source_count: 3
 tags: [javascript, typeof, operador-unario, tipos-primitivos, validacao-de-argumentos]
 skill: lang-dynamic
 status: stub
@@ -64,7 +64,12 @@ Em [[wiki/sources/javascript-ninja-typeof]], a regra é "você pode confiar no t
 
 Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], a aula volta ao `typeof`: serve para primitivos, mas array e objeto dão `'object'`, e a saída é `Array.isArray`. `[external]` `typeof null` também dá `'object'` (verificado); `Array.isArray` funciona entre realms, e `instanceof Array` não.
 
+## No JavaScript Ninja, semana 17, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-parte-1]], a regex aparece como "tipo primitivo". `[external]` `typeof /m/` dá `'object'` (verificado no Node 22). Para reconhecer uma regex: `valor instanceof RegExp` ou `Object.prototype.toString.call(valor) === '[object RegExp]'` ([[wiki/concepts/regex-expressao-regular]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: tabela do typeof; typeof null; guarda em subtract
 - [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: typeof de array é 'object'; Array.isArray resolve
+- [[wiki/sources/javascript-ninja-regex-parte-1]]: JavaScript Ninja, semana 17, vídeo 01: typeof de regex é 'object'

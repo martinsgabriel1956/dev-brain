@@ -3,8 +3,8 @@ type: concept
 title: "null e undefined no JavaScript"
 aliases: ["null", "undefined", "Cannot read property of null", "Cannot read properties of null", "TypeError null"]
 date_created: 2026-11-16
-date_updated: 2026-11-27
-source_count: 17
+date_updated: 2026-12-01
+source_count: 18
 tags: [javascript, tipos, null, undefined, erros, dom, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -74,6 +74,10 @@ Em [[wiki/sources/javascript-ninja-wrapper-objects]], o wrapper explica `name.le
 
 Em [[wiki/sources/javascript-ninja-typeof]], `typeof null` dá `'object'`, "um erro da implementação do JavaScript, que já está documentado". A aula previa a correção no ES6, que não aconteceu: a proposta foi rejeitada por compatibilidade `[external]`. Para testar `null`, usa "o operador de igualdade estrito" (`x === null`); `typeof undefined` dá `'undefined'`.
 
+## No JavaScript Ninja, semana 17, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-parte-2]], "sempre que o regex [...] não consiga fazer um match [...] ele vai retornar null". `[external]` É uma ausência intencional devolvida pela API (`String.prototype.match`), não `undefined`; para contar sem quebrar, `(texto.match(re) || []).length` ([[wiki/concepts/metodos-de-string-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/nlw-2-dia-3-formulario-dar-aulas-javascript-proffy]]: o erro "style de null" com o script antes do elemento
@@ -93,3 +97,4 @@ Em [[wiki/sources/javascript-ninja-typeof]], `typeof null` dá `'object'`, "um e
 - [[wiki/sources/javascript-ninja-hoisting]]: JavaScript Ninja, semana 9, vídeo 02: var içada vale undefined; nunca declarada dá ReferenceError
 - [[wiki/sources/javascript-ninja-wrapper-objects]]: JavaScript Ninja, semana 10, vídeo 01: null e undefined não têm wrapper
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: typeof null é object; testar com === null
+- [[wiki/sources/javascript-ninja-regex-parte-2]]: JavaScript Ninja, semana 17, vídeo 02: match devolve null

@@ -4,7 +4,7 @@ title: "arguments (JavaScript)"
 aliases: ["arguments", "objeto arguments", "arguments object", "array-like", "objeto array-like", "rest parameter", "...args"]
 date_created: 2026-11-30
 date_updated: 2026-12-01
-source_count: 2
+source_count: 3
 tags: [javascript, funcoes, arguments, parametros, array-like, rest-parameter, es5]
 skill: lang-dynamic
 status: stub
@@ -46,7 +46,12 @@ Em [[wiki/sources/javascript-ninja-objeto-arguments]], o `arguments` é "um obje
 
 Em [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]], o curso adota `'use strict'` em toda IIFE. `[external]` A partir daí o "acho que vai gerar um erro" da semana 15 se confirma: parâmetro chamado `arguments` é `SyntaxError`, e `arguments[0] = 99` não muda mais o parâmetro ([[wiki/concepts/modo-estrito-javascript]]).
 
+## No JavaScript Ninja, semana 17, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-regex-parte-3]], `console.log(arguments)` dentro da função passada ao `replace` mostra o que ela recebe: match inteiro, primeira captura, segunda captura. `[external]` Depois vêm a posição e a string inteira (`['de', 'd', 'e', 3, 'Conde de']`, verificado no Node 22). Numa arrow function não há `arguments`; use `(...args)` ([[wiki/concepts/grupo-de-captura-regex]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-objeto-arguments]]: JavaScript Ninja, semana 15, vídeo 03: arguments implícito, array-like, acesso por índice, não nomear parâmetro como arguments
 - [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: use strict adotado; arguments como nome vira SyntaxError
+- [[wiki/sources/javascript-ninja-regex-parte-3]]: JavaScript Ninja, semana 17, vídeo 03: arguments da função do replace
