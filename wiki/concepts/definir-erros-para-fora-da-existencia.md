@@ -1,10 +1,10 @@
 ---
 type: concept
 title: "Definir Erros Para Fora da Existência"
-aliases: ["define errors out of existence", "mascarar exceções", "exception masking", "agregação de exceções", "exception aggregation"]
+aliases: ["define errors out of existence", "elimine os erros por definição", "defina os erros para fora da existência"]
 date_created: 2026-07-29
-date_updated: 2026-11-27
-source_count: 4
+date_updated: 2026-12-01
+source_count: 5
 tags: [complexidade, design, ousterhout, exceptions, error-handling]
 skill: tech-mentor-backend
 status: draft
@@ -28,9 +28,9 @@ Exceções interrompem o fluxo normal do código, criam mais casos especiais (re
 
 ## As outras três técnicas (quando o erro não pode ser eliminado)
 
-- **Mascarar (exception masking):** tratar a condição no nível mais baixo possível, sem propagar para cima. Ex.: TCP reenviando pacotes perdidos sem que a aplicação saiba; NFS travando a aplicação (em vez de lançar erro) quando o servidor de arquivos está fora do ar, porque não há nada sensato que a aplicação faria com esse erro de qualquer forma.
-- **Agregar (exception aggregation):** um único handler no topo da pilha captura várias exceções distintas de baixo nível. Ex.: um servidor HTTP com um único handler de erro para todos os parâmetros ausentes de todas as URLs; RAMCloud "promove" um erro pequeno (objeto individual corrompido) para o mesmo mecanismo de recuperação de crash de servidor inteiro — menos mecanismos de recuperação distintos para manter, ao custo de recuperação um pouco mais cara para o caso raro.
-- **Travar a aplicação (just crash):** quando não há alternativa sensata (memória esgotada, erro de I/O em disco físico), a resposta mais simples é abortar com mensagem de diagnóstico. Exemplo: `ckalloc` em C, que encapsula `malloc` e já aborta a aplicação se a alocação falhar, para que nenhum chamador precise checar o retorno.
+- **Mascarar (exception masking, [[wiki/concepts/mascaramento-de-excecoes]]):** tratar a condição no nível mais baixo possível, sem propagar para cima. Ex.: TCP reenviando pacotes perdidos sem que a aplicação saiba; NFS travando a aplicação (em vez de lançar erro) quando o servidor de arquivos está fora do ar, porque não há nada sensato que a aplicação faria com esse erro de qualquer forma.
+- **Agregar (exception aggregation, [[wiki/concepts/agregacao-de-excecoes]]):** um único handler no topo da pilha captura várias exceções distintas de baixo nível. Ex.: um servidor HTTP com um único handler de erro para todos os parâmetros ausentes de todas as URLs; RAMCloud "promove" um erro pequeno (objeto individual corrompido) para o mesmo mecanismo de recuperação de crash de servidor inteiro — menos mecanismos de recuperação distintos para manter, ao custo de uma recuperação consideravelmente mais cara, aceitável só porque a corrupção é rara. *(Corrigido em 2026-12-01: a versão anterior dizia "um pouco mais cara"; o texto do cap. 10 diz que a promoção "eleva consideravelmente o custo".)*
+- **Travar a aplicação (just crash, ver [[wiki/concepts/let-it-crash]] e [[wiki/concepts/fail-fast]]):** quando não há alternativa sensata (memória esgotada, erro de I/O em disco físico), a resposta mais simples é abortar com mensagem de diagnóstico. Exemplo: `ckalloc` em C, que encapsula `malloc` e já aborta a aplicação se a alocação falhar, para que nenhum chamador precise checar o retorno.
 
 ## Limite do princípio
 
@@ -54,9 +54,23 @@ Na wiki, o princípio já aparece com três nomes: "definir erros para fora da e
 
 A introdução do cap. 8 ([[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]]) já aponta a exceção como forma de empurrar complexidade para cima: "a coisa mais fácil a fazer é lançar uma exceção e deixar que o chamador resolva", e todos os chamadores passam a tratá-la. O cap. 10 é a resposta detalhada. Ver [[wiki/concepts/puxar-complexidade-para-baixo]].
 
+## O texto do cap. 10
+
+A tradução do capítulo ([[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]]) confere o resumo e acrescenta:
+
+- **A definição de exceção é larga** (10.1): qualquer condição incomum que desvie o fluxo, inclusive um método que devolve valor especial. Por isso a técnica vale também para APIs sem `throw`.
+- **Exceções secundárias** (10.1): o tratamento cria novos casos (o pacote reenviado chega duplicado, a cópia redundante também sumiu). Eliminar o erro na origem corta a cadeia inteira.
+- **O número do estudo confere**: 92% das falhas catastróficas vêm do tratamento incorreto de erros não fatais sinalizados no software (Yuan et al., OSDI 2014) [external: https://www.usenix.org/conference/osdi14/technical-sessions/presentation/yuan].
+- **A objeção "erros pegam *bugs*"** (10.5): respondida sem dado, com "a melhor maneira de reduzir *bugs* é tornar o software mais simples".
+- **A conclusão (10.10) cita só três técnicas**: eliminar, mascarar, agregar. Travar fica de fora do fecho.
+- **Nomes**: o próprio capítulo usa dois, "Defina os Erros Para Fora da Existência" no título e "elimine os erros por definição" na 10.3 e 10.4.
+
+Leitura da wiki: a semântica "garantir que não existe" do `unset` corrigido é a de `rm -f`, `mkdir -p` e `DROP TABLE IF EXISTS` [external, conhecimento geral], e se parece com [[wiki/concepts/idempotencia]] definida pelo estado final. O `substring` do JavaScript não lança exceção, mas troca os argumentos quando `a > b`, o que difere da semântica proposta ([[wiki/concepts/metodos-de-string-javascript]]).
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — Cap. 10 completo (definir para fora da existência, mascarar, agregar, travar)
 - [[wiki/sources/filosofia-do-design-de-software-cap-01-traducao-revisada]] — cap. 1 cita o princípio como "elimine os erros desde a concepção" (tradução revisada)
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] — 6.8 anuncia o cap. 10: exceções como fonte de casos especiais
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — introdução do cap. 8: lançar exceção como empurrar complexidade para cima
+- [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — tradução do cap. 10 em primeira mão: as quatro técnicas, o limite da 10.9 e a correção do custo no RAMCloud

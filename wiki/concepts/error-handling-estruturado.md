@@ -3,8 +3,8 @@ type: concept
 title: "Error Handling Estruturado"
 aliases: ["tratamento de erros", "error handler global", "classes de erro"]
 date_created: 2026-04-25
-date_updated: 2026-11-16
-source_count: 3
+date_updated: 2026-12-01
+source_count: 4
 tags: [error-handling, backend, http, portfolio, clean-code]
 skill: tech-mentor-leadership
 status: stable
@@ -89,8 +89,13 @@ Em [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]], `try/catch` envolv
 
 `try/catch` com rollback e 400 genérico no `POST /classes`; o `index` e as rotas de conexões ficam sem `catch`, o que no Express 4 pendura a requisição quando a promise rejeita. Ver [[wiki/sources/nlw-2-diego-fernandes-dia-2-api-rest-node-express-knex-proffy]].
 
+## Agregação de exceções (Ousterhout, cap. 10)
+
+O handler global é a técnica que o cap. 10 de *A Philosophy of Software Design* chama de agregação ([[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]], 10.7; [[wiki/concepts/agregacao-de-excecoes]]). O livro acrescenta dois detalhes: a mensagem legível é montada onde o erro é lançado e viaja dentro da exceção, para que o tratador de topo não saiba nada dos erros específicos; e todas herdam de uma superclasse, para que novos erros entrem sem mudar o tratador. A tratativa por `instanceof` na rota, no passo 2 acima, é o que o livro desaconselha quando todos os ramos fazem essencialmente a mesma coisa.
+
 ## Key sources
 
 - [[wiki/sources/diferenciais-portfolio-backend-junior]]
 - [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]]: NLW #2, dia 5: catch só loga, requisição sem resposta
 - [[wiki/sources/nlw-2-diego-fernandes-dia-2-api-rest-node-express-knex-proffy]]: NLW #2, Diego, dia 2: try/catch só no create
+- [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — 10.7: handler global como agregação de exceções; mensagem dentro da exceção, superclasse comum

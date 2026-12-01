@@ -3,8 +3,8 @@ type: concept
 title: "Puxar a Complexidade para Baixo (Pull Complexity Downwards)"
 aliases: ["pull complexity downwards", "puxe a complexidade para baixo", "empurrar complexidade para cima", "interface simples, implementação complexa"]
 date_created: 2026-11-27
-date_updated: 2026-11-27
-source_count: 2
+date_updated: 2026-12-01
+source_count: 3
 tags: [design, ousterhout, complexidade, interface, modulo-profundo]
 skill: tech-mentor-backend
 status: draft
@@ -44,7 +44,12 @@ Contraexemplo: um método `backspace` na classe de texto. Não simplifica muito 
 - [[wiki/concepts/sensible-defaults-paved-road]]: quando o parâmetro é inevitável, o padrão razoável é a forma mínima de puxar para baixo.
 - [[wiki/concepts/carga-cognitiva]]: cada complexidade empurrada para cima é mais uma coisa que cada usuário tem de aprender.
 
+## Mascaramento de exceções como exemplo (cap. 10)
+
+O cap. 10 ([[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]]) dá a resposta prometida na introdução do cap. 8. Em vez de lançar e deixar o chamador tratar, trate embaixo: o TCP reenvia pacotes, o NFS espera o servidor, e o livro chama o [[wiki/concepts/mascaramento-de-excecoes]] de "exemplo de empurrar a complexidade para baixo" (10.6). A N.T. usa "empurrar"; o cap. 8 desta tradução usa "puxe". A 10.2 repete o argumento contra jogar o problema para cima: se você não sabe o que fazer, o chamador provavelmente também não sabe.
+
 ## Key sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — texto do cap. 8: regra, classe de texto, parâmetros de configuração, três critérios e `backspace`
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — resumo do cap. 8 com o exemplo do intervalo de retry
+- [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — 10.6: mascaramento de exceções como exemplo do princípio; 10.2 contra empurrar o problema para o chamador

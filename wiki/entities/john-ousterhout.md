@@ -4,7 +4,7 @@ title: "John Ousterhout"
 aliases: ["ousterhout", "philosophy of software design"]
 date_created: 2026-07-09
 date_updated: 2026-12-01
-source_count: 14
+source_count: 15
 tags: [autor, complexidade, arquitetura, deep-modules, professor]
 skill: tech-mentor-backend
 status: draft
@@ -76,6 +76,10 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 
 [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] traz o texto do cap. 9: [[wiki/concepts/juntar-ou-separar]] (custos de dividir, quatro indícios, quatro regras), cursor e seleção separados com `Position`, a classe de *logging* dissolvida, a Figura 9.3 sobre como dividir métodos e [[wiki/concepts/metodos-siameses]]. A 9.8 é a resposta direta a *Clean Code*. Corrige um detalhe do resumo do livro completo: a regra das 20 linhas é de sala de aula, não atribuída a Martin.
 
+## Cap. 10: o erro do `unset` (2026-12-01)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] traz o autor criticando o próprio design: no Tcl, `unset` lançava erro para variável inexistente, e ele chama isso de "um dos maiores erros que cometi no design do Tcl" (10.2). O capítulo também usa o RAMCloud, sistema de armazenamento do seu grupo, como exemplo de [[wiki/concepts/agregacao-de-excecoes]]: objetos corrompidos são promovidos a *crash* de servidor para reaproveitar um único mecanismo de recuperação. As quatro técnicas do capítulo: [[wiki/concepts/definir-erros-para-fora-da-existencia]], [[wiki/concepts/mascaramento-de-excecoes]], agregação e abortar ([[wiki/concepts/let-it-crash]]).
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -92,3 +96,4 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 - [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]] — texto do cap. 7, camadas com abstrações diferentes, repasse, decorators, contexto
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — texto do cap. 8, puxar a complexidade para baixo, parâmetros de configuração, limites
 - [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — texto do cap. 9, juntar ou separar, métodos siameses, resposta a *Clean Code*
+- [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — texto do cap. 10, quatro técnicas contra exceções, o `unset` do Tcl e o RAMCloud

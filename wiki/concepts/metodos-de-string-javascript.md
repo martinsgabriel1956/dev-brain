@@ -4,7 +4,7 @@ title: "Métodos de String (JavaScript)"
 aliases: ["métodos de string", "String.prototype", "objeto String", "charAt", "indexOf de string", "replace", "replaceAll", "split", "slice de string", "concat de string"]
 date_created: 2026-12-01
 date_updated: 2026-12-01
-source_count: 2
+source_count: 3
 tags: [javascript, string, metodos-de-string, imutabilidade, string-prototype]
 skill: lang-dynamic
 status: stub
@@ -43,7 +43,12 @@ Em [[wiki/sources/javascript-ninja-objeto-string]], com `'Fernando'`: `length` "
 
 Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], `substring` ("se eu inverter os números [...] ele simplesmente faz essa inversão"), `toLowerCase`/`toUpperCase` e a primeira letra maiúscula com `fer[0].toUpperCase() + fer.slice(1)`, apresentada como exemplo de métodos encadeados ([[wiki/concepts/encadeamento-de-metodos]]). `[external]` A inversão não é a única diferença para o `slice`: `substring` trata negativos como 0 (`substring(-3)` dá a string inteira, verificado).
 
+## `substring` e o cap. 10 de Ousterhout
+
+[[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] (10.5) critica o `substring` do Java, que lança exceção para índices fora do limite, e propõe: "retorna os caracteres da *string* (se houver) com índice maior ou igual a `beginIndex` e menor que `endIndex`". O `substring` do JavaScript também não lança (ajusta negativos para 0 e o fim para o tamanho), mas troca os argumentos quando `a > b`, onde a proposta devolveria vazio. O `slice` devolve vazio nesse caso, mas conta negativos a partir do fim. Nenhum dos dois implementa exatamente a semântica proposta. Leitura da wiki. Ver [[wiki/concepts/definir-erros-para-fora-da-existencia]].
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-objeto-string]]: JavaScript Ninja, semana 16, vídeo 04: length, charAt, concat, indexOf, lastIndexOf, replace, slice, split; split + join para substituir todas
 - [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: JavaScript Ninja, semana 16, vídeo 05: substring, toLowerCase, toUpperCase, primeira maiúscula
+- [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — 10.5: `substring` do Java criticado; o do JavaScript não lança mas troca os argumentos

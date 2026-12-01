@@ -3,8 +3,8 @@ type: concept
 title: "Define Errors Out of Existence"
 aliases: ["definir erros para fora da existência", "eliminar erros por design", "redesenhar semântica para evitar exceção"]
 date_created: 2026-09-08
-date_updated: 2026-11-25
-source_count: 3
+date_updated: 2026-12-01
+source_count: 4
 tags: [error-handling, api-design, design, ousterhout, usabilidade]
 skill: tech-mentor-backend
 status: draft
@@ -46,8 +46,15 @@ Pedir um substring de uma string de 10 caracteres do índice 5 ao 11 (fora do in
 
 A tradução revisada do cap. 1 ([[wiki/sources/filosofia-do-design-de-software-cap-01-traducao-revisada]]) chama o princípio de "elimine os erros desde a concepção". Com as outras duas versões, são três nomes na wiki (ver [[wiki/concepts/definir-erros-para-fora-da-existencia]], página gêmea e candidata a fusão). O sentido certo é redefinir a operação para que o erro não exista, como o `substring` que aceita índices fora do limite, e não só pensar nos erros cedo.
 
+## O texto do cap. 10 (2026-12-01)
+
+A tradução do capítulo ([[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]]) confirma os três exemplos e o estudo (92% das falhas catastróficas, Yuan et al., OSDI 2014). Sobre os nomes: o próprio capítulo usa dois, "Defina os Erros Para Fora da Existência" no título e "elimine os erros por definição" na 10.3. O detalhamento das quatro técnicas está na página gêmea, [[wiki/concepts/definir-erros-para-fora-da-existencia]], e nas novas [[wiki/concepts/mascaramento-de-excecoes]] e [[wiki/concepts/agregacao-de-excecoes]].
+
+Nuance sobre Python: a 10.5 diz que fatias fora dos limites dão resultado vazio; o exemplo acima diz que trunca. Os dois valem, para fatia totalmente fora e parcialmente fora, respectivamente.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — Cap. 10, exemplos completos de `unset` do Tcl, deleção de arquivo Unix vs. Windows, substring do Java, e o estudo Yuan et al. (USENIX OSDI 2014)
 - [[wiki/sources/filosofia-design-software-podcast-eduardo-matos-otavio-santana-mauricio-linhares]] — escolhido por Otávio Santana como o trecho mais importante do livro; reforça o enquadramento de API como interface de usuário
 - [[wiki/sources/filosofia-do-design-de-software-cap-01-traducao-revisada]] — cap. 1 cita o princípio como "elimine os erros desde a concepção" (tradução revisada)
+- [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — tradução do cap. 10 em primeira mão; confirma os exemplos e o estudo, e mostra dois nomes no próprio capítulo
