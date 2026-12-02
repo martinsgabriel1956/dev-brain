@@ -3,8 +3,8 @@ type: concept
 title: "Valor e referência em JavaScript"
 aliases: ["passagem por referência", "manipulado por referência", "call by sharing", "cópia de objeto", "referência de objeto", "cópia rasa", "shallow copy", "deep copy", "structuredClone"]
 date_created: 2026-11-27
-date_updated: 2026-11-30
-source_count: 8
+date_updated: 2026-12-02
+source_count: 9
 tags: [javascript, objetos, referencia, mutabilidade, copia, igualdade]
 skill: lang-dynamic
 status: stub
@@ -65,6 +65,10 @@ Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], `inde
 
 Em [[wiki/sources/javascript-ninja-o-objeto-this]], dois `new Object()` comparados dão `false`: "quando você cria novos objetos, ele cria pontos diferentes da memória" ([[wiki/concepts/funcao-construtora-javascript]]).
 
+## No JavaScript Ninja, semana 25, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]], `removeEventListener` com uma função anônima não remove nada: "uma função, ela é um objeto em JavaScript", e cada literal cria outro objeto. Extraída para `handleClick`, a mesma referência vai para o `on` e para o `off`, e a remoção funciona.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: objetos manipulados por referência; obj === obj2 falso, objCopy === obj verdadeiro
@@ -75,3 +79,4 @@ Em [[wiki/sources/javascript-ninja-o-objeto-this]], dois `new Object()` comparad
 - [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice() como cópia rasa
 - [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: indexOf com objetos compara referência
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: new Object() === new Object() é false
+- [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: JavaScript Ninja, semana 25, vídeo 03: removeEventListener exige a mesma referência de função

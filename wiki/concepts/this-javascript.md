@@ -4,7 +4,7 @@ title: "this (JavaScript)"
 aliases: ["this", "palavra-chave this", "contexto de execução", "binding de this", "this binding", "valor de this"]
 date_created: 2026-11-30
 date_updated: 2026-12-02
-source_count: 8
+source_count: 9
 tags: [javascript, this, funcoes, metodos, objetos, modo-estrito]
 skill: lang-dynamic
 status: stub
@@ -53,6 +53,10 @@ Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], o `this` 
 
 Em [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]] e [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]], o `this` explícito: `fn.call(obj, ...)` e `fn.apply(obj, [...])` ([[wiki/concepts/call-e-apply-javascript]]). A aula diz que, com `null`, "a própria função" vira o `this`; `[external]` fora do modo estrito vira o objeto global, e no estrito fica `null` (verificado). Em [[wiki/sources/javascript-ninja-prototype]], o `this` de um método posto em `MyFunction.prototype` é a instância que o chamou. Em [[wiki/sources/javascript-ninja-array-like-e-editorconfig]], o segundo argumento do `forEach`/`map`/`filter` define o `this` do callback (ignorado por arrow function).
 
+## No JavaScript Ninja, semana 25, vídeo 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]], "o this, dentro da função de callback do evento, ele representa o próprio elemento": `this.value` lê o input e o select. Vale para `function`; numa arrow function, `this` é o de fora, e `event.currentTarget` serve nos dois casos.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: this em método, em função solta (window) e em construtor; construtor sem new
@@ -63,3 +67,4 @@ Em [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]] e
 - [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]]: JavaScript Ninja, semana 22, vídeo 02: null como this (a aula erra o resultado)
 - [[wiki/sources/javascript-ninja-prototype]]: JavaScript Ninja, semana 22, vídeo 03: this no método do prototype é a instância
 - [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: JavaScript Ninja, semana 22, vídeo 04: thisArg do forEach
+- [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: JavaScript Ninja, semana 25, vídeo 03: this.value no callback de input e change

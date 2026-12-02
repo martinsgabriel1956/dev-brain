@@ -3,8 +3,8 @@ type: concept
 title: "Funções de primeira classe"
 aliases: ["first-class functions", "first-class function", "funções como valores", "função como objeto", "objetos de primeira classe"]
 date_created: 2026-11-24
-date_updated: 2026-11-26
-source_count: 9
+date_updated: 2026-12-02
+source_count: 10
 tags: [javascript, funcoes, programacao-funcional, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -55,6 +55,10 @@ Em [[wiki/sources/javascript-ninja-programacao-funcional-parte-3]], o último do
 
 Em [[wiki/sources/javascript-ninja-iife]], a anônima atribuída a `sum2` se invoca pelo nome da variável, porque funções são "objetos de primeira classe"; o mesmo vale para a anônima como valor de propriedade de objeto ([[wiki/concepts/iife]]).
 
+## No JavaScript Ninja, semana 25, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]], a função `on` recebe outra função por parâmetro e a repassa ao `addEventListener`: "lembra [...] quando a gente estava vendo sobre a programação funcional, a gente viu que ele consegue passar funções por parâmetro".
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-tipos-de-dados-e-objetos]]: JavaScript Ninja, semana 3, vídeo 01: função é objeto; atribuída a variável, anônima
@@ -66,3 +70,4 @@ Em [[wiki/sources/javascript-ninja-iife]], a anônima atribuída a `sum2` se inv
 - [[wiki/sources/javascript-ninja-programacao-funcional-parte-2]]: JavaScript Ninja, semana 8, vídeo 03: função que retorna função (adder)
 - [[wiki/sources/javascript-ninja-programacao-funcional-parte-3]]: JavaScript Ninja, semana 8, vídeo 04: função passada como argumento
 - [[wiki/sources/javascript-ninja-iife]]: JavaScript Ninja, semana 9, vídeo 03: anônima invocada pela variável ou pela propriedade
+- [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: JavaScript Ninja, semana 25, vídeo 02: função passada por parâmetro para a função on

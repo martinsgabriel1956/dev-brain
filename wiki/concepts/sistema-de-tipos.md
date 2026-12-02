@@ -3,8 +3,8 @@ type: concept
 title: "Sistema de Tipos"
 aliases: ["type system", "tipagem estática", "tipagem dinâmica", "inferência de tipos", "static vs dynamic typing"]
 date_created: 2026-07-09
-date_updated: 2026-11-30
-source_count: 9
+date_updated: 2026-12-02
+source_count: 10
 tags: [cs-fundamentals, linguagens-de-programacao, tipagem, compiladores]
 skill: cs-fundamentals
 status: draft
@@ -69,6 +69,10 @@ Em [[wiki/sources/javascript-ninja-wrapper-objects]], a conversão automática (
 
 Em [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]], o argumento de type safety (String aceita "banana"; um tipo Email não compila com telefone) é levado à saída de modelos: em vez de texto, um valor de um tipo fechado. Ver [[wiki/concepts/tornar-estados-invalidos-irrepresentaveis]].
 
+## No JavaScript Ninja, semana 25, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]], o `void` de retorno é atribuído às linguagens "fortemente tipadas", e JavaScript é "fracamente tipado" por ter "tipagem dinâmica". Os eixos são dois: estático × dinâmico (quando o tipo é checado) e forte × fraco (quanta coerção implícita). O `void` de retorno é da tipagem estática; JavaScript é dinâmico e fraco, Python é dinâmico e forte. O `void` do JavaScript é outro, um operador ([[wiki/concepts/operador-void-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/como-criar-uma-linguagem-de-programacao]]
@@ -80,3 +84,4 @@ Em [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]], o argumen
 - [[wiki/sources/javascript-ninja-operadores-unarios]]: JavaScript Ninja, semana 2, vídeo 02: conversão implícita no + e no - unário
 - [[wiki/sources/javascript-ninja-wrapper-objects]]: JavaScript Ninja, semana 10, vídeo 01: conversão atribuída à tipagem dinâmica (é a fraca)
 - [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]]: type safety aplicado à saída de modelos
+- [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]]: JavaScript Ninja, semana 25, vídeo 01: void de retorno e a confusão forte × estática

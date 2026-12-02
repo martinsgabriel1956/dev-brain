@@ -4,7 +4,7 @@ title: "Fernando Daciuk"
 aliases: ["Daciuk", "da2k"]
 date_created: 2026-11-24
 date_updated: 2026-12-02
-source_count: 74
+source_count: 77
 tags: [pessoa, instrutor, javascript, educacao]
 skill: lang-dynamic
 status: stub
@@ -204,6 +204,10 @@ Em [[wiki/sources/javascript-ninja-regex-parte-2]], `\w`, `\d`, `|`, [[wiki/conc
 
 Em [[wiki/sources/javascript-ninja-regex-parte-3]], mostra na tabela Unicode por que `[A-z]` falha, escapa um traço "esquisito" e usa `replace` com regex, `$1`/`$&` e função; intercala letras de "Fernando" sem loop. Fecha a semana 17.
 
+## Semana 25
+
+Três vídeos sobre eventos: inline e `void` ("o HTML permite fazer isso, mas não significa que você vai utilizar"), `useCapture` e a abstração `on`, remoção de listeners e eventos de formulário.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis com `var` e os tipos de dados
@@ -280,3 +284,6 @@ Em [[wiki/sources/javascript-ninja-regex-parte-3]], mostra na tabela Unicode por
 - [[wiki/sources/javascript-ninja-debug-parte-2]]: semana 23, vídeo 02: debug, parte 2
 - [[wiki/sources/javascript-ninja-debug-parte-3]]: semana 23, vídeo 03: debug, parte 3
 - [[wiki/sources/javascript-ninja-debug-parte-4]]: semana 23, vídeo 04: debug, parte 4; desafio 23
+- [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]]: semana 25, vídeo 01: scripts e eventos inline
+- [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: semana 25, vídeo 02: eventos, useCapture e a função on
+- [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: semana 25, vídeo 03: mais eventos por elemento; desafio 25
