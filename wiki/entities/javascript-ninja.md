@@ -4,7 +4,7 @@ title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
 date_updated: 2026-12-02
-source_count: 74
+source_count: 77
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -169,6 +169,14 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-debug-parte-3]] (vídeo 03): desativar breakpoints; step into e step out; [[wiki/concepts/console-api|console]] é do browser; `debugger` no código. A aula diz que `debugger` não é JavaScript; é instrução do ECMAScript desde o ES5.
 - [[wiki/sources/javascript-ninja-debug-parte-4]] (vídeo 04): `console.time`/`timeEnd` e `console.table`; desafio 23 sem conteúdo novo. Os quase 3 s medidos eram do `console.log`, não do loop.
 
+## Semana 25
+
+A semana 24 não foi ingerida; o vídeo 01 menciona a revisão do desafio 24.
+
+- [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]] (vídeo 01): `javascript:` no `href`, [[wiki/concepts/operador-void-javascript|void]] e [[wiki/concepts/eventos-inline-html|onclick inline]]: existem, mas "não é para você utilizar"; a página de eventos da MDN. `javascript:` que retorna string substitui a página, e a CSP bloqueia tudo isso.
+- [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]] (vídeo 02): o `false` do `addEventListener` é o `useCapture`; bubbling e captura demonstrados com `div > a > span`; a função `on(element, event, callback)`, como o `.on` do jQuery.
+- [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]] (vídeo 03): listeners cumulativos; `onclick` como propriedade sobrescreve; `removeEventListener` e a função `off` exigem a mesma função; [[wiki/concepts/eventos-de-formulario-e-teclado|input, keyup, keydown e change]]; desafio 25. Remover sem callback lança `TypeError`, não é ignorado.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -246,3 +254,6 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-debug-parte-2]]: semana 23, vídeo 02: debug, parte 2 (reduce passo a passo, console na pausa)
 - [[wiki/sources/javascript-ninja-debug-parte-3]]: semana 23, vídeo 03: debug, parte 3 (step into/out, API de console, debugger)
 - [[wiki/sources/javascript-ninja-debug-parte-4]]: semana 23, vídeo 04: debug, parte 4 (console.time, console.table); desafio 23
+- [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]]: semana 25, vídeo 01: scripts e eventos inline, void, eventos da MDN
+- [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: semana 25, vídeo 02: useCapture e a função on
+- [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: semana 25, vídeo 03: listeners cumulativos, removeEventListener, eventos de formulário; desafio 25

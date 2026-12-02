@@ -4,7 +4,7 @@ title: "JavaScript"
 aliases: ["JS", "Javascript"]
 date_created: 2026-11-16
 date_updated: 2026-12-02
-source_count: 97
+source_count: 100
 tags: [linguagem, javascript, ecmascript, frontend, backend, web]
 skill: lang-dynamic
 status: stub
@@ -265,6 +265,10 @@ Em [[wiki/sources/javascript-ninja-regex-parte-3]], `String.prototype.replace` c
 
 Semana de debug no navegador: [[wiki/concepts/breakpoint-de-depuracao]] e [[wiki/concepts/console-api]] ([[wiki/sources/javascript-ninja-debug-parte-1]] a [[wiki/sources/javascript-ninja-debug-parte-4]]). A aula põe `debugger` fora da linguagem; está no ECMAScript desde o ES5. O `console` é que não está: vem do Console Standard do WHATWG `[external]`.
 
+## No JavaScript Ninja, semana 25 (Fernando Daciuk)
+
+Semana de eventos do DOM: [[wiki/concepts/operador-void-javascript]], [[wiki/concepts/eventos-inline-html]], `useCapture` ([[wiki/concepts/propagacao-de-eventos-dom]]), `removeEventListener` e [[wiki/concepts/eventos-de-formulario-e-teclado]] ([[wiki/sources/javascript-ninja-scripts-e-eventos-inline]], [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]], [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]). A aula chama JavaScript de "fracamente tipado" por ter tipagem dinâmica; são eixos diferentes ([[wiki/concepts/sistema-de-tipos]]).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, módulo de JavaScript, aula 01: o que é JS e o que é ES6+
@@ -364,3 +368,6 @@ Semana de debug no navegador: [[wiki/concepts/breakpoint-de-depuracao]] e [[wiki
 - [[wiki/sources/javascript-ninja-debug-parte-2]]: JavaScript Ninja, semana 23, vídeo 02: reduce acompanhado no depurador
 - [[wiki/sources/javascript-ninja-debug-parte-3]]: JavaScript Ninja, semana 23, vídeo 03: step into/out e a instrução debugger
 - [[wiki/sources/javascript-ninja-debug-parte-4]]: JavaScript Ninja, semana 23, vídeo 04: console.time e console.table
+- [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]]: JavaScript Ninja, semana 25, vídeo 01: void e javascript: URLs
+- [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: JavaScript Ninja, semana 25, vídeo 02: useCapture
+- [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: JavaScript Ninja, semana 25, vídeo 03: removeEventListener e eventos de formulário

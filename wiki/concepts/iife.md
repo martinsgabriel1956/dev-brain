@@ -3,8 +3,8 @@ type: concept
 title: "IIFE (Immediately-Invoked Function Expression)"
 aliases: ["IIFE", "IIFEs", "função autoexecutável", "função auto executável", "função autoinvocada", "expressão de função invocada imediatamente", "self-invoking function"]
 date_created: 2026-11-26
-date_updated: 2026-12-01
-source_count: 5
+date_updated: 2026-12-02
+source_count: 6
 tags: [javascript, funcoes, iife, escopo, function-expression, module-pattern]
 skill: lang-dynamic
 status: stub
@@ -45,6 +45,10 @@ Em [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]], a IIFE ganha 
 
 Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], a IIFE ganha parâmetros: quando o código precisa de "um objeto global, ou algo que está fora do nosso alcance local", ele entra pelos parênteses do fim, "da mesma forma que a gente executa". A demonstração caiu num buraco de 5 minutos da legenda. `[external]` O padrão da época é `(function (win, doc, undefined) { ... })(window, document)`, do jQuery: o minificador encurta `win`, a dependência fica explícita, e o `undefined` não recebido é confiável (no ES3 o global `undefined` era reatribuível). Módulos ES tornam o padrão desnecessário.
 
+## No JavaScript Ninja, semana 25, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]], o script de eventos começa como de costume: "Lembrando sempre: a IIFE e o use strict no início do teu código".
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-iife]]: JavaScript Ninja, semana 9, vídeo 03: declaração × expressão; parênteses; escopo local; desafios dentro de IIFE
@@ -52,3 +56,4 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], a I
 - [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: use strict dentro da IIFE, nunca no global
 - [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]]: JavaScript Ninja, semana 20, vídeo 01: parâmetros da IIFE para objetos globais (window)
 - [[wiki/sources/javascript-ninja-sync-vs-async]]: JavaScript Ninja, semana 21, vídeo 01: a demo começa com a IIFE e o use strict de sempre
+- [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: JavaScript Ninja, semana 25, vídeo 02: IIFE e use strict no início do script

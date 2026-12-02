@@ -4,7 +4,7 @@ title: "MDN Web Docs"
 aliases: ["MDN", "Mozilla Developer Network", "MDN da Firefox", "developer.mozilla.org"]
 date_created: 2026-11-16
 date_updated: 2026-12-02
-source_count: 21
+source_count: 23
 tags: [documentacao, web, html, css, javascript, referencia, mozilla]
 skill: tech-mentor-frontend
 status: stub
@@ -17,6 +17,10 @@ Documentação de referência de HTML, CSS, JavaScript e APIs do navegador, em d
 Em [[wiki/sources/frontpush-o-que-e-html-linguagem-de-marcacao-tags-semantica]], [[wiki/entities/nasser|Násser]] a indica como "o próprio MDN da Firefox [...] uma página muito boa para poder a gente entender essas coisas", ao lado do "W3C" ([[wiki/entities/w3c]]). É a fonte de quase todos os `[external]` das páginas de front-end desta wiki.
 
 Em [[wiki/sources/javascript-ninja-estrutura-lexica]], [[wiki/entities/fernando-daciuk|Fernando Daciuk]] indica a MDN ("developer Mozilla org") para a lista de palavras reservadas de JavaScript, com o link na descrição do vídeo ([[wiki/concepts/identificadores-javascript]]).
+
+## No JavaScript Ninja, semana 25 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]], a MDN é "praticamente a documentação completa de JavaScript", e a página de referência de eventos (tabela com tipo e especificação: `abort`, `afterprint`, eventos de animação) é o material para treinar a semana; em [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]], é onde procurar o `useCapture` do `addEventListener`. A tabela por especificação foi reorganizada depois: hoje cada evento tem página por interface `[external]`.
 
 ## Key sources
 
@@ -41,3 +45,5 @@ Em [[wiki/sources/javascript-ninja-estrutura-lexica]], [[wiki/entities/fernando-
 - [[wiki/sources/javascript-ninja-debug-parte-1]]: JavaScript Ninja, semana 23, vídeo 01: referência das precisões sobre Call Stack e this na pausa
 - [[wiki/sources/javascript-ninja-debug-parte-3]]: JavaScript Ninja, semana 23, vídeo 03: referência das precisões sobre a instrução debugger
 - [[wiki/sources/javascript-ninja-debug-parte-4]]: JavaScript Ninja, semana 23, vídeo 04: referência das precisões sobre console.time, timeLog e console.table
+- [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]]: JavaScript Ninja, semana 25, vídeo 01: a referência de eventos indicada na aula
+- [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: JavaScript Ninja, semana 25, vídeo 02: addEventListener e useCapture na MDN

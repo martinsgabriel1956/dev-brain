@@ -3,8 +3,8 @@ type: concept
 title: "Csp"
 aliases: []
 date_created: 2026-09-22
-date_updated: 2026-09-22
-source_count: 2
+date_updated: 2026-12-02
+source_count: 3
 tags: [csp]
 skill: tech-mentor-security
 status: stub
@@ -23,7 +23,12 @@ Stub criado durante sweep de lint (links quebrados) a partir de referências em 
 
 Página não nasceu de um ingest próprio; TL;DR acima é reconstruído apenas a partir do texto das páginas que a citam. Precisa de fonte dedicada para virar `draft`/`stable`.
 
+## Eventos inline
+
+Uma política `script-src` sem `'unsafe-inline'` bloqueia atributos `on*` (`onclick="..."`) e URLs `javascript:` `[external]` (https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/script-src). É um motivo concreto para o "não use" de [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]] ([[wiki/concepts/eventos-inline-html]]).
+
 ## Key sources
 
 - [[wiki/sources/browser-security]]
 - [[wiki/sources/go-core]]
+- [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]]: JavaScript Ninja, semana 25, vídeo 01: eventos inline e javascript: (precisão: bloqueados pela CSP)
