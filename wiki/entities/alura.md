@@ -3,8 +3,8 @@ type: entity
 title: "Alura"
 aliases: ["alura", "escola alura"]
 date_created: 2026-08-12
-date_updated: 2026-10-08
-source_count: 3
+date_updated: 2026-12-02
+source_count: 4
 tags: [educacao, escola-de-tecnologia, cursos, canal]
 skill: cs-fundamentals
 status: stub
@@ -24,3 +24,4 @@ Escola de tecnologia brasileira com cursos em programação, front-end, dados, D
 - [[wiki/sources/busca-linear-e-binaria-giovana]] — aula de algoritmos de busca (busca linear vs. binária, complexidade O(n) vs. O(log n))
 - [[wiki/sources/xss-attack-dicionario-programador-codigo-fonte-tv]] — patrocínio mencionado no episódio sobre XSS do Código Fonte TV, citando a formação de Segurança de Aplicações
 - [[wiki/sources/tipos-de-ssd-sata-ahci-m2-pci-express-nvme-explicados]]: patrocínio (plano Pro, IA "Lu", Tech Guide, comunidade)
+- [[wiki/sources/aula-bonus-como-iniciar-desenvolvimento-de-software-carrilho-galego]]: Lucas Carrilho aprendeu Java na Alura, mas diz que há opções melhores e que o certo é testar a aula experimental de cada uma

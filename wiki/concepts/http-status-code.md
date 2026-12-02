@@ -3,8 +3,8 @@ type: concept
 title: "Status Code HTTP"
 aliases: ["status code", "códigos de status http", "401 vs 403", "200 404 500"]
 date_created: 2026-09-30
-date_updated: 2026-11-16
-source_count: 11
+date_updated: 2026-12-02
+source_count: 15
 tags: [http, api, status-code, erros]
 skill: tech-mentor-networking
 status: stub
@@ -60,6 +60,10 @@ Em [[wiki/sources/frontpush-promises-resolve-reject-then-catch]], a aula corrige
 
 Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], o Axios "já tem todos os tratamentos": rejeita quando o status sai de 2xx, ao contrário do fetch. Mas a aula não põe o `.catch`, e um 404 ficaria sem tratamento.
 
+## No JavaScript Ninja, semana 28 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], a aba Network mostra "Status Code: 200 OK", e a aula lista 200, 404, 500 e "403 Forbidden, ou Now, não autorizado" (403 não é o "não autorizado"; esse é o 401). Em [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]], um arquivo inexistente chega ao `readyState` 4 com `ajax.status` 404: o 4 não diz se deu certo. Em [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]], `isRequestOk()` exige `status === 200`; o resto da família 2xx ficaria de fora.
+
 ## Key sources
 - [[wiki/sources/requisicao-http-anatomia-metodos-headers-body-status-code-middleware]] — lista comentada de status e mudança de pergunta
 - [[wiki/sources/rate-limit-arquitetura-onde-aplicar-estado-compartilhado-bernardo-lobato]] — 429 e RFC 6585
@@ -72,3 +76,7 @@ Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], o Axios "j�
 - [[wiki/sources/frontpush-ajax-xmlhttprequest-open-send-readystate]]: FrontPUSH, JavaScript aula 14: 200 no painel, readyState no código
 - [[wiki/sources/frontpush-promises-resolve-reject-then-catch]]: FrontPUSH, JavaScript aula 15: 200 resolve, o resto rejeita
 - [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]]: FrontPUSH, JavaScript aula 16: Axios rejeita fora de 2xx
+- [[wiki/sources/javascript-ninja-debug-parte-1]]: JavaScript Ninja, semana 23, vídeo 01: 200 OK e 404 na aba Network do DevTools
+- [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network
+- [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]: JavaScript Ninja, semana 28, vídeo 02: onreadystatechange, readyState 0 a 4 e status
+- [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]: JavaScript Ninja, semana 28, vídeo 03: isRequestOk, responseText com JSON.parse e responseXML

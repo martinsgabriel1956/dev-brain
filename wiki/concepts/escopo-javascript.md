@@ -3,8 +3,8 @@ type: concept
 title: "Escopo em JavaScript (global, de função e de bloco)"
 aliases: ["escopo", "scope", "escopo de função", "escopo de bloco", "escopo global", "escopo léxico", "lexical scope", "function scope", "block scope"]
 date_created: 2026-11-24
-date_updated: 2026-12-01
-source_count: 15
+date_updated: 2026-12-02
+source_count: 17
 tags: [javascript, escopo, funcoes, var, let, const, closure]
 skill: lang-dynamic
 status: stub
@@ -80,6 +80,10 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], o q
 
 Em [[wiki/sources/javascript-ninja-settimeout]], o contador do `setTimeout` recursivo fica fora da função: "o counter precisa ficar fora, porque senão ele vai sempre iniciar zerado". Cada chamada cria um escopo novo; o valor que sobrevive entre as voltas está no escopo de fora (a IIFE), alcançado por closure.
 
+## No JavaScript Ninja, semana 23 (Fernando Daciuk)
+
+O depurador mostra o escopo: parado num [[wiki/concepts/breakpoint-de-depuracao|breakpoint]], o painel Scope lista Local (`arguments`, `this`) e Global ([[wiki/sources/javascript-ninja-debug-parte-1]]). O console da pausa enxerga as variáveis do callback; depois que ele termina, "ele é local; só existe aqui dentro" ([[wiki/sources/javascript-ninja-debug-parte-2]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-funcoes]]: var dentro da função não existe fora; o de fora é acessível de dentro
@@ -97,3 +101,5 @@ Em [[wiki/sources/javascript-ninja-settimeout]], o contador do `setTimeout` recu
 - [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: JavaScript Ninja, semana 16, vídeo 02: with põe um objeto na cadeia de escopo
 - [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]]: JavaScript Ninja, semana 20, vídeo 01: global como parâmetro da IIFE; with na cadeia de escopo
 - [[wiki/sources/javascript-ninja-settimeout]]: JavaScript Ninja, semana 21, vídeo 02: contador fora da função para sobreviver às chamadas
+- [[wiki/sources/javascript-ninja-debug-parte-1]]: JavaScript Ninja, semana 23, vídeo 01: painel Scope (Local e Global) numa pausa
+- [[wiki/sources/javascript-ninja-debug-parte-2]]: JavaScript Ninja, semana 23, vídeo 02: console da pausa enxerga as locais; fora dela, não

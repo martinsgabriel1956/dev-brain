@@ -3,8 +3,8 @@ type: concept
 title: "Programação Tática vs. Estratégica"
 aliases: ["programação tática", "programação estratégica", "tactical programming", "strategic programming", "tactical vs strategic programming", "mentalidade de investimento"]
 date_created: 2026-11-25
-date_updated: 2026-12-01
-source_count: 5
+date_updated: 2026-12-02
+source_count: 7
 tags: [design, ousterhout, tech-debt, programacao-tatica, programacao-estrategica, cultura-de-engenharia]
 skill: tech-mentor-backend
 status: draft
@@ -61,6 +61,14 @@ Exige **mentalidade de investimento**, em doses pequenas e contínuas (não um p
 
 A 12.2 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]]) aplica a mentalidade de investimento à documentação: se ela puder perder prioridade, nunca será escrita, porque sempre haverá algo que parece mais urgente. O custo estimado é de no máximo ~10% do tempo de desenvolvimento (digitar comentários no mesmo tempo que digitar código), e os comentários de alto nível escritos durante o design "se pagam imediatamente". É estimativa do autor, sem dado.
 
+## Nomes como investimento (cap. 14)
+
+A 14.7 de [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] põe a escolha de nomes na mentalidade de investimento: um pouco de tempo agora deixa o código mais fácil depois e reduz bugs. A habilidade também é investimento: no começo é lento e frustrante, com prática quase não custa. A 14.1 mostra o outro lado: `block`, o primeiro nome que servia, custou seis meses de caça a um bug.
+
+## Comentar primeiro como hábito estratégico (cap. 15)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] fecha o argumento dos comentários pelo lado do hábito. Na 15.1, adiar a documentação segue a lógica tática: sempre há um bug ou uma funcionalidade que parece mais importante, e o resultado é mais código não documentado. Na 15.4, para quem programa de forma estratégica ("seu objetivo principal é ter um excelente design em vez de apenas escrever um código que funcione"), comentar é divertido, porque é como se acham os melhores designs. A N.T. da 15.3 traduz *hacking code* como "escrevendo código no improviso"; é o modo tático. Custo estimado na 15.5: ~5% do tempo, contra ~10% na conta da 12.2, com outra premissa.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: texto do cap. 3, primeira mão
@@ -68,3 +76,5 @@ A 12.2 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-c
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] — 6.1: uso geral comparado à mentalidade de investimento
 - [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] — custo de projetar duas vezes (uma ou duas horas por classe) como investimento proativo
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.2: comentários como investimento, custo de ~10%
+- [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — 14.1 e 14.7: nomes como investimento; o custo do nome "razoavelmente próximo"
+- [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — 15.1 e 15.4: adiar comentários como hábito tático; comentar como prazer de quem programa estrategicamente

@@ -3,8 +3,8 @@ type: concept
 title: "Backward Compatibility"
 aliases: []
 date_created: 2026-09-22
-date_updated: 2026-09-22
-source_count: 4
+date_updated: 2026-12-02
+source_count: 5
 tags: [backward-compatibility]
 skill: tech-mentor-testing
 status: stub
@@ -25,9 +25,14 @@ Stub criado durante sweep de lint (links quebrados) a partir de referências em 
 
 Página não nasceu de um ingest próprio; TL;DR acima é reconstruído apenas a partir do texto das páginas que a citam. Precisa de fonte dedicada para virar `draft`/`stable`.
 
+## Teste de API como rede de segurança contra quebra de contrato
+
+Na demo de [[wiki/entities/matheus-leandro-ferreira]], os testes de API rodam antes do deploy. Se um colega acrescentar uma camada de serviço ou mudar a resposta do endpoint e os testes falharem, quem mudou é chamado "para que a compatibilidade entre versões não seja um problema" para quem integra com o back-end.
+
 ## Key sources
 
 - [[wiki/sources/consumer-driven-contracts-martin-fowler]]
 - [[wiki/sources/expand-contract]]
 - [[wiki/sources/schema-registry]]
 - [[wiki/sources/tolerant-reader]]
+- [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: testes REST Assured antes do deploy para não quebrar integrador

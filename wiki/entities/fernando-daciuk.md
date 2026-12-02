@@ -3,8 +3,8 @@ type: entity
 title: "Fernando Daciuk"
 aliases: ["Daciuk", "da2k"]
 date_created: 2026-11-24
-date_updated: 2026-12-01
-source_count: 66
+date_updated: 2026-12-02
+source_count: 89
 tags: [pessoa, instrutor, javascript, educacao]
 skill: lang-dynamic
 status: stub
@@ -204,6 +204,22 @@ Em [[wiki/sources/javascript-ninja-regex-parte-2]], `\w`, `\d`, `|`, [[wiki/conc
 
 Em [[wiki/sources/javascript-ninja-regex-parte-3]], mostra na tabela Unicode por que `[A-z]` falha, escapa um traço "esquisito" e usa `replace` com regex, `$1`/`$&` e função; intercala letras de "Fernando" sem loop. Fecha a semana 17.
 
+## Semana 25
+
+Três vídeos sobre eventos: inline e `void` ("o HTML permite fazer isso, mas não significa que você vai utilizar"), `useCapture` e a abstração `on`, remoção de listeners e eventos de formulário.
+
+## Semana 26
+
+Semana da API do DOM, "uma enxurrada de conteúdo": percorrer a árvore, tipos de nó, métodos que mudam a árvore e atributos ([[wiki/sources/javascript-ninja-dom-o-que-e-e-como-percorrer-a-arvore]] a [[wiki/sources/javascript-ninja-dom-atributos]]). Repete a regra do `data-js` e a de nomes `is`/`has` para booleanos. Chama `children` de não padronizada e diz que `class` "vai ser utilizada na próxima versão"; as duas afirmações estão desatualizadas hoje.
+
+## Semana 27
+
+Dicas de eventos ("a posição dos scripts no HTML importa", `DOMContentLoaded` e `load`) e duas "técnicas ninja para algumas maracutaias no JavaScript": copiar arrays e array-likes, e o tipo real com `Object.prototype.toString.call` ([[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]], [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]). Atribui o bloqueio do `<script>` ao HTTP 1.1, quando é regra do parser de HTML.
+
+## Semana 28
+
+Quatro vídeos de Ajax com XHR, do "não é aquele negócio de limpar" ao `try/catch` ([[wiki/sources/javascript-ninja-introducao-ao-ajax]] a [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]). Chama GET e POST de "protocolo", o `readyState` 4 de "concluído com sucesso" e o `try` de "como se fosse um if"; nos três casos a própria demo ou o vídeo seguinte corrige. Anuncia as duas últimas aulas do curso: modularização, design patterns e testes.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis com `var` e os tipos de dados
@@ -272,3 +288,26 @@ Em [[wiki/sources/javascript-ninja-regex-parte-3]], mostra na tabela Unicode por
 - [[wiki/sources/javascript-ninja-sync-vs-async]]: semana 21, vídeo 01: sync vs async; thread única, bloqueio e event loop
 - [[wiki/sources/javascript-ninja-settimeout]]: semana 21, vídeo 02: setTimeout, setInterval e setTimeout recursivo
 - [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]]: semana 21, vídeo 03: setTimeout × setInterval, clearTimeout/clearInterval e data-js; desafio 21
+- [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]]: semana 22, vídeo 01: propriedades e métodos de funções (length, toString, call)
+- [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]]: semana 22, vídeo 02: call com argumentos e apply
+- [[wiki/sources/javascript-ninja-prototype]]: semana 22, vídeo 03: prototype
+- [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: semana 22, vídeo 04: array-like e EditorConfig; desafio 22
+- [[wiki/sources/javascript-ninja-debug-parte-1]]: semana 23, vídeo 01: debug, parte 1
+- [[wiki/sources/javascript-ninja-debug-parte-2]]: semana 23, vídeo 02: debug, parte 2
+- [[wiki/sources/javascript-ninja-debug-parte-3]]: semana 23, vídeo 03: debug, parte 3
+- [[wiki/sources/javascript-ninja-debug-parte-4]]: semana 23, vídeo 04: debug, parte 4; desafio 23
+- [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]]: semana 25, vídeo 01: scripts e eventos inline
+- [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: semana 25, vídeo 02: eventos, useCapture e a função on
+- [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: semana 25, vídeo 03: mais eventos por elemento; desafio 25
+- [[wiki/sources/javascript-ninja-dom-o-que-e-e-como-percorrer-a-arvore]]: JavaScript Ninja, semana 26, vídeo 01: o que é DOM; parentNode, childNodes, first/lastChild, siblings
+- [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-1]]: JavaScript Ninja, semana 26, vídeo 02: nodeType, nodeValue, nodeName; Can I Use
+- [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]]: JavaScript Ninja, semana 26, vídeo 03: children, propriedades só de elementos, childElementCount, hasAttribute(s)
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-1]]: JavaScript Ninja, semana 26, vídeo 04: appendChild, insertBefore, cloneNode, hasChildNodes
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-2]]: JavaScript Ninja, semana 26, vídeo 05: removeChild, replaceChild, createTextNode, createElement
+- [[wiki/sources/javascript-ninja-dom-atributos]]: JavaScript Ninja, semana 26, vídeo 06: className, getAttribute, setAttribute, parseFloat/parseInt
+- [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]]: JavaScript Ninja, semana 27, vídeo 01: DOMContentLoaded e load
+- [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: copiar arrays; toString.call
+- [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network
+- [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]: JavaScript Ninja, semana 28, vídeo 02: onreadystatechange, readyState 0 a 4 e status
+- [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]: JavaScript Ninja, semana 28, vídeo 03: isRequestOk, responseText com JSON.parse e responseXML
+- [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw e try/catch

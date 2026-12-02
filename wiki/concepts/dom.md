@@ -3,8 +3,8 @@ type: concept
 title: "DOM — Document Object Model"
 aliases: ["Document Object Model"]
 date_created: 2026-07-28
-date_updated: 2026-12-01
-source_count: 26
+date_updated: 2026-12-02
+source_count: 33
 tags: [browser, dom, html-parsing, rendering-pipeline, frontend-frameworks]
 skill: tech-mentor-frontend
 status: draft
@@ -96,6 +96,14 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]
 
 Em [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]], a primeira manipulação: `input.value` lido e escrito, e eventos com `addEventListener` em botão, input e no próprio `document`. A semana 21 promete "manipulação de elementos [do] DOM". `[external]` `value` é getter/setter no protótipo de `HTMLInputElement` (verificado no navegador).
 
+## No JavaScript Ninja, semana 26 (Fernando Daciuk)
+
+A semana inteira é a API do DOM. Em [[wiki/sources/javascript-ninja-dom-o-que-e-e-como-percorrer-a-arvore]], o DOM é o documento "em formato de objeto", com API neutra de linguagem, e cada elemento "vira um nó" numa "árvore genealógica"; a travessia por `parentNode`, `childNodes` e irmãos esbarra nos nós de texto em branco ([[wiki/concepts/travessia-do-dom]]). [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-1]] classifica os nós ([[wiki/concepts/tipos-de-no-dom]]); [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]] traz as propriedades só de elementos; [[wiki/sources/javascript-ninja-dom-metodos-parte-1]] e [[wiki/sources/javascript-ninja-dom-metodos-parte-2]] mudam a árvore (`appendChild` move o nó, `cloneNode`, `replaceChild`, `createElement`) ([[wiki/concepts/criacao-de-elementos-dom]]); [[wiki/sources/javascript-ninja-dom-atributos]] separa atributo de propriedade ([[wiki/concepts/atributos-vs-propriedades-dom]]). `[external]` Não é só elemento que vira nó: o doctype também é filho do `document` (verificado, `nodeType` 10); e o padrão do DOM hoje é o living standard do WHATWG.
+
+## No JavaScript Ninja, semana 27, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]], o DOM só existe até onde o parser leu: no `head`, `document.body` é `null`. O [[wiki/concepts/domcontentloaded-e-load|DOMContentLoaded]] avisa quando a árvore inteira está lá, sem esperar imagens.
+
 ## Key sources
 - [[wiki/sources/pipeline-de-renderizacao-do-browser-url-ate-pixel]]
 - [[wiki/sources/10-conceitos-internos-frameworks-frontend]]
@@ -123,3 +131,10 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]], a prim
 - [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]]: JavaScript Ninja, semana 20, vídeo 03: getElementsByName, querySelector e querySelectorAll; prefixo $
 - [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]]: JavaScript Ninja, semana 20, vídeo 04: value e addEventListener
 - [[wiki/sources/javascript-ninja-sync-vs-async]]: JavaScript Ninja, semana 21, vídeo 01: listener de click no document como exemplo de assíncrono
+- [[wiki/sources/javascript-ninja-dom-o-que-e-e-como-percorrer-a-arvore]]: JavaScript Ninja, semana 26, vídeo 01: o que é DOM; parentNode, childNodes, first/lastChild, siblings
+- [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-1]]: JavaScript Ninja, semana 26, vídeo 02: nodeType, nodeValue, nodeName; Can I Use
+- [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]]: JavaScript Ninja, semana 26, vídeo 03: children, propriedades só de elementos, childElementCount, hasAttribute(s)
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-1]]: JavaScript Ninja, semana 26, vídeo 04: appendChild, insertBefore, cloneNode, hasChildNodes
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-2]]: JavaScript Ninja, semana 26, vídeo 05: removeChild, replaceChild, createTextNode, createElement
+- [[wiki/sources/javascript-ninja-dom-atributos]]: JavaScript Ninja, semana 26, vídeo 06: className, getAttribute, setAttribute, parseFloat/parseInt
+- [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]]: JavaScript Ninja, semana 27, vídeo 01: document.body null no head; DOMContentLoaded

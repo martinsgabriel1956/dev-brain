@@ -3,8 +3,8 @@ type: concept
 title: "Métodos de array em JavaScript (forEach, map, filter, reduce...)"
 aliases: ["forEach", "map", "filter", "reduce", "find", "some", "every", "métodos de array", "array methods", "pop", "push"]
 date_created: 2026-11-16
-date_updated: 2026-12-01
-source_count: 19
+date_updated: 2026-12-02
+source_count: 23
 tags: [javascript, array, foreach, map, filter, reduce, callback, imutabilidade]
 skill: lang-dynamic
 status: stub
@@ -114,6 +114,18 @@ Em [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]], o `split` (mé
 
 Em [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]], a HTMLCollection não tem métodos de array; usá-los nela fica para "mais pra frente". `[external]` `Array.from(colecao).map(e => e.tagName)` funciona (verificado no navegador); a NodeList do `querySelectorAll` já traz `forEach` ([[wiki/concepts/htmlcollection-e-nodelist]]).
 
+## No JavaScript Ninja, semana 22, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-array-like-e-editorconfig]], dois detalhes: o segundo argumento de `forEach`/`map`/`filter` é o `this` do callback, e os métodos são genéricos o bastante para rodar sobre [[wiki/concepts/array-like-javascript|array-likes]] com `Array.prototype.forEach.call(arguments, ...)` e `reduce.call`.
+
+## No JavaScript Ninja, semana 23, vídeos 01 e 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-debug-parte-1]] e [[wiki/sources/javascript-ninja-debug-parte-2]], o `reduce` vira o exemplo de debug: `Array.prototype.reduce.call(arguments, fn)` sem valor inicial, com breakpoint dentro do callback. Com `(1, 21, 32, 4)` o callback recebe (1, 21), (22, 32) e (54, 4), e o resultado é 58 (verificado no Node 22). "Quando você não passa esse valor, [...] ele utiliza os dois primeiros itens do array."
+
+## No JavaScript Ninja, semana 27, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], `slice(início, fim)` "não me traz o último índice"; sem o segundo argumento vai até o final; `slice()` ou `slice(0)` copia o array. `map` retornando o próprio item também copia, mas pede uma função.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-arrays-e-iteracoes-foreach-map-javascript]]: FrontPUSH, JavaScript aula 07: forEach, map e a diferença entre os dois
@@ -135,3 +147,7 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]], a HTMLCollecti
 - [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: JavaScript Ninja, semana 16, vídeo 05: métodos encadeados
 - [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]]: JavaScript Ninja, semana 19, vídeo 02: split com regex gera o array
 - [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: métodos de array em HTMLCollection exigem conversão
+- [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: JavaScript Ninja, semana 22, vídeo 04: thisArg e métodos emprestados com call
+- [[wiki/sources/javascript-ninja-debug-parte-1]]: JavaScript Ninja, semana 23, vídeo 01: sum com reduce emprestado como exemplo de debug
+- [[wiki/sources/javascript-ninja-debug-parte-2]]: JavaScript Ninja, semana 23, vídeo 02: reduce sem valor inicial acompanhado no depurador
+- [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: slice e map para copiar array

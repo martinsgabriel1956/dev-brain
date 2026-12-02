@@ -3,8 +3,8 @@ type: concept
 title: "Ocultamento de Informação (Information Hiding)"
 aliases: ["information hiding", "ocultação de informação", "information leakage", "vazamento de informação", "back-door leakage", "vazamento pela porta dos fundos"]
 date_created: 2026-07-29
-date_updated: 2026-12-01
-source_count: 7
+date_updated: 2026-12-02
+source_count: 8
 tags: [arquitetura, complexidade, design, ousterhout, information-hiding, parnas]
 skill: tech-mentor-backend
 status: stable
@@ -86,6 +86,10 @@ A seção acima segue o podcast, que descreve a amplificação de mudanças como
 
 [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] (9.1) volta ao servidor HTTP do cap. 5: ler e analisar a requisição compartilham o conhecimento do formato, então devem ficar no mesmo lugar. A conclusão do capítulo põe o ocultamento como primeiro critério de juntar ou separar: "o melhor ocultamento de informação, o menor número de dependências e as interfaces mais profundas". Ver [[wiki/concepts/juntar-ou-separar]].
 
+## O que fica fora do comentário de interface (cap. 13.9)
+
+As respostas da 13.9 em [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] aplicam o ocultamento à documentação. O formato das mensagens do `IndexLookup` e a estrutura de índices nos servidores ficam fora (a segunda nem a própria classe precisa saber). As falhas de servidor também, porque o RAMCloud as recupera sozinho; se aparecessem para a aplicação, a interface diria como se manifestam, não como a recuperação funciona. Quando uma decisão não cabe num módulo só, ver [[wiki/concepts/documentacao-intermodular]].
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — Cap. 5, exemplos de servidor HTTP (leitura+parsing, parâmetros, defaults em respostas)
@@ -96,3 +100,4 @@ A seção acima segue o podcast, que descreve a amplificação de mudanças como
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] — 6.4: generalidade melhora o ocultamento; esconder o que a UI precisa é falsa abstração
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — 8.3: `backspace` na classe de texto como vazamento causado por puxar complexidade para baixo demais
 - [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — 9.1: informação compartilhada como motivo para juntar; ocultamento como critério da 9.9
+- [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.9: o que a documentação de interface esconde; 13.7: decisões que vazam entre módulos

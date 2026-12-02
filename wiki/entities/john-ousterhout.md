@@ -3,8 +3,8 @@ type: entity
 title: "John Ousterhout"
 aliases: ["ousterhout", "philosophy of software design"]
 date_created: 2026-07-09
-date_updated: 2026-12-01
-source_count: 17
+date_updated: 2026-12-02
+source_count: 20
 tags: [autor, complexidade, arquitetura, deep-modules, professor]
 skill: tech-mentor-backend
 status: draft
@@ -84,6 +84,18 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 
 [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] abre o bloco de documentação (caps. 12 a 16). Ousterhout rebate as quatro desculpas para não comentar, diz que sem comentários não há abstração, estima o custo em ~10% do tempo e responde a *Clean Code*: "Comentários bem escritos não são falhas". Ver [[wiki/concepts/comentarios-como-ferramenta-de-design]].
 
+## Cap. 13: comentários descrevem o que não é óbvio (2026-12-02)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] traz o "como" depois do "por quê" do cap. 12: comentários num nível de detalhe diferente do código (precisão ou intuição), interface separada de implementação (`IndexLookup`, `isReady`, `Buffer::copy`) e decisões entre módulos documentadas no `enum Status` ou num arquivo `designNotes` do RAMCloud ([[wiki/concepts/documentacao-intermodular]]).
+
+## Cap. 14: escolhendo nomes (2026-12-02)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] conta o bug mais difícil que ele já corrigiu (o `block` do Sprite, seis meses), dá as duas propriedades de bom nome (precisão e consistência) e discorda do estilo Go de Andrew Gerrand, concordando com uma regra dele: nome mais longo quanto mais longe a declaração do uso. Ver [[wiki/concepts/naming]].
+
+## Cap. 15: escreva os comentários primeiro (2026-12-02)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] descreve o processo do autor (comentário da classe, comentários de interface e assinaturas com corpo vazio, iterações, variáveis de instância, só então os corpos) e os três benefícios: comentários melhores, design melhor (o comentário como "canário na mina de carvão da complexidade", quadro **Difícil de Descrever**) e prazer em comentar. Estima o custo de comentar em ~5% do tempo e pede ao leitor que teste e conte se a experiência coincide com a dele. Ver [[wiki/concepts/comentarios-como-ferramenta-de-design]].
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -103,3 +115,6 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 - [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — texto do cap. 10, quatro técnicas contra exceções, o `unset` do Tcl e o RAMCloud
 - [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] — texto do cap. 11, projetar duas vezes, a classe de texto em três interfaces e o aparte sobre pessoas inteligentes
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — texto do cap. 12, as quatro desculpas e a resposta a *Clean Code*
+- [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — texto do cap. 13, como escrever comentários e o `designNotes` do RAMCloud
+- [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — texto do cap. 14, o bug do `block` no Sprite, precisão e consistência de nomes, resposta ao estilo Go
+- [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — texto do cap. 15, comentários primeiro como ferramenta de design, quadro Difícil de Descrever, custo de ~5%

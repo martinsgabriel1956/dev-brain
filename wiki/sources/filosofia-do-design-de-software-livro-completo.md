@@ -3,7 +3,7 @@ type: source
 title: "A Philosophy of Software Design — Livro Completo"
 aliases: ["philosophy of software design completo", "ousterhout livro completo", "a philosophy of software design full book"]
 date_created: 2026-07-29
-date_updated: 2026-12-01
+date_updated: 2026-12-02
 source_file: /home/nemomartins/Documentos/new/dev-study/raw/a-philosophy-of-software-design.md
 source_url: ""
 author: "John Ousterhout"
@@ -64,15 +64,15 @@ Ingestão do livro inteiro (22 capítulos), lido diretamente do epub original (n
 **Confidence:** alta — segunda discordância nomeada e explícita com Robert Martin.
 
 **Claim:** Comentários bons descrevem coisas que não são óbvias a partir do código — nem repetindo o código (mesmo nível de detalhe) nem ficando vagos; a interface de um método deve ser documentável de forma completa mas simples, e se isso for difícil, é sinal (red flag "Hard to Describe") de que o próprio design tem um problema.
-**Evidence:** Cap. 13. Exemplo extenso da classe `IndexLookup` de um sistema de storage distribuído: a primeira versão do comentário de interface vazava detalhes de implementação (nomes de RPCs internos, parâmetros de configuração privados) — a versão corrigida foca só no que o usuário da classe precisa saber. Red flag nomeado: "Implementation Documentation Contaminates Interface".
+**Evidence:** Cap. 13. Exemplo extenso da classe `IndexLookup` de um sistema de storage distribuído: a primeira versão do comentário de interface vazava detalhes de implementação (nomes de RPCs internos, parâmetros de configuração privados) — a versão corrigida foca só no que o usuário da classe precisa saber. Red flag nomeado: "Implementation Documentation Contaminates Interface". *O texto do cap. 13 ([[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]]) confere quanto ao `IndexLookup`, mas não tem o quadro *Hard to Describe*, que é do cap. 15 (como já diz [[wiki/concepts/red-flags-de-design]]); os quadros do cap. 13 são *Comment Repeats Code* (13.2) e *Implementation Documentation Contaminates Interface* (13.5). O cap. 13 também traz precisão × intuição, as quatro categorias de comentário e o `designNotes` (13.7), que este resumo punha no cap. 16.*
 **Confidence:** alta.
 
 **Claim:** A prática de "escrever os comentários primeiro" (antes do corpo do método) não é só sobre qualidade da documentação — é uma ferramenta de design: forçar-se a escrever o comentário de interface antes da implementação expõe cedo se a abstração é boa (comentário curto e completo) ou ruim (comentário longo, ou que precisa descrever implementação para ficar completo).
-**Evidence:** Cap. 15. O autor descreve seu próprio processo: interface da classe → assinaturas e comentários dos métodos públicos mais importantes (corpo vazio) → variáveis de instância → só então os corpos dos métodos. Argumenta que adiar comentários para o fim do projeto quase garante que eles nunca sejam escritos ou sejam de baixa qualidade, porque o contexto de design já foi esquecido.
+**Evidence:** Cap. 15. O autor descreve seu próprio processo: interface da classe → assinaturas e comentários dos métodos públicos mais importantes (corpo vazio) → variáveis de instância → só então os corpos dos métodos. Argumenta que adiar comentários para o fim do projeto quase garante que eles nunca sejam escritos ou sejam de baixa qualidade, porque o contexto de design já foi esquecido. *O texto do cap. 15 ([[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]]) confere. Acrescenta a iteração sobre os comentários antes do código (15.2), o canário na mina de carvão e o quadro Difícil de Descrever (15.3), a ressalva de que o comentário só mede complexidade se for completo, e o custo de ~5% (15.5), número diferente dos ~10% da 12.2.*
 **Confidence:** alta.
 
 **Claim:** Nomes precisos e usados de forma consistente evitam bugs reais, não só melhoram legibilidade — Ousterhout discorda explicitamente do guia de estilo de nomenclatura do Go (que recomenda nomes curtos, até de uma letra).
-**Evidence:** Cap. 14. Conta a história de um bug de 6 meses no sistema operacional distribuído Sprite: a variável `block` era usada tanto para bloco físico em disco quanto para bloco lógico dentro de um arquivo — os dois sentidos se confundiram em um ponto do código e um bloco de disco não relacionado foi zerado. O autor cita e rebate Andrew Gerrand (Go): "long names obscure what the code does" — para Ousterhout, legibilidade é julgada por quem lê, não por quem escreve, e nomes ambíguos (`ch`, `d`) tendem à confusão do mesmo tipo do bug do `block`.
+**Evidence:** Cap. 14. Conta a história de um bug de 6 meses no sistema operacional distribuído Sprite: a variável `block` era usada tanto para bloco físico em disco quanto para bloco lógico dentro de um arquivo — os dois sentidos se confundiram em um ponto do código e um bloco de disco não relacionado foi zerado. O autor cita e rebate Andrew Gerrand (Go): "long names obscure what the code does" — para Ousterhout, legibilidade é julgada por quem lê, não por quem escreve, e nomes ambíguos (`ch`, `d`) tendem à confusão do mesmo tipo do bug do `block`. *O texto do cap. 14 ([[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]]) confere. Acrescenta a imagem que o nome cria (14.2), os exemplos de precisão (`getCount`, `blinkStatus`, `result`, `selection`), os três requisitos de consistência (14.4), as palavras extras (14.5) e a concordância com Gerrand sobre distância entre declaração e uso. Os 6 meses são o tempo para achar o bug.*
 **Confidence:** alta — terceira discordância explícita e nomeada (desta vez com a comunidade Go, não com Robert Martin).
 
 **Claim:** Ao modificar código existente, "ficar estratégico" significa deixar o sistema com a estrutura que teria se tivesse sido projetado desde o início considerando aquela mudança — não fazer "a menor alteração possível que funcione".
@@ -132,6 +132,8 @@ O capítulo 1 e a seção 1.1 também existem como tradução do usuário, compa
 - Cap. 10: [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]], com [[wiki/concepts/definir-erros-para-fora-da-existencia]], [[wiki/concepts/mascaramento-de-excecoes]], [[wiki/concepts/agregacao-de-excecoes]], o `unset` do Tcl, Unix vs. Windows, `substring`, NFS, RAMCloud e `ckalloc`
 - Cap. 11: [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]], com [[wiki/concepts/projetar-duas-vezes]], a classe de texto em três interfaces, implementações candidatas e o aparte sobre pessoas inteligentes
 - Cap. 12: [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]], com as quatro desculpas, comentários e abstração (`substring`), custo de ~10%, documentação contra carga cognitiva e incógnitas desconhecidas, e a resposta a *Clean Code*
+- Cap. 13: [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]], com precisão × intuição, as quatro categorias de comentário, o `IndexLookup`, comentários de implementação (o quê e por quê) e [[wiki/concepts/documentacao-intermodular]]
+- Cap. 14: [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]], com o bug do `block`, precisão e consistência de nomes, palavras extras e o estilo Go
 
 ## Open Questions
 

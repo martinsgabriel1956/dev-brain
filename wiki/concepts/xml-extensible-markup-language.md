@@ -3,8 +3,8 @@ type: concept
 title: "XML (Extensible Markup Language)"
 aliases: ["Extensible Markup Language", "XML data format"]
 date_created: 2026-08-04
-date_updated: 2026-11-21
-source_count: 4
+date_updated: 2026-12-02
+source_count: 6
 tags: [xml, formato-de-dados, interoperabilidade, legado, serializacao]
 skill: tech-mentor-backend
 status: stub
@@ -30,6 +30,10 @@ Documentos do Microsoft Office, projetos Java, arquivos de configuração, nota 
 
 Em [[wiki/sources/frontpush-json-parse-stringify-comunicacao-front-back]], o JSON é chamado de "linguagem de marcação, de objetos". A marcação é a do XML e do HTML (tags que anotam texto); o JSON é formato de dados. Na [[wiki/sources/frontpush-arrays-e-iteracoes-foreach-map-javascript|aula 07]] os dois apareciam como alternativas vindas do back-end.
 
+## No JavaScript Ninja, semana 28 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], o XML do nome Ajax é histórico: "a ideia do Ajax se iniciou com o XML", mas a resposta pode ser qualquer formato. Em [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]], um `data/data.xml` com declaração e uma tag volta pronto em `ajax.responseXML` como `document`, manipulável "mais ou menos como você manipula o HTML"; com JSON, `responseXML` é `null`. "Dificilmente você vai utilizar para manipular especificamente XML." `[external]` Quem decide é o `Content-Type` da resposta, não a declaração `<?xml ?>`.
+
 ## Key Sources
 
 - [[wiki/sources/tecnologias-hype-passado-soap-xml-esb-jquery-cobol]]
@@ -42,3 +46,5 @@ Em [[wiki/sources/frontpush-propriedades-svg-introducao-o-que-e-por-que-usar]]: 
 - [[wiki/sources/historia-do-front-end-akita-ep4]] — XML/XHTML e o abuso do XML como linguagem (ColdFusion, JSP)
 - [[wiki/sources/frontpush-json-parse-stringify-comunicacao-front-back]]: FrontPUSH, JavaScript aula 11: JSON chamado de "marcação" (é formato de dados)
 - [[wiki/sources/frontpush-propriedades-svg-introducao-o-que-e-por-que-usar]]: FrontPUSH, mini curso de CSS Animations, propriedades SVG aula 01: SVG como documento XML; "assim como o PHP" (lapso)
+- [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network
+- [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]: JavaScript Ninja, semana 28, vídeo 03: isRequestOk, responseText com JSON.parse e responseXML

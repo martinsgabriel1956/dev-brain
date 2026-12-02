@@ -3,7 +3,7 @@ type: source
 title: "setTimeout vs setInterval (JavaScript Ninja, semana 21, vídeo 03)"
 aliases: ["JavaScript Ninja setTimeout vs setInterval", "JS Ninja clearTimeout, clearInterval e data-js", "03 - setTimeout vs setInterval"]
 date_created: 2026-12-01
-date_updated: 2026-12-01
+date_updated: 2026-12-02
 source_count: 0
 tags: [javascript, navegador, assincrono, settimeout, setinterval, cleartimeout, clearinterval, timers, event-loop, data-attributes, dom, es5, frontend]
 skill: lang-dynamic
@@ -101,7 +101,7 @@ Terceiro e último vídeo da semana 21 do [[wiki/entities/javascript-ninja|JavaS
 - **"clearTimeout"** (legenda: "que está em maltês"), **"clearInterval"** (legenda: "o cliente"), **"id do"** (legenda: "pedido"), **"o id"** (legenda: "o áudio", "o vídeo"), **"data-js"** (legenda: "Data teste"), **"pro CSS"** (legenda: "o processo S"), **"document.querySelector"** (legenda: "Command ponto conhece Selecta"), **"o counter em zero"** (legenda: "o caos em zero"), **"setTimeout recursivo"** (legenda: "site temática coletivo"), **"Parar cronômetro"** (legenda: "Parar com o nome"), **"timer"** (legenda: "Taiwan", "tema", "termo", "terminal"): média.
 - **"um clique em que eu não vou querer estar mal tirei o temporizador"** e **"ele dê um click no meu temporizador"** (provavelmente `clearTimeout(temporizador)` e `clearInterval(temporizador)`), **"o clima interrogou o internauta Malt"** (talvez "o clearInterval ou o clearTimeout"), **"você internauta"**, **"você tinta e bola"**, **"para você está maluco também"** (talvez "para o setInterval também"): literais.
 - **"o curso e já disse que o pequenino já"** (talvez "JavaScript Ninja"), **"uma aula"**, **"uma lógica conhecido"**, **"amanhã de um lugar para mim a mensagem ali"**, **"chegou o endereço"**, **"Malta aqui, chamado o timer"**, **"meter a mão"**, **"uma competição timer"**, **"depois que li que iria a minha função"**, **"Vou tirar o pessoal do daqui"**, **"no blog"**, **"se o cara não teve a menor ideia"**, **"no evento lá, leva"**, **"não estou atrás de lá o código"**, **"colocar o menu lá no clube"**, **"o seu jardim"**, **"o melhor clube"**, **"indicar o beque"** (talvez "de callback"), **"na 21 pixel"**, **"o ambiente mobile"**, **"admitiu optar"**, **"uma venda chamada"**, **"setTimeout estado"**, **"menor que 10 5"**, **"no dia 24"**, **"Então o eu ele era 21"**, **"em separado"**, **"parar para lamentar"**, **"data sim. Fernando"** (talvez `data-nome="Fernando"`), **"a data tradicional"**, **"a edição"**, **"O problema que tenho diz"** (talvez "de id"), **"no escritório"**, **"classe C é bem preenchido"**, **"eu vou votar na próxima aula"**, **"Isto é mau para uma variável"**, **"da conversa mole em pauta"**, **"do pecado da função"**, **"22 vezes"**, **"cada vez mais geral"**, **"avaliado"**, **"Vai que"**, **"uma ficha no vídeo"**, **"o Apple Watch"**: literais.
-- A semana 22 deve seguir com eventos e formulários; o `id` como global fica prometido para "a próxima aula".
+- A semana 22 não seguiu com eventos: abriu com propriedades e métodos de funções ([[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]]); o `id` como global fica prometido para "a próxima aula".
 
 ## Raw quotes
 

@@ -3,8 +3,8 @@ type: concept
 title: "Comentários: O Quê, Não o Como"
 aliases: ["comments explain what not how", "comentar propósito", "comentários clean code"]
 date_created: 2026-04-29
-date_updated: 2026-12-01
-source_count: 5
+date_updated: 2026-12-02
+source_count: 7
 tags: [comentarios, clean-code, refactoring, legibilidade, craftsmanship, coding-agents]
 skill: tech-mentor-leadership
 status: stub
@@ -43,6 +43,14 @@ Em [[wiki/sources/javascript-ninja-estrutura-lexica]], os dois formatos: `//` at
 
 [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] concorda com esta página no "por quê": comentários capturam o que estava na cabeça do projetista e não cabe no código (12.5). Diverge na regra "se o como precisa de comentário, refatore". Ousterhout concede que bom design reduz comentários dentro do corpo dos métodos, mas critica a troca de um comentário por um método extraído com nome longo, a técnica de *Clean Code* (12.6), e dá como conteúdo legítimo de comentário uma peculiaridade de hardware que justifica um trecho complicado (12.5). Leitura da wiki: a regra desta página vale para o "como" que um nome melhor resolve; não vale para o "como" que depende de um fato externo ao código.
 
+## Mais uma fonte do lado "o quê"
+
+[[wiki/entities/matheus-leandro-ferreira]] pede ao iniciante que comente "o que aquele bloco de código faz". Na mesma aula, diz que bons nomes tornam o código autoexplicativo. Ele trata as duas coisas como complementares, não como substitutas.
+
+## Ousterhout usa o mesmo título (cap. 13.6)
+
+A 13.6 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] se chama "o que e por que, não como". Concorda com esta página no conteúdo do comentário de implementação: dizer o que o bloco faz e por que existe (um *workaround* de bug, citando o ID no rastreador). Diverge na consequência: em vez de "se o como precisa de comentário, refatore", diz que, sabendo o quê, o como fica fácil de entender, e pede um comentário antes de cada bloco principal de um método longo ("Fase 1: ...") sem mandar quebrá-lo. Leitura da wiki: a tensão registrada no cap. 12 diminui; sobra a divergência sobre dividir métodos longos ([[wiki/concepts/comprimento-de-funcao]]).
+
 ## Key Sources
 
 - [[wiki/sources/estilo-de-codigo-convencoes]]
@@ -50,3 +58,5 @@ Em [[wiki/sources/javascript-ninja-estrutura-lexica]], os dois formatos: `//` at
 - [[wiki/sources/frontpush-css-classes-e-ids-seletores-link-style-css]]: comentário como "desligar" código e como explicação; tensão com esta página
 - [[wiki/sources/javascript-ninja-estrutura-lexica]]: JavaScript Ninja, semana 2, vídeo 03: // e /* */
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — cap. 12 de Ousterhout: concorda no "por quê", diverge da troca de comentário por método extraído
+- [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: comentar o que o bloco faz + nomes autoexplicativos
+- [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.6: "o que e por que, não como" para comentários de implementação; sem a regra de refatorar

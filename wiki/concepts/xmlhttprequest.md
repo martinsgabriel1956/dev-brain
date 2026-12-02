@@ -3,8 +3,8 @@ type: concept
 title: "XMLHttpRequest (XHR)"
 aliases: ["XHR", "XMLHttpRequest", "readyState", "onreadystatechange", "responseText"]
 date_created: 2026-11-16
-date_updated: 2026-11-16
-source_count: 3
+date_updated: 2026-12-02
+source_count: 7
 tags: [javascript, web-api, xhr, ajax, http, assincrono, readystate, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -59,8 +59,16 @@ Em [[wiki/sources/frontpush-promises-resolve-reject-then-catch]], o mesmo XHR va
 
 Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], o Axios é "um encapsulamento do XML HTTP request": no navegador ele usa XHR por baixo (`response.request` é o XHR), e no Node o módulo `http`.
 
+## No JavaScript Ninja, semana 28 (Fernando Daciuk)
+
+Quatro vídeos sobre o XHR na era ES5. Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], os três passos (`new XMLHttpRequest()`, `open('GET', '/')`, `send()`) e a requisição aparecendo como `xhr` na aba Network. Em [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]], `onreadystatechange` dispara três vezes (2, 3, 4) porque o handler foi atribuído depois do `open`; a aula chama o 4 de "concluído com sucesso", mas mostra um 404 chegando ao 4. Em [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]], o teste certo vira `isRequestOk()` (`readyState === 4 && status === 200`), e entram `responseText` + `JSON.parse` e `responseXML` (só com resposta XML; senão `null`). Em [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]], `try/catch` em volta do `JSON.parse` para cair no `responseText` cru ([[wiki/concepts/try-catch-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-ajax-xmlhttprequest-open-send-readystate]]: FrontPUSH, JavaScript aula 14: XHR com open, send, readyState e responseText
 - [[wiki/sources/frontpush-promises-resolve-reject-then-catch]]: FrontPUSH, JavaScript aula 15: XHR promisificado, com status 200
 - [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]]: FrontPUSH, JavaScript aula 16: Axios como embrulho do XHR
+- [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network
+- [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]: JavaScript Ninja, semana 28, vídeo 02: onreadystatechange, readyState 0 a 4 e status
+- [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]: JavaScript Ninja, semana 28, vídeo 03: isRequestOk, responseText com JSON.parse e responseXML
+- [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw e try/catch

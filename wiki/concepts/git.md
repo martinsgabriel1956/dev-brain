@@ -3,8 +3,8 @@ type: concept
 title: "Git"
 aliases: ["git", "git init", ".git", "controle de versão"]
 date_created: 2026-08-11
-date_updated: 2026-11-24
-source_count: 9
+date_updated: 2026-12-02
+source_count: 10
 tags: [git, controle-de-versao, cli, tech-mentor-leadership]
 skill: tech-mentor-infra
 status: stub
@@ -46,6 +46,10 @@ Em [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]], o Git volta 
 
 Em [[wiki/sources/javascript-ninja-metodos-de-objeto-continuacao]], o git aparece como ferramenta de entrega: dois remotes (`origin`, o fork; `upstream`, o curso), atualizar a master pelo upstream, `checkout -b` para uma branch por desafio, `add`, `commit -m`, `push origin` e pull request. "Você não vai editar direto na master" ([[wiki/concepts/fork-e-upstream]]).
 
+## Não usar Git como erro de iniciante
+
+[[wiki/entities/matheus-leandro-ferreira]]: não versione no Google Drive ou no OneDrive. Git não é só backup, é como acompanhar a evolução do projeto. O mínimo para o iniciante é commit, push, pull e branch. SVN ainda funciona, mas é antigo. Repositórios no [[wiki/entities/github]] servem de portfólio para recrutador.
+
 ## Key Sources
 
 - [[wiki/sources/comandos-basicos-linux-todo-dev-precisa-conhecer-galego]]
@@ -57,3 +61,4 @@ Em [[wiki/sources/javascript-ninja-metodos-de-objeto-continuacao]], o git aparec
 - [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-ecoleta]]: fluxo básico até o push
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, JavaScript aula 01: Git na próxima aula
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-continuacao]]: JavaScript Ninja, semana 3, vídeo 03: remotes, branch por desafio, commit e push
+- [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: Git como erro de iniciante; mínimo commit/push/pull/branch

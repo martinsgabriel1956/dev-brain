@@ -3,8 +3,8 @@ type: concept
 title: "JavaDoc / API Reference"
 aliases: ["javadoc", "api reference de linguagem", "documentação de classes e métodos"]
 date_created: 2026-08-24
-date_updated: 2026-08-24
-source_count: 1
+date_updated: 2026-12-02
+source_count: 2
 tags: [java, documentacao, aprendizado, ide]
 skill: tech-mentor-leadership
 status: stub
@@ -32,6 +32,11 @@ Navegar da API reference até a implementação real é uma forma de [[wiki/conc
 - [[wiki/concepts/associacao-lexical-documentacao]] — técnica para encontrar o método certo dentro da API reference
 - [[wiki/concepts/documentacao-api-swagger]] — API reference aplicada a APIs HTTP (Swagger/OpenAPI) em vez de bibliotecas/linguagens
 
+## Siga as convenções da ferramenta (Ousterhout, cap. 13)
+
+A 13.1 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] recomenda seguir as convenções da ferramenta de documentação da linguagem (Javadoc para Java, Doxygen para C++, godoc para Go): nenhuma é perfeita, mas os benefícios compensam. Sem ferramenta, copiar as convenções de uma linguagem ou projeto parecido. O exemplo `Buffer::copy` da 13.5 usa a sintaxe do Doxygen (`\param`, `\return`).
+
 ## Key Sources
 
 - [[wiki/sources/como-ler-documentacao-de-uma-linguagem-de-programacao]]
+- [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.1: siga Javadoc, Doxygen ou godoc; exemplo em Doxygen na 13.5

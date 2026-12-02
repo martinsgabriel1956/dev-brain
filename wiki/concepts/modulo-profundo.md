@@ -3,8 +3,8 @@ type: concept
 title: "Módulo Profundo (Deep Module)"
 aliases: ["deep module", "shallow module", "módulo raso", "caixa cinza"]
 date_created: 2026-07-09
-date_updated: 2026-12-01
-source_count: 16
+date_updated: 2026-12-02
+source_count: 18
 tags: [arquitetura, complexidade, design, ousterhout, interface, encapsulamento]
 skill: tech-mentor-backend
 status: draft
@@ -114,6 +114,14 @@ A regra que sai da 4.7 é **tornar o caso comum simples**: se a maioria só usa 
 
 A 12.1 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]]) dá mais uma origem dos métodos rasos: quem escreve esperando que os outros leiam a implementação em vez de um comentário tende a encurtar cada método e dividir os não triviais. O resultado são muitos métodos rasos, e o código não fica mais fácil de ler, porque entender o método de cima exige entender os aninhados. O comentário de interface é o que deixa o método profundo continuar utilizável sem ser lido.
 
+## Comentário de interface que precisa de implementação = módulo raso (cap. 13)
+
+A 13.5 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]]: "Se os comentários de interface também tiverem que descrever a implementação, então a classe ou método é superficial." Escrever o comentário vira um teste de profundidade, ideia que o cap. 15 desenvolve. O `IndexLookup` é o exemplo de classe profunda: a implementação conversa com vários servidores de índice e de objetos, e o comentário de interface cabe em dois parágrafos sem mencionar nada disso.
+
+## O comentário como medida de profundidade (cap. 15)
+
+A 15.3 de [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] desenvolve o teste que a 13.5 anunciava: compare o comentário de interface com a implementação; se o comentário precisa descrever todos os principais recursos da implementação, o método é raso. Comentário curto, simples e completo indica interface simples; comentário longo e complicado, interface complexa. O autor chama o comentário de "canário na mina de carvão da complexidade" e remete ao cap. 4. Escrito antes do código (cap. 15), o teste acontece quando ainda é barato mudar a interface.
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -132,3 +140,5 @@ A 12.1 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-c
 - [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — 10.2: exceções como parte da interface; 10.5 e 10.6: menos exceções, classe mais profunda
 - [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] — interface mais simples como critério de comparação entre alternativas
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.1: documentação ausente empurra para métodos curtos e rasos
+- [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.5: interface que precisa descrever implementação indica módulo raso
+- [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — 15.3: comentário de interface como medida de profundidade; canário na mina de carvão

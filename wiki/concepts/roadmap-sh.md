@@ -3,8 +3,8 @@ type: concept
 title: "roadmap.sh"
 aliases: ["roadmap de estudos", "developer roadmaps"]
 date_created: 2026-07-10
-date_updated: 2026-07-10
-source_count: 1
+date_updated: 2026-12-02
+source_count: 2
 tags: [carreira, aprendizado, recursos, roadmap, open-source]
 skill: tech-mentor-leadership
 status: stub
@@ -18,6 +18,11 @@ Resolve o problema de "não sei por onde estudar", funcionando como uma aproxima
 
 Está em inglês, o que reforça a recomendação lateral de estudar inglês para acompanhar a área.
 
+## Indicação para iniciantes
+
+[[wiki/entities/lucas-carrilho]] indica o roadmap.sh como guia do que estudar em cada área. O material você escolhe testando a aula experimental de cada curso (ex.: [[wiki/entities/alura]], Nélio Alves e DevDojo para Java), porque todos têm comentários bons e ruins.
+
 ## Key sources
 
 - [[wiki/sources/5-recursos-para-ser-um-desenvolvedor-melhor]]
+- [[wiki/sources/aula-bonus-como-iniciar-desenvolvimento-de-software-carrilho-galego]]: roadmap.sh como guia + escolher material por aula experimental

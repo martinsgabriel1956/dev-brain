@@ -3,7 +3,7 @@ type: source
 title: "A Filosofia do Design de Software — Cap. 12: Por Que Escrever Comentários? As Quatro Desculpas"
 aliases: ["philosophy of software design cap 12", "ousterhout capítulo 12", "why write comments", "as quatro desculpas", "por que escrever comentários"]
 date_created: 2026-12-01
-date_updated: 2026-12-01
+date_updated: 2026-12-02
 source_file: /home/gabriel-martins/Documentos/dev-brain/raw/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios.md
 source_url: ""
 author: "John Ousterhout (tradução do usuário)"
@@ -17,7 +17,7 @@ status: stable
 
 ## TL;DR
 
-Tradução do usuário do capítulo 12 de *A Philosophy of Software Design*, de [[wiki/entities/john-ousterhout]], o primeiro dos capítulos sobre documentação (12 a 16). A tese: comentários são parte do design, não um acessório. Sem eles não há abstração, porque a declaração de um método não diz o bastante para quem chama. O capítulo rebate as quatro desculpas para não comentar: "código bom é autodocumentado" (12.1), "não tenho tempo" (12.2, custo de no máximo ~10% do tempo), "comentários ficam desatualizados" (12.3) e "todos os comentários que vi são inúteis" (12.4, a única com mérito). A 12.5 liga a documentação aos sintomas do cap. 2: ela reduz a carga cognitiva e as incógnitas desconhecidas, não a amplificação de mudanças. A 12.6 cita *Clean Code* ("comentários são sempre falhas") e responde que essa visão incentiva uma atitude ruim. Corrige um número da wiki: o custo é ~10%, não ~5% ([[wiki/concepts/comentarios-como-ferramenta-de-design]]). Continua o cap. 11 ([[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]]).
+Tradução do usuário do capítulo 12 de *A Philosophy of Software Design*, de [[wiki/entities/john-ousterhout]], o primeiro dos capítulos sobre documentação (12 a 16). A tese: comentários são parte do design, não um acessório. Sem eles não há abstração, porque a declaração de um método não diz o bastante para quem chama. O capítulo rebate as quatro desculpas para não comentar: "código bom é autodocumentado" (12.1), "não tenho tempo" (12.2, custo de no máximo ~10% do tempo), "comentários ficam desatualizados" (12.3) e "todos os comentários que vi são inúteis" (12.4, a única com mérito). A 12.5 liga a documentação aos sintomas do cap. 2: ela reduz a carga cognitiva e as incógnitas desconhecidas, não a amplificação de mudanças. A 12.6 cita *Clean Code* ("comentários são sempre falhas") e responde que essa visão incentiva uma atitude ruim. Corrige um número da wiki: o custo é ~10%, não ~5% ([[wiki/concepts/comentarios-como-ferramenta-de-design]]). Continua o cap. 11 ([[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]]). O cap. 13, sobre como escrever bons comentários, está em [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]].
 
 ## Key Claims
 
@@ -99,7 +99,7 @@ Tradução do usuário do capítulo 12 de *A Philosophy of Software Design*, de 
 
 ## Contradições e nuances com a wiki
 
-- **Correção: ~5% vs. ~10%.** [[wiki/concepts/comentarios-como-ferramenta-de-design]] dizia que comentários "raramente passam de ~5% do tempo total de desenvolvimento, mesmo assumindo metade das linhas sendo comentário". O texto diz que digitar código não passa de ~10% do tempo e que comentar, no limite superior, acrescenta ~10%. Corrigido na página. O resumo do livro completo não traz o número; a origem dos 5% não foi achada.
+- **Correção: ~5% vs. ~10%.** [[wiki/concepts/comentarios-como-ferramenta-de-design]] dizia que comentários "raramente passam de ~5% do tempo total de desenvolvimento, mesmo assumindo metade das linhas sendo comentário". O texto diz que digitar código não passa de ~10% do tempo e que comentar, no limite superior, acrescenta ~10%. Corrigido na página. O resumo do livro completo não traz o número; a origem dos 5% não foi achada. *Achada no ingest do cap. 15: é a 15.5 ([[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]]), que conta código e comentários juntos em ≤10% e os comentários em ≤5%. As duas contas estão no livro, com premissas diferentes.*
 - **Desatualização: argumento, não só disciplina.** A mesma página dizia que a desculpa é "mitigável com disciplina". O texto argumenta por proporcionalidade (mudança grande no código, mudança grande no comentário, e o código custa mais) e aponta a revisão de código. Acrescentado.
 - **Exemplos do que o código não expressa.** O resumo do livro completo atribui ao cap. 12 "unidades, pré-condições, efeitos colaterais". O cap. 12 cita descrição de alto nível, significado do resultado, justificativa de decisão de arquitetura, condições de chamada e os limites de `substring`. Unidades e efeitos colaterais devem vir do cap. 13; nuance, não erro.
 - **Tensão com [[wiki/concepts/comentarios-o-que-nao-o-como]].** A página diz que, se o "como" precisa de comentário, o código deve ser refatorado para ser autoexplicativo. É a posição de *Clean Code* que a 12.6 critica quando vira extração de método no lugar de comentário. Ousterhout concede que bom design reduz comentários dentro dos métodos, mas a 12.5 dá como conteúdo legítimo uma peculiaridade de hardware que justifica código complexo, um "por quê" de baixo nível. As duas fontes concordam no "por quê"; divergem sobre o "como" ser sempre sinal de refatoração.

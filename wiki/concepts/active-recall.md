@@ -3,8 +3,8 @@ type: concept
 title: "Active Recall (Recuperação Ativa)"
 aliases: ["active recall", "recuperação ativa", "testing effect", "efeito do teste", "retrieval practice", "pratica de recuperacao"]
 date_created: 2026-08-10
-date_updated: 2026-08-10
-source_count: 1
+date_updated: 2026-12-02
+source_count: 2
 tags: [active-recall, aprendizado, metacognicao, dificuldade-desejavel, ia-e-programacao]
 skill: tech-mentor-leadership
 status: stub
@@ -33,3 +33,4 @@ Prompt-modelo citado:
 ## Key Sources
 
 - [[wiki/sources/como-usar-ia-para-aprender-programacao-sem-atrofiar]] — IA gerando questionários para achar gaps (Dica 1).
+- [[wiki/sources/javascript-ninja-debug-parte-4]]: JavaScript Ninja, semana 23, vídeo 04: escrever sem autocomplete para gravar (conselho, sem dados)

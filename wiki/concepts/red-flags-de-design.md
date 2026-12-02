@@ -3,8 +3,8 @@ type: concept
 title: "Red Flags de Design"
 aliases: ["design red flags", "sinais de alerta de design", "code smell (ousterhout)"]
 date_created: 2026-07-10
-date_updated: 2026-12-01
-source_count: 11
+date_updated: 2026-12-02
+source_count: 14
 tags: [design, code-review, ousterhout, complexidade, qualidade]
 skill: tech-mentor-backend
 status: draft
@@ -67,7 +67,7 @@ Todo red flag e todo princípio de design tem exceções — levar qualquer idei
 - [[wiki/concepts/complexidade-acidental]] — red flags são heurísticas para detectar complexidade acidental antes que ela se acumule.
 - [[wiki/concepts/ocultamento-de-informacao]] — Information Leakage e Temporal Decomposition são os red flags específicos desse conceito.
 - [[wiki/concepts/comentarios-como-ferramenta-de-design]] — Comment Repeats Code, Implementation Documentation Contaminates Interface e Hard to Describe são os três red flags de comentários.
-- [[wiki/concepts/naming]] — Vague Name e Hard to Pick Name.
+- [[wiki/concepts/naming]] — Vague Name e Hard to Pick Name. O texto do cap. 14 ([[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]]) confirma os dois quadros, traduzidos como **Nome Vago** e **Dificuldade em Escolher o Nome** ("Sinal de Alerta" nos dois).
 - [[wiki/concepts/sintomas-de-complexidade-ousterhout]] — red flags detectam as causas estruturais que produzem os três sintomas (change amplification, cognitive load, unknown unknowns).
 
 ## "Sinais de alerta" na tradução revisada
@@ -98,6 +98,14 @@ Todo red flag e todo princípio de design tem exceções — levar qualquer idei
 
 [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] chama de "sinal de alerta (*red flag*)" o fato de as interfaces por linhas e por caracteres exigirem manipulação de texto extra no chamador. Não há quadro nem item no catálogo; o raciocínio é o de [[wiki/concepts/puxar-complexidade-para-baixo]]. O último parágrafo repete o argumento do ciclo de aprendizado acima: comparar alternativas ensina quais fatores tornam um design melhor. Ver [[wiki/concepts/projetar-duas-vezes]].
 
+## Cap. 13: os dois quadros de comentários (2026-12-02)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] traz os quadros **Comentário Repete o Código** (13.2: a informação já é óbvia no código ao lado, por exemplo quando o comentário usa as palavras do nome) e **Documentação de Implementação Contamina a Interface** (13.5: o comentário de interface descreve detalhes de implementação desnecessários para usar a coisa). A tradução chama o primeiro de "Sinal de Alerta" e o segundo de "Alerta Vermelho", a mesma variação dos caps. 5 e 9. *Hard to Describe* não aparece no cap. 13, o que confirma a tabela acima (cap. 15) e corrige o resumo do livro completo.
+
+## Cap. 15: Difícil de Descrever (2026-12-02)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] traz o quadro **Difícil de Descrever** (15.3): o comentário de um método ou variável deve ser simples e completo; se é difícil escrevê-lo assim, o design daquilo que se descreve pode ter problema. Confirma a linha da tabela acima (cap. 15). A tradução usa "Sinal de Alerta", com o título em `###` dentro da citação. É o par, para comentários, do **Dificuldade em Escolher o Nome** do cap. 14; a ressalva do próprio capítulo é que o sinal só funciona se o comentário for completo e claro.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-introducao]]
@@ -111,3 +119,6 @@ Todo red flag e todo princípio de design tem exceções — levar qualquer idei
 - [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]] — quadro Método de Repasse (7.1); camadas semelhantes como sinal sem quadro
 - [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — texto dos quadros Repetição, Mistura de Específico com Geral e Métodos Siameses
 - [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] — complexidade deixada para o chamador como sinal de alerta sem quadro; comparar alternativas como aprendizado
+- [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — texto dos quadros Comentário Repete o Código e Documentação de Implementação Contamina a Interface
+- [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — texto do cap. 14: Vague Name e Hard to Pick Name
+- [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — texto do quadro Difícil de Descrever (15.3)

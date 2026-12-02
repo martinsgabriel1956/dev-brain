@@ -3,8 +3,8 @@ type: entity
 title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
-date_updated: 2026-12-01
-source_count: 66
+date_updated: 2026-12-02
+source_count: 89
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -155,6 +155,55 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-settimeout]] (vídeo 02): exemplos práticos de "jogar eventos na fila" com [[wiki/concepts/settimeout-e-setinterval]]. `setTimeout(callback, 1000)` entre os logs de início e fim sai por último; `setInterval` "não para" e, a 100 ms, "mais de 600 vezes" na fila deixariam a aplicação lenta; `setTimeout` recursivo com um `counter` fora da função e um `if` de uma linha para parar no dez; as duas premissas da recursão. O `setInterval` não acumula callbacks atrasados; recursão direta estoura a pilha com `RangeError`, e o `setTimeout` recursivo não cresce a pilha. O vídeo 03 promete explicar por que preferir o `setTimeout` recursivo.
 - [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]] (vídeo 03): `setTimeout` recursivo × `setInterval`: o primeiro só agenda a próxima volta depois da anterior, e a recomendação é usá-lo sempre, com `setInterval` só para intervalos longos ("a diferença deles é performance"); `clearTimeout`/`clearInterval` com o id guardado em `temporizador`, num botão "Parar cronômetro"; nova boa prática do curso: `data-js` para o JavaScript e classe só para o CSS; o `id` "cria uma global". Desafio 21. A diferença é de ritmo (pausa após cada execução × ritmo fixo), não de performance; o id é um inteiro sequencial compartilhado, e `clearTimeout` também para um `setInterval`.
 
+## Semana 22
+
+- [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]] (vídeo 01, depois da revisão do desafio 21): funções como objeto. `name`; `length` conta os parâmetros declarados; `toString` (array junta com vírgula, objeto dá `[object Object]`, função devolve o código); `call` invoca escolhendo o `this` ([[wiki/concepts/call-e-apply-javascript]]). `length` ignora parâmetros com padrão e o rest; o erro sem `call` vem do modo estrito (`this` é `undefined`), não do `window`.
+- [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]] (vídeo 02): argumentos no `call` depois do `this`; `null` quando não há `this` (a aula diz que a própria função vira o `this`: é o global fora do estrito, `null` dentro); `apply` recebe os argumentos num array ou array-like. Hoje o spread cobre o `apply`.
+- [[wiki/sources/javascript-ninja-prototype]] (vídeo 03): `prototype` dos objetos padrão; `MyFunction.prototype.fullName` estende o construtor; o protótipo é "vivo" para instâncias já criadas; propriedade própria vence a do protótipo. Ela não protege valor nenhum (dá para reatribuir na instância).
+- [[wiki/sources/javascript-ninja-array-like-e-editorconfig]] (vídeo 04): [[wiki/concepts/array-like-javascript|array-like]] (`arguments`, `querySelectorAll`); `thisArg` do `forEach`; `Array.prototype.forEach.call(arguments)` e `reduce.call`; [[wiki/concepts/editorconfig]] no repositório a partir do desafio 22. `Array.from` e o `forEach` do `NodeList` ficam de fora.
+
+## Semana 23
+
+- [[wiki/sources/javascript-ninja-debug-parte-1]] (vídeo 01, depois da revisão do desafio 22): por que debugar; console aberto com `arquivo:linha`; aba Network (status, método, initiator); aba Sources e `Ctrl+P`; [[wiki/concepts/breakpoint-de-depuracao|breakpoint]], Call Stack e Scope no exemplo `sum` com `reduce.call(arguments)`.
+- [[wiki/sources/javascript-ninja-debug-parte-2]] (vídeo 02): continuar (F8); a pausa segue a execução; o `reduce` volta a volta (1+21, 22+32, 54+4); o console na pausa enxerga as locais.
+- [[wiki/sources/javascript-ninja-debug-parte-3]] (vídeo 03): desativar breakpoints; step into e step out; [[wiki/concepts/console-api|console]] é do browser; `debugger` no código. A aula diz que `debugger` não é JavaScript; é instrução do ECMAScript desde o ES5.
+- [[wiki/sources/javascript-ninja-debug-parte-4]] (vídeo 04): `console.time`/`timeEnd` e `console.table`; desafio 23 sem conteúdo novo. Os quase 3 s medidos eram do `console.log`, não do loop.
+
+## Semana 25
+
+A semana 24 não foi ingerida; o vídeo 01 menciona a revisão do desafio 24.
+
+- [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]] (vídeo 01): `javascript:` no `href`, [[wiki/concepts/operador-void-javascript|void]] e [[wiki/concepts/eventos-inline-html|onclick inline]]: existem, mas "não é para você utilizar"; a página de eventos da MDN. `javascript:` que retorna string substitui a página, e a CSP bloqueia tudo isso.
+- [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]] (vídeo 02): o `false` do `addEventListener` é o `useCapture`; bubbling e captura demonstrados com `div > a > span`; a função `on(element, event, callback)`, como o `.on` do jQuery.
+- [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]] (vídeo 03): listeners cumulativos; `onclick` como propriedade sobrescreve; `removeEventListener` e a função `off` exigem a mesma função; [[wiki/concepts/eventos-de-formulario-e-teclado|input, keyup, keydown e change]]; desafio 25. Remover sem callback lança `TypeError`, não é ignorado.
+
+## Semana 26
+
+Numeração pelo desafio lançado no vídeo 06 ("desafio da semana 26"). A semana 24 (só exercícios) não foi ingerida.
+
+- [[wiki/sources/javascript-ninja-dom-o-que-e-e-como-percorrer-a-arvore]] (vídeo 01, depois de uma semana "apenas [com] o nosso desafio"): o que é o DOM, árvore genealógica de nós; [[wiki/concepts/travessia-do-dom|parentNode, childNodes, firstChild, lastChild e siblings]]; a quebra de linha entre tags é nó de texto (sete filhos para três elementos). `childNodes` é NodeList viva.
+- [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-1]] (vídeo 02): [[wiki/concepts/tipos-de-no-dom|nodeType, nodeValue e nodeName]]; comentário HTML é nó; encadear `firstChild.nextSibling.nodeValue`; o [[wiki/entities/can-i-use|Can I Use]]. As "variáveis" para os números já existem (`Node.ELEMENT_NODE`).
+- [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]] (vídeo 03): `children` (HTMLCollection, "não é padronizada"; hoje é), `firstElementChild` e irmãos só de elementos, `childElementCount`; `hasAttribute`/`hasAttributes` e o prefixo `has`.
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-1]] (vídeo 04): `appendChild` move um nó existente; `insertBefore`; `cloneNode(true/false)`; `hasChildNodes`. O clone não leva listeners.
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-2]] (vídeo 05): `removeChild`, `replaceChild(novo, antigo)`, `createTextNode` (método do `document`) e `createElement`.
+- [[wiki/sources/javascript-ninja-dom-atributos]] (vídeo 06): [[wiki/concepts/atributos-vs-propriedades-dom|atributos como propriedades]], `className`, getters e setters, `getAttribute` (string), `parseFloat`/`parseInt`, `setAttribute`; desafio 26. `class` era reservada desde o ES1, e `value`/`href` divergem do atributo.
+
+## Semana 27
+
+Numeração inferida: vem depois do vídeo 06 da semana 26, que lançou o desafio 26; nenhum dos dois vídeos lança desafio. A correção do desafio 26 (o código do fragmento citado no vídeo 01) não foi transcrita.
+
+- [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]] (vídeo 01): script no `head` quebra (`document.body` é `null`); [[wiki/concepts/domcontentloaded-e-load|DOMContentLoaded]] no `document` e `load` no `window`, demo com imagem grande; `doc` passado ao IIFE; script no fim do `body` como boa prática. O bloqueio é do parser de HTML, não do HTTP 1.1.
+- [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]] (vídeo 02): `arr2 = arr` é referência; cópia com `map`, `slice()` e `Array.prototype.slice.call(nodeList)`; [[wiki/concepts/object-prototype-tostring-javascript|Object.prototype.toString.call]] para o tipo real e funções `isArray`/`isFunction`/`isObject`/`isNumber`. Desde o ES2015 o rótulo é forjável; `Array.isArray` e `Array.from` são os equivalentes atuais.
+
+## Semana 28
+
+Numeração pelo desafio lançado no vídeo 04 ("o desafio da semana 28 já está lançado"). Semana de [[wiki/concepts/ajax|Ajax]] com [[wiki/concepts/xmlhttprequest|XHR]].
+
+- [[wiki/sources/javascript-ninja-introducao-ao-ajax]] (vídeo 01): Asynchronous JavaScript and XML; os três passos (`new`, `open`, `send`); a aba Network com `document`, `script` e `xhr`; status 200 e 404. GET/POST chamados de "protocolo".
+- [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]] (vídeo 02): `onreadystatechange` (três chamadas: 2, 3, 4), `readyState` de 0 a 4, headers na aba Net, `ajax.status`. O 4 é chamado de "sucesso", mas um 404 também chega lá.
+- [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]] (vídeo 03): `isRequestOk()`; `responseText` + `JSON.parse` com `data.json`; `responseXML` (só com XML; senão `null`).
+- [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]] (vídeo 04): `SyntaxError` do `JSON.parse`, `throw new Error`, [[wiki/concepts/try-catch-javascript|try/catch]] como fallback para o texto cru; anúncio das duas últimas aulas (modularização, design patterns, testes).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -224,3 +273,26 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-sync-vs-async]]: semana 21, vídeo 01: sync vs async; thread única, bloqueio, event loop e callback de evento
 - [[wiki/sources/javascript-ninja-settimeout]]: semana 21, vídeo 02: setTimeout, setInterval e setTimeout recursivo com condição de parada
 - [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]]: semana 21, vídeo 03: setTimeout recursivo × setInterval, clearTimeout/clearInterval, data-js; desafio 21
+- [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]]: semana 22, vídeo 01: length, name, toString e call
+- [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]]: semana 22, vídeo 02: argumentos no call, null como this e apply
+- [[wiki/sources/javascript-ninja-prototype]]: semana 22, vídeo 03: prototype em construtores, protótipo vivo e ordem de leitura
+- [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: semana 22, vídeo 04: array-like, métodos emprestados com call e EditorConfig; desafio 22
+- [[wiki/sources/javascript-ninja-debug-parte-1]]: semana 23, vídeo 01: debug, parte 1 (console, Network, breakpoints)
+- [[wiki/sources/javascript-ninja-debug-parte-2]]: semana 23, vídeo 02: debug, parte 2 (reduce passo a passo, console na pausa)
+- [[wiki/sources/javascript-ninja-debug-parte-3]]: semana 23, vídeo 03: debug, parte 3 (step into/out, API de console, debugger)
+- [[wiki/sources/javascript-ninja-debug-parte-4]]: semana 23, vídeo 04: debug, parte 4 (console.time, console.table); desafio 23
+- [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]]: semana 25, vídeo 01: scripts e eventos inline, void, eventos da MDN
+- [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: semana 25, vídeo 02: useCapture e a função on
+- [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: semana 25, vídeo 03: listeners cumulativos, removeEventListener, eventos de formulário; desafio 25
+- [[wiki/sources/javascript-ninja-dom-o-que-e-e-como-percorrer-a-arvore]]: JavaScript Ninja, semana 26, vídeo 01: o que é DOM; parentNode, childNodes, first/lastChild, siblings
+- [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-1]]: JavaScript Ninja, semana 26, vídeo 02: nodeType, nodeValue, nodeName; Can I Use
+- [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]]: JavaScript Ninja, semana 26, vídeo 03: children, propriedades só de elementos, childElementCount, hasAttribute(s)
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-1]]: JavaScript Ninja, semana 26, vídeo 04: appendChild, insertBefore, cloneNode, hasChildNodes
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-2]]: JavaScript Ninja, semana 26, vídeo 05: removeChild, replaceChild, createTextNode, createElement
+- [[wiki/sources/javascript-ninja-dom-atributos]]: JavaScript Ninja, semana 26, vídeo 06: className, getAttribute, setAttribute, parseFloat/parseInt
+- [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]]: JavaScript Ninja, semana 27, vídeo 01: DOMContentLoaded e load
+- [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: copiar arrays; toString.call
+- [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network
+- [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]: JavaScript Ninja, semana 28, vídeo 02: onreadystatechange, readyState 0 a 4 e status
+- [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]: JavaScript Ninja, semana 28, vídeo 03: isRequestOk, responseText com JSON.parse e responseXML
+- [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw e try/catch

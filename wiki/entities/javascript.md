@@ -3,8 +3,8 @@ type: entity
 title: "JavaScript"
 aliases: ["JS", "Javascript"]
 date_created: 2026-11-16
-date_updated: 2026-12-01
-source_count: 89
+date_updated: 2026-12-02
+source_count: 112
 tags: [linguagem, javascript, ecmascript, frontend, backend, web]
 skill: lang-dynamic
 status: stub
@@ -261,6 +261,26 @@ Em [[wiki/sources/javascript-ninja-regex-parte-2]], atalhos `\w` e `\d`, classes
 
 Em [[wiki/sources/javascript-ninja-regex-parte-3]], `String.prototype.replace` com regex, `g`, [[wiki/concepts/grupo-de-captura-regex|grupos de captura]] e função de substituição.
 
+## No JavaScript Ninja, semana 23 (Fernando Daciuk)
+
+Semana de debug no navegador: [[wiki/concepts/breakpoint-de-depuracao]] e [[wiki/concepts/console-api]] ([[wiki/sources/javascript-ninja-debug-parte-1]] a [[wiki/sources/javascript-ninja-debug-parte-4]]). A aula põe `debugger` fora da linguagem; está no ECMAScript desde o ES5. O `console` é que não está: vem do Console Standard do WHATWG `[external]`.
+
+## No JavaScript Ninja, semana 25 (Fernando Daciuk)
+
+Semana de eventos do DOM: [[wiki/concepts/operador-void-javascript]], [[wiki/concepts/eventos-inline-html]], `useCapture` ([[wiki/concepts/propagacao-de-eventos-dom]]), `removeEventListener` e [[wiki/concepts/eventos-de-formulario-e-teclado]] ([[wiki/sources/javascript-ninja-scripts-e-eventos-inline]], [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]], [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]). A aula chama JavaScript de "fracamente tipado" por ter tipagem dinâmica; são eixos diferentes ([[wiki/concepts/sistema-de-tipos]]).
+
+## No JavaScript Ninja, semana 26 (Fernando Daciuk)
+
+A API do [[wiki/concepts/dom]] não é parte do ECMAScript: é especificada pelo WHATWG em Web IDL, e a aula lembra que ela "não serve somente para JavaScript" ([[wiki/sources/javascript-ninja-dom-o-que-e-e-como-percorrer-a-arvore]]). Do lado da linguagem: `class` como palavra reservada (o motivo do `className`) e `parseFloat`/`parseInt(_, 10)` para converter strings de atributos ([[wiki/sources/javascript-ninja-dom-atributos]]).
+
+## No JavaScript Ninja, semana 27 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]], a posição dos scripts e os eventos `DOMContentLoaded` e `load` ([[wiki/concepts/domcontentloaded-e-load]]). Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], copiar arrays com `slice`/`map`/`slice.call` e o tipo real com [[wiki/concepts/object-prototype-tostring-javascript|Object.prototype.toString.call]].
+
+## No JavaScript Ninja, semana 28 (Fernando Daciuk)
+
+Semana de [[wiki/concepts/ajax|Ajax]]: [[wiki/concepts/xmlhttprequest|XMLHttpRequest]] ([[wiki/sources/javascript-ninja-introducao-ao-ajax]], [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]), `responseText`/`JSON.parse`/`responseXML` ([[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]) e [[wiki/concepts/try-catch-javascript|try/catch e throw]] ([[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, módulo de JavaScript, aula 01: o que é JS e o que é ES6+
@@ -352,3 +372,26 @@ Em [[wiki/sources/javascript-ninja-regex-parte-3]], `String.prototype.replace` c
 - [[wiki/sources/javascript-ninja-sync-vs-async]]: JavaScript Ninja, semana 21, vídeo 01: síncrono × assíncrono, thread única e event loop no navegador
 - [[wiki/sources/javascript-ninja-settimeout]]: JavaScript Ninja, semana 21, vídeo 02: timers do ambiente (setTimeout, setInterval) e reagendamento recursivo
 - [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]]: JavaScript Ninja, semana 21, vídeo 03: setTimeout recursivo × setInterval e cancelamento pelo id
+- [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]]: JavaScript Ninja, semana 22, vídeo 01: funções como objetos (length, name, toString, call)
+- [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]]: JavaScript Ninja, semana 22, vídeo 02: call e apply
+- [[wiki/sources/javascript-ninja-prototype]]: JavaScript Ninja, semana 22, vídeo 03: herança por prototype em construtores
+- [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: JavaScript Ninja, semana 22, vídeo 04: array-like e métodos genéricos de Array.prototype
+- [[wiki/sources/javascript-ninja-debug-parte-1]]: JavaScript Ninja, semana 23, vídeo 01: depurador do navegador, Call Stack e Scope
+- [[wiki/sources/javascript-ninja-debug-parte-2]]: JavaScript Ninja, semana 23, vídeo 02: reduce acompanhado no depurador
+- [[wiki/sources/javascript-ninja-debug-parte-3]]: JavaScript Ninja, semana 23, vídeo 03: step into/out e a instrução debugger
+- [[wiki/sources/javascript-ninja-debug-parte-4]]: JavaScript Ninja, semana 23, vídeo 04: console.time e console.table
+- [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]]: JavaScript Ninja, semana 25, vídeo 01: void e javascript: URLs
+- [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: JavaScript Ninja, semana 25, vídeo 02: useCapture
+- [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: JavaScript Ninja, semana 25, vídeo 03: removeEventListener e eventos de formulário
+- [[wiki/sources/javascript-ninja-dom-o-que-e-e-como-percorrer-a-arvore]]: JavaScript Ninja, semana 26, vídeo 01: o que é DOM; parentNode, childNodes, first/lastChild, siblings
+- [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-1]]: JavaScript Ninja, semana 26, vídeo 02: nodeType, nodeValue, nodeName; Can I Use
+- [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]]: JavaScript Ninja, semana 26, vídeo 03: children, propriedades só de elementos, childElementCount, hasAttribute(s)
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-1]]: JavaScript Ninja, semana 26, vídeo 04: appendChild, insertBefore, cloneNode, hasChildNodes
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-2]]: JavaScript Ninja, semana 26, vídeo 05: removeChild, replaceChild, createTextNode, createElement
+- [[wiki/sources/javascript-ninja-dom-atributos]]: JavaScript Ninja, semana 26, vídeo 06: className, getAttribute, setAttribute, parseFloat/parseInt
+- [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]]: JavaScript Ninja, semana 27, vídeo 01: DOMContentLoaded e load
+- [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: copiar arrays; toString.call
+- [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network
+- [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]: JavaScript Ninja, semana 28, vídeo 02: onreadystatechange, readyState 0 a 4 e status
+- [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]: JavaScript Ninja, semana 28, vídeo 03: isRequestOk, responseText com JSON.parse e responseXML
+- [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw e try/catch

@@ -3,8 +3,8 @@ type: concept
 title: "Carregamento de scripts: posição, defer e async"
 aliases: ["defer", "async", "script defer", "script no fim do body", "<script> no head", "carregamento de JavaScript"]
 date_created: 2026-11-16
-date_updated: 2026-12-01
-source_count: 6
+date_updated: 2026-12-02
+source_count: 7
 tags: [javascript, html, performance, dom, critical-rendering-path, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -41,6 +41,10 @@ Em [[wiki/sources/javascript-ninja-js-no-browser]], a tag `script` vai "tanto no
 
 Em [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]], o script no fim do body troca os `value` iniciais do HTML ("Fernando", "123") por outros assim que carrega: "o script está sendo carregado logo após", então o usuário já vê os valores novos. Sem o script, ficam os do HTML.
 
+## No JavaScript Ninja, semana 27, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]], o curso testa o script no `head`: `document.body` ainda é `null` e o `appendChild` quebra. A saída mostrada é o [[wiki/concepts/domcontentloaded-e-load|DOMContentLoaded]], e a regra do fim do `body` continua como boa prática. A aula atribui a pausa no `<script>` ao HTTP 1.1; `[external]` quem pausa é o parser de HTML, em qualquer versão do HTTP, e `defer` resolve sem listener.
+
 ## Key sources
 
 - [[wiki/sources/nlw-2-dia-3-formulario-dar-aulas-javascript-proffy]]: script no fim do body, no começo (erro) e no head com `defer` (só externo)
@@ -49,3 +53,4 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]], o scri
 - [[wiki/sources/frontpush-modules-js-import-export-default]]: FrontPUSH, JavaScript aula 17: type="module"
 - [[wiki/sources/javascript-ninja-js-no-browser]]: JavaScript Ninja, semana 15, vídeo 01: head bloqueia; script no fim do body; externo por causa do cache
 - [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]]: JavaScript Ninja, semana 20, vídeo 04: script no fim do body altera os campos ao carregar
+- [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]]: JavaScript Ninja, semana 27, vídeo 01: script no head quebra; DOMContentLoaded; script no fim do body como boa prática

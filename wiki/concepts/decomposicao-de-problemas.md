@@ -3,8 +3,8 @@ type: concept
 title: "Decomposição de Problemas"
 aliases: ["problem decomposition", "quebrar em partes menores"]
 date_created: 2026-05-13
-date_updated: 2026-10-09
-source_count: 5
+date_updated: 2026-12-02
+source_count: 6
 tags: [decomposicao, fundamentos, cs-fundamentals]
 skill: cs-fundamentals
 status: draft
@@ -62,6 +62,10 @@ Fora do design de sistemas, a mesma técnica se aplica a diagnosticar um problem
 
 [[wiki/sources/problemas-de-escopo-aberto-vs-fechado]] generaliza a mesma técnica ainda mais, chamando-a de "operacionalizar" um [[wiki/concepts/problema-de-escopo-aberto|problema de escopo aberto]] — não um sistema técnico, mas metas amplas como "conseguir um emprego" ou "correr 10km", quebradas em ações fechadas e crescentes até virarem algo que já dá pra começar hoje.
 
+## Mentalidade de quem cresce
+
+[[wiki/entities/matheus-leandro-ferreira]] fecha a aula com "quebrar grandes problemas em pedaços pequenos que possam ser resolvidos", ao lado de disciplina, resiliência e disposição para aprender, como "a mentalidade de quem quer crescer na carreira".
+
 ## Key sources
 
 - [[wiki/sources/logica-de-programacao-quatro-passos]] — framework de 4 passos; caixa eletrônico como exemplo
@@ -69,3 +73,4 @@ Fora do design de sistemas, a mesma técnica se aplica a diagnosticar um problem
 - [[wiki/sources/pensamento-estruturado-resolucao-de-problemas]] — aplicação da decomposição ao debugging de produção via árvore de perguntas (onde/quando/para quem)
 - [[wiki/sources/problemas-de-escopo-aberto-vs-fechado]] — "operacionalizar" um problema de escopo aberto de carreira/vida, generalizando a técnica além do contexto técnico
 - [[wiki/sources/o-que-e-um-algoritmo-propriedades-pseudocodigo-sistemas-de-recomendacao]] — algoritmo como receita de passos sequenciais não ambíguos
+- [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: quebrar problemas grandes como mentalidade de carreira

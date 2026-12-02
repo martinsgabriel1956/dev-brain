@@ -3,8 +3,8 @@ type: concept
 title: "Freelance Como Alavanca de Renda"
 aliases: ["freela para aumentar renda", "side income dev", "renda extra programador"]
 date_created: 2026-07-09
-date_updated: 2026-11-23
-source_count: 10
+date_updated: 2026-12-02
+source_count: 11
 tags: [financas-pessoais, carreira, freelance, renda, precificacao]
 skill: tech-mentor-leadership
 status: stub
@@ -56,6 +56,10 @@ Na [[wiki/sources/frontpush-monetizacao-freelancer-como-cobrar-hora-ou-projeto|a
 
 Na [[wiki/sources/frontpush-monetizacao-freelancer-como-criar-boas-ofertas|aula 09 do módulo Monetização e Freelancer]], o freela tem menos custo que a agência (imposto de empresa, sede, CLT, intermediários) e por isso pode cobrar menos pela mesma qualidade, sem "prostituir o mercado" ([[wiki/concepts/dumping-de-preco]]).
 
+## Freela como porta de entrada (e por que é a mais difícil)
+
+[[wiki/entities/lucas-carrilho]] lista o freela como terceira porta de entrada em TI, ao lado do setor privado e do concurso. Vale tanto um SaaS próprio quanto o sistema para a padaria com mensalidade de manutenção. Para quem começa é a porta mais difícil: ninguém quer contratar recém-formado quando há alguém experiente que entrega em menos tempo. A renda vai de R$ 1,5 mil a R$ 10 mil por mês nos casos de amigos dele, e exige habilidade interpessoal alta.
+
 ## Key Sources
 
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-ganhar-dinheiro-erros-e-principais-pontos]]: sete erros, sete acertos; preço pela fila e pelo valor
@@ -63,6 +67,7 @@ Na [[wiki/sources/frontpush-monetizacao-freelancer-como-criar-boas-ofertas|aula 
 - [[wiki/sources/como-eu-investiria-como-programador-ate-50000]]
 - [[wiki/sources/precificacao-ancoragem-anthropic-opus-5-lancamento]] — precificação (ancoragem) como alavanca para sair do freela pequeno rumo a grandes contratos
 - [[wiki/sources/3-fatores-nao-tecnicos-para-entregar-projetos-de-ia-em-empresas]] — próximo estágio do funil: sustentar recorrência depois de já ter fechado contratos maiores de IA
+- [[wiki/sources/aula-bonus-como-iniciar-desenvolvimento-de-software-carrilho-galego]]: freela como terceira porta de entrada; renda variável de 1,5k a 10k
 
 ## Atualização 2026-10-14
 

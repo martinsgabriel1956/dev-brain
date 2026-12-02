@@ -3,8 +3,8 @@ type: concept
 title: "Código Grepável"
 aliases: ["grepability", "código buscável", "greppable code"]
 date_created: 2026-08-04
-date_updated: 2026-08-11
-source_count: 2
+date_updated: 2026-12-02
+source_count: 3
 tags: [ia-engineering, codebase-quality, agentes, tool-call, refatoracao]
 skill: tech-mentor-ai
 status: stub
@@ -32,7 +32,12 @@ A justificativa para quebrar um bloco grande em funções menores nomeadas, na e
 
 Segundo [[wiki/sources/comandos-basicos-linux-todo-dev-precisa-conhecer-galego]], é literalmente com `grep` que o agente acha onde uma função é usada num arquivo grande: `grep -i` (case insensitive), `grep -n` (número da linha) e `grep -r` (recursivo pelas pastas). Reconhecer código *grepável* é o lado da codebase; essas flags são o lado da ferramenta. Ver [[wiki/concepts/comandos-basicos-linux]].
 
+## Consistência de nomes e busca (Ousterhout, cap. 14)
+
+A 14.4 de [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] pede um nome por propósito, usado em todo lugar (`fileBlock`), o que também faz um `grep` achar todos os usos. A 14.5 manda tirar o nome da classe do campo (`fileBlock` em `File` vira `block`), e aí a busca por `fileBlock` deixa de achar o campo. O livro não discute busca; a tensão é inferência desta wiki.
+
 ## Key Sources
 
 - [[wiki/sources/uncle-bob-direito-de-nao-ler-codigo-agentes-ia]]
 - [[wiki/sources/comandos-basicos-linux-todo-dev-precisa-conhecer-galego]] — `grep -i`/`-n`/`-r` como o mecanismo concreto de busca da harness
+- [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — 14.4 e 14.5: nome consistente × nome sem palavras extras

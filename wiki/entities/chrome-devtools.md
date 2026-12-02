@@ -3,8 +3,8 @@ type: entity
 title: "Chrome DevTools"
 aliases: ["DevTools", "Inspecionar", "console do Chrome", "editor de cubic-bezier do Chrome"]
 date_created: 2026-11-20
-date_updated: 2026-11-20
-source_count: 3
+date_updated: 2026-12-02
+source_count: 9
 tags: [ferramenta, chrome, devtools, css, debug, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -25,8 +25,28 @@ Ferramentas de desenvolvedor do Google Chrome (botão direito → Inspecionar). 
 
 Em [[wiki/sources/frontpush-propriedade-animation-pratica-keyframes-parent-box-varias-animacoes]], os giros que antes eram testados "pelo próprio console" viram `@keyframes`.
 
+## No JavaScript Ninja, semana 23 (Fernando Daciuk)
+
+Toda a semana usa o DevTools para debugar JavaScript:
+- **Console:** cada mensagem com `arquivo:linha` e link para o código; `Esc` abre o console embaixo de qualquer painel; numa pausa, ele avalia no escopo do frame ([[wiki/sources/javascript-ninja-debug-parte-1]], [[wiki/sources/javascript-ninja-debug-parte-2]]).
+- **Network:** status, método, tipo, initiator, tamanho, tempo, timeline e preview de cada arquivo baixado.
+- **Sources:** árvore de arquivos, `Ctrl+P` para abrir pelo nome, [[wiki/concepts/breakpoint-de-depuracao|breakpoints]] no número da linha, Call Stack, Scope, continuar (F8), step over (F10), step into, step out e "Deactivate breakpoints" ([[wiki/sources/javascript-ninja-debug-parte-3]]).
+- **[[wiki/concepts/console-api]]:** `console.time`/`timeEnd` e `console.table` ([[wiki/sources/javascript-ninja-debug-parte-4]]).
+
+`[external]` O Edge usa o mesmo DevTools desde que passou ao Chromium (2020).
+
+## No JavaScript Ninja, semana 28 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], a aba Network mostra o tipo de cada requisição (`document`, `script`, `xhr`), Request Method e Status Code; o console avisa "Failed to load resource" no 404. Em [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]], os headers da resposta na mesma aba.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-propriedade-transform-parte-2-transform-origin-transform-style-preserve-3d]]: FrontPUSH, mini curso de CSS Animations, básico CSS aula 02: inspecionar e editar o CSS ao vivo
 - [[wiki/sources/frontpush-propriedade-animation-parte-2-curvas-cubic-bezier-editor-chrome]]: FrontPUSH, mini curso de CSS Animations, básico CSS aula 04: editor de cubic-bezier
 - [[wiki/sources/frontpush-propriedade-animation-pratica-keyframes-parent-box-varias-animacoes]]: FrontPUSH, mini curso de CSS Animations, básico CSS aula 05: do teste no console ao @keyframes
+- [[wiki/sources/javascript-ninja-debug-parte-1]]: JavaScript Ninja, semana 23, vídeo 01: console, Network, Sources e breakpoints
+- [[wiki/sources/javascript-ninja-debug-parte-2]]: JavaScript Ninja, semana 23, vídeo 02: continuar e console no escopo da pausa
+- [[wiki/sources/javascript-ninja-debug-parte-3]]: JavaScript Ninja, semana 23, vídeo 03: step into/out e desativar breakpoints
+- [[wiki/sources/javascript-ninja-debug-parte-4]]: JavaScript Ninja, semana 23, vídeo 04: console.time e console.table
+- [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network
+- [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]: JavaScript Ninja, semana 28, vídeo 02: onreadystatechange, readyState 0 a 4 e status

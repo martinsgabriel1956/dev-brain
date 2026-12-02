@@ -3,8 +3,8 @@ type: concept
 title: "Fundamentos da linguagem antes do framework"
 aliases: ["linguagem antes do framework", "JavaScript antes do React", "aprender a base antes da biblioteca"]
 date_created: 2026-11-17
-date_updated: 2026-11-22
-source_count: 2
+date_updated: 2026-12-02
+source_count: 4
 tags: [aprendizado, fundamentos, framework, biblioteca, javascript, react, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -40,7 +40,13 @@ Paralelo no back-end: o JStack monta o servidor com o `http` do Node antes do Ex
 
 Na [[wiki/sources/frontpush-monetizacao-freelancer-como-conseguir-a-primeira-vaga|aula 04 do módulo Monetização e Freelancer]], [[wiki/entities/nasser|Násser]] usa o argumento para a carreira: hooks e build são a introdução, "mas quando você abre uma determinada seção de código [...] você continua escrevendo em JavaScript"; quem estudou a linguagem vai para React Native, Node e full-stack com mais facilidade.
 
+## Aprender a base e usar a IA como tutor
+
+[[wiki/entities/lucas-carrilho]]: não adianta aprender o framework do momento (ex.: Quarkus) nem colecionar certificado. A base é estrutura de dados, algoritmos, boas práticas e SOLID: "quem pula etapa não chega a lugar nenhum". A IA entra como tutor: pedir para explicar o código que ela gerou e para mostrar alternativas, até conseguir fazer sozinho.
+
 ## Key Sources
 
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-conseguir-a-primeira-vaga]]: estudar JS abre React Native, Node e full-stack
 - [[wiki/sources/frontpush-o-que-preciso-saber-de-javascript-antes-do-react]]: FrontPUSH, React aula 02: por que e o que saber de JS antes do React
+- [[wiki/sources/aula-bonus-como-iniciar-desenvolvimento-de-software-carrilho-galego]]: aprender a base antes do framework; IA usada de forma consciente
+- [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: lógica antes de framework, linguagem ou biblioteca (Matheus Leandro Ferreira)

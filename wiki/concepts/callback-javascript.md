@@ -3,8 +3,8 @@ type: concept
 title: "Callback (JavaScript)"
 aliases: ["callback", "função de callback", "callback hell", "error-first callback"]
 date_created: 2026-11-16
-date_updated: 2026-12-01
-source_count: 24
+date_updated: 2026-12-02
+source_count: 26
 tags: [javascript, nodejs, assincrono, funcoes, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -106,6 +106,10 @@ Em [[wiki/sources/javascript-ninja-sync-vs-async]], "callback, que significa um 
 
 Em [[wiki/sources/javascript-ninja-settimeout]], o primeiro parâmetro de `setTimeout` e `setInterval` é "uma função de callback que vai ser executada". No `setTimeout` recursivo, a função passa a si mesma pelo nome (`setTimeout(timer, 1000)`); a primeira tentativa da aula chama a função errada, o tropeço clássico de passar a execução em vez da referência.
 
+## No JavaScript Ninja, semana 25 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]], o callback é passado ao `addEventListener` "sem executar, para que, quando ocorreu o evento nesse elemento [...] ela vai executar", e a função `on(element, event, callback)` repassa o callback recebido. Em [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]], a recomendação é o callback nomeado e externo, "ao invés de passar direto uma função anônima", para poder removê-lo depois.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-5-banco-de-dados-sqlite-cadastro-pesquisa-ecoleta]]: callbacks do sqlite3 (run/all), error-first, referência x execução, `this` x arrow
@@ -132,3 +136,5 @@ Em [[wiki/sources/javascript-ninja-settimeout]], o primeiro parâmetro de `setTi
 - [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]]: JavaScript Ninja, semana 20, vídeo 04: callback de evento no addEventListener
 - [[wiki/sources/javascript-ninja-sync-vs-async]]: JavaScript Ninja, semana 21, vídeo 01: "função de retorno" executada depois, pelo event loop
 - [[wiki/sources/javascript-ninja-settimeout]]: JavaScript Ninja, semana 21, vídeo 02: callback de setTimeout e setInterval; função que se reagenda pelo nome
+- [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: JavaScript Ninja, semana 25, vídeo 02: callback repassado pela função on
+- [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: JavaScript Ninja, semana 25, vídeo 03: callback nomeado para poder remover

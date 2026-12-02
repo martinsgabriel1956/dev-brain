@@ -3,8 +3,8 @@ type: concept
 title: "Critical Rendering Path"
 aliases: ["pipeline de renderização do browser", "caminho crítico de renderização", "URL para pixel"]
 date_created: 2026-07-28
-date_updated: 2026-11-19
-source_count: 8
+date_updated: 2026-12-02
+source_count: 9
 tags: [browser, rendering-pipeline, critical-rendering-path, performance, dom, cssom]
 skill: tech-mentor-frontend
 status: draft
@@ -61,6 +61,10 @@ Em [[wiki/sources/frontpush-relatorio-pagespeed-imagens-render-blocking-dom-regr
 
 Em [[wiki/sources/frontpush-otimizacao-de-animacoes-pipeline-renderizacao-transform-opacity-compositor]], o mesmo pipeline aparece por quadro: estilo, layout, pintura e composição (falta a etapa de JavaScript antes). Cada mudança só refaz as etapas a partir da que afeta ([[wiki/concepts/taxa-de-quadros-60fps]]).
 
+## No JavaScript Ninja, semana 27, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]], a ordem de leitura "de cima para baixo" e a pausa no `<script>` explicam o erro do script no `head`; o [[wiki/concepts/domcontentloaded-e-load|DOMContentLoaded]] dispara antes das imagens e o `load` depois delas.
+
 ## Key sources
 - [[wiki/sources/pipeline-de-renderizacao-do-browser-url-ate-pixel]]
 - [[wiki/sources/nlw-2-dia-3-formulario-dar-aulas-javascript-proffy]]: NLW #2, dia 3: script no começo do body x defer
@@ -70,3 +74,4 @@ Em [[wiki/sources/frontpush-otimizacao-de-animacoes-pipeline-renderizacao-transf
 - [[wiki/sources/frontpush-cache-e-cdn-css-js-inline-incorporado-externo]]: FrontPUSH, otimização aula 02: CSS crítico inline como contraponto
 - [[wiki/sources/frontpush-relatorio-pagespeed-imagens-render-blocking-dom-regra-80-20]]: FrontPUSH, otimização aula 06: render-blocking × JS sem uso; `defer` × fim do body
 - [[wiki/sources/frontpush-otimizacao-de-animacoes-pipeline-renderizacao-transform-opacity-compositor]]: FrontPUSH, otimização aula 07: pipeline a cada quadro de animação
+- [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]]: JavaScript Ninja, semana 27, vídeo 01: parser para no script; DOMContentLoaded antes das imagens, load depois

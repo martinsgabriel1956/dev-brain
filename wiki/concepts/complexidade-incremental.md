@@ -3,8 +3,8 @@ type: concept
 title: "Complexidade Incremental"
 aliases: ["complexity is incremental", "a complexidade é incremental", "tolerância zero à complexidade", "zero tolerance"]
 date_created: 2026-11-25
-date_updated: 2026-11-25
-source_count: 2
+date_updated: 2026-12-02
+source_count: 4
 tags: [complexidade, design, ousterhout, tech-debt, entropia]
 skill: tech-mentor-backend
 status: draft
@@ -33,7 +33,17 @@ A assimetria é o argumento: o custo de cada concessão é invisível na hora e 
 
 A 3.1 mostra o mecanismo em ação: cada tarefa tática acrescenta algumas complexidades, os remendos pedem mais remendos, e quando a bagunça fica grande corrigir um ou dois problemas "não parece fazer muita diferença". A 3.5 dá a versão de comportamento: adiar a limpeza "até o aperto acabar" vira adiamento permanente, porque depois de uma crise vem outra ([[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]], [[wiki/concepts/programacao-tatica-vs-estrategica]]).
 
+## Nomes, um por um (cap. 14)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] abre com o mesmo argumento aplicado a nomes: um nome medíocre isolado quase não muda a complexidade, mas um sistema tem milhares de variáveis, e bons nomes em todas mudam o conjunto. Ver [[wiki/concepts/naming]].
+
+## Comentários adiados, um por um (cap. 15)
+
+A 15.1 de [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] descreve a mesma dinâmica para a documentação: cada adiamento parece razoável ("o código estará ainda mais estável em mais algumas semanas"), mas a dívida cresce até virar uma tarefa enorme que nunca tem hora. Escrever os comentários junto do código evita o acúmulo.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]]: seções 2.4 e 2.5
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: seções 3.1 e 3.5, o acúmulo visto pela mentalidade tática
+- [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — introdução: a escolha de nomes como caso de complexidade incremental
+- [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — 15.1: adiar comentários como acúmulo incremental

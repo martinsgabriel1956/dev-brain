@@ -3,8 +3,8 @@ type: concept
 title: "Operador typeof em JavaScript"
 aliases: ["typeof", "operador typeof", "typeof null", "typeof operator", "checagem de tipo em tempo de execução", "type guard typeof"]
 date_created: 2026-11-27
-date_updated: 2026-12-01
-source_count: 3
+date_updated: 2026-12-02
+source_count: 7
 tags: [javascript, typeof, operador-unario, tipos-primitivos, validacao-de-argumentos]
 skill: lang-dynamic
 status: stub
@@ -68,8 +68,20 @@ Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], a aul
 
 Em [[wiki/sources/javascript-ninja-regex-parte-1]], a regex aparece como "tipo primitivo". `[external]` `typeof /m/` dá `'object'` (verificado no Node 22). Para reconhecer uma regex: `valor instanceof RegExp` ou `Object.prototype.toString.call(valor) === '[object RegExp]'` ([[wiki/concepts/regex-expressao-regular]]).
 
+## No JavaScript Ninja, semana 22, vídeos 01 e 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]], o `toString` de um objeto dá `[object Object]`, "um objeto do tipo objeto", com "um uso bem interessante daqui para frente": `Object.prototype.toString.call(x)` dá `[object Array]`, `[object Null]` (verificado), mais preciso que o `typeof`. Em [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]], o `null` "representa o objeto por causa de um bug".
+
+## No JavaScript Ninja, semana 27, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], o `typeof` é "somente para tipos primitivos [...] number, string, boolean"; array e objeto caem em `object`, e a aula usa [[wiki/concepts/object-prototype-tostring-javascript|Object.prototype.toString.call]]. `[external]` O `typeof` também separa `function`, `undefined`, `symbol` e `bigint`; e `Array.isArray` é o teste de array.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: tabela do typeof; typeof null; guarda em subtract
 - [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: typeof de array é 'object'; Array.isArray resolve
 - [[wiki/sources/javascript-ninja-regex-parte-1]]: JavaScript Ninja, semana 17, vídeo 01: typeof de regex é 'object'
+- [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]]: JavaScript Ninja, semana 22, vídeo 01: [object Object] e Object.prototype.toString
+- [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]]: JavaScript Ninja, semana 22, vídeo 02: null como objeto por bug
+- [[wiki/sources/javascript-ninja-debug-parte-3]]: JavaScript Ninja, semana 23, vídeo 03: typeof no console da pausa para conferir que os valores são números
+- [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: typeof só para primitivos; toString.call para objetos

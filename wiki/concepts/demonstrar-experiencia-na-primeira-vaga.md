@@ -3,8 +3,8 @@ type: concept
 title: "Demonstrar experiência na primeira vaga"
 aliases: ["experiência sem experiência", "como demonstrar experiência", "narrativa de projetos", "README como portfólio"]
 date_created: 2026-11-22
-date_updated: 2026-11-25
-source_count: 3
+date_updated: 2026-12-02
+source_count: 4
 tags: [carreira, primeira-vaga, junior, portfolio, readme, entrevista, storytelling]
 skill: tech-mentor-leadership
 status: stub
@@ -38,8 +38,13 @@ A [[wiki/sources/frontpush-monetizacao-freelancer-como-construir-um-portfolio|au
 
 [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]] dá duas saídas: um projeto pessoal com a stack "pra eu pelo menos poder linkar", ou usá-la na empresa atual, se for a ferramenta certa, para poder dizer "eu trabalhei com Kafka nessa empresa" e explicar na entrevista ([[wiki/concepts/mapeamento-de-requisitos-de-vagas]]).
 
+## O que conta como experiência para júnior
+
+Segundo [[wiki/entities/lucas-carrilho]], vaga júnior hoje pede experiência prévia, mas aceita várias formas dela: estágio, projeto de faculdade, freela ou até concurso. O caminho que ele sugere para chegar lá é [[wiki/concepts/faculdade-como-porta-de-estagio|faculdade → estágio]] ou bootcamp levado a sério (no dele entraram 70 e chegaram 6).
+
 ## Key Sources
 
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-conseguir-a-primeira-vaga]]: "trazer algo do mundo das ideias para a realidade"; narrativa e README
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-construir-um-portfolio]]: README como catálogo da experiência
 - [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]] — projeto pessoal ou adoção na empresa atual para cobrir uma lacuna
+- [[wiki/sources/aula-bonus-como-iniciar-desenvolvimento-de-software-carrilho-galego]]: experiência aceita para júnior: estágio, faculdade, freela, concurso
