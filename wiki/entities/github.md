@@ -3,8 +3,8 @@ type: entity
 title: "GitHub"
 aliases: ["github.com"]
 date_created: 2026-09-23
-date_updated: 2026-11-24
-source_count: 19
+date_updated: 2026-12-02
+source_count: 21
 tags: [plataforma, git, incidente, sistemas-distribuidos, security]
 skill: tech-mentor-system-design
 status: stub
@@ -52,6 +52,8 @@ Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], a mesma API
 - [[wiki/sources/nlw-2-dia-2-landing-page-grid-pagina-de-estudo-proffy]]: NLW #2, dia 2: link do avatar para o card
 - [[wiki/sources/nlw-2-dia-4-back-end-node-express-nunjucks-proffy]]: NLW #2, dia 4: avatares do array
 - [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]]: NLW #2, dia 5: avatar de exemplo
+- [[wiki/sources/aula-bonus-como-iniciar-desenvolvimento-de-software-carrilho-galego]]: GitHub como portfólio do build in public, com README descritivo (Lucas Carrilho)
+- [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: conta gratuita como portfólio para recrutador (Matheus Leandro Ferreira)
 
 ## GitHub Pages no FrontPUSH (hospedagem, aula 01)
 

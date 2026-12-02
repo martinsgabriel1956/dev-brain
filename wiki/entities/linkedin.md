@@ -3,8 +3,8 @@ type: entity
 title: "LinkedIn"
 aliases: []
 date_created: 2026-08-24
-date_updated: 2026-11-25
-source_count: 13
+date_updated: 2026-12-02
+source_count: 14
 tags: [plataforma, contratacao, networking, carreira]
 skill: tech-mentor-leadership
 status: stub
@@ -64,3 +64,4 @@ No board de [[wiki/sources/acompanhando-as-applications-galego]], "LinkedIn" é 
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-construir-um-portfolio]]: FrontPUSH, Monetização e Freelancer aula 05: link de contato no portfólio; "para mais, visite o LinkedIn" no CV
 - [[wiki/sources/networking-com-criacao-de-conteudo-galego]] — distribuição de conteúdo: post na íntegra, link nos comentários
 - [[wiki/sources/acompanhando-as-applications-galego]] — LinkedIn como etapa de aplicação e contato
+- [[wiki/sources/aula-bonus-como-iniciar-desenvolvimento-de-software-carrilho-galego]]: postar todo projeto no LinkedIn como build in public (Lucas Carrilho)

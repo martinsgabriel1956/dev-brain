@@ -1,6 +1,6 @@
 ---
 type: index
-date_updated: 2026-12-01
+date_updated: 2026-12-02
 ---
 
 
@@ -26,6 +26,8 @@ date_updated: 2026-12-01
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]] | Aula bônus de [[wiki/entities/matheus-leandro-ferreira|Matheus Leandro Ferreira]] com 7 erros do iniciante: pular a [[wiki/concepts/logica-de-programacao|lógica]], não planejar ([[wiki/concepts/pseudocodigo|pseudocódigo/fluxograma]] no Whimsical, compras na construção civil), não comentar, [[wiki/concepts/naming|nomes]] ruins, não usar [[wiki/concepts/git|Git]], não testar (API Spring Boot + [[wiki/entities/rest-assured|REST Assured]], na prática teste de integração) e ignorar erros e [[wiki/concepts/validacao-de-entrada|entradas inválidas]] |
+| [[wiki/sources/aula-bonus-como-iniciar-desenvolvimento-de-software-carrilho-galego]] | Aula bônus de [[wiki/entities/lucas-carrilho|Lucas Carrilho]] (Dev Magro) no curso de [[wiki/entities/augusto-galego|Galego]]: [[wiki/concepts/faculdade-como-porta-de-estagio|faculdade como porta de estágio]] (particular remota × federal); três portas (privada, concurso, freela) com faixas CLT de estágio a sênior; falta de foco é o erro nº 1; analogia da hamburgueria; base antes do framework e IA como tutor; diferenciais: [[wiki/concepts/build-in-public|build in public]], comunidades e eventos, cara de pau e [[wiki/concepts/mentoria-tecnica|mentoria]] |
 | [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]] | Tradução do usuário do cap. 2 de *A Philosophy of Software Design* ([[wiki/entities/john-ousterhout\|Ousterhout]]): complexidade relativa à tarefa e ponderada pelo tempo ($C = \sum_p c_p t_p$); três [[wiki/concepts/sintomas-de-complexidade-ousterhout\|sintomas]] com o banner da Figura 2.1; [[wiki/concepts/causas-de-complexidade-ousterhout\|dependências e obscuridade]]; [[wiki/concepts/complexidade-incremental\|complexidade incremental]] e tolerância zero. Corrige a leitura do podcast: amplificação de mudanças não exige dependência oculta |
 | [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]] | Tradução do usuário do cap. 3 de *A Philosophy of Software Design* ([[wiki/entities/john-ousterhout\|Ousterhout]]): [[wiki/concepts/programacao-tatica-vs-estrategica\|programação tática vs. estratégica]], o [[wiki/concepts/tornado-tatico\|tornado tático]], régua de 10–20% e payback de 6–18 meses (opinião sem dados), Facebook vs. Google/VMware. Corrige a wiki: Ousterhout usa "dívida técnica", não a cunha |
 | [[wiki/sources/filosofia-do-design-de-software-cap-04-modulos-devem-ser-profundos]] | Tradução do usuário do cap. 4 de *A Philosophy of Software Design* ([[wiki/entities/john-ousterhout\|Ousterhout]]): interface e implementação, [[wiki/concepts/interface-formal-e-informal\|parte formal e informal]], falsa abstração, [[wiki/concepts/modulo-profundo\|profundidade]] como custo-benefício (Figura 4.1), E/S do Unix e coletor de lixo vs. lista encadeada, [[wiki/concepts/classite\|classite]] no I/O do Java, caso comum simples |
@@ -1187,6 +1189,12 @@ date_updated: 2026-12-01
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Aula bônus: como iniciar na área de desenvolvimento de software (2026-12-02)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/faculdade-como-porta-de-estagio]] | O valor imediato da faculdade em TI é poder estagiar; particular remota para entrar rápido, federal para base e sinal (Lucas Carrilho) |
 
 ### JavaScript Ninja, semana 21, vídeo 02: setTimeout (2026-12-01)
 
@@ -4648,6 +4656,19 @@ date_updated: 2026-12-01
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### Aula bônus: erros de devs iniciantes (2026-12-02)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/matheus-leandro-ferreira]] | Professor universitário e dev Java no varejo desde 2003; aula bônus sobre os 7 erros do iniciante |
+| [[wiki/entities/rest-assured]] | Biblioteca Java com DSL given/when/then para testar APIs REST; usada na demo de Spring Boot |
+
+### Aula bônus: como iniciar na área de desenvolvimento de software (2026-12-02)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/lucas-carrilho]] | Dev Magro: ex-concurseiro que virou dev back-end em 6 meses, hoje no Mercado Livre; canal para iniciantes; convidado do curso do Galego |
 
 ### JavaScript Ninja, semana 17, vídeo 01: regex, parte 1 (2026-12-01)
 

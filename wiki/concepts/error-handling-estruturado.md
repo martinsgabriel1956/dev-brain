@@ -3,8 +3,8 @@ type: concept
 title: "Error Handling Estruturado"
 aliases: ["tratamento de erros", "error handler global", "classes de erro"]
 date_created: 2026-04-25
-date_updated: 2026-12-01
-source_count: 4
+date_updated: 2026-12-02
+source_count: 5
 tags: [error-handling, backend, http, portfolio, clean-code]
 skill: tech-mentor-leadership
 status: stable
@@ -93,9 +93,14 @@ Em [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]], `try/catch` envolv
 
 O handler global é a técnica que o cap. 10 de *A Philosophy of Software Design* chama de agregação ([[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]], 10.7; [[wiki/concepts/agregacao-de-excecoes]]). O livro acrescenta dois detalhes: a mensagem legível é montada onde o erro é lançado e viaja dentro da exceção, para que o tratador de topo não saiba nada dos erros específicos; e todas herdam de uma superclasse, para que novos erros entrem sem mudar o tratador. A tratativa por `instanceof` na rota, no passo 2 acima, é o que o livro desaconselha quando todos os ramos fazem essencialmente a mesma coisa.
 
+## Antecipar erros como maturidade
+
+Para iniciantes, [[wiki/entities/matheus-leandro-ferreira]] resume tratamento de erros em try-catch (Java), bibliotecas nativas e o hábito de perguntar o que pode dar errado em cada método. Para ele, antecipar erros é "sinal de maturidade como desenvolvedor".
+
 ## Key sources
 
 - [[wiki/sources/diferenciais-portfolio-backend-junior]]
 - [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]]: NLW #2, dia 5: catch só loga, requisição sem resposta
 - [[wiki/sources/nlw-2-diego-fernandes-dia-2-api-rest-node-express-knex-proffy]]: NLW #2, Diego, dia 2: try/catch só no create
 - [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — 10.7: handler global como agregação de exceções; mensagem dentro da exceção, superclasse comum
+- [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: try-catch e pensamento inverso para iniciantes

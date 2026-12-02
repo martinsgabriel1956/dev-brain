@@ -3,8 +3,8 @@ type: concept
 title: "Comunidade Técnica"
 aliases: ["comunidade de tecnologia", "meetup", "comunidade open source", "ciclo de retribuição"]
 date_created: 2026-07-30
-date_updated: 2026-11-25
-source_count: 5
+date_updated: 2026-12-02
+source_count: 6
 tags: [comunidade, mentoria, retribuicao, meetup, networking, carreira]
 skill: tech-mentor-leadership
 status: draft
@@ -48,6 +48,10 @@ Na [[wiki/sources/frontpush-monetizacao-freelancer-como-conseguir-a-primeira-vag
 
 Em [[wiki/sources/networking-com-criacao-de-conteudo-galego]], publicar na íntegra no Reddit e em comunidades do Discord e pedir feedback "é assim que se interage, é assim que se cria a network". No caso de um colega que posta sobre um projeto open source, o conteúdo levou a comunidades, palestras e convites de empresas ([[wiki/concepts/criacao-de-conteudo-tecnico]]).
 
+## Comunidade e evento como fonte de vaga para iniciante
+
+[[wiki/entities/lucas-carrilho]] conseguiu o segundo emprego, numa startup de Londrina, por uma vaga postada num grupo de Telegram/Discord de Go: só ele e mais seis candidatos. A vontade de trabalhar no [[wiki/entities/mercado-livre]] surgiu num evento de Go em Belo Horizonte (maio de 2023). Ele lembra que quase todo evento de TI tem desconto para estudante e que empresas vão a eventos procurar talentos.
+
 ## Key Sources
 
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-conseguir-a-primeira-vaga]]: comunidade grande: bugs corrigidos, conteúdo, vagas
@@ -55,3 +59,4 @@ Em [[wiki/sources/networking-com-criacao-de-conteudo-galego]], publicar na ínte
 - [[wiki/sources/marco-bruno-3-dicas-vaga-junior]] — comunidade recomendada como ponto de entrada para quem busca a primeira vaga júnior
 - [[wiki/sources/papinho-tech-solo-q-and-a-carreira]] — comunidades por afinidade técnica (linguagem/ferramenta) como motor de networking e o dever de retribuir
 - [[wiki/sources/networking-com-criacao-de-conteudo-galego]] — distribuir conteúdo em comunidades e pedir feedback
+- [[wiki/sources/aula-bonus-como-iniciar-desenvolvimento-de-software-carrilho-galego]]: vaga em grupo de comunidade com concorrência baixa; eventos como vitrine

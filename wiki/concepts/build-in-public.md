@@ -3,8 +3,8 @@ type: concept
 title: "Build in Public"
 aliases: ["construir em público", "codar em live", "live coding como conteúdo"]
 date_created: 2026-08-18
-date_updated: 2026-11-25
-source_count: 2
+date_updated: 2026-12-02
+source_count: 3
 tags: [build-in-public, live-coding, criacao-de-conteudo, comunidade-tecnica, transparencia]
 skill: tech-mentor-leadership
 status: stub
@@ -26,7 +26,12 @@ Converge com o mecanismo já documentado em [[wiki/concepts/mentoria-tecnica]] (
 
 Versão em texto e vídeo do mesmo impulso: [[wiki/concepts/criacao-de-conteudo-tecnico]], com os dois motivos de [[wiki/entities/augusto-galego]] (aprender e interagir com a comunidade) em [[wiki/sources/networking-com-criacao-de-conteudo-galego]].
 
+## Build in public para conseguir a primeira vaga
+
+Para [[wiki/entities/lucas-carrilho]], construir em público é o primeiro diferencial do iniciante. Tudo vai para o [[wiki/entities/github]] com README completo (o que faz, a ideia, quantas pessoas já usaram) e é divulgado no [[wiki/entities/linkedin]]. A sequência que ele sugere: depois do projeto do curso, faça um parecido sem copiar e acrescente algo novo (ex.: envio de e-mail). Se der, venda para alguém (o "senhorzinho da padaria"), porque isso também conta como experiência de falar com cliente. Os casos que ele conta (o rapaz que conseguiu vaga 3 a 4 dias depois de postar um projeto mostrado num evento, o dev do Twitter cujo projeto viralizou) mostram que o ganho veio da exposição, não da qualidade do código. Ele também deixa no GitHub o próprio "show de horror" da época de estudo.
+
 ## Key Sources
 
 - [[wiki/sources/sistema-mentoria-golang-monolito-modular-live-lucas-badico]] — sistema de mentoria em Go construído inteiramente em live streams, como prática de exposição e de aprendizado deliberado da linguagem
 - [[wiki/sources/networking-com-criacao-de-conteudo-galego]] — motivos para criar conteúdo (aprendizado e comunidade)
+- [[wiki/sources/aula-bonus-como-iniciar-desenvolvimento-de-software-carrilho-galego]]: build in public como diferencial do iniciante (GitHub + LinkedIn + eventos)

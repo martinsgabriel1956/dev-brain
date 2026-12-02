@@ -3,8 +3,8 @@ type: concept
 title: "Networking de Carreira"
 aliases: ["networking", "mercado invisível de vagas", "mercado de indicações"]
 date_created: 2026-07-20
-date_updated: 2026-11-25
-source_count: 13
+date_updated: 2026-12-02
+source_count: 14
 tags: [carreira, networking, contratacao, senioridade]
 skill: tech-mentor-leadership
 status: stub
@@ -54,6 +54,10 @@ Em [[wiki/sources/networking-com-criacao-de-conteudo-galego]], [[wiki/entities/a
 
 Em [[wiki/sources/acompanhando-as-applications-galego]], numa aplicação séria o candidato contata recruiter, engineering manager e, em empresa menor, o CTO, pelo LinkedIn ou por e-mail, "pelo menos duas pessoas na empresa", talvez três, porque "isso demonstra um interesse real" ([[wiki/concepts/acompanhamento-de-candidaturas]]).
 
+## Indicação e "cara de pau" no início de carreira
+
+Na aula de [[wiki/entities/lucas-carrilho]], quase toda vaga veio de rede: o estágio por indicação de um amigo, o segundo emprego por grupo de comunidade, um amigo que entrou no Mercado Livre por contato feito em evento, e um garoto de 18 anos que ele conheceu no futebol, orientou por quatro meses e indicou ao RH (estágio remoto de quase R$ 2 mil). A dica extra dele é "perca o medo, seja cara de pau": todo mundo sabe que você é iniciante.
+
 ## Key Sources
 
 - [[wiki/sources/novos-cargos-ia-e-hunting-de-vagas-fora-do-linkedin]] — recruiter + mensagem após achar vaga no ATS
@@ -64,6 +68,7 @@ Em [[wiki/sources/acompanhando-as-applications-galego]], numa aplicação séria
 - [[wiki/sources/duas-perguntas-linkedin-cursos-online-lei-de-sturgeon]] — dados de volume de contratação via LinkedIn (700+/ano) e custo da licença de recrutamento, mostrando que o mercado visível tem peso real mesmo em vagas sênior/liderança
 - [[wiki/sources/6-conselhos-carreira-programador-10-anos-experiencia]] — projetos pessoais publicados no LinkedIn como forma de atrair usuários, dupla função de prova técnica e gatilho de rede
 - [[wiki/sources/introducao-mapeando-vagas]] — mensagem ao recrutador como etapa do funil
+- [[wiki/sources/aula-bonus-como-iniciar-desenvolvimento-de-software-carrilho-galego]]: estágio por indicação, vaga por comunidade, indicação de um aprendiz
 
 ## Achar o recrutador pelo post da vaga
 

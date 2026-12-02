@@ -3,8 +3,8 @@ type: concept
 title: "Lógica de Programação"
 aliases: ["programming logic", "raciocínio lógico em código"]
 date_created: 2026-05-13
-date_updated: 2026-11-16
-source_count: 16
+date_updated: 2026-12-02
+source_count: 17
 tags: [logica-de-programacao, fundamentos, cs-fundamentals, carreira, aprendizado]
 skill: cs-fundamentals
 status: stable
@@ -105,6 +105,10 @@ Em [[wiki/sources/frontpush-estruturas-condicionais-booleanos-comparadores-javas
 
 Em [[wiki/sources/frontpush-arrays-e-loops-for-while-javascript]], o roteiro chega a arrays e repetição: "como começa, como termina, como modifica", e o loop infinito como erro clássico ([[wiki/concepts/estruturas-de-repeticao-javascript]]).
 
+## Erro nº 1 do iniciante: pular a lógica
+
+[[wiki/entities/matheus-leandro-ferreira]] põe ignorar a lógica como o primeiro erro do iniciante: aprender framework, biblioteca ou linguagem moderna sem ela "é como escrever poesia num idioma que você não domina", e o resultado é copiar e colar código sem entender. A receita dele é praticar muito com exercício simples (par ou ímpar exige entrada e saída, `if/else` e o operador de resto). A analogia que usa com os alunos: dominar os acordes antes de solar.
+
 ## Key sources
 
 - [[wiki/sources/logica-de-programacao-quatro-passos]] — framework de 4 passos: entender, decompor, criar fluxo, traduzir
@@ -123,3 +127,4 @@ Em [[wiki/sources/frontpush-arrays-e-loops-for-while-javascript]], o roteiro che
 - [[wiki/sources/frontpush-variaveis-tipos-de-dados-operadores-javascript]]: FrontPUSH, JavaScript aula 02: variáveis, tipos e operadores
 - [[wiki/sources/frontpush-estruturas-condicionais-booleanos-comparadores-javascript]]: FrontPUSH, JavaScript aula 03: condicionais
 - [[wiki/sources/frontpush-arrays-e-loops-for-while-javascript]]: FrontPUSH, JavaScript aula 06: arrays e repetição
+- [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: lógica como erro nº 1; exercício par/ímpar; analogia dos acordes

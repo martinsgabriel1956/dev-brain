@@ -3,8 +3,8 @@ type: entity
 title: "Spring Boot"
 aliases: ["Spring", "Spring Framework"]
 date_created: 2026-08-24
-date_updated: 2026-10-06
-source_count: 4
+date_updated: 2026-12-02
+source_count: 5
 tags: [java, spring-boot, framework, backend]
 skill: tech-mentor-leadership
 status: stub
@@ -35,3 +35,4 @@ Convenção de nomenclatura de métodos de repositório que gera a query automat
 - [[wiki/sources/rag-spring-ai-microagente-recomendacao-michele-brito]] — [[wiki/entities/spring-ai]] como projeto do ecossistema usado para RAG (Spring Boot 4, Java 25)
 - [[wiki/sources/migrations-flyway-spring-boot-versionamento-de-banco]] — Flyway integrado ao Spring Boot (Java 21, Spring Data JPA, Spring Web); scripts em `db/migration` rodam na subida
 - [[wiki/sources/rate-limit-arquitetura-onde-aplicar-estado-compartilhado-bernardo-lobato]] — Spring Cloud Gateway e Bucket4j para rate limit
+- [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: demo de API de clientes (Initializr, Spring Web, H2, Data JPA, Lombok, DevTools, Spring Boot 3.5.0) testada com REST Assured
