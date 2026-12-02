@@ -4,7 +4,7 @@ title: "Chrome DevTools"
 aliases: ["DevTools", "Inspecionar", "console do Chrome", "editor de cubic-bezier do Chrome"]
 date_created: 2026-11-20
 date_updated: 2026-12-02
-source_count: 7
+source_count: 9
 tags: [ferramenta, chrome, devtools, css, debug, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -35,6 +35,10 @@ Toda a semana usa o DevTools para debugar JavaScript:
 
 `[external]` O Edge usa o mesmo DevTools desde que passou ao Chromium (2020).
 
+## No JavaScript Ninja, semana 28 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], a aba Network mostra o tipo de cada requisição (`document`, `script`, `xhr`), Request Method e Status Code; o console avisa "Failed to load resource" no 404. Em [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]], os headers da resposta na mesma aba.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-propriedade-transform-parte-2-transform-origin-transform-style-preserve-3d]]: FrontPUSH, mini curso de CSS Animations, básico CSS aula 02: inspecionar e editar o CSS ao vivo
@@ -44,3 +48,5 @@ Toda a semana usa o DevTools para debugar JavaScript:
 - [[wiki/sources/javascript-ninja-debug-parte-2]]: JavaScript Ninja, semana 23, vídeo 02: continuar e console no escopo da pausa
 - [[wiki/sources/javascript-ninja-debug-parte-3]]: JavaScript Ninja, semana 23, vídeo 03: step into/out e desativar breakpoints
 - [[wiki/sources/javascript-ninja-debug-parte-4]]: JavaScript Ninja, semana 23, vídeo 04: console.time e console.table
+- [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network
+- [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]: JavaScript Ninja, semana 28, vídeo 02: onreadystatechange, readyState 0 a 4 e status

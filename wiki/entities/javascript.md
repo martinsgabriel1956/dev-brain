@@ -4,7 +4,7 @@ title: "JavaScript"
 aliases: ["JS", "Javascript"]
 date_created: 2026-11-16
 date_updated: 2026-12-02
-source_count: 108
+source_count: 112
 tags: [linguagem, javascript, ecmascript, frontend, backend, web]
 skill: lang-dynamic
 status: stub
@@ -277,6 +277,10 @@ A API do [[wiki/concepts/dom]] não é parte do ECMAScript: é especificada pelo
 
 Em [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]], a posição dos scripts e os eventos `DOMContentLoaded` e `load` ([[wiki/concepts/domcontentloaded-e-load]]). Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], copiar arrays com `slice`/`map`/`slice.call` e o tipo real com [[wiki/concepts/object-prototype-tostring-javascript|Object.prototype.toString.call]].
 
+## No JavaScript Ninja, semana 28 (Fernando Daciuk)
+
+Semana de [[wiki/concepts/ajax|Ajax]]: [[wiki/concepts/xmlhttprequest|XMLHttpRequest]] ([[wiki/sources/javascript-ninja-introducao-ao-ajax]], [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]), `responseText`/`JSON.parse`/`responseXML` ([[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]) e [[wiki/concepts/try-catch-javascript|try/catch e throw]] ([[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, módulo de JavaScript, aula 01: o que é JS e o que é ES6+
@@ -387,3 +391,7 @@ Em [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]], a posiçã
 - [[wiki/sources/javascript-ninja-dom-atributos]]: JavaScript Ninja, semana 26, vídeo 06: className, getAttribute, setAttribute, parseFloat/parseInt
 - [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]]: JavaScript Ninja, semana 27, vídeo 01: DOMContentLoaded e load
 - [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: copiar arrays; toString.call
+- [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network
+- [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]: JavaScript Ninja, semana 28, vídeo 02: onreadystatechange, readyState 0 a 4 e status
+- [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]: JavaScript Ninja, semana 28, vídeo 03: isRequestOk, responseText com JSON.parse e responseXML
+- [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw e try/catch

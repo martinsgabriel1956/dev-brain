@@ -4,7 +4,7 @@ title: "Fernando Daciuk"
 aliases: ["Daciuk", "da2k"]
 date_created: 2026-11-24
 date_updated: 2026-12-02
-source_count: 85
+source_count: 89
 tags: [pessoa, instrutor, javascript, educacao]
 skill: lang-dynamic
 status: stub
@@ -216,6 +216,10 @@ Semana da API do DOM, "uma enxurrada de conteúdo": percorrer a árvore, tipos d
 
 Dicas de eventos ("a posição dos scripts no HTML importa", `DOMContentLoaded` e `load`) e duas "técnicas ninja para algumas maracutaias no JavaScript": copiar arrays e array-likes, e o tipo real com `Object.prototype.toString.call` ([[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]], [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]). Atribui o bloqueio do `<script>` ao HTTP 1.1, quando é regra do parser de HTML.
 
+## Semana 28
+
+Quatro vídeos de Ajax com XHR, do "não é aquele negócio de limpar" ao `try/catch` ([[wiki/sources/javascript-ninja-introducao-ao-ajax]] a [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]). Chama GET e POST de "protocolo", o `readyState` 4 de "concluído com sucesso" e o `try` de "como se fosse um if"; nos três casos a própria demo ou o vídeo seguinte corrige. Anuncia as duas últimas aulas do curso: modularização, design patterns e testes.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis com `var` e os tipos de dados
@@ -303,3 +307,7 @@ Dicas de eventos ("a posição dos scripts no HTML importa", `DOMContentLoaded` 
 - [[wiki/sources/javascript-ninja-dom-atributos]]: JavaScript Ninja, semana 26, vídeo 06: className, getAttribute, setAttribute, parseFloat/parseInt
 - [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]]: JavaScript Ninja, semana 27, vídeo 01: DOMContentLoaded e load
 - [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: copiar arrays; toString.call
+- [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network
+- [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]: JavaScript Ninja, semana 28, vídeo 02: onreadystatechange, readyState 0 a 4 e status
+- [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]: JavaScript Ninja, semana 28, vídeo 03: isRequestOk, responseText com JSON.parse e responseXML
+- [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw e try/catch

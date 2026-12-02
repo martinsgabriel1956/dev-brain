@@ -3,8 +3,8 @@ type: concept
 title: "Debug de Requisição HTTP"
 aliases: ["debugar api", "devtools network", "debug http"]
 date_created: 2026-09-30
-date_updated: 2026-11-19
-source_count: 5
+date_updated: 2026-12-02
+source_count: 7
 tags: [debugging, http, devtools, api]
 skill: tech-mentor-networking
 status: stub
@@ -32,6 +32,10 @@ Em [[wiki/sources/frontpush-promises-resolve-reject-then-catch]], a aba Network 
 
 Em [[wiki/sources/frontpush-introducao-otimizacao-web-minificacao-css-js]], a aba Network com Disable Cache + F5 simula "um site aberto pela primeira vez"; as colunas Size e Tempo e a linha do tempo mostram o que chega primeiro. Disable Cache não fecha conexões nem desliga service worker; o throttling completa a simulação.
 
+## No JavaScript Ninja, semana 28 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], a aba Network separa os tipos: `document` (a página), `script` (o `main.js`) e `xhr` (a requisição Ajax); pedir `js/main.js` por XHR baixa o arquivo de novo, agora como `xhr`. Em [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]], os headers da resposta na mesma aba (Content-Type, Content-Length, data, servidor).
+
 ## Key sources
 - [[wiki/sources/requisicao-http-anatomia-metodos-headers-body-status-code-middleware]] — exemplos 401 e CORS
 
@@ -40,3 +44,5 @@ Em [[wiki/sources/frontpush-introducao-otimizacao-web-minificacao-css-js]], a ab
 - [[wiki/sources/frontpush-ajax-xmlhttprequest-open-send-readystate]]: FrontPUSH, JavaScript aula 14: aba Network com filtro XHR
 - [[wiki/sources/frontpush-promises-resolve-reject-then-catch]]: FrontPUSH, JavaScript aula 15: Timing e caminho de erro de propósito
 - [[wiki/sources/frontpush-introducao-otimizacao-web-minificacao-css-js]]: FrontPUSH, otimização aula 01: Disable Cache e waterfall
+- [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network
+- [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]: JavaScript Ninja, semana 28, vídeo 02: onreadystatechange, readyState 0 a 4 e status

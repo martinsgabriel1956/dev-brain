@@ -3,8 +3,8 @@ type: concept
 title: "Fetch API"
 aliases: ["fetch", "fetch()", "window.fetch"]
 date_created: 2026-11-16
-date_updated: 2026-11-30
-source_count: 10
+date_updated: 2026-12-02
+source_count: 11
 tags: [frontend, javascript, fetch-api, http, promise, json]
 skill: tech-mentor-frontend
 status: stub
@@ -42,6 +42,10 @@ Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], o Axios é 
 
 Por padrão o `fetch` não manda cookies para outra origem. Com `credentials: 'include'`, manda, e assim a sessão do Better Auth chega à API em `:3333`. Ver [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]].
 
+## No JavaScript Ninja, semana 28 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]], o XHR exige `JSON.parse(ajax.responseText)` à mão e um teste de `readyState` e `status`; na Fetch API o equivalente é `response.ok` e `response.json()`.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-2-media-queries-formulario-javascript-ecoleta]]: estados e municípios do IBGE com fetch + then
@@ -54,3 +58,4 @@ Por padrão o `fetch` não manda cookies para outra origem. Com `credentials: 'i
 - [[wiki/sources/frontpush-promises-resolve-reject-then-catch]]: FrontPUSH, JavaScript aula 15: Promise manual × fetch
 - [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]]: FrontPUSH, JavaScript aula 16: Axios × fetch
 - [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: `credentials: 'include'` para mandar o cookie de sessão
+- [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]: JavaScript Ninja, semana 28, vídeo 03: isRequestOk, responseText com JSON.parse e responseXML
