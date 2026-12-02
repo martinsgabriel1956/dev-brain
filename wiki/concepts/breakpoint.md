@@ -3,7 +3,7 @@ type: concept
 title: "Breakpoint"
 aliases: ["breakpoints", "ponto de quebra", "media query breakpoint", "small medium large extra-large", "sm md lg xl xxl"]
 date_created: 2026-11-15
-date_updated: 2026-11-24
+date_updated: 2026-12-02
 source_count: 17
 tags: [ui, ui-design, layout, grid, responsividade, design-responsivo, breakpoint, breakpoints, media-query, resolucao, css]
 skill: ux-ui-mentor
@@ -11,6 +11,8 @@ status: stub
 ---
 
 # Breakpoint
+
+> Esta página é sobre o breakpoint de layout. Para o ponto de parada do depurador, ver [[wiki/concepts/breakpoint-de-depuracao]].
 
 Largura de tela em que o layout muda: número de colunas, margens, max-width do conteúdo, disposição e empilhamento dos blocos. Cada faixa entre dois breakpoints tem seu próprio [[wiki/concepts/grid-de-colunas|grid]]. É o mecanismo do [[wiki/concepts/design-responsivo]].
 

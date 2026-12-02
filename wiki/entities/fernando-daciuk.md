@@ -4,7 +4,7 @@ title: "Fernando Daciuk"
 aliases: ["Daciuk", "da2k"]
 date_created: 2026-11-24
 date_updated: 2026-12-02
-source_count: 70
+source_count: 74
 tags: [pessoa, instrutor, javascript, educacao]
 skill: lang-dynamic
 status: stub
@@ -276,3 +276,7 @@ Em [[wiki/sources/javascript-ninja-regex-parte-3]], mostra na tabela Unicode por
 - [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]]: semana 22, vídeo 02: call com argumentos e apply
 - [[wiki/sources/javascript-ninja-prototype]]: semana 22, vídeo 03: prototype
 - [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: semana 22, vídeo 04: array-like e EditorConfig; desafio 22
+- [[wiki/sources/javascript-ninja-debug-parte-1]]: semana 23, vídeo 01: debug, parte 1
+- [[wiki/sources/javascript-ninja-debug-parte-2]]: semana 23, vídeo 02: debug, parte 2
+- [[wiki/sources/javascript-ninja-debug-parte-3]]: semana 23, vídeo 03: debug, parte 3
+- [[wiki/sources/javascript-ninja-debug-parte-4]]: semana 23, vídeo 04: debug, parte 4; desafio 23

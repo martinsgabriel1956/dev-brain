@@ -3,8 +3,8 @@ type: concept
 title: "JavaScript assíncrono"
 aliases: ["JS assíncrono", "assincronia em JavaScript", "síncrono vs assíncrono", "código não bloqueante"]
 date_created: 2026-11-16
-date_updated: 2026-12-01
-source_count: 7
+date_updated: 2026-12-02
+source_count: 8
 tags: [javascript, assincrono, sincrono, event-loop, callback, promise, async-await, nao-bloqueante, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -67,3 +67,4 @@ Em [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]], 20 voltas de um 
 - [[wiki/sources/javascript-ninja-sync-vs-async]]: JavaScript Ninja, semana 21, vídeo 01: sync × async com console.log e listener de click
 - [[wiki/sources/javascript-ninja-settimeout]]: JavaScript Ninja, semana 21, vídeo 02: setTimeout como evento assíncrono criado à mão
 - [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]]: JavaScript Ninja, semana 21, vídeo 03: timers não travam a página entre as voltas
+- [[wiki/sources/javascript-ninja-debug-parte-4]]: JavaScript Ninja, semana 23, vídeo 04: for síncrono trava a página; console.time mede

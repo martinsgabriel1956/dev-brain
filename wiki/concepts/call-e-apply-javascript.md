@@ -4,7 +4,7 @@ title: "call e apply (JavaScript)"
 aliases: ["call", "apply", "Function.prototype.call", "Function.prototype.apply", "fn.call", "fn.apply", "thisArg", "métodos emprestados", "method borrowing"]
 date_created: 2026-12-02
 date_updated: 2026-12-02
-source_count: 3
+source_count: 4
 tags: [javascript, funcoes, call, apply, this, array-like]
 skill: lang-dynamic
 status: stub
@@ -46,3 +46,4 @@ Em [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]], 
 - [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]]: JavaScript Ninja, semana 22, vídeo 01: call invoca e define o this
 - [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]]: JavaScript Ninja, semana 22, vídeo 02: argumentos no call, null como this, apply com array
 - [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: JavaScript Ninja, semana 22, vídeo 04: métodos de Array.prototype emprestados com call/apply
+- [[wiki/sources/javascript-ninja-debug-parte-1]]: JavaScript Ninja, semana 23, vídeo 01: Array.prototype.reduce.call(arguments) como exemplo de debug

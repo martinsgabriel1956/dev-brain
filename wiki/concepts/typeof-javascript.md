@@ -4,7 +4,7 @@ title: "Operador typeof em JavaScript"
 aliases: ["typeof", "operador typeof", "typeof null", "typeof operator", "checagem de tipo em tempo de execução", "type guard typeof"]
 date_created: 2026-11-27
 date_updated: 2026-12-02
-source_count: 5
+source_count: 6
 tags: [javascript, typeof, operador-unario, tipos-primitivos, validacao-de-argumentos]
 skill: lang-dynamic
 status: stub
@@ -79,3 +79,4 @@ Em [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]], 
 - [[wiki/sources/javascript-ninja-regex-parte-1]]: JavaScript Ninja, semana 17, vídeo 01: typeof de regex é 'object'
 - [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]]: JavaScript Ninja, semana 22, vídeo 01: [object Object] e Object.prototype.toString
 - [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]]: JavaScript Ninja, semana 22, vídeo 02: null como objeto por bug
+- [[wiki/sources/javascript-ninja-debug-parte-3]]: JavaScript Ninja, semana 23, vídeo 03: typeof no console da pausa para conferir que os valores são números

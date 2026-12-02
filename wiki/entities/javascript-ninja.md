@@ -4,7 +4,7 @@ title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
 date_updated: 2026-12-02
-source_count: 70
+source_count: 74
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -162,6 +162,13 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-prototype]] (vídeo 03): `prototype` dos objetos padrão; `MyFunction.prototype.fullName` estende o construtor; o protótipo é "vivo" para instâncias já criadas; propriedade própria vence a do protótipo. Ela não protege valor nenhum (dá para reatribuir na instância).
 - [[wiki/sources/javascript-ninja-array-like-e-editorconfig]] (vídeo 04): [[wiki/concepts/array-like-javascript|array-like]] (`arguments`, `querySelectorAll`); `thisArg` do `forEach`; `Array.prototype.forEach.call(arguments)` e `reduce.call`; [[wiki/concepts/editorconfig]] no repositório a partir do desafio 22. `Array.from` e o `forEach` do `NodeList` ficam de fora.
 
+## Semana 23
+
+- [[wiki/sources/javascript-ninja-debug-parte-1]] (vídeo 01, depois da revisão do desafio 22): por que debugar; console aberto com `arquivo:linha`; aba Network (status, método, initiator); aba Sources e `Ctrl+P`; [[wiki/concepts/breakpoint-de-depuracao|breakpoint]], Call Stack e Scope no exemplo `sum` com `reduce.call(arguments)`.
+- [[wiki/sources/javascript-ninja-debug-parte-2]] (vídeo 02): continuar (F8); a pausa segue a execução; o `reduce` volta a volta (1+21, 22+32, 54+4); o console na pausa enxerga as locais.
+- [[wiki/sources/javascript-ninja-debug-parte-3]] (vídeo 03): desativar breakpoints; step into e step out; [[wiki/concepts/console-api|console]] é do browser; `debugger` no código. A aula diz que `debugger` não é JavaScript; é instrução do ECMAScript desde o ES5.
+- [[wiki/sources/javascript-ninja-debug-parte-4]] (vídeo 04): `console.time`/`timeEnd` e `console.table`; desafio 23 sem conteúdo novo. Os quase 3 s medidos eram do `console.log`, não do loop.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -235,3 +242,7 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]]: semana 22, vídeo 02: argumentos no call, null como this e apply
 - [[wiki/sources/javascript-ninja-prototype]]: semana 22, vídeo 03: prototype em construtores, protótipo vivo e ordem de leitura
 - [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: semana 22, vídeo 04: array-like, métodos emprestados com call e EditorConfig; desafio 22
+- [[wiki/sources/javascript-ninja-debug-parte-1]]: semana 23, vídeo 01: debug, parte 1 (console, Network, breakpoints)
+- [[wiki/sources/javascript-ninja-debug-parte-2]]: semana 23, vídeo 02: debug, parte 2 (reduce passo a passo, console na pausa)
+- [[wiki/sources/javascript-ninja-debug-parte-3]]: semana 23, vídeo 03: debug, parte 3 (step into/out, API de console, debugger)
+- [[wiki/sources/javascript-ninja-debug-parte-4]]: semana 23, vídeo 04: debug, parte 4 (console.time, console.table); desafio 23

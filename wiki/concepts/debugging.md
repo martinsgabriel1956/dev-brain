@@ -3,8 +3,8 @@ type: concept
 title: "Debugging"
 aliases: ["depuração", "encontrar bugs"]
 date_created: 2026-07-09
-date_updated: 2026-11-25
-source_count: 11
+date_updated: 2026-12-02
+source_count: 15
 tags: [debugging, resolucao-de-problemas, pensamento-estruturado]
 skill: tech-mentor-leadership
 status: stub
@@ -67,9 +67,17 @@ Em [[wiki/sources/javascript-ninja-operador-modulo]], [[wiki/entities/fernando-d
 
 Em [[wiki/sources/javascript-ninja-a-importancia-de-nomear-funcoes]], [[wiki/entities/fernando-daciuk|Fernando Daciuk]] justifica nomear funções pelo debug: "o debug, normalmente, ou do Node, ou do navegador, ele vai utilizar o nome da função". `[external]` É o nome que aparece em cada linha do stack trace e na pilha de chamadas do debugger; um callback anônimo sai só como `arquivo:linha:coluna` (verificado no Node 22). Desde o ES2015, a anônima atribuída a variável já herda o nome, então o ganho hoje está em callbacks, IIFEs e handlers.
 
+## No JavaScript Ninja, semana 23 (Fernando Daciuk)
+
+A semana inteira é sobre debug no navegador ([[wiki/sources/javascript-ninja-debug-parte-1]] a [[wiki/sources/javascript-ninja-debug-parte-4]]). Debugar é "pegar o teu código e entender o que está acontecendo [...] em cada linha", e "serve para [...] qualquer linguagem de programação". Duas ferramentas: o [[wiki/concepts/breakpoint-de-depuracao]], que pausa e mostra Call Stack e escopo, e a [[wiki/concepts/console-api]], que mostra valores sem pausar. Conclusão do instrutor: "o que você vai precisar mesmo é dos breakpoints". O exemplo é ver o que o `reduce` faz "por conta própria" a cada volta.
+
 ## Key sources (adição 2026-10-14)
 
 - [[wiki/sources/como-sair-do-ciclo-de-bugs-e-retrabalho-andre-casciotti]] — debug diagnostica mas **não prova** a correção; evidenciar o erro antes e repetir o mesmo teste depois ([[wiki/concepts/evidenciar-o-problema]], [[wiki/concepts/provar-que-corrigiu]])
 - [[wiki/sources/frontpush-estruturas-condicionais-booleanos-comparadores-javascript]]: FrontPUSH, JavaScript aula 03: console.log em cada bifurcação
 - [[wiki/sources/javascript-ninja-operador-modulo]]: JavaScript Ninja, semana 7, vídeo 01: erro mantido ao vivo; analisar a saída para achar o incremento fora de ordem
 - [[wiki/sources/javascript-ninja-a-importancia-de-nomear-funcoes]]: JavaScript Ninja, semana 8, vídeo 01: nomear funções para o stack trace
+- [[wiki/sources/javascript-ninja-debug-parte-1]]: JavaScript Ninja, semana 23, vídeo 01: console, Network, breakpoints, Call Stack e Scope
+- [[wiki/sources/javascript-ninja-debug-parte-2]]: JavaScript Ninja, semana 23, vídeo 02: reduce acompanhado volta a volta
+- [[wiki/sources/javascript-ninja-debug-parte-3]]: JavaScript Ninja, semana 23, vídeo 03: step into/out, API de console, debugger
+- [[wiki/sources/javascript-ninja-debug-parte-4]]: JavaScript Ninja, semana 23, vídeo 04: console.time e console.table
