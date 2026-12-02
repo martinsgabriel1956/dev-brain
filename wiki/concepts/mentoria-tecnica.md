@@ -3,8 +3,8 @@ type: concept
 title: "Mentoria Técnica"
 aliases: ["mentoring", "mentorar júniors", "replicar conhecimento"]
 date_created: 2026-04-22
-date_updated: 2026-11-30
-source_count: 13
+date_updated: 2026-12-02
+source_count: 14
 tags: [carreira, mentoria, liderança, júnior, cultura, crescimento]
 skill: tech-mentor-leadership
 status: stable
@@ -93,6 +93,10 @@ Falta de tempo, não má vontade, costuma ser a causa de comentários secos ou p
 
 Em [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]], [[wiki/entities/valdemar-neto]] trata ajudar as pessoas em volta como liderança técnica, mesmo sem título: compartilhar conteúdo, ajudar no setup de IA, revisar bem pull requests. No nível staff, mentorar alguém para liderar um projeto (e deixar o crédito com a pessoa) é o que forma o time. Ver [[wiki/concepts/promocao-prematura-a-tech-lead]].
 
+## O lado do mentorado iniciante: achar um mentor de graça
+
+[[wiki/entities/lucas-carrilho]] conta que achou o mentor no grupo Go Brasil: um dev de empresa americana que palestrava em eventos de Go. Os dois faziam um encontro semanal, que ele chama de "KT", e o mentor ensinou arquitetura hexagonal, DDD e teste de integração. A dica dele para o iniciante: procure sênior ou pleno em comunidades, eventos e Twitter, de preferência alguém da sua linguagem e **sem canal no YouTube** ("provavelmente não vai ter tempo"). Pelo relato, as vagas vieram mais de *sponsors* (indicações, o manager que cobriu uma oferta) do que do mentor; ver a distinção mentor × sponsor na skill de carreira.
+
 ## Key Sources
 
 - [[wiki/sources/desenvolvedor-acima-da-media-10-itens]]
@@ -108,3 +112,4 @@ Em [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]], [[wiki/ent
 - [[wiki/sources/como-fazer-perguntas-certas-ciclo-de-2-horas]] — perguntar bem como contrapartida do mentorado
 - [[wiki/sources/como-ser-promovido-dev-jogar-o-jogo-da-carreira-andre-casciotti]]
 - [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]: mentoria informal como liderança sem cargo; deixar o crédito com o mentorado
+- [[wiki/sources/aula-bonus-como-iniciar-desenvolvimento-de-software-carrilho-galego]]: mentor achado em comunidade de Go; dicas para o iniciante achar mentor

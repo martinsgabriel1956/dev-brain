@@ -3,8 +3,8 @@ type: concept
 title: "Comparação na Carreira"
 aliases: ["bastidor vs palco", "síndrome do impostor", "comparação com colegas", "primeiro degrau"]
 date_created: 2026-04-22
-date_updated: 2026-07-27
-source_count: 7
+date_updated: 2026-12-02
+source_count: 8
 tags: [carreira, mentalidade, comparação, iniciante, impostor]
 skill: tech-mentor-leadership
 status: stable
@@ -40,6 +40,10 @@ Comparação desordenada cria a sensação de que você "não tem dom" — e pod
 - [[mentoria-tecnica]] — papel do mentor em reencadrar o referencial
 - [[disciplina-vs-talento]] — conclusão natural de reencadrar a comparação: disciplina supera talento
 
+## "Mão no ouvido": ignorar o barulho do mercado
+
+[[wiki/entities/lucas-carrilho]] abre a aula pedindo ao iniciante que ignore o papo de layoff e não se compare com o colega: cada um tem sua trajetória, seus erros e seus acertos. Também não vale se comparar com quem entrou na pandemia, "uma época que não vai voltar mais".
+
 ## Key Sources
 
 - [[wiki/sources/comparacao-na-carreira-dev]]
@@ -49,3 +53,4 @@ Comparação desordenada cria a sensação de que você "não tem dom" — e pod
 - [[wiki/sources/diferenciais-portfolio-backend-junior]] — o dilema de fundo da pergunta original ("como me destacar sem experiência") já é uma comparação implícita com candidatos que têm anos de mercado; a resposta desloca o referencial de "quanto tempo de experiência" para "quais fundamentos concretos você domina"
 - [[wiki/sources/tres-caracteristicas-melhor-candidato]] — currículo (promessa) vs. portfólio (prova): "currículo é promessa de onde você esteve; portfólio é prova do que você produziu" desloca a comparação de anos-de-experiência para maestria demonstrável
 - [[wiki/sources/system-design-por-nivel-junior-pleno-senior]] — "nenhuma empresa sequer concorda na definição de o que é um júnior, um pleno, um sênior": a falta de consenso sobre rótulos de carreira, aplicada aqui especificamente ao eixo de system design, é a mesma raiz da comparação sem referencial estável descrita nesta página
+- [[wiki/sources/aula-bonus-como-iniciar-desenvolvimento-de-software-carrilho-galego]]: não se comparar com quem entrou na pandemia; ignorar o papo de layoff

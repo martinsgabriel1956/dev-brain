@@ -3,8 +3,8 @@ type: concept
 title: "Escolha de Stack"
 aliases: ["escolher stack", "stack choice", "framework batteries included", "escolha de framework"]
 date_created: 2026-07-07
-date_updated: 2026-11-03
-source_count: 6
+date_updated: 2026-12-02
+source_count: 7
 tags: [stack, framework, projetos, mvp, saas, carreira]
 skill: tech-mentor-leadership
 status: stable
@@ -56,6 +56,10 @@ Em [[wiki/sources/15-dias-depois-lancar-sas-numeros-ataques-vulnerabilidades]], 
 - [[wiki/concepts/mvp]] — a stack escolhida deve servir o MVP, não o produto final imaginado
 - [[wiki/concepts/avaliar-hype-tecnologico]] — modelo de decisão para adotar tecnologia emergente/hype
 
+## Escolha de área e linguagem para o primeiro emprego
+
+[[wiki/entities/lucas-carrilho]] usa a analogia da hamburgueria: back-end é a cozinha, front-end o garçom, DevOps a infra que abre a filial nos dias de pico, dados a análise de vendas. O critério dele é fazer o que gosta ("não existe a área mais fácil") e escolher uma linguagem *mainstream* naquilo que faz. Para back-end: Java ou C#, e Go ou Kotlin como nicho promissor. Para front-end: React (Angular costuma vir com Java em vaga full stack). Ele começou com Go e hoje não indica Go para iniciante, pelas poucas vagas de entrada. Cyber Security, para ele, não é área de entrada.
+
 ## Key Sources
 
 - [[wiki/sources/5-ou-6-dicas-para-projetos-novos]]
@@ -64,3 +68,4 @@ Em [[wiki/sources/15-dias-depois-lancar-sas-numeros-ataques-vulnerabilidades]], 
 - [[wiki/sources/tres-mentiras-que-te-reprovam-em-entrevistas-de-arquitetura-de-sistemas]] — escolha de tecnologia reposicionada como exercício de tradeoff contextual (caso de uso × prós e contras), não de repertório memorizado
 - [[wiki/sources/o-que-estudar-guia-para-iniciantes-andre-casciotti]] — escolha de stack de carreira (critério de empregabilidade) para iniciante, distinta da escolha de stack de projeto
 - [[wiki/sources/utilizar-ou-nao-kubernetes-fluxo-de-decisao-cloud]] — mesma lógica aplicada a provedor e serviço: [[wiki/concepts/criterios-de-adocao-de-servico-cloud]]
+- [[wiki/sources/aula-bonus-como-iniciar-desenvolvimento-de-software-carrilho-galego]]: analogia da hamburgueria; Java/C# para iniciante, Go não

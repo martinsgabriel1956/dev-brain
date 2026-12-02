@@ -3,8 +3,8 @@ type: concept
 title: "Regra de negócio"
 aliases: ["regras de negócio", "business rule", "business logic", "lógica de negócio"]
 date_created: 2026-11-16
-date_updated: 2026-11-16
-source_count: 4
+date_updated: 2026-12-02
+source_count: 5
 tags: [backend, dominio, regra-de-negocio, seguranca, validacao]
 skill: tech-mentor-backend
 status: stub
@@ -30,9 +30,14 @@ Em [[wiki/sources/jstack-controller-de-usuarios-e-sistema-de-rotas]], a regra sa
 
 Em [[wiki/sources/frontpush-json-parse-stringify-comunicacao-front-back]], o back-end é "aquela parte do código onde faz as requisições, organização das regras de negócio para com o banco de dados"; o front só requisita ou envia valores.
 
+## Entender a regra antes de codificar
+
+Para [[wiki/entities/matheus-leandro-ferreira]], entender a regra de negócio é "extremamente importante antes de sair codificando". Ele mesmo não trabalha com construção civil, mas descreve as 9 etapas de compra de uma obra antes de desenhar o fluxograma, para que o programador já saiba o que fazer na codificação.
+
 ## Key sources
 
 - [[wiki/sources/nlw-2-dia-4-back-end-node-express-nunjucks-proffy]]: regra de negócio no back-end (o preço do sapato) e o cadastro sem validação
 - [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]]: NLW #2, dia 5: aplicação regra, banco guarda
 - [[wiki/sources/jstack-controller-de-usuarios-e-sistema-de-rotas]]: regra movida para o controller (lugar discutível)
 - [[wiki/sources/frontpush-json-parse-stringify-comunicacao-front-back]]: FrontPUSH, JavaScript aula 11: regras de negócio no back-end
+- [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: descrição narrativa da regra antes do código

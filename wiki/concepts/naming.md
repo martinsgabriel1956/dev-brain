@@ -3,8 +3,8 @@ type: concept
 title: "Naming"
 aliases: ["nomeação", "naming things", "nomear variáveis", "nomes ruins"]
 date_created: 2026-04-26
-date_updated: 2026-12-01
-source_count: 12
+date_updated: 2026-12-02
+source_count: 13
 tags: [naming, clean-code, craftsmanship, legibilidade, carreira]
 skill: tech-mentor-leadership
 status: draft
@@ -76,6 +76,10 @@ Em [[wiki/sources/javascript-ninja-programacao-funcional-parte-3]], o callback p
 
 A 12.1 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]]) admite que bons nomes reduzem a necessidade de comentários, mas não a eliminam. A 12.6 critica a troca de comentário por nome de método longo, como `isLeastRelevantMultipleOfNextLargerPrimeFactor` em *Clean Code*: mesmo com tantas palavras, o nome é enigmático, informa menos que um comentário, e o leitor "redigita a documentação" a cada chamada. O cap. 14 trata dos nomes.
 
+## Exemplo didático: `f(a, b)` × `calcular_total_com_frete`
+
+[[wiki/entities/matheus-leandro-ferreira]] mostra em Python o contraste entre `def f(a, b): return a * b + 10`, chamada como `z = f(x)` (com `x = 5` e `y = 20`), e `calcular_total_com_frete(valor, quantidade)`, chamada com `valor_unitario` e `quantidade`. Ele mesmo aponta que o parâmetro deveria se chamar `valor_unitario`, porque `valor` deixa dúvida entre unitário e total. Nomes como `x`, `temp` e `a1` "não dizem nada". Também recomenda escolher CamelCase ou snake_case e manter em todo o projeto.
+
 ## Key Sources
 
 - [[wiki/sources/two-hard-things-martin-fowler]] — origem (incerta) e curadoria da citação de Phil Karlton sobre naming como um dos dois problemas difíceis
@@ -90,3 +94,4 @@ A 12.1 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-c
 - [[wiki/sources/javascript-ninja-programacao-funcional-parte-2]]: JavaScript Ninja, semana 8, vídeo 03: função retornada sem nome, contra a regra de dois vídeos antes
 - [[wiki/sources/javascript-ninja-programacao-funcional-parte-3]]: JavaScript Ninja, semana 8, vídeo 04: callback anônimo, "tanto faz" o nome
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.1 e 12.6: nomes reduzem, mas não substituem, comentários
+- [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: exemplo f(a,b) × calcular_total_com_frete; consistência de convenção

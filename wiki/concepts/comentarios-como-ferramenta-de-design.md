@@ -3,8 +3,8 @@ type: concept
 title: "Comentários Como Ferramenta de Design"
 aliases: ["write the comments first", "escrever comentários primeiro", "comments as design tool", "interface comment", "implementation comment"]
 date_created: 2026-07-29
-date_updated: 2026-12-01
-source_count: 6
+date_updated: 2026-12-02
+source_count: 7
 tags: [comentarios, documentacao, design, ousterhout, clean-code, abstracao]
 skill: tech-mentor-backend
 status: draft
@@ -75,6 +75,10 @@ A 3.2 lista "escrever uma boa documentação" entre os investimentos proativos d
 
 [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] traz o texto do cap. 12 e corrige dois pontos da lista acima. O custo: o autor estima que digitar código não passa de ~10% do tempo de desenvolvimento e que comentar, no limite superior, acrescenta outros ~10% (12.2); a wiki dizia ~5%, número que não está no texto. A desatualização (12.3) vem com um argumento, não só com disciplina: grandes mudanças na documentação só acompanham grandes mudanças no código, que custam mais, e a revisão de código pega comentários obsoletos. O capítulo também dá a razão de fundo: "sem comentários, não é possível ocultar a complexidade", porque a declaração de um método não diz, por exemplo, se o `end` de um `substring` está incluído (12.1). A documentação reduz carga cognitiva e incógnitas desconhecidas, não amplificação de mudanças (12.5). Na 12.6, Ousterhout concede que bom design reduz os comentários dentro do corpo dos métodos, o que fecha a conciliação com o cap. 2.3 feita acima.
 
+## Comentário como erro de iniciante (Matheus Leandro Ferreira)
+
+[[wiki/entities/matheus-leandro-ferreira]] lista não comentar como o terceiro erro mais comum do iniciante: "comentários não são enfeites"; depois de uma semana você não sabe mais o que aquele `if` fazia. A receita: comentar enquanto desenvolve, dizendo de forma objetiva o que o bloco faz, sem exagero. O caso que ele conta, um código de 2014 sem comentário nenhum que precisou manter, é o argumento de Ousterhout sobre o custo de reconstruir intenção.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — Caps. 12, 13 e 15 (as quatro desculpas, interface vs. implementação, escrever comentários primeiro, discordância com Clean Code)
@@ -83,3 +87,4 @@ A 3.2 lista "escrever uma boa documentação" entre os investimentos proativos d
 - [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]] — documentação extensa como sinal de design inadequado
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: 3.2, documentação como investimento proativo
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — texto do cap. 12: as quatro desculpas, comentários e abstração, custo de ~10% (corrige ~5%), resposta a *Clean Code*
+- [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: não comentar como erro de iniciante; caso do código de 2014

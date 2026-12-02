@@ -3,8 +3,8 @@ type: concept
 title: "Soft Skills"
 aliases: ["habilidades humanas", "habilidades interpessoais", "people skills"]
 date_created: 2026-05-19
-date_updated: 2026-11-15
-source_count: 8
+date_updated: 2026-12-02
+source_count: 9
 tags: [soft-skills, carreira, liderança, comunicação, colaboração]
 skill: tech-mentor-leadership
 status: stable
@@ -46,6 +46,10 @@ Hard skills abrem a porta. Soft skills determinam o quanto você avança depois 
 
 Na aula de wireframes de [[wiki/entities/nasser|Násser]] ([[wiki/sources/wireframes-parte-2-briefing-objetivo-page-map-leitura-f-z]]), o levantamento de requisitos com o cliente ([[wiki/concepts/briefing]]) vale "em toda e qualquer profissão", e a comunicação é "a soft skills que você mais tem que ter desenvolvido nesse processo".
 
+## Soft skills esperadas de estagiário e freelancer
+
+[[wiki/entities/lucas-carrilho]] põe a proatividade ("sangue no olho") como primeiro requisito do iniciante. A regra dele para dúvidas: pesquise, tente três vezes e só então peça ajuda. No freela, ele conta saber conversar, falar de si, explicar o raciocínio, vender e não ter medo de errar como requisitos tão fortes quanto o técnico. No relato dele, o manager que o contratou cobriu a oferta de júnior do bootcamp porque gostou dos projetos e da conversa.
+
 ## Key Sources
 
 - [[wiki/sources/soft-skills-carreira-tecnologia-eduarda]]
@@ -57,3 +61,4 @@ Na aula de wireframes de [[wiki/entities/nasser|Násser]] ([[wiki/sources/wirefr
 
 - [[wiki/sources/contribuidor-de-alto-impacto-high-agency-founder-mode-galego]] — comunicação, resiliência e curiosidade como traços recorrentes em Amazon/Stripe/YC
 - [[wiki/sources/wireframes-parte-2-briefing-objetivo-page-map-leitura-f-z]] — comunicação como soft skill central do briefing
+- [[wiki/sources/aula-bonus-como-iniciar-desenvolvimento-de-software-carrilho-galego]]: proatividade, regra das 3 tentativas, soft skills no freela

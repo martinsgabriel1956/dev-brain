@@ -3,8 +3,8 @@ type: concept
 title: "Tutorial Hell"
 aliases: ["tutorial hell", "espiral de tutoriais", "consumo passivo de conteúdo"]
 date_created: 2026-04-22
-date_updated: 2026-10-08
-source_count: 2
+date_updated: 2026-12-02
+source_count: 3
 tags: [aprendizado, anti-pattern, iniciante, carreira, mentalidade]
 skill: tech-mentor-leadership
 status: stable
@@ -48,9 +48,14 @@ Tutorial hell ≠ consumir conteúdo de qualidade. A diferença está na **propo
 - [[wiki/concepts/principio-da-inversao]] — hábito ruim nº 7: só assistir tutoriais
 - [[wiki/entities/george-hotz]] — citação sobre aprendizado na prática
 
+## Copiar e colar sem lógica
+
+[[wiki/entities/matheus-leandro-ferreira]] descreve o mesmo sintoma do ponto de vista da lógica: quem pula a base "apenas vai copiar o código e colar o código sem entender" e fica perdido quando algo dá errado.
+
 ## Key Sources
 
 - [[wiki/sources/principio-da-inversao-programador]]
+- [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: copiar/colar sem dominar a lógica
 
 ## Key sources (adição 2026-10-08)
 

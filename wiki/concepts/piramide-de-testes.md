@@ -3,8 +3,8 @@ type: concept
 title: "Pirâmide de Testes"
 aliases: ["test pyramid", "ice cream cone", "testing trophy", "estratégia de testes"]
 date_created: 2026-04-22
-date_updated: 2026-09-04
-source_count: 18
+date_updated: 2026-12-02
+source_count: 19
 tags: [testes, pirâmide, estratégia, unitário, integração, e2e, projetos-novos]
 skill: tech-mentor-testing
 status: stable
@@ -153,6 +153,10 @@ Fonte primária isolada: [[wiki/sources/customer-test-xunitpatterns]] (verbete d
 
 Fonte primária: [[wiki/sources/test-first-development-xunitpatterns]] (verbete de glossário de Gerard Meszaros). O verbete de [[wiki/concepts/test-first-development]] esclarece que a prática de escrever o teste antes do código de produção não é exclusiva da base da pirâmide (unit test) — pode ser aplicada também no topo, no nível de customer test, dependendo de quais testes o time escolhe automatizar. Isso é exatamente a definição de [[wiki/concepts/storytest-driven-development]] — confirmado por [[wiki/sources/storytest-driven-development-xunitpatterns]], que fecha essa relação antes só suspeita.
 
+## Teste de API vendido como "unitário" para iniciantes
+
+[[wiki/entities/matheus-leandro-ferreira]] recomenda ao iniciante começar com teste manual e evoluir para automatizado, "principalmente os testes unitários". Mas a demo dele é um teste de API com `@SpringBootTest` e [[wiki/entities/rest-assured]], que sobe a aplicação, faz HTTP real e grava no H2. Pela pirâmide, isso é integração ou API, não unitário. A confusão de nomenclatura é comum em material para iniciante.
+
 ## Key Sources
 
 - [[wiki/sources/piramide-de-testes]]
@@ -173,3 +177,4 @@ Fonte primária: [[wiki/sources/test-first-development-xunitpatterns]] (verbete 
 - [[wiki/sources/test-case-xunitpatterns]] — fonte primária isolada de "test case": além de sinônimo de test, nomeia a Testcase Class — a unidade estrutural de código (Test Suite Factory) que agrupa Test Methods de qualquer camada da pirâmide
 - [[wiki/sources/test-fixture-xunitpatterns]] — fonte primária isolada de "test fixture"/"test context": tudo que precisa estar em vigor para o teste rodar, independentemente da camada da pirâmide; configurá-lo é a primeira fase do Four-Phase Test
 - [[wiki/sources/test-context-xunitpatterns]] — fonte primária isolada do próprio termo test context, com exemplo de código do Four-Phase Test e o dado de que o RSpec usa esse nome literalmente
+- [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: demo REST Assured classificada como integração/API
