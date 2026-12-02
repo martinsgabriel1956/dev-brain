@@ -3,8 +3,8 @@ type: entity
 title: "Gerard Meszaros"
 aliases: ["Meszaros", "xUnit Test Patterns author"]
 date_created: 2026-07-19
-date_updated: 2026-09-22
-source_count: 72
+date_updated: 2026-12-02
+source_count: 73
 tags: [testes, autor, test-doubles, xunit, taxonomia]
 skill: tech-mentor-testing
 status: draft
@@ -107,3 +107,4 @@ Em [[wiki/sources/there-is-always-an-exception-xunitpatterns]], categoria "Sideb
 - [[wiki/sources/test-failure-xunitpatterns]] — verbete de glossário do mesmo site, isolando a definição do próprio termo **test failure**: resultado real diferente do esperado, contrastado explicitamente com test error e test success — fecha parte da lacuna sinalizada em [[wiki/sources/test-result-xunitpatterns]] e formaliza o mecanismo por trás da fase RED do ciclo TDD
 - [[wiki/sources/test-success-xunitpatterns]] — par simétrico do verbete anterior: **test success** é quando *todos* os resultados reais batem com os esperados — formaliza a fase GREEN do ciclo TDD; fecha a segunda de três lacunas de termos irmãos, resta só "test error"
 - [[wiki/sources/test-error-xunitpatterns]] — verbete de glossário do mesmo site, isolando a definição do próprio termo **test error**: falha do mecanismo de execução (não do resultado) que impede a asserção de rodar até o fim — mais fácil de depurar que test failure porque a causa tende a ser mais local; fecha a última das quatro lacunas de termos irmãos sinalizadas desde [[wiki/sources/test-result-xunitpatterns]]
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-8-dubles-de-teste]]: os cinco tipos de dublê (dummy, fake, stub, spy, mock) via Fowler, num curso em português

@@ -3,8 +3,8 @@ type: concept
 title: "Programação Orientada a Objetos"
 aliases: ["POO", "OOP", "object-oriented programming", "orientação a objetos"]
 date_created: 2026-11-03
-date_updated: 2026-11-27
-source_count: 10
+date_updated: 2026-12-02
+source_count: 13
 tags: [poo, oop, paradigma, historia-do-software, encapsulamento, polimorfismo, heranca]
 skill: tech-mentor-backend
 status: draft
@@ -73,6 +73,10 @@ Em [[wiki/sources/javascript-ninja-criacao-de-objetos]], "herança" aparece pela
 
 Em [[wiki/sources/javascript-ninja-object-create]], a herança vira "objeto pai" e "objeto filho": o filho vê o que o pai tem e muda, sem afetá-lo. `[external]` Sem classe: herda-se direto de um objeto vivo, via [[wiki/concepts/prototipos-javascript|protótipo]].
 
+## OO segundo Martin: controle de dependências
+
+Em *Clean Architecture* (cap. 5), recontado em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]], nenhuma das definições usuais se sustenta como exclusiva: "dados mais funções" é mecanismo, "modelar o mundo real" é vago, e encapsulamento e herança já existiam em C. O que a OO trouxe foi o [[wiki/concepts/polimorfismo]] seguro, que permite inverter qualquer dependência de código-fonte por uma interface ([[wiki/concepts/dependency-inversion-principle]]) e transformar UI e banco em [[wiki/concepts/arquitetura-de-plugins|plugins]]. Isso responde, de outro ângulo, à tese de que a OO perdeu o papel de organizar o sistema: para Martin, esse papel é justamente o arquitetural.
+
 ## Key sources
 
 - [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]] — história do paradigma e tese de que ele mudou de lugar na arquitetura
@@ -85,3 +89,6 @@ Em [[wiki/sources/javascript-ninja-object-create]], a herança vira "objeto pai"
 - [[wiki/sources/javascript-ninja-tipos-de-dados-e-objetos]]: JavaScript Ninja, semana 3, vídeo 01: "tudo em cima de objetos", objetos da vida real
 - [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: herança como encadeamento de protótipos
 - [[wiki/sources/javascript-ninja-object-create]]: JavaScript Ninja, semana 12, vídeo 02: herança pai/filho entre objetos, sem classe
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-5-breve-historia-da-computacao]]: Simula (Dahl e Nygaard) e Smalltalk (Alan Kay) na linha do tempo
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]: disciplina sobre o desvio de controle indireto
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: três definições testadas e descartadas; o que sobra é polimorfismo seguro e inversão de dependência

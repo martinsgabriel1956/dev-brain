@@ -3,7 +3,7 @@ type: source
 title: "Os Dois Valores do Software (curso de Otávio Lemos, aula 4)"
 aliases: ["Aula 4 - Os dois valores do software", "comportamento e estrutura", "a tale of two values", "lutar pela arquitetura"]
 date_created: 2026-12-01
-date_updated: 2026-12-01
+date_updated: 2026-12-02
 source_count: 0
 tags: [clean-architecture, arquitetura-de-software, comportamento, estrutura, custo-de-mudanca, stakeholders, uncle-bob, curso]
 skill: tech-mentor-backend
@@ -74,3 +74,7 @@ Quinta aula (cerca de 7 minutos) do curso de Arquitetura Limpa de [[wiki/entitie
 - "o custo dessa alteração tem que ser proporcional somente ao [escopo] dessa funcionalidade, e não o formato dessa funcionalidade"
 - "é como se tivesse uma cadeia de peças de quebra-cabeça cada vez mais complexas de encaixar"
 - "nós, como desenvolvedores, temos que lutar pela arquitetura"
+
+## Key Sources
+
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-5-breve-historia-da-computacao]] — aula seguinte do curso: breve história da computação

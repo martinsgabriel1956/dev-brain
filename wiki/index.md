@@ -580,6 +580,11 @@ date_updated: 2026-12-02
 | [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-2-o-que-e-arquitetura-de-software]] | Aula 2 do curso de [[wiki/entities/otavio-lemos\|Otávio Lemos]]: três níveis do termo (estilos como cliente-servidor e microsserviços, propósito, pacotes e classes); conclusão do cap. 1 de *Clean Architecture*: arquitetura e design são a mesma coisa, um contínuo de decisões; planta da casa com cômodos e tomadas |
 | [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-3-objetivo-da-arquitetura-limpa]] | Aula 3 do curso de [[wiki/entities/otavio-lemos\|Otávio Lemos]]: objetivo da arquitetura é minimizar os recursos humanos; estudo de caso do cap. 1 de *Clean Architecture* em cinco gráficos (time ~20→~1.200, código estagnado, custo por linha ~30-40x, produtividade ~0, folha US$ 20 mi/mês); fábula da lebre; reescrever do zero refaz a bagunça |
 | [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-4-os-dois-valores-do-software]] | Aula 4 do curso de [[wiki/entities/otavio-lemos\|Otávio Lemos]]: comportamento e estrutura como os dois valores do software (cap. 2 de *Clean Architecture*); software tem que ser "soft"; custo proporcional ao escopo, não ao formato; exercício dos extremos; lutar pela arquitetura (sem a matriz de Eisenhower) |
+| [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-5-breve-historia-da-computacao]] | Aula 5 do curso de [[wiki/entities/otavio-lemos\|Otávio Lemos]]: da lógica às linguagens; Hilbert (1928), Gödel, Church e Turing (1936, [[wiki/concepts/entscheidungsproblem\|Entscheidungsproblem]]), von Neumann, Hopper, FORTRAN, Lisp, Simula, Dijkstra, Smalltalk; os paradigmas nasceram na ordem funcional → OO → estruturada |
+| [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]] | Aula 6 do curso de [[wiki/entities/otavio-lemos\|Otávio Lemos]] (cap. 3 de *Clean Architecture*): [[wiki/concepts/paradigmas-de-programacao\|paradigmas]] como restrições (goto, ponteiro para função, atribuição); "não dá para tirar mais nada"; mapeamento para função, separação de componentes e dados |
+| [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-7-programacao-estruturada]] | Aula 7 do curso de [[wiki/entities/otavio-lemos\|Otávio Lemos]] (cap. 4): Dijkstra quer provar programas, o goto atrapalha; Böhm-Jacopini, "Go To Statement Considered Harmful" (1968), decomposição funcional; testes como falsificação |
+| [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-8-dubles-de-teste]] | Aula 8 (extra) do curso de [[wiki/entities/otavio-lemos\|Otávio Lemos]]: "Mocks Aren't Stubs" de Fowler lido em aula; armazém de whisky e MailService; dummy, fake, stub, spy, mock; mock como único dublê de comportamento |
+| [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]] | Aula 9 do curso de [[wiki/entities/otavio-lemos\|Otávio Lemos]] (cap. 5): três definições de OO descartadas; encapsulamento (point.h), herança (NamedPoint) e polimorfismo (STDIN) já existiam em C; o trunfo da OO é a inversão de dependência e a [[wiki/concepts/arquitetura-de-plugins\|arquitetura de plugins]] |
 | [[wiki/sources/delay-tv-aberta-vs-youtube-live-latencia-streaming]] | Por que uma live de futebol no YouTube chega atrasada em relação à TV aberta — buffer de leitura antecipada como principal causador de latência (segundo doc. do YouTube), radiodifusão sem sessão individual por espectador na TV aberta, modos de latência do YouTube (normal/baixa <10s/ultra baixa <5s) |
 | [[wiki/sources/email-address]] | Endereço de e-mail via RFC 5322/5321: `local-part@domain`, parte local case-sensitive na spec mas case-insensitive na prática, sub-addressing (`+tag`) formal via RFC 5233, domínio via regras LDH e resolução por registros MX; internacionalização (EAI/SMTPUTF8) permite UTF-8 completo; sintaxe válida não prova que a caixa existe |
 | [[wiki/sources/14-habitos-desenvolvedores-altamente-produtivos]] | Zeno Rocha: 14 hábitos de dev produtivo em 5 categorias — JOMO contra FOMO tecnológico, ensinar como forma de aprender, consistência (jogo infinito) > intensidade, código para o "eu futuro", visão de negócio (problema XY), triagem de side project em 6 perguntas, Mario vs. Sonic (tempo de casa), ouvir para entender, 5 razões para subestimar tarefas, especialista vs. generalista, e a dicotomia estoica do controle |
@@ -1220,6 +1225,16 @@ date_updated: 2026-12-02
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Curso de Arquitetura Limpa de Otávio Lemos, aulas 5 a 9 (2026-12-02)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/paradigmas-de-programacao]] | Paradigmas como restrições (Martin): estruturada tira o goto, OO o ponteiro para função manual, funcional a atribuição; descobertos na ordem inversa da adoção |
+| [[wiki/concepts/programacao-estruturada]] | Sequência, seleção e iteração; Dijkstra, Böhm-Jacopini e a carta de 1968; decomposição funcional; testes falsificam, não provam |
+| [[wiki/concepts/entscheidungsproblem]] | O problema da decisão de Hilbert (1928); indecidível por Church e Turing (1936) |
+| [[wiki/concepts/verificacao-de-estado-vs-comportamento]] | Fowler: estado (stub, asserção no fim) × comportamento (mock, expectativas antes); o spy borra a fronteira |
+| [[wiki/concepts/arquitetura-de-plugins]] | Núcleo define interfaces, detalhes as implementam; copy do UNIX; UI e banco como plugins das regras de negócio |
 
 ### JavaScript Ninja, semana 26, vídeos 01 a 06: DOM (2026-12-02)
 

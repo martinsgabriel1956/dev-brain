@@ -3,8 +3,8 @@ type: concept
 title: "Programação Procedural"
 aliases: ["programação procedural", "procedural programming", "programação estruturada", "structured programming"]
 date_created: 2026-11-03
-date_updated: 2026-11-25
-source_count: 2
+date_updated: 2026-12-02
+source_count: 4
 tags: [paradigma, programacao-procedural, programacao-estruturada, goto, historia-do-software]
 skill: tech-mentor-backend
 status: stub
@@ -30,3 +30,5 @@ Em [[wiki/sources/javascript-ninja-introducao-a-programacao-funcional]], Java ap
 
 - [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]] — procedural e estruturada como antecedentes da POO
 - [[wiki/sources/javascript-ninja-introducao-a-programacao-funcional]]: JavaScript Ninja, semana 8, vídeo 02: Java como estilo de instruções linha a linha, contra o funcional
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]: Martin conta só a estruturada como paradigma
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-7-programacao-estruturada]]: Dijkstra, Böhm-Jacopini e decomposição funcional

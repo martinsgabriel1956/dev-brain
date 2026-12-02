@@ -3,8 +3,8 @@ type: entity
 title: "Alan Turing"
 aliases: ["alan turing", "alan m. turing"]
 date_created: 2026-08-07
-date_updated: 2026-10-30
-source_count: 4
+date_updated: 2026-12-02
+source_count: 5
 tags: [cs-fundamentals, teoria-da-computacao, maquina-de-turing, matematico, pioneiro]
 skill: cs-fundamentals
 status: stub
@@ -29,3 +29,4 @@ Em [[wiki/sources/recursao-vs-iteracao-call-stack-tail-call-optimization]], Turi
 ## Key sources (adição 2026-10-30)
 
 - [[wiki/sources/historia-do-computador-da-antikythera-ao-computador-quantico]] — ausência notável na linha do tempo de divulgação
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-5-breve-historia-da-computacao]]: 1936: indecidibilidade do Entscheidungsproblem, equivalência com o cálculo lambda; programava em binário por volta de 1945

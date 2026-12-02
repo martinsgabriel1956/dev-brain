@@ -4,7 +4,7 @@ title: "TDD — Test-Driven Development"
 aliases: ["test driven development", "red green refactor", "desenvolvimento guiado por testes"]
 date_created: 2026-04-22
 date_updated: 2026-12-02
-source_count: 39
+source_count: 41
 tags: [testes, tdd, design, red-green-refactor, qualidade, dora, emergent-design]
 skill: tech-mentor-testing
 status: stable
@@ -201,3 +201,5 @@ Ambos insistem numa distinção que DHH, na leitura deles, mistura: **design de 
 
 - [[wiki/sources/como-sair-do-ciclo-de-bugs-e-retrabalho-andre-casciotti]] — teste unitário como prova de correção e detector de mudança de entrada/saída em bugs, sem exigir cobertura total ([[wiki/concepts/provar-que-corrigiu]], [[wiki/concepts/analise-de-impacto-da-correcao]])
 - [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — comentários de interface antes do código como contraponto ao design emergente do TDD (comparação da wiki)
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-7-programacao-estruturada]]: testes como falsificação: mostram a presença de bugs, não a ausência
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-8-dubles-de-teste]]: dublês e verificação de estado × comportamento

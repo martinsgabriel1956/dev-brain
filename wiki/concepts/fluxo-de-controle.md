@@ -3,8 +3,8 @@ type: concept
 title: "Fluxo de Controle"
 aliases: ["control flow", "estruturas de controle", "if while for"]
 date_created: 2026-05-13
-date_updated: 2026-11-24
-source_count: 3
+date_updated: 2026-12-02
+source_count: 5
 tags: [fluxo-de-controle, control-flow, fundamentos, cs-fundamentals]
 skill: cs-fundamentals
 status: draft
@@ -52,3 +52,5 @@ Em [[wiki/sources/javascript-ninja-instrucoes-condicionais-if]], o condicional d
 - [[wiki/sources/logica-de-programacao-quatro-passos]]
 - [[wiki/sources/o-que-e-um-algoritmo-propriedades-pseudocodigo-sistemas-de-recomendacao]] — decisões condicionais e repetições como partes essenciais de algoritmos complexos
 - [[wiki/sources/javascript-ninja-instrucoes-condicionais-if]]: JavaScript Ninja, semana 2, vídeo 04: if/else/else if em JavaScript
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]: desvio de controle direto (estruturada) e indireto (OO)
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-7-programacao-estruturada]]: sequência, seleção e iteração bastam (Böhm-Jacopini) e tornam o programa provável

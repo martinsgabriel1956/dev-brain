@@ -3,8 +3,8 @@ type: concept
 title: "Clean Architecture"
 aliases: ["arquitetura limpa", "clean arch"]
 date_created: 2026-07-24
-date_updated: 2026-12-01
-source_count: 19
+date_updated: 2026-12-02
+source_count: 21
 tags: [clean-architecture, uncle-bob, dependency-inversion, use-case, presenter, view-model, arquitetura, dci, bce]
 skill: tech-mentor-backend
 status: draft
@@ -141,3 +141,5 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-0-motivando-a-arquitetura-
 ## Key sources (adição 2026-10-06)
 
 - [[wiki/sources/introducao-arquitetura-de-software-conceitos-decisoes-kiper-academy]] — listada com hexagonal, Onion e MVC como decisão de design de código ([[wiki/concepts/dimensoes-de-decisao-arquitetural]]).
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]: os três paradigmas mapeados para os interesses da arquitetura
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: inversão de dependência via polimorfismo como mecanismo central

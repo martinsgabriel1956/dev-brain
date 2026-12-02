@@ -3,8 +3,8 @@ type: entity
 title: "Alan Kay"
 aliases: ["Alan Kay", "Kay"]
 date_created: 2026-11-03
-date_updated: 2026-11-03
-source_count: 1
+date_updated: 2026-12-02
+source_count: 2
 tags: [pessoa, poo, oop, smalltalk, xerox, historia-do-software]
 skill: tech-mentor-backend
 status: stub
@@ -21,3 +21,4 @@ Pesquisador ligado à Xerox nos anos 70, onde trabalhou com computadores pessoai
 ## Key sources
 
 - [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]] — papel de Kay na origem do termo e do Smalltalk
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-5-breve-historia-da-computacao]]: Smalltalk na Xerox PARC (1971, segundo a aula) como primeira linguagem puramente OO

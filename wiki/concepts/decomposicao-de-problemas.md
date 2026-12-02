@@ -4,7 +4,7 @@ title: "Decomposição de Problemas"
 aliases: ["problem decomposition", "quebrar em partes menores"]
 date_created: 2026-05-13
 date_updated: 2026-12-02
-source_count: 6
+source_count: 7
 tags: [decomposicao, fundamentos, cs-fundamentals]
 skill: cs-fundamentals
 status: draft
@@ -74,3 +74,4 @@ Fora do design de sistemas, a mesma técnica se aplica a diagnosticar um problem
 - [[wiki/sources/problemas-de-escopo-aberto-vs-fechado]] — "operacionalizar" um problema de escopo aberto de carreira/vida, generalizando a técnica além do contexto técnico
 - [[wiki/sources/o-que-e-um-algoritmo-propriedades-pseudocodigo-sistemas-de-recomendacao]] — algoritmo como receita de passos sequenciais não ambíguos
 - [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: quebrar problemas grandes como mentalidade de carreira
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-7-programacao-estruturada]]: decomposição funcional como fruto da programação estruturada: tijolo, não arquitetura

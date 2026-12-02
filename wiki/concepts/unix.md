@@ -3,8 +3,8 @@ type: concept
 title: "Unix"
 aliases: ["UNIX"]
 date_created: 2026-07-20
-date_updated: 2026-12-01
-source_count: 7
+date_updated: 2026-12-02
+source_count: 8
 tags: [sistema-operacional, unix, servidor, cs-fundamentals, comunidade, open-source]
 skill: cs-fundamentals
 status: stub
@@ -53,3 +53,4 @@ A seção acima cita a filosofia Unix de "pequenas funções reutilizáveis e co
 - [[wiki/sources/historia-e-evolucao-das-apis-bernardo-lobato]] — chamada de sistema como API padronizada entre programa e kernel (anos 70) e sua influência de design sobre REST+JSON; POSIX como padronização de portabilidade (anos 80)
 - [[wiki/sources/filosofia-do-design-de-software-cap-04-modulos-devem-ser-profundos]] — as cinco chamadas de E/S como exemplo canônico de interface profunda (4.4) e de caso comum simples (4.7)
 - [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — 10.4: exclusão de arquivo aberto como erro eliminado por definição
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: struct FILE com ponteiros de função: drivers de IO como plugins do programa copy

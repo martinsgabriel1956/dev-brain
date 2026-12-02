@@ -3,8 +3,8 @@ type: concept
 title: "Tese de Church-Turing"
 aliases: ["Church-Turing thesis", "tese de church-turing", "Turing complete", "Turing-completo"]
 date_created: 2026-09-03
-date_updated: 2026-09-03
-source_count: 1
+date_updated: 2026-12-02
+source_count: 2
 tags: [cs-fundamentals, teoria-da-computacao, church-turing, computabilidade]
 skill: cs-fundamentals
 status: stub
@@ -38,3 +38,4 @@ Uma decorrência direta da tese de Church-Turing é que **todo algoritmo recursi
 ## Key sources
 
 - [[wiki/sources/recursao-vs-iteracao-call-stack-tail-call-optimization]] — introdução da tese como justificativa formal para "toda recursão é conversível em iteração", com demonstração prática convertendo fatorial recursivo em iterativo em Python
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-5-breve-historia-da-computacao]]: Turing, orientando de Church, prova a equivalência; a máquina ficou mais popular por ser mais intuitiva

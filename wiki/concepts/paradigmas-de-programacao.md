@@ -1,0 +1,38 @@
+---
+type: concept
+title: "Paradigmas de Programação (como restrições)"
+aliases: ["paradigmas de programação", "paradigma de programação", "programming paradigms", "paradigm overview", "três paradigmas"]
+date_created: 2026-12-02
+date_updated: 2026-12-02
+source_count: 2
+tags: [paradigma, programacao-estruturada, programacao-orientada-a-objetos, programacao-funcional, clean-architecture, uncle-bob]
+skill: tech-mentor-backend
+status: draft
+---
+
+# Paradigmas de Programação
+
+Na leitura de [[wiki/entities/uncle-bob]] (cap. 3 de *Clean Architecture*), um paradigma não dá poder novo ao programador: tira um poder e impõe uma disciplina.
+
+| Paradigma | O que retira | Disciplina | Interesse da arquitetura |
+|---|---|---|---|
+| [[wiki/concepts/programacao-estruturada]] | `goto` | desvio de controle direto | função (fundamento algorítmico dos módulos) |
+| [[wiki/concepts/programacao-orientada-a-objetos]] | ponteiro para função manual | desvio de controle indireto ([[wiki/concepts/polimorfismo]]) | separação de componentes (cruzar limites arquiteturais) |
+| [[wiki/concepts/programacao-funcional]] | atribuição | [[wiki/concepts/imutabilidade]] | gerenciamento de dados |
+
+## Ordem invertida
+
+Descoberta: funcional (cálculo lambda em 1936, Lisp em 1958) → OO (Simula, 1966/67) → estruturada (Dijkstra, 1968). Adoção: estruturada → OO → funcional, que só ficou popular recentemente ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-5-breve-historia-da-computacao]]).
+
+## "Não dá para tirar mais nada"
+
+Os três apareceram num intervalo de uns 15 anos e nenhum paradigma formal novo surgiu desde então. A hipótese de Martin: sobrou pouco para tirar ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]). `[external]` A conta deixa fora o paradigma lógico (Prolog, 1972).
+
+## Outras leituras na wiki
+
+As páginas de cada paradigma os descrevem pelo que oferecem (funções puras, objetos com dados e comportamento). A leitura de Martin é pelo que proíbem, e é a que serve à arquitetura. [[wiki/concepts/programacao-procedural]] junta procedural e estruturada; Martin conta só a estruturada.
+
+## Key Sources
+
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-5-breve-historia-da-computacao]]: a ordem de descoberta, de Hilbert ao Smalltalk
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]: paradigmas como restrições e o mapeamento para a arquitetura

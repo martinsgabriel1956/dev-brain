@@ -3,8 +3,8 @@ type: entity
 title: "Uncle Bob (Robert C. Martin)"
 aliases: ["uncle bob", "robert c. martin", "robert cecil martin"]
 date_created: 2026-07-03
-date_updated: 2026-12-01
-source_count: 25
+date_updated: 2026-12-02
+source_count: 29
 tags: [clean-code, clean-architecture, solid, autor, quality-gate]
 skill: tech-mentor-backend
 status: stub
@@ -124,3 +124,7 @@ No cap. 5 de *A Philosophy of Software Design*, Ousterhout diz que o ocultamento
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-2-o-que-e-arquitetura-de-software]] — aula 2 do curso de Otávio Lemos: cap. 1 de *Clean Architecture*, "não há diferença" entre arquitetura e design; analogia da planta da casa
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-3-objetivo-da-arquitetura-limpa]] — aula 3 do curso de Otávio Lemos: estudo de caso do cap. 1 de *Clean Architecture* (time de ~20 para ~1.200, custo por linha ~30-40x, folha de US$ 20 mi/mês) e a fábula da lebre
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-4-os-dois-valores-do-software]] — aula 4 do curso de Otávio Lemos: cap. 2 de *Clean Architecture* ("A Tale of Two Values"); ver [[wiki/concepts/dois-valores-do-software]]
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-5-breve-historia-da-computacao]]: aula 5 do curso de Otávio Lemos: a história que abre a Parte II (paradigmas)
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]: aula 6: cap. 3, paradigmas como restrições
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-7-programacao-estruturada]]: aula 7: cap. 4, programação estruturada e falseabilidade
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: aula 9: cap. 5, OO como inversão de dependência e arquitetura de plugins

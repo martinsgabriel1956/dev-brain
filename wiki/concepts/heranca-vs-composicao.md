@@ -3,8 +3,8 @@ type: concept
 title: "Herança vs. Composição"
 aliases: ["composição sobre herança", "acoplamento por herança"]
 date_created: 2026-10-05
-date_updated: 2026-11-27
-source_count: 3
+date_updated: 2026-12-02
+source_count: 4
 tags: [heranca, composicao, oop, acoplamento, testes]
 skill: tech-mentor-testing
 status: draft
@@ -33,3 +33,4 @@ Em [[wiki/sources/javascript-ninja-object-create]], herança no estilo do JavaSc
 - [[wiki/sources/tres-tipos-de-acoplamento-que-impedem-teste-unitario-andre-casciotti]]
 - [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]] — herança como conceito que perdeu relevância com o amadurecimento da POO
 - [[wiki/sources/javascript-ninja-object-create]]: JavaScript Ninja, semana 12, vídeo 02: herança prototípica com Object.create
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: herança em C por cast (NamedPoint superconjunto de Point), o mesmo truque do C++

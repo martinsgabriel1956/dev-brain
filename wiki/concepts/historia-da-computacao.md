@@ -3,8 +3,8 @@ type: concept
 title: "História da Computação"
 aliases: ["história do computador", "linha do tempo da computação"]
 date_created: 2026-10-30
-date_updated: 2026-10-30
-source_count: 1
+date_updated: 2026-12-02
+source_count: 2
 tags: [historia-da-computacao, hardware, fundamentos]
 skill: cs-fundamentals
 status: draft
@@ -31,6 +31,11 @@ Página-hub da linha do tempo do computador, da calculadora mecânica ao quânti
 
 `[external]` Lacunas da fonte: [[wiki/entities/alan-turing]] e a [[wiki/concepts/maquina-de-turing]] (1936), e a arquitetura de von Neumann/programa armazenado (EDVAC, 1945; Manchester Baby, 1948), que definem o computador moderno. Ver [[wiki/concepts/arquitetura-de-computadores]].
 
+## Da lógica às linguagens
+
+[[wiki/sources/arquitetura-limpa-otavio-lemos-aula-5-breve-historia-da-computacao]] conta a outra metade: a computação como resposta a problemas da matemática. Hilbert propõe em 1928 completude, consistência e decidibilidade; Gödel derruba as duas primeiras, Church e Turing a terceira em 1936 ([[wiki/concepts/entscheidungsproblem]]). Daí vêm von Neumann, o primeiro [[wiki/concepts/compilador]] (Hopper, 1951), FORTRAN, Lisp (1958), Simula (1966/67), a carta de Dijkstra (1968) e o Smalltalk, que ordenam os [[wiki/concepts/paradigmas-de-programacao]].
+
 ## Key Sources
 
 - [[wiki/sources/historia-do-computador-da-antikythera-ao-computador-quantico]]
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-5-breve-historia-da-computacao]]: do lado da lógica: Hilbert (1928), Gödel, Church e Turing (1936), von Neumann, Hopper, FORTRAN, Lisp, Simula, Smalltalk
