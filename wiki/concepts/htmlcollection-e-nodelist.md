@@ -4,7 +4,7 @@ title: "HTMLCollection e NodeList"
 aliases: ["HTMLCollection", "NodeList", "coleção viva", "live collection", "coleção estática", "getElementsByClassName", "getElementsByTagName", "getElementsByName"]
 date_created: 2026-12-01
 date_updated: 2026-12-02
-source_count: 5
+source_count: 6
 tags: [javascript, dom, htmlcollection, nodelist, array-like, navegador, frontend]
 skill: lang-dynamic
 status: stub
@@ -46,6 +46,10 @@ Em [[wiki/sources/javascript-ninja-array-like-e-editorconfig]], o resultado de `
 
 Em [[wiki/sources/javascript-ninja-dom-o-que-e-e-como-percorrer-a-arvore]], `main.childNodes` é a primeira NodeList com texto: sete itens para três elementos, por causa das quebras de linha. Em [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]], `children` traz só elementos, "por isso ela é chamada uma HTMLCollection", e `childElementCount` é igual a `children.length`. Verificado: guardada a NodeList do `childNodes`, inserir um nó leva o `length` de 7 a 8 ([[wiki/concepts/travessia-do-dom]]).
 
+## No JavaScript Ninja, semana 27, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], a NodeList de `querySelectorAll('div')` vira array com `Array.prototype.slice.call(divs)`; `divs === divsCopy` dá false. `[external]` A cópia é estática: não acompanha mudanças no DOM.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: getElementsByClassName/TagName devolvem HTMLCollection array-like
@@ -53,3 +57,4 @@ Em [[wiki/sources/javascript-ninja-dom-o-que-e-e-como-percorrer-a-arvore]], `mai
 - [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: JavaScript Ninja, semana 22, vídeo 04: querySelectorAll como array-like
 - [[wiki/sources/javascript-ninja-dom-o-que-e-e-como-percorrer-a-arvore]]: JavaScript Ninja, semana 26, vídeo 01: childNodes como NodeList viva com nós de texto
 - [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]]: JavaScript Ninja, semana 26, vídeo 03: children como HTMLCollection
+- [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: slice.call copia a NodeList do querySelectorAll

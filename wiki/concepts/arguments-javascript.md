@@ -4,7 +4,7 @@ title: "arguments (JavaScript)"
 aliases: ["arguments", "objeto arguments", "arguments object", "array-like", "objeto array-like", "rest parameter", "...args"]
 date_created: 2026-11-30
 date_updated: 2026-12-02
-source_count: 6
+source_count: 7
 tags: [javascript, funcoes, arguments, parametros, array-like, rest-parameter, es5]
 skill: lang-dynamic
 status: stub
@@ -58,6 +58,10 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]], a HTMLCollecti
 
 Em [[wiki/sources/javascript-ninja-array-like-e-editorconfig]], o `arguments` como exemplo de [[wiki/concepts/array-like-javascript|array-like]]: tem `length`, mas "arguments.forEach não é a função"; a saída é `Array.prototype.forEach.call(arguments, ...)` e `Array.prototype.reduce.call(arguments, ...)` ([[wiki/concepts/call-e-apply-javascript]]). `Array.from`, spread e rest ficam de fora (ES2015).
 
+## No JavaScript Ninja, semana 27, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], `Object.prototype.toString.call(arguments)` dentro da função dá `[object Arguments]`, e não `[object Array]` ([[wiki/concepts/object-prototype-tostring-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-objeto-arguments]]: JavaScript Ninja, semana 15, vídeo 03: arguments implícito, array-like, acesso por índice, não nomear parâmetro como arguments
@@ -66,3 +70,4 @@ Em [[wiki/sources/javascript-ninja-array-like-e-editorconfig]], o `arguments` co
 - [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: HTMLCollection comparada ao arguments
 - [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: JavaScript Ninja, semana 22, vídeo 04: forEach e reduce emprestados para o arguments
 - [[wiki/sources/javascript-ninja-debug-parte-1]]: JavaScript Ninja, semana 23, vídeo 01: arguments no painel Scope do depurador; reduce.call(arguments)
+- [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: arguments é [object Arguments]

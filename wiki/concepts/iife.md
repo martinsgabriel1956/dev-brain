@@ -4,7 +4,7 @@ title: "IIFE (Immediately-Invoked Function Expression)"
 aliases: ["IIFE", "IIFEs", "função autoexecutável", "função auto executável", "função autoinvocada", "expressão de função invocada imediatamente", "self-invoking function"]
 date_created: 2026-11-26
 date_updated: 2026-12-02
-source_count: 6
+source_count: 7
 tags: [javascript, funcoes, iife, escopo, function-expression, module-pattern]
 skill: lang-dynamic
 status: stub
@@ -49,6 +49,10 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], a I
 
 Em [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]], o script de eventos começa como de costume: "Lembrando sempre: a IIFE e o use strict no início do teu código".
 
+## No JavaScript Ninja, semana 27, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]], "quem está usando várias vezes o document pode adicionar aqui no nosso IIFE, que passa aqui como doc, para que a gente utilize ele de forma local".
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-iife]]: JavaScript Ninja, semana 9, vídeo 03: declaração × expressão; parênteses; escopo local; desafios dentro de IIFE
@@ -57,3 +61,4 @@ Em [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]], o script de eve
 - [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]]: JavaScript Ninja, semana 20, vídeo 01: parâmetros da IIFE para objetos globais (window)
 - [[wiki/sources/javascript-ninja-sync-vs-async]]: JavaScript Ninja, semana 21, vídeo 01: a demo começa com a IIFE e o use strict de sempre
 - [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: JavaScript Ninja, semana 25, vídeo 02: IIFE e use strict no início do script
+- [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]]: JavaScript Ninja, semana 27, vídeo 01: document passado ao IIFE como doc

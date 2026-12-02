@@ -4,7 +4,7 @@ title: "Propagação de eventos no DOM (bubbling, target × currentTarget, deleg
 aliases: ["event bubbling", "useCapture", "bubbling", "capturing", "captura", "target", "currentTarget", "delegação de eventos", "event delegation", "stopPropagation", "preventDefault", "composedPath"]
 date_created: 2026-11-16
 date_updated: 2026-12-02
-source_count: 4
+source_count: 5
 tags: [javascript, dom, eventos, bubbling, delegacao, target, currenttarget]
 skill: lang-dynamic
 status: stub
@@ -66,9 +66,14 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]], `event
 
 Em [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]], com listeners em `div > a > span`, clicar no `a` alerta o `a` e depois a `div`: "o evento propagou". O terceiro parâmetro do `addEventListener` é o `useCapture`: `false` vai do clicado "pra cima", `true` "a partir do pai até chegar no filho". Verificado no Chrome 156, clicando no `span`: `span > a > div` com `false`, `div > a > span` com `true`. A aula trata como dois modos; são fases de um mesmo percurso, e o parâmetro escolhe em qual delas o listener escuta. "Dificilmente você vai usar isso daqui como true"; usos reais: eventos que não borbulham (`focus`/`blur`) e interceptar antes dos filhos.
 
+## No JavaScript Ninja, semana 27, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]], o `false` do `useCapture` segue em `DOMContentLoaded` e `load` "pra manter o padrão"; nesses eventos ele não muda nada.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-dom-parte-3-eventos-addeventlistener-target-keydown]]: FrontPUSH, JavaScript aula 10: target × currentTarget numa .box com filhos
 - [[wiki/sources/frontpush-desestruturacao-objetos-arrays-mousemove]]: FrontPUSH, JavaScript aula 18: mousemove no documentElement
 - [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]]: JavaScript Ninja, semana 20, vídeo 04: preventDefault no click; terceiro parâmetro false; click antes de submit
 - [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: JavaScript Ninja, semana 25, vídeo 02: useCapture; ordem span > a > div e o inverso com true
+- [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]]: JavaScript Ninja, semana 27, vídeo 01: useCapture false em DOMContentLoaded e load

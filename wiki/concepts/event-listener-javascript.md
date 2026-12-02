@@ -4,7 +4,7 @@ title: "Event listener (addEventListener)"
 aliases: ["addEventListener", "removeEventListener", "ouvidor de eventos", "event listener", "event.target", "evento change"]
 date_created: 2026-11-16
 date_updated: 2026-12-02
-source_count: 15
+source_count: 16
 tags: [javascript, dom, eventos, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -62,6 +62,10 @@ Em [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]], o terceiro par�
 
 Em [[wiki/sources/javascript-ninja-dom-metodos-parte-1]], `cloneNode(true)` copia o `header` com o conteúdo. `[external]` O clone não leva os listeners de `addEventListener`: clicar no `h1` clonado não disparou o handler do original (verificado). Atributos `on*` inline são copiados.
 
+## No JavaScript Ninja, semana 27, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]], o `addEventListener` sai dos elementos: `doc.addEventListener('DOMContentLoaded', afterDOMContentLoaded, false)` no `document` e `window.addEventListener('load', afterWindowLoad, false)`, "da mesma forma [que] um elemento normal" ([[wiki/concepts/domcontentloaded-e-load]]).
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-2-media-queries-formulario-javascript-ecoleta]]: change no select de UF, event.target, selectedIndex
@@ -79,3 +83,4 @@ Em [[wiki/sources/javascript-ninja-dom-metodos-parte-1]], `cloneNode(true)` copi
 - [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: JavaScript Ninja, semana 25, vídeo 02: useCapture e a função on
 - [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: JavaScript Ninja, semana 25, vídeo 03: listeners cumulativos, removeEventListener e a função off
 - [[wiki/sources/javascript-ninja-dom-metodos-parte-1]]: JavaScript Ninja, semana 26, vídeo 04: cloneNode não copia listeners
+- [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]]: JavaScript Ninja, semana 27, vídeo 01: listeners no document (DOMContentLoaded) e no window (load)

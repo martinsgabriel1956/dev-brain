@@ -4,7 +4,7 @@ title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
 date_updated: 2026-12-02
-source_count: 83
+source_count: 85
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -188,6 +188,13 @@ Numeração pelo desafio lançado no vídeo 06 ("desafio da semana 26"). A seman
 - [[wiki/sources/javascript-ninja-dom-metodos-parte-2]] (vídeo 05): `removeChild`, `replaceChild(novo, antigo)`, `createTextNode` (método do `document`) e `createElement`.
 - [[wiki/sources/javascript-ninja-dom-atributos]] (vídeo 06): [[wiki/concepts/atributos-vs-propriedades-dom|atributos como propriedades]], `className`, getters e setters, `getAttribute` (string), `parseFloat`/`parseInt`, `setAttribute`; desafio 26. `class` era reservada desde o ES1, e `value`/`href` divergem do atributo.
 
+## Semana 27
+
+Numeração inferida: vem depois do vídeo 06 da semana 26, que lançou o desafio 26; nenhum dos dois vídeos lança desafio. A correção do desafio 26 (o código do fragmento citado no vídeo 01) não foi transcrita.
+
+- [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]] (vídeo 01): script no `head` quebra (`document.body` é `null`); [[wiki/concepts/domcontentloaded-e-load|DOMContentLoaded]] no `document` e `load` no `window`, demo com imagem grande; `doc` passado ao IIFE; script no fim do `body` como boa prática. O bloqueio é do parser de HTML, não do HTTP 1.1.
+- [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]] (vídeo 02): `arr2 = arr` é referência; cópia com `map`, `slice()` e `Array.prototype.slice.call(nodeList)`; [[wiki/concepts/object-prototype-tostring-javascript|Object.prototype.toString.call]] para o tipo real e funções `isArray`/`isFunction`/`isObject`/`isNumber`. Desde o ES2015 o rótulo é forjável; `Array.isArray` e `Array.from` são os equivalentes atuais.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -274,3 +281,5 @@ Numeração pelo desafio lançado no vídeo 06 ("desafio da semana 26"). A seman
 - [[wiki/sources/javascript-ninja-dom-metodos-parte-1]]: JavaScript Ninja, semana 26, vídeo 04: appendChild, insertBefore, cloneNode, hasChildNodes
 - [[wiki/sources/javascript-ninja-dom-metodos-parte-2]]: JavaScript Ninja, semana 26, vídeo 05: removeChild, replaceChild, createTextNode, createElement
 - [[wiki/sources/javascript-ninja-dom-atributos]]: JavaScript Ninja, semana 26, vídeo 06: className, getAttribute, setAttribute, parseFloat/parseInt
+- [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]]: JavaScript Ninja, semana 27, vídeo 01: DOMContentLoaded e load
+- [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: copiar arrays; toString.call
