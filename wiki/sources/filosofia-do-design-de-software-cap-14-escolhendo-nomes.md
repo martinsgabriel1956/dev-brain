@@ -135,6 +135,10 @@ Tradução do usuário do capítulo 14 de *A Philosophy of Software Design*, de 
 - [[wiki/concepts/modulo-de-proposito-geral]]
 - [[wiki/concepts/code-review]]
 
+## Próximo capítulo
+
+[[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]]: o cap. 15 volta aos comentários. Seu quadro **Difícil de Descrever** é o par, para comentários, do **Dificuldade em Escolher o Nome** da 14.3.
+
 ## Open Questions
 
 - A 14.1 diz que tipos distintos seriam melhores que nomes distintos. Em C (a linguagem do Sprite), `typedef int FileBlock` não impede a troca; seria preciso `struct` de um campo. Quanto custa essa disciplina em linguagens sem *newtype* barato, e quando o nome basta?

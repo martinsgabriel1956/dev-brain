@@ -4,7 +4,7 @@ title: "Módulo Profundo (Deep Module)"
 aliases: ["deep module", "shallow module", "módulo raso", "caixa cinza"]
 date_created: 2026-07-09
 date_updated: 2026-12-02
-source_count: 17
+source_count: 18
 tags: [arquitetura, complexidade, design, ousterhout, interface, encapsulamento]
 skill: tech-mentor-backend
 status: draft
@@ -118,6 +118,10 @@ A 12.1 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-c
 
 A 13.5 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]]: "Se os comentários de interface também tiverem que descrever a implementação, então a classe ou método é superficial." Escrever o comentário vira um teste de profundidade, ideia que o cap. 15 desenvolve. O `IndexLookup` é o exemplo de classe profunda: a implementação conversa com vários servidores de índice e de objetos, e o comentário de interface cabe em dois parágrafos sem mencionar nada disso.
 
+## O comentário como medida de profundidade (cap. 15)
+
+A 15.3 de [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] desenvolve o teste que a 13.5 anunciava: compare o comentário de interface com a implementação; se o comentário precisa descrever todos os principais recursos da implementação, o método é raso. Comentário curto, simples e completo indica interface simples; comentário longo e complicado, interface complexa. O autor chama o comentário de "canário na mina de carvão da complexidade" e remete ao cap. 4. Escrito antes do código (cap. 15), o teste acontece quando ainda é barato mudar a interface.
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -137,3 +141,4 @@ A 13.5 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-deve
 - [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] — interface mais simples como critério de comparação entre alternativas
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.1: documentação ausente empurra para métodos curtos e rasos
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.5: interface que precisa descrever implementação indica módulo raso
+- [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — 15.3: comentário de interface como medida de profundidade; canário na mina de carvão

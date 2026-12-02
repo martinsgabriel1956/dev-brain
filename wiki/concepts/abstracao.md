@@ -4,7 +4,7 @@ title: "Abstração"
 aliases: ["abstraction", "esconder detalhes", "contrato genérico"]
 date_created: 2026-04-25
 date_updated: 2026-12-02
-source_count: 17
+source_count: 18
 tags: [abstracao, software-design, clean-code, arquitetura, interfaces]
 skill: tech-mentor-backend
 status: stable
@@ -111,6 +111,10 @@ O exemplo é o sistema de arquivos. A escolha dos blocos no disco pode ficar esc
 
 A 14.2 de [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] trata o nome como uma forma de abstração: uma maneira simplificada de pensar numa entidade mais complexa, que destaca o importante e omite o resto. O teste: quem vê o nome isolado adivinha a que ele se refere? Com duas ou três palavras de limite, escolher o nome é escolher o que importa. Ver [[wiki/concepts/naming]].
 
+## Escrever a abstração antes do código (Ousterhout, cap. 15)
+
+A 15.3 de [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] tira a consequência prática do cap. 13: se comentários são "a única maneira de capturar totalmente as abstrações", escrevê-los primeiro permite revisar e ajustar a abstração antes de implementar. Escrever um bom comentário exige achar a essência da coisa; sem isso cedo, "você estará apenas escrevendo código no improviso".
+
 ## Key sources
 
 - [[wiki/sources/code-was-never-the-hard-part-reacao-lucas-montana]] — linguagem natural como nova camada no topo da cadeia assembly→C→bytecode/JVM
@@ -133,3 +137,4 @@ A 14.2 de [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — cap. 12: sem comentários não há abstração, só a declaração
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.5: a única forma de descrever uma abstração é com comentários
 - [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — 14.2: nome como forma de abstração
+- [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — 15.3: comentários primeiro para revisar a abstração antes da implementação
