@@ -4,7 +4,7 @@ title: "Living Documentation"
 aliases: ["documentação viva", "docs from tests", "cucumber report", "structurizr"]
 date_created: 2026-04-22
 date_updated: 2026-12-02
-source_count: 6
+source_count: 7
 tags: [testes, documentação, bdd, openapi, ci, living-docs, readme, agents-md]
 skill: tech-mentor-testing
 status: stable
@@ -107,6 +107,10 @@ Esse "evite" é exatamente o contexto do [[wiki/concepts/checklist-primeiro-dia-
 
 [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] dá a versão de menor escala do mesmo princípio: documentação escrita fora do fluxo do código fica para depois e envelhece. Lá, o comentário de interface é escrito antes do corpo e evolui junto durante a codificação e os testes (15.2); adiar para "quando o código estabilizar" quase sempre vira nunca (15.1). A ligação com Living Documentation é leitura da wiki.
 
+## Proximidade como regra de manutenção (Ousterhout, cap. 16)
+
+A 16.2 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] dá a regra que esta página aplica em escala de sistema: "quanto mais distante um comentário estiver do seu código associado, menor a probabilidade de ele ser atualizado corretamente". A 16.6 acrescenta a outra saída: comentários mais abstratos que o código só mudam quando muda o comportamento geral. A skill lista a wiki separada do código como anti-padrão e "docs no repositório, mesma PR que o código" como prática ([skill: tech-mentor-backend, `references/software-craftsmanship.md`]).
+
 ## Key Sources
 
 - [[wiki/sources/living-documentation]]
@@ -115,3 +119,4 @@ Esse "evite" é exatamente o contexto do [[wiki/concepts/checklist-primeiro-dia-
 - [[wiki/sources/por-que-code-bases-degradam-estrategias-code-rot]] — teste cujo título enforça uma regra de negócio ("um usuário não pode criar mais que quatro produtos") documenta *e* garante a regra; parte do arsenal para reduzir a dependência do [[wiki/concepts/bus-factor|Dev Gandalf]]
 - [[wiki/sources/style-guide-documentacao-padronizacao-elementos-visao-do-desenvolvedor]] — style guide do Figma compartilhado por link e evoluído (sentido solto)
 - [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — cap. 15: comentários escritos junto do código, nunca acumulados
+- [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — 16.2/16.6: distância do código reduz a chance de atualização; alto nível envelhece melhor

@@ -3,8 +3,8 @@ type: concept
 title: "Modelo Cascata vs. Desenvolvimento Incremental"
 aliases: ["waterfall", "waterfall model", "agile design", "design incremental"]
 date_created: 2026-07-10
-date_updated: 2026-11-25
-source_count: 5
+date_updated: 2026-12-02
+source_count: 6
 tags: [waterfall, agile, design, processo, ousterhout, complexidade]
 skill: tech-mentor-backend
 status: draft
@@ -48,6 +48,10 @@ As duas traduções do cap. 1 divergem em dois pontos deste argumento ([[wiki/so
 
 Na 3.3, o argumento contra o cascata volta como regra de investimento: um investimento inicial gigante, como tentar projetar o sistema inteiro, "é o método cascata, e sabemos que ele não funciona". O bom design surge aos poucos, então o certo é fazer muitos pequenos investimentos contínuos, na faixa de 10 a 20% do tempo ([[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]], [[wiki/concepts/programacao-tatica-vs-estrategica]]).
 
+## O design maduro vem das mudanças (cap. 16)
+
+A introdução do cap. 16 ([[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]]) tira a consequência do incremental: não é possível conceber o design correto desde o início, e o design de um sistema maduro é determinado mais pelas mudanças feitas durante a evolução do que pela concepção inicial. Por isso o cuidado com o design não acaba no projeto inicial; vale para cada modificação.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-introducao]]
@@ -55,3 +59,4 @@ Na 3.3, o argumento contra o cascata volta como regra de investimento: um invest
 - [[wiki/sources/agile-is-dead-long-live-agility-dave-thomas]] — o incremental reduzido a quatro passos e uma prática
 - [[wiki/sources/filosofia-do-design-de-software-cap-01-traducao-revisada]] — tradução revisada do cap. 1; corrige a frase truncada sobre visualizar o design de um sistema grande
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: 3.3, cascata como investimento inicial gigante que não funciona
+- [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — introdução: o design maduro é determinado mais pelas mudanças do que pela concepção inicial

@@ -4,7 +4,7 @@ title: "Complexidade Incremental"
 aliases: ["complexity is incremental", "a complexidade é incremental", "tolerância zero à complexidade", "zero tolerance"]
 date_created: 2026-11-25
 date_updated: 2026-12-02
-source_count: 4
+source_count: 5
 tags: [complexidade, design, ousterhout, tech-debt, entropia]
 skill: tech-mentor-backend
 status: draft
@@ -41,9 +41,14 @@ A 3.1 mostra o mecanismo em ação: cada tarefa tática acrescenta algumas compl
 
 A 15.1 de [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] descreve a mesma dinâmica para a documentação: cada adiamento parece razoável ("o código estará ainda mais estável em mais algumas semanas"), mas a dívida cresce até virar uma tarefa enorme que nunca tem hora. Escrever os comentários junto do código evita o acúmulo.
 
+## Alterações mínimas, uma por uma (cap. 16)
+
+A 16.1 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] descreve a mesma dinâmica na manutenção: cada "menor alteração possível" introduz casos especiais, dependências ou outras formas de complexidade, o design fica "um pouco pior" e "os problemas se acumulam a cada passo na evolução do sistema". A introdução do capítulo explica por que isso pesa: o design de um sistema maduro vem mais dessas mudanças do que da concepção inicial.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]]: seções 2.4 e 2.5
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: seções 3.1 e 3.5, o acúmulo visto pela mentalidade tática
 - [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — introdução: a escolha de nomes como caso de complexidade incremental
 - [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — 15.1: adiar comentários como acúmulo incremental
+- [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — 16.1: cada alteração mínima acrescenta um pouco de complexidade

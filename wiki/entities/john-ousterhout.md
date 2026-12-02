@@ -4,7 +4,7 @@ title: "John Ousterhout"
 aliases: ["ousterhout", "philosophy of software design"]
 date_created: 2026-07-09
 date_updated: 2026-12-02
-source_count: 20
+source_count: 21
 tags: [autor, complexidade, arquitetura, deep-modules, professor]
 skill: tech-mentor-backend
 status: draft
@@ -96,6 +96,10 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 
 [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] descreve o processo do autor (comentário da classe, comentários de interface e assinaturas com corpo vazio, iterações, variáveis de instância, só então os corpos) e os três benefícios: comentários melhores, design melhor (o comentário como "canário na mina de carvão da complexidade", quadro **Difícil de Descrever**) e prazer em comentar. Estima o custo de comentar em ~5% do tempo e pede ao leitor que teste e conte se a experiência coincide com a dele. Ver [[wiki/concepts/comentarios-como-ferramenta-de-design]].
 
+## Cap. 16: modificando código existente (2026-12-02)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]]: o design maduro vem das mudanças, não da concepção inicial; ao modificar, manter-se estratégico ("se você não está melhorando o design, provavelmente o está piorando"), com exceções de prazo admitidas. Cinco regras para manter comentários: perto do código, no código e não no log de commits, sem duplicação, diff revisado antes do commit, alto nível. Retoma o `designNotes` da 13.7, sem os zumbis.
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -118,3 +122,4 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — texto do cap. 13, como escrever comentários e o `designNotes` do RAMCloud
 - [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — texto do cap. 14, o bug do `block` no Sprite, precisão e consistência de nomes, resposta ao estilo Go
 - [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — texto do cap. 15, comentários primeiro como ferramenta de design, quadro Difícil de Descrever, custo de ~5%
+- [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — cap. 16: modificar código de forma estratégica e manter comentários atualizados

@@ -4,7 +4,7 @@ title: "Documentação Intermodular (Ousterhout)"
 aliases: ["cross-module documentation", "comentário entre módulos", "decisões de design intermodulares", "designNotes", "cross-module comment"]
 date_created: 2026-12-02
 date_updated: 2026-12-02
-source_count: 1
+source_count: 2
 tags: [comentarios, documentacao, design, ousterhout, modularizacao]
 skill: tech-mentor-backend
 status: stub
@@ -37,8 +37,13 @@ A última linha é avaliação do próprio autor. O que pesa a favor: o comentá
 - [[wiki/concepts/comentarios-como-ferramenta-de-design]]: a categoria mais rara das quatro (13.1), ao lado de interface, membro de estrutura e implementação.
 - [[wiki/concepts/adr-architecture-decision-record]]: outro jeito de registrar decisões fora de um módulo. O ADR registra a decisão datada e o contexto; o `designNotes` descreve como o sistema trata um tema hoje. Comparação da wiki, não do livro.
 - [[wiki/concepts/living-documentation]]: o defeito do `designNotes` (afastar-se do código) é o que a documentação viva tenta evitar.
-- [[wiki/concepts/refatoracao]]: o resumo do livro completo cita o `designNotes` entre as regras de manutenção do cap. 16; o texto está na 13.7.
+- [[wiki/concepts/refatoracao]]: o resumo do livro completo cita o `designNotes` entre as regras de manutenção do cap. 16; o texto está na 13.7, e a 16.4 o retoma só como remissão.
+
+## O cap. 16 retoma o `designNotes` (2026-12-02)
+
+A 16.4 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] volta ao tema como regra de manutenção: sem lugar óbvio, crie um `designNotes` "conforme descrito na Seção 13.7", ou escolha o melhor lugar disponível e ponha referências curtas nos outros pontos. O argumento novo é a favor da referência: se o comentário central for movido ou apagado, a referência quebrada se denuncia e o histórico de versão mostra o que houve; uma cópia duplicada e desatualizada não dá sinal nenhum. O exemplo dos zumbis do RAMCloud não aparece no cap. 16; é só da 13.7. A 16.2 ("quanto mais longe do código, menor a chance de ser atualizado") confirma o custo da última linha da tabela acima.
 
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.1 (categoria "entre módulos") e 13.7 (`enum Status`, `designNotes`, zumbis)
+- [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — 16.4: `designNotes` como último recurso; referência quebrada se denuncia, cópia desatualizada não

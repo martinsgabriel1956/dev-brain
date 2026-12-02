@@ -4,7 +4,7 @@ title: "Refatoração"
 aliases: ["refactoring", "refatorar"]
 date_created: 2026-07-15
 date_updated: 2026-12-02
-source_count: 19
+source_count: 20
 tags: [refactoring, clean-code, craftsmanship, design-de-software, tech-debt]
 skill: tech-mentor-backend
 status: draft
@@ -90,7 +90,7 @@ Refatoração idealmente não é um "projeto" à parte que precisa de aprovaçã
 
 - **Comentários perto do código, não em arquivo de cabeçalho distante** — a chance de um comentário ser atualizado cai com a distância até o código que ele descreve.
 - **Documentação no código, não na mensagem de commit** — um desenvolvedor futuro raramente vai vasculhar o log do git para entender uma decisão; se a informação importa depois, ela precisa estar no código.
-- **Evitar duplicação de documentação** — se não há um lugar óbvio único para uma decisão cross-module, o autor recomenda um arquivo central `designNotes` com referências curtas a partir de cada ponto do código afetado (exemplo real: o tratamento de "zombie servers" no sistema RAMCloud).
+- **Evitar duplicação de documentação** — se não há um lugar óbvio único para uma decisão cross-module, o autor recomenda um arquivo central `designNotes` com referências curtas a partir de cada ponto do código afetado (o cap. 16 remete à 13.7; o exemplo dos "zombie servers" do RAMCloud é só da 13.7).
 - **Revisar o diff antes de commitar** — checagem manual de que cada mudança de código tem a documentação correspondente atualizada.
 
 A raiz disso está no cap. 3 (3.2), que chama de **investimento reativo** o hábito de, ao descobrir um problema de design, consertá-lo em vez de ignorar ou remendar ([[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]], [[wiki/concepts/programacao-tatica-vs-estrategica]]).
@@ -133,7 +133,11 @@ Em [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]], o `server.js` enco
 
 ## `designNotes` vem do cap. 13 (2026-12-02)
 
-O `designNotes` citado acima entre as regras do cap. 16 está no texto da 13.7 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]], com o exemplo dos zumbis do RAMCloud e o do `enum Status`. Não se sabe ainda se o cap. 16 o retoma. Ver [[wiki/concepts/documentacao-intermodular]].
+O `designNotes` citado acima entre as regras do cap. 16 está no texto da 13.7 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]], com o exemplo dos zumbis do RAMCloud e o do `enum Status`. O cap. 16 o retoma na 16.4 só como remissão à 13.7, sem os zumbis (ver seção "Cap. 16 em primeira mão"). Ver [[wiki/concepts/documentacao-intermodular]].
+
+## Cap. 16 em primeira mão (2026-12-02)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] traz o texto do cap. 16. Confere a régua acima (a estrutura que o sistema teria se tivesse sido projetado com a mudança em mente) e acrescenta três coisas que o resumo não tinha: (1) a frase "se você não está melhorando o design, provavelmente o está piorando" (16.1), que não admite mudança neutra; (2) as exceções que o autor aceita, refatoração de três meses contra solução rápida de duas horas sob prazo, ou mudança que cria incompatibilidade para muitas equipes, com a ressalva de procurar uma alternativa de dias e pedir tempo para voltar depois; (3) a recomendação de que toda organização reserve uma pequena fração do esforço total para limpeza, sem dizer quanto. O `designNotes` aparece na 16.4 só como remissão à 13.7; os zumbis do RAMCloud não estão no cap. 16. A N.T. lembra que a "solução rápida e malfeita" é a gambiarra.
 
 ## Key Sources
 
@@ -154,6 +158,7 @@ O `designNotes` citado acima entre as regras do cap. 16 está no texto da 13.7 d
 - [[wiki/sources/nlw-2-dia-4-back-end-node-express-nunjucks-proffy]]: NLW #2, dia 4: src/public e funções nomeadas
 - [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]]: NLW #2, dia 5: utils/format, pages.js
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: 3.2, investimento reativo: consertar o problema de design em vez de remendar
+- [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — texto do cap. 16: estrutura "como se projetado com a mudança", "se não melhora, piora", exceções de prazo, fração do esforço para limpeza
 
 ## Key sources (adição 2026-10-07)
 

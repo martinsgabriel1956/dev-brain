@@ -4,7 +4,7 @@ title: "Comentários Como Ferramenta de Design"
 aliases: ["write the comments first", "escrever comentários primeiro", "comments as design tool", "interface comment", "implementation comment"]
 date_created: 2026-07-29
 date_updated: 2026-12-02
-source_count: 9
+source_count: 10
 tags: [comentarios, documentacao, design, ousterhout, clean-code, abstracao]
 skill: tech-mentor-backend
 status: draft
@@ -87,6 +87,10 @@ A 3.2 lista "escrever uma boa documentação" entre os investimentos proativos d
 
 [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] traz o texto do cap. 15 e completa a seção "Escrever os comentários primeiro" acima. (1) **O processo tem iteração:** depois dos comentários de interface e assinaturas com corpo vazio, o autor faz "algumas iterações" até a estrutura parecer certa, antes das variáveis de instância e dos corpos; método novo descoberto no caminho ganha o comentário de interface antes do corpo (15.2). Resultado: "Nunca há um acúmulo de comentários não escritos". (2) **Por que adiar falha** (15.1): adiar vira nunca, e o comentário escrito no fim, de memória fraca e olhando o código, repete o código. (3) **Canário na mina de carvão** (15.3): o comentário de interface completo mede a profundidade; se precisa descrever os principais recursos da implementação, o método é raso; comentário longo de variável sugere decomposição errada. Quadro **Difícil de Descrever**. A medida só vale se o comentário for completo e claro. (4) **Custo:** a 15.5 estima digitar código e comentários juntos em ≤10% do tempo, e os comentários em ≤5%. **Os ~5% que esta página tinha vêm daqui**, e a frase "mesmo assumindo metade das linhas sendo comentário" também; a correção para ~10% feita no ingest do cap. 12 vale para a conta da 12.2, que usa outra premissa (só código ≤10%, comentários somam outros ≤10%). O livro traz as duas contas sem conciliar; ambas são estimativas sem dado. A 15.5 acrescenta uma hipótese: comentar primeiro estabiliza as abstrações e "é possível" que saia mais rápido no geral.
 
+## Cap. 16 em primeira mão (2026-12-02)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] confere a lista da seção de manutenção acima e a detalha: (1) o comentário de interface fica no arquivo de código, ao lado do corpo, e não no `.h`; quem usa a abstração lê a documentação gerada (Doxygen, Javadoc) ou a da IDE (16.2); (2) comentários de implementação vão no escopo mais restrito que cobre o código descrito, um por fase, com um resumo da estratégia no topo se ajudar (16.2); (3) quanto mais longe do código, mais abstrato (16.2 e 16.6); (4) cada decisão documentada uma vez, com referências curtas ("Veja o comentário em xyz") nos outros pontos, porque a referência obsoleta se denuncia e a cópia obsoleta não (16.4); (5) não explicar antes de uma chamada o que o método chamado faz (16.4); (6) documentação externa (especificação HTTP, manual do usuário) é referenciada, não copiada (16.4); (7) a revisão do diff antes do commit também pega código de depuração e TODOs (16.5). O `designNotes` volta na 16.4 só como remissão à 13.7.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — Caps. 12, 13 e 15 (as quatro desculpas, interface vs. implementação, escrever comentários primeiro, discordância com Clean Code)
@@ -98,3 +102,4 @@ A 3.2 lista "escrever uma boa documentação" entre os investimentos proativos d
 - [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: não comentar como erro de iniciante; caso do código de 2014
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — texto do cap. 13: quatro categorias, precisão × intuição, `IndexLookup`, `designNotes` (13.7)
 - [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — texto do cap. 15: processo com iteração, adiar vira nunca, canário na mina de carvão, quadro Difícil de Descrever, custo de ~5% (origem do número)
+- [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — texto do cap. 16: comentário perto do código, no código e não no commit, sem duplicação, diff antes do commit, alto nível

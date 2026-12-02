@@ -119,3 +119,7 @@ Tradução do usuário do capítulo 15 de *A Philosophy of Software Design*, de 
 > "Comentários funcionam como um canário na mina de carvão da complexidade."
 
 > "se o comentário da interface precisa descrever todos os principais recursos da implementação, então o método é raso."
+
+## Próximo capítulo
+
+[[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]]: o cap. 16 sai do momento da escrita e vai para a manutenção. Se o cap. 15 diz quando escrever o comentário (antes do código), o 16 diz onde pô-lo para que continue certo: perto do código, uma vez só, e mais abstrato quanto mais longe estiver.

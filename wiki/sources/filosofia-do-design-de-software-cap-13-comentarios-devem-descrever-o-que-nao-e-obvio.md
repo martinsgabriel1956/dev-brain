@@ -161,3 +161,7 @@ Tradução do usuário do capítulo 13 de *A Philosophy of Software Design*, de 
 > "Se os comentários de interface também tiverem que descrever a implementação, então a classe ou método é superficial"
 
 > "se um leitor acha que não está óbvio, então não está óbvio."
+
+## Nota: o cap. 16 retoma o `designNotes` (2026-12-02)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] resolve a pendência da nuance "`designNotes` é do cap. 13": a 16.4 retoma o arquivo remetendo à 13.7, sem repetir os zumbis. Sobre a pergunta aberta do ID de rastreador: a 16.4 manda referenciar documentação externa em vez de copiá-la, então citar o rastreador é coerente com o cap. 16; o risco de o link morrer continua, e o argumento de que a referência obsoleta se denuncia vale para referências internas, não para URLs externas (leitura da wiki).

@@ -3,8 +3,8 @@ type: concept
 title: "Boy Scout Rule"
 aliases: ["regra do escoteiro", "leave the campground cleaner", "deixe o código mais limpo do que encontrou"]
 date_created: 2026-07-09
-date_updated: 2026-11-25
-source_count: 6
+date_updated: 2026-12-02
+source_count: 7
 tags: [craftsmanship, tech-debt, refactoring, clean-code, principios]
 skill: tech-mentor-leadership
 status: stable
@@ -53,6 +53,10 @@ Não se limita a nomes — qualquer melhoria pequena e segura (extrair uma funç
 
 A 3.2 de *A Philosophy of Software Design* descreve a mesma disciplina sem usar o nome: quem programa de forma estratégica faz "pequenas melhorias contínuas no design do sistema" e, ao descobrir um problema de design, não o ignora nem aplica só um remendo ([[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]], [[wiki/concepts/programacao-tatica-vs-estrategica]]). A diferença de escopo: a regra fala de qualquer limpeza no trecho tocado; Ousterhout fala de corrigir erros de **design**, o que pode ir além do trecho.
 
+## "Se não melhora, piora" (Ousterhout, cap. 16)
+
+A 16.1 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] vai além da regra: "sempre que modificar qualquer código, tente encontrar uma maneira de melhorar o design do sistema pelo menos um pouco", e "se você não está melhorando o design, provavelmente o está piorando". A regra admite deixar o código como estava; Ousterhout diz que isso, na prática, não existe. A skill lista a regra ao lado de *Debt Sprint* e contra o "refactoring project de 6 meses com feature freeze" ([skill: tech-mentor-backend, `references/software-craftsmanship.md`]); o exemplo de três meses da 16.1 vai na mesma direção (alternativa de dias agora, o resto agendado).
+
 ## Key Sources
 
 - [[wiki/sources/fatores-nao-tecnicos-codigo-ruim-bons-desenvolvedores-bernardo-lobato]] — mesmo princípio de disciplina de pagamento contínuo, sem citar a regra nominalmente
@@ -61,3 +65,4 @@ A 3.2 de *A Philosophy of Software Design* descreve a mesma disciplina sem usar 
 - [[wiki/sources/tech-debt-guia-completo-gestao-metricas]] — caso Knight Capital como custo extremo de não seguir a regra; Red-Green-Refactor como o ciclo TDD onde a etapa de refactor já é a própria Boy Scout Rule
 - [[wiki/sources/por-que-code-bases-degradam-estrategias-code-rot]] — defende enforçar a regra no code review ("nenhum PR deixa o código pior") com hotfix como única exceção; prazo apertado não é justificativa para gambiarra
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: 3.2, investimento reativo como a mesma disciplina sem o nome
+- [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — 16.1: "se não está melhorando o design, provavelmente o está piorando"

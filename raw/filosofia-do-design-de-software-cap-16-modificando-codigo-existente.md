@@ -1,0 +1,74 @@
+# Capítulo 16 — Modificando Código Existente
+
+O Capítulo 1 descreveu como o desenvolvimento de software é iterativo e incremental. Um grande sistema de software se desenvolve por meio de uma série de estágios evolutivos, nos quais cada estágio adiciona novos recursos e modifica módulos existentes. Isso significa que o design de um sistema está em constante evolução. Não é possível conceber o design correto para um sistema desde o início; o design de um sistema maduro é determinado mais pelas mudanças feitas durante a evolução do sistema do que por qualquer concepção inicial. Os capítulos anteriores descreveram como eliminar a complexidade durante o design e a implementação iniciais; este capítulo discute como evitar que a complexidade se infiltre à medida que o sistema evolui.
+
+## 16.1 Mantenha-se estratégico
+
+O Capítulo 3 introduziu a distinção entre programação tática e programação estratégica: na programação tática, o objetivo principal é fazer algo funcionar rapidamente, mesmo que isso resulte em complexidade adicional; na programação estratégica, o objetivo mais importante é produzir um excelente design de sistema. A abordagem tática leva muito rapidamente a um design de sistema bagunçado. Se você deseja ter um sistema que seja fácil de manter e aprimorar, então "funcionar" não é um padrão alto o suficiente; você deve priorizar o design e pensar estrategicamente. Essa ideia também se aplica quando você está modificando um código existente.
+
+Infelizmente, quando os desenvolvedores mexem em um código existente para fazer alterações, como correções de bugs ou novas funcionalidades, eles geralmente não pensam de forma estratégica. Uma mentalidade típica é: "qual é a menor alteração possível que eu posso fazer e que resolva o meu problema?". Às vezes, os desenvolvedores justificam isso por não se sentirem confortáveis com o código que está sendo modificado; eles temem que alterações maiores tragam um risco maior de introduzir novos bugs. No entanto, isso resulta em programação tática. Cada uma dessas alterações mínimas introduz alguns casos especiais, dependências ou outras formas de complexidade. Como resultado, o design do sistema fica um pouco pior, e os problemas se acumulam a cada passo na evolução do sistema.
+
+Se você deseja manter um design limpo para um sistema, deve adotar uma abordagem estratégica ao modificar um código existente. **Idealmente, quando você terminar cada alteração, o sistema deverá ter a estrutura que teria se você o tivesse projetado desde o início com essa alteração em mente.** Para alcançar esse objetivo, você deve resistir à tentação de fazer uma correção rápida. Em vez disso, pense se o design atual do sistema ainda é o melhor, considerando a alteração desejada. Se não for, refatore o sistema para que você termine com o melhor design possível. Com essa abordagem, o design do sistema melhora a cada modificação.
+
+Este também é um exemplo da mentalidade de investimento introduzida na página 15: se você investir um pouco de tempo extra para refatorar e melhorar o design do sistema, acabará com um sistema mais limpo. Isso acelerará o desenvolvimento, e você recuperará o esforço investido na refatoração. Mesmo que a sua alteração específica não exija refatoração, você ainda deve estar atento a imperfeições de design que possa corrigir enquanto estiver mexendo no código.
+
+Sempre que modificar qualquer código, tente encontrar uma maneira de melhorar o design do sistema pelo menos um pouco durante o processo. **Se você não está melhorando o design, provavelmente o está piorando.**
+
+Como discutido no Capítulo 3, uma mentalidade de investimento às vezes entra em conflito com as realidades do desenvolvimento de software comercial. Se refatorar o sistema "do jeito certo" levasse três meses, mas uma solução rápida e malfeita levasse apenas duas horas, talvez você tenha que adotar a abordagem rápida e malfeita, principalmente se estiver trabalhando com um prazo apertado. Ou, se a refatoração do sistema fosse criar incompatibilidades que afetassem muitas outras pessoas e equipes, então a refatoração pode não ser viável.
+
+Apesar disso, você deve resistir a essas concessões o máximo possível. Pergunte a si mesmo: "Isso é o melhor que eu posso fazer para criar um design de sistema limpo, dadas as minhas restrições atuais?". Talvez exista uma abordagem alternativa que seria quase tão limpa quanto a refatoração de 3 meses, mas que poderia ser feita em alguns dias? Ou, se você não tem como arcar com uma grande refatoração agora, peça ao seu chefe para alocar um tempo para que você possa voltar a isso após o prazo atual. Toda organização de desenvolvimento deveria planejar investir uma pequena fração do seu esforço total em limpeza e refatoração; esse trabalho se pagará a longo prazo.
+
+> **N.T.:** No jargão da área de TI no Brasil, a expressão original *"quick and dirty fix"* foi adaptada para "solução rápida e malfeita", embora no dia a dia dos desenvolvedores seja muito comum utilizar o termo "gambiarra" para descrever esse tipo de prática. O termo *"quick fix"* também foi adaptado para "correção rápida".
+
+## 16.2 Mantendo os comentários: mantenha os comentários próximos ao código
+
+Quando você altera um código existente, há uma boa chance de que as mudanças invalidem alguns dos comentários atuais. É fácil esquecer de atualizar os comentários ao modificar o código, o que resulta em comentários que não são mais precisos. Comentários desatualizados são frustrantes para quem lê, e se houver muitos deles, os leitores começam a desconfiar de todos os comentários. Felizmente, com um pouco de disciplina e algumas regras básicas, é possível manter os comentários atualizados sem um esforço gigantesco. Esta seção e as seguintes apresentam algumas técnicas específicas.
+
+A melhor maneira de garantir que os comentários sejam atualizados é posicioná-los perto do código que eles descrevem, para que os desenvolvedores os vejam ao alterar o código. Quanto mais distante um comentário estiver do seu código associado, menor a probabilidade de ele ser atualizado corretamente. Por exemplo, o melhor lugar para o comentário de interface de um método é no arquivo de código, logo ao lado do corpo do método. Qualquer alteração no método envolverá esse código, então é provável que o desenvolvedor veja os comentários de interface e os atualize, se necessário.
+
+Em linguagens com arquivos de código e de cabeçalho separados, como C e C++, uma alternativa é colocar os comentários de interface ao lado da declaração do método no arquivo `.h`. No entanto, isso fica muito longe do código; os desenvolvedores não verão esses comentários ao modificar o corpo do método, e dá mais trabalho abrir um arquivo diferente e procurar os comentários de interface para atualizá-los. Alguns podem argumentar que os comentários de interface deveriam ficar nos arquivos de cabeçalho para que os usuários possam aprender a usar uma abstração sem precisarem olhar o arquivo de código. Contudo, os usuários não deveriam precisar ler nem os arquivos de código nem os de cabeçalho; eles deveriam obter suas informações a partir de documentações geradas por ferramentas como Doxygen ou Javadoc. Além disso, muitas IDEs extraem e apresentam a documentação aos usuários, como, por exemplo, exibindo a documentação de um método quando o seu nome é digitado. Considerando ferramentas como essas, a documentação deve ficar no local que for mais conveniente para os desenvolvedores que estão trabalhando no código.
+
+Ao escrever comentários de implementação, não coloque todos os comentários de um método inteiro no topo dele. Espalhe-os, empurrando cada comentário para o escopo mais restrito que inclua todo o código ao qual ele se refere. Por exemplo, se um método tem três fases principais, não escreva um único comentário no topo do método descrevendo todas as fases em detalhes. Em vez disso, escreva um comentário separado para cada fase e posicione esse comentário logo acima da primeira linha de código daquela fase. Por outro lado, também pode ser útil ter um comentário no topo da implementação de um método descrevendo a estratégia geral, como isto:
+
+```text
+// Prosseguimos em três fases:
+// Fase 1: Encontrar candidatos viáveis
+// Fase 2: Atribuir uma pontuação a cada candidato
+// Fase 3: Escolher o melhor, e removê-lo
+```
+
+Detalhes adicionais podem ser documentados logo acima do código de cada fase.
+
+Em geral, quanto mais distante um comentário estiver do código que ele descreve, mais abstrato ele deve ser (isso reduz a probabilidade de o comentário ser invalidado por alterações no código).
+
+## 16.3 Comentários devem ficar no código, não no log de commits
+
+Um erro comum ao modificar um código é colocar informações detalhadas sobre a alteração na mensagem de commit do repositório de código-fonte e, em seguida, não documentar isso no próprio código. Embora as mensagens de commit possam ser consultadas no futuro ao analisar o log do repositório, é improvável que um desenvolvedor que precise da informação pense em vasculhar esse log. Mesmo que ele faça isso, será tedioso encontrar a mensagem exata.
+
+Ao escrever uma mensagem de commit, pergunte a si mesmo se os desenvolvedores precisarão usar essa informação no futuro. Se sim, documente-a no código. Um exemplo é uma mensagem de commit descrevendo um problema sutil que motivou uma mudança no código. Se isso não estiver documentado no código, um desenvolvedor pode aparecer mais tarde e desfazer a alteração sem perceber que acabou de recriar um bug. Se você quiser incluir uma cópia dessa informação também na mensagem de commit, tudo bem, mas o mais importante é garantir que ela esteja no código. Isso ilustra o princípio de colocar a documentação no lugar onde os desenvolvedores têm a maior probabilidade de vê-la; o log de commits raramente é esse lugar.
+
+> **N.T.:** O termo *"commit log"* foi traduzido como "log de commits" (ou apenas "log"), pois este é o jargão técnico já consagrado e amplamente utilizado pelos desenvolvedores de software no Brasil ao lidarem com sistemas de controle de versão (como o Git).
+
+## 16.4 Mantendo os comentários: evite a duplicação
+
+A segunda técnica para manter os comentários atualizados é evitar a duplicação. Se a documentação for duplicada, fica mais difícil para os desenvolvedores encontrarem e atualizarem todas as cópias relevantes. Em vez disso, tente documentar cada decisão de design exatamente uma vez. Se houver vários lugares no código que são afetados por uma decisão específica, não repita a documentação em cada um desses pontos. Em vez disso, encontre o lugar único mais óbvio para colocar a documentação. Por exemplo, suponha que haja um comportamento complexo relacionado a uma variável, o qual afeta vários lugares diferentes onde ela é usada. Você pode documentar esse comportamento no comentário ao lado da declaração da variável. Esse é um lugar natural que os desenvolvedores provavelmente verificarão se tiverem problemas para entender o código que a utiliza.
+
+Se não houver um lugar único "óbvio" para colocar uma parte específica da documentação onde os desenvolvedores a encontrarão, crie um arquivo `designNotes` conforme descrito na Seção 13.7. Ou escolha o melhor dos lugares disponíveis e coloque a documentação lá. Além disso, adicione comentários curtos nos outros lugares que façam referência ao local central: "Veja o comentário em xyz para uma explicação do código abaixo." Se a referência se tornar obsoleta porque o comentário principal foi movido ou excluído, essa inconsistência será evidente por si só porque os desenvolvedores não encontrarão o comentário no local indicado; eles poderão usar o histórico de controle de versão para descobrir o que aconteceu com o comentário e, então, atualizar a referência. Em contrapartida, se a documentação for duplicada e algumas das cópias não forem atualizadas, não haverá nenhuma indicação para os desenvolvedores de que eles estão usando informações desatualizadas.
+
+Não documente novamente as decisões de design de um módulo em outro. Por exemplo, não coloque comentários antes da chamada de um método explicando o que acontece no método chamado. Se os leitores quiserem saber, eles devem olhar os comentários de interface do método. Boas ferramentas de desenvolvimento geralmente fornecerão essa informação automaticamente, por exemplo, exibindo os comentários de interface de um método ao selecionar o nome dele ou passar o mouse por cima. Tente facilitar para que os desenvolvedores encontrem a documentação adequada, mas não faça isso repetindo-a.
+
+Se a informação já estiver documentada em algum lugar fora do seu programa, não repita a documentação dentro dele; apenas referencie a documentação externa. Por exemplo, se você escrever uma classe que implementa o protocolo HTTP, não há necessidade de descrever o protocolo HTTP dentro do seu código. Já existem inúmeras fontes para essa documentação na Web; basta adicionar um comentário curto ao seu código com uma URL para uma dessas fontes. Outro exemplo são as funcionalidades que já estão documentadas em um manual do usuário. Suponha que você esteja escrevendo um programa que implementa um conjunto de comandos, com um método responsável pela implementação de cada um deles. Se houver um manual do usuário que descreva esses comandos, não há necessidade de duplicar essa informação no código. Em vez disso, inclua uma nota curta como a seguinte no comentário de interface de cada método de comando:
+
+```text
+// Implementa o comando Foo; veja o manual do usuário para mais detalhes.
+```
+
+É importante que os leitores possam encontrar facilmente toda a documentação necessária para entender o seu código, mas isso não significa que você precise escrever toda essa documentação.
+
+## 16.5 Mantendo os comentários: verifique os diffs
+
+Uma boa maneira de garantir que a documentação permaneça atualizada é reservar alguns minutos, antes de fazer o commit de uma alteração no seu sistema de controle de versão, para analisar todas as mudanças daquele commit; certifique-se de que cada alteração esteja devidamente refletida na documentação. Essas verificações pré-commit também detectarão diversos outros problemas, como deixar acidentalmente um código de depuração (debugging) no sistema ou esquecer de resolver os itens a fazer (TODO).
+
+## 16.6 Comentários de alto nível são mais fáceis de manter
+
+Uma última reflexão sobre a manutenção da documentação: comentários são mais fáceis de manter se forem de mais alto nível e mais abstratos que o código. Esses comentários não refletem os detalhes do código, portanto, não serão afetados por pequenas alterações nele; apenas mudanças no comportamento geral afetarão esses comentários. É claro que, conforme discutido no Capítulo 13, alguns comentários de fato precisam ser detalhados e precisos. Mas, em geral, os comentários que são mais úteis (que não simplesmente repetem o código) também são os mais fáceis de manter.
