@@ -1,10 +1,10 @@
 ---
 type: concept
 title: "Criar e inserir elementos no DOM (createElement, appendChild, append)"
-aliases: ["createElement", "createTextNode", "appendChild", "append", "setAttribute", "textContent", "DocumentFragment", "remove", "criar elementos com JavaScript"]
+aliases: ["createElement", "createTextNode", "appendChild", "append", "setAttribute", "textContent", "DocumentFragment", "remove", "criar elementos com JavaScript", "insertBefore", "cloneNode", "removeChild", "replaceChild", "hasChildNodes", "mover nó no DOM"]
 date_created: 2026-11-16
-date_updated: 2026-11-17
-source_count: 3
+date_updated: 2026-12-02
+source_count: 5
 tags: [javascript, dom, createelement, appendchild, setattribute, textcontent, xss]
 skill: lang-dynamic
 status: stub
@@ -42,8 +42,24 @@ React, Vue e afins usam essas mesmas APIs por baixo, mas decidem o que mudar com
 
 Em [[wiki/sources/frontpush-dom-parte-2-criar-elementos-createelement-appendchild]], [[wiki/entities/nasser|Násser]] cria um `<a>` com `createElement`, põe o `href` com `setAttribute`, o texto com `createTextNode` + `appendChild` e anexa o link pronto a `div#app`, "assim como é feito na framework".
 
+## Mover, clonar, trocar e remover
+
+- `pai.appendChild(no)` e `pai.insertBefore(novo, ref)` **movem** um nó que já está na página: um nó só tem um lugar. `insertBefore(novo, null)` anexa no fim.
+- `no.cloneNode(true)` copia com descendentes; `cloneNode(false)` (o padrão) só o elemento. Listeners de `addEventListener` não vão junto ([[wiki/concepts/event-listener-javascript]]); `id` fica duplicado.
+- `pai.removeChild(filho)` e `pai.replaceChild(novo, antigo)` devolvem o nó tirado. No `replaceChild`, o novo vem primeiro; trocar a ordem lança `NotFoundError`.
+- `no.hasChildNodes()` conta texto em branco; para elementos, `childElementCount`.
+- Equivalentes modernos: `append`, `prepend`, `before`, `after`, `replaceWith`, `remove`.
+
+Tudo verificado no Chrome 156 ([[wiki/sources/javascript-ninja-dom-metodos-parte-1]], [[wiki/sources/javascript-ninja-dom-metodos-parte-2]]).
+
+## No JavaScript Ninja, semana 26 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-dom-metodos-parte-1]], `appendChild` com um `header` existente "move" ele para o fim do `main-content`; `insertBefore` põe antes do `firstChild`; `cloneNode(true)` faz dois headers e `false` traz "a casca"; `hasChildNodes`. Em [[wiki/sources/javascript-ninja-dom-metodos-parte-2]], `removeChild` tira o `h1`, `replaceChild` troca o footer pelo header (ou pelo clone), e `createTextNode`/`createElement` montam um `p` "antes mesmo de ele entrar no DOM".
+
 ## Key sources
 
 - [[wiki/sources/frontpush-dom-parte-2-criar-elementos-createelement-appendchild]]: FrontPUSH, JavaScript aula 09: createElement, setAttribute, createTextNode, appendChild
 - [[wiki/sources/frontpush-conceitos-gerais-react-interface-dinamica-spa-virtual-dom-jsx]]: FrontPUSH, React aula 03: "Tudo é o JS que faz", com createElement e .style como ponte para o React
 - [[wiki/sources/frontpush-jsx-webpack-babel-react-createelement-create-react-app]]: FrontPUSH, React aula 06: React.createElement × document.createElement
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-1]]: JavaScript Ninja, semana 26, vídeo 04: appendChild, insertBefore, cloneNode, hasChildNodes
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-2]]: JavaScript Ninja, semana 26, vídeo 05: removeChild, replaceChild, createTextNode, createElement

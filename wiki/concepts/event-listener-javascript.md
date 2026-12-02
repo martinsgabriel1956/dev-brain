@@ -4,7 +4,7 @@ title: "Event listener (addEventListener)"
 aliases: ["addEventListener", "removeEventListener", "ouvidor de eventos", "event listener", "event.target", "evento change"]
 date_created: 2026-11-16
 date_updated: 2026-12-02
-source_count: 14
+source_count: 15
 tags: [javascript, dom, eventos, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -58,6 +58,10 @@ Em [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]], o listener de cl
 
 Em [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]], o terceiro parâmetro ganha nome: `useCapture` (`false` padrão, `true` para escutar na captura), e a chamada é abstraída numa função `on(element, event, callback)`, à maneira do `.on` do jQuery. Em [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: listeners são cumulativos (dois `click` no mesmo `a` disparam os dois); `removeEventListener` (função `off`) só remove passando **a mesma função**, por isso o callback vai para uma função nomeada (`handleClick`). Verificado no Chrome 156: sem a função, `removeEventListener('click')` lança `TypeError`; o `capture` também precisa bater; a mesma referência registrada duas vezes conta uma. `[external]` `{ once: true }` e `{ signal }` com `AbortController` removem sem guardar a referência. Em [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]], `addEventListener` + `preventDefault` é a alternativa ao `javascript:` e ao `onclick` inline ([[wiki/concepts/eventos-inline-html]]).
 
+## No JavaScript Ninja, semana 26 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-dom-metodos-parte-1]], `cloneNode(true)` copia o `header` com o conteúdo. `[external]` O clone não leva os listeners de `addEventListener`: clicar no `h1` clonado não disparou o handler do original (verificado). Atributos `on*` inline são copiados.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-2-media-queries-formulario-javascript-ecoleta]]: change no select de UF, event.target, selectedIndex
@@ -74,3 +78,4 @@ Em [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]], o terceiro par�
 - [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]]: JavaScript Ninja, semana 25, vídeo 01: addEventListener + preventDefault no lugar do inline
 - [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: JavaScript Ninja, semana 25, vídeo 02: useCapture e a função on
 - [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: JavaScript Ninja, semana 25, vídeo 03: listeners cumulativos, removeEventListener e a função off
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-1]]: JavaScript Ninja, semana 26, vídeo 04: cloneNode não copia listeners

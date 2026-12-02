@@ -4,7 +4,7 @@ title: "MDN Web Docs"
 aliases: ["MDN", "Mozilla Developer Network", "MDN da Firefox", "developer.mozilla.org"]
 date_created: 2026-11-16
 date_updated: 2026-12-02
-source_count: 23
+source_count: 24
 tags: [documentacao, web, html, css, javascript, referencia, mozilla]
 skill: tech-mentor-frontend
 status: stub
@@ -21,6 +21,10 @@ Em [[wiki/sources/javascript-ninja-estrutura-lexica]], [[wiki/entities/fernando-
 ## No JavaScript Ninja, semana 25 (Fernando Daciuk)
 
 Em [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]], a MDN é "praticamente a documentação completa de JavaScript", e a página de referência de eventos (tabela com tipo e especificação: `abort`, `afterprint`, eventos de animação) é o material para treinar a semana; em [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]], é onde procurar o `useCapture` do `addEventListener`. A tabela por especificação foi reorganizada depois: hoje cada evento tem página por interface `[external]`.
+
+## No JavaScript Ninja, semana 26 (Fernando Daciuk)
+
+A aula usa o Can I Use para suporte; `[external]` a seção "Browser compatibility" de cada página da MDN mostra os mesmos dados (precisão em [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-1]]).
 
 ## Key sources
 
@@ -47,3 +51,4 @@ Em [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]], a MDN é "pratica
 - [[wiki/sources/javascript-ninja-debug-parte-4]]: JavaScript Ninja, semana 23, vídeo 04: referência das precisões sobre console.time, timeLog e console.table
 - [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]]: JavaScript Ninja, semana 25, vídeo 01: a referência de eventos indicada na aula
 - [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: JavaScript Ninja, semana 25, vídeo 02: addEventListener e useCapture na MDN
+- [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-1]]: JavaScript Ninja, semana 26, vídeo 02: compatibilidade na MDN (precisão)

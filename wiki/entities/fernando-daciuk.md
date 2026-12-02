@@ -4,7 +4,7 @@ title: "Fernando Daciuk"
 aliases: ["Daciuk", "da2k"]
 date_created: 2026-11-24
 date_updated: 2026-12-02
-source_count: 77
+source_count: 83
 tags: [pessoa, instrutor, javascript, educacao]
 skill: lang-dynamic
 status: stub
@@ -208,6 +208,10 @@ Em [[wiki/sources/javascript-ninja-regex-parte-3]], mostra na tabela Unicode por
 
 Três vídeos sobre eventos: inline e `void` ("o HTML permite fazer isso, mas não significa que você vai utilizar"), `useCapture` e a abstração `on`, remoção de listeners e eventos de formulário.
 
+## Semana 26
+
+Semana da API do DOM, "uma enxurrada de conteúdo": percorrer a árvore, tipos de nó, métodos que mudam a árvore e atributos ([[wiki/sources/javascript-ninja-dom-o-que-e-e-como-percorrer-a-arvore]] a [[wiki/sources/javascript-ninja-dom-atributos]]). Repete a regra do `data-js` e a de nomes `is`/`has` para booleanos. Chama `children` de não padronizada e diz que `class` "vai ser utilizada na próxima versão"; as duas afirmações estão desatualizadas hoje.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis com `var` e os tipos de dados
@@ -287,3 +291,9 @@ Três vídeos sobre eventos: inline e `void` ("o HTML permite fazer isso, mas n�
 - [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]]: semana 25, vídeo 01: scripts e eventos inline
 - [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: semana 25, vídeo 02: eventos, useCapture e a função on
 - [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: semana 25, vídeo 03: mais eventos por elemento; desafio 25
+- [[wiki/sources/javascript-ninja-dom-o-que-e-e-como-percorrer-a-arvore]]: JavaScript Ninja, semana 26, vídeo 01: o que é DOM; parentNode, childNodes, first/lastChild, siblings
+- [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-1]]: JavaScript Ninja, semana 26, vídeo 02: nodeType, nodeValue, nodeName; Can I Use
+- [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]]: JavaScript Ninja, semana 26, vídeo 03: children, propriedades só de elementos, childElementCount, hasAttribute(s)
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-1]]: JavaScript Ninja, semana 26, vídeo 04: appendChild, insertBefore, cloneNode, hasChildNodes
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-2]]: JavaScript Ninja, semana 26, vídeo 05: removeChild, replaceChild, createTextNode, createElement
+- [[wiki/sources/javascript-ninja-dom-atributos]]: JavaScript Ninja, semana 26, vídeo 06: className, getAttribute, setAttribute, parseFloat/parseInt

@@ -3,8 +3,8 @@ type: concept
 title: "XSS (Cross-Site Scripting)"
 aliases: ["xss", "cross-site scripting", "injeção javascript", "script injection"]
 date_created: 2026-06-10
-date_updated: 2026-11-16
-source_count: 14
+date_updated: 2026-12-02
+source_count: 15
 tags: [security, xss, owasp, appsec, input-sanitization, attack-surface, dvwa, csp]
 skill: tech-mentor-security
 status: draft
@@ -93,6 +93,10 @@ Em [[wiki/sources/jstack-criando-a-primeira-rota-da-api]], o 404 responde `text/
 
 Em [[wiki/sources/frontpush-dom-parte-2-criar-elementos-createelement-appendchild]], o elemento é criado com `createElement` e o texto com `createTextNode`, a forma segura de inserir conteúdo de fora. Com `innerHTML`, o mesmo texto viraria HTML executável ([[wiki/concepts/criacao-de-elementos-dom]]).
 
+## No JavaScript Ninja, semana 26 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-dom-metodos-parte-2]], texto entra por `document.createTextNode`, que não interpreta HTML; é a forma segura, como `textContent` ([[wiki/concepts/criacao-de-elementos-dom]]).
+
 ## Key Sources
 
 - [[wiki/sources/omxterm-terminal-web-pty-websocket-ssh-deploy-docker-traefik-otavio-miranda]] — XSS na lista de estudo; HttpOnly como mitigação
@@ -109,3 +113,4 @@ Em [[wiki/sources/frontpush-dom-parte-2-criar-elementos-createelement-appendchil
 - [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-ecoleta]]: XSS armazenado via upload sem filtro
 - [[wiki/sources/jstack-criando-a-primeira-rota-da-api]]: 404 em text/html refletindo request.url
 - [[wiki/sources/frontpush-dom-parte-2-criar-elementos-createelement-appendchild]]: FrontPUSH, JavaScript aula 09: createTextNode em vez de innerHTML
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-2]]: JavaScript Ninja, semana 26, vídeo 05: createTextNode como texto literal

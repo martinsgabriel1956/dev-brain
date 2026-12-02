@@ -3,8 +3,8 @@ type: entity
 title: "W3C (World Wide Web Consortium)"
 aliases: ["World Wide Web Consortium"]
 date_created: 2026-08-04
-date_updated: 2026-11-21
-source_count: 13
+date_updated: 2026-12-02
+source_count: 14
 tags: [padronizacao, web, xml, soap, css]
 skill: tech-mentor-backend
 status: stub
@@ -24,6 +24,10 @@ Em [[wiki/sources/seletores-e-pseudo-elements-css]], o autor chama o Try CSS Sel
 ## W3C ou W3Schools?
 
 Na aula de box model do [[wiki/entities/frontpush|FrontPUSH]], [[wiki/entities/nasser|Násser]] indica "o W3C, que é o órgão que [...] regulamenta tudo que é da internet web" para consultar propriedades CSS, com exemplos e "try it yourself" ([[wiki/sources/box-model-tudo-e-caixa-tags-semanticas-padding-margin-border]]). `[external]` "Try it Yourself" é o editor do W3Schools (https://www.w3schools.com/css/css_background.asp), site independente do W3C; o W3C publica as especificações (https://www.w3.org/Style/CSS/). Confiança alta de que o site mostrado é o W3Schools.
+
+## No JavaScript Ninja, semana 26 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]], a W3C é "o órgão que padroniza a especificação da API do DOM", e `children` "não faz parte" dela. `[external]` `children` entrou no DOM4; o DOM hoje é o living standard do WHATWG, e pelo acordo de 2019 a W3C publica snapshots dele.
 
 ## Key Sources
 
@@ -58,3 +62,4 @@ Em [[wiki/sources/frontpush-propriedades-svg-introducao-o-que-e-por-que-usar]] o
 - [[wiki/sources/frontpush-propriedade-transform-parte-2-transform-origin-transform-style-preserve-3d]]: FrontPUSH, mini curso de CSS Animations, básico CSS aula 02: o "W3C" recomendado é o W3Schools (texto do slide)
 - [[wiki/sources/frontpush-propriedade-animation-parte-1-keyframes-from-to-duration-direction-fill-mode]]: FrontPUSH, mini curso de CSS Animations, básico CSS aula 03: diz "W3Schools" pelo nome
 - [[wiki/sources/frontpush-propriedades-svg-introducao-o-que-e-por-que-usar]]: FrontPUSH, mini curso de CSS Animations, propriedades SVG aula 01: mantém a especificação SVG (não citado)
+- [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]]: JavaScript Ninja, semana 26, vídeo 03: W3C como órgão do DOM; children não padronizada (histórico)
