@@ -4,7 +4,7 @@ title: "arguments (JavaScript)"
 aliases: ["arguments", "objeto arguments", "arguments object", "array-like", "objeto array-like", "rest parameter", "...args"]
 date_created: 2026-11-30
 date_updated: 2026-12-02
-source_count: 5
+source_count: 6
 tags: [javascript, funcoes, arguments, parametros, array-like, rest-parameter, es5]
 skill: lang-dynamic
 status: stub
@@ -65,3 +65,4 @@ Em [[wiki/sources/javascript-ninja-array-like-e-editorconfig]], o `arguments` co
 - [[wiki/sources/javascript-ninja-regex-parte-3]]: JavaScript Ninja, semana 17, vídeo 03: arguments da função do replace
 - [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: HTMLCollection comparada ao arguments
 - [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: JavaScript Ninja, semana 22, vídeo 04: forEach e reduce emprestados para o arguments
+- [[wiki/sources/javascript-ninja-debug-parte-1]]: JavaScript Ninja, semana 23, vídeo 01: arguments no painel Scope do depurador; reduce.call(arguments)

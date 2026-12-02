@@ -3,8 +3,8 @@ type: concept
 title: "Thread"
 aliases: ["thread", "linha de execução", "worker thread", "multithreading"]
 date_created: 2026-04-22
-date_updated: 2026-12-01
-source_count: 7
+date_updated: 2026-12-02
+source_count: 8
 tags: [sistema-operacional, concorrência, thread, cs-fundamentals]
 skill: cs-fundamentals
 status: stable
@@ -87,3 +87,4 @@ Em [[wiki/sources/javascript-ninja-sync-vs-async]], num processador de quatro co
 - [[wiki/sources/jstack-como-funciona-o-nodejs]]: single thread = uma call stack; o processo tem outras threads
 - [[wiki/sources/frontpush-otimizacao-de-animacoes-pipeline-renderizacao-transform-opacity-compositor]]: FrontPUSH, otimização aula 07: compositor não é interrompido pela principal
 - [[wiki/sources/javascript-ninja-sync-vs-async]]: JavaScript Ninja, semana 21, vídeo 01: JS numa thread só; o event loop não é uma segunda thread
+- [[wiki/sources/javascript-ninja-debug-parte-4]]: JavaScript Ninja, semana 23, vídeo 04: loop síncrono bloqueia a thread principal (o tempo era do console.log)

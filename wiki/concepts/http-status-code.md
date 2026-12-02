@@ -3,8 +3,8 @@ type: concept
 title: "Status Code HTTP"
 aliases: ["status code", "códigos de status http", "401 vs 403", "200 404 500"]
 date_created: 2026-09-30
-date_updated: 2026-11-16
-source_count: 11
+date_updated: 2026-12-02
+source_count: 12
 tags: [http, api, status-code, erros]
 skill: tech-mentor-networking
 status: stub
@@ -72,3 +72,4 @@ Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], o Axios "j�
 - [[wiki/sources/frontpush-ajax-xmlhttprequest-open-send-readystate]]: FrontPUSH, JavaScript aula 14: 200 no painel, readyState no código
 - [[wiki/sources/frontpush-promises-resolve-reject-then-catch]]: FrontPUSH, JavaScript aula 15: 200 resolve, o resto rejeita
 - [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]]: FrontPUSH, JavaScript aula 16: Axios rejeita fora de 2xx
+- [[wiki/sources/javascript-ninja-debug-parte-1]]: JavaScript Ninja, semana 23, vídeo 01: 200 OK e 404 na aba Network do DevTools
