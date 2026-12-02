@@ -4,7 +4,7 @@ title: "John Ousterhout"
 aliases: ["ousterhout", "philosophy of software design"]
 date_created: 2026-07-09
 date_updated: 2026-12-02
-source_count: 18
+source_count: 19
 tags: [autor, complexidade, arquitetura, deep-modules, professor]
 skill: tech-mentor-backend
 status: draft
@@ -88,6 +88,10 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 
 [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] traz o "como" depois do "por quê" do cap. 12: comentários num nível de detalhe diferente do código (precisão ou intuição), interface separada de implementação (`IndexLookup`, `isReady`, `Buffer::copy`) e decisões entre módulos documentadas no `enum Status` ou num arquivo `designNotes` do RAMCloud ([[wiki/concepts/documentacao-intermodular]]).
 
+## Cap. 14: escolhendo nomes (2026-12-02)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] conta o bug mais difícil que ele já corrigiu (o `block` do Sprite, seis meses), dá as duas propriedades de bom nome (precisão e consistência) e discorda do estilo Go de Andrew Gerrand, concordando com uma regra dele: nome mais longo quanto mais longe a declaração do uso. Ver [[wiki/concepts/naming]].
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -108,3 +112,4 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 - [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] — texto do cap. 11, projetar duas vezes, a classe de texto em três interfaces e o aparte sobre pessoas inteligentes
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — texto do cap. 12, as quatro desculpas e a resposta a *Clean Code*
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — texto do cap. 13, como escrever comentários e o `designNotes` do RAMCloud
+- [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — texto do cap. 14, o bug do `block` no Sprite, precisão e consistência de nomes, resposta ao estilo Go

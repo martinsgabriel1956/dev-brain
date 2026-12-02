@@ -3,8 +3,8 @@ type: concept
 title: "Carga Cognitiva"
 aliases: []
 date_created: 2026-09-22
-date_updated: 2026-12-01
-source_count: 15
+date_updated: 2026-12-02
+source_count: 16
 tags: [carga-cognitiva]
 skill: tech-mentor-leadership
 status: stub
@@ -78,6 +78,10 @@ O primeiro ganho do [[wiki/concepts/ocultamento-de-informacao]] é a interface m
 
 [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] conta o custo cognitivo de subdividir: mais componentes para acompanhar, mais interfaces e partes dependentes longe umas das outras, o que obriga a alternar entre elas. Métodos que só se entendem juntos são [[wiki/concepts/metodos-siameses]]. Ver [[wiki/concepts/juntar-ou-separar]].
 
+## Nomes consistentes (cap. 14)
+
+Na 14.4 de [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]], nomenclatura consistente reduz a carga cognitiva como reutilizar uma classe comum: depois de ver `fileBlock` num contexto, o leitor supõe na hora o que ele é em outro. A suposição só é segura se o nome nunca for usado para outra coisa; o bug do `block` no Sprite é o custo de quebrar isso.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-ganhar-dinheiro-erros-e-principais-pontos]]: reduzir carga cognitiva liga a patterns e a componentes reaproveitáveis
@@ -95,3 +99,4 @@ O primeiro ganho do [[wiki/concepts/ocultamento-de-informacao]] é a interface m
 - [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]] — várias implementações da mesma interface reduzem a carga (7.2)
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — cap. 8: complexidade empurrada para cima multiplica a carga por usuário
 - [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — cap. 9: subdividir cria interfaces e distância entre partes dependentes
+- [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — 14.4: nome consistente como reutilização de conhecimento do leitor

@@ -4,7 +4,7 @@ title: "Naming"
 aliases: ["nomeação", "naming things", "nomear variáveis", "nomes ruins"]
 date_created: 2026-04-26
 date_updated: 2026-12-02
-source_count: 16
+source_count: 17
 tags: [naming, clean-code, craftsmanship, legibilidade, carreira]
 skill: tech-mentor-leadership
 status: draft
@@ -38,11 +38,22 @@ Se 6 meses atrás você não entende o que `data2` significa, nomeie agora. Se v
 
 ## O bug de 6 meses causado por um nome ambíguo (Ousterhout)
 
-[[wiki/sources/filosofia-do-design-de-software-livro-completo]] (Cap. 14) conta o bug mais difícil que [[wiki/entities/john-ousterhout]] já corrigiu: no sistema operacional distribuído Sprite, a variável `block` era usada tanto para bloco físico em disco quanto para bloco lógico dentro de um arquivo. Em um ponto do código os dois sentidos se confundiram e um bloco de disco não relacionado foi zerado silenciosamente. Vários desenvolvedores leram o código com o bug sem notar o problema — o nome ambíguo fazia todo mundo assumir, por reflexo, que `block` significava o que "fazia sentido" ali. Levou 6 meses para encontrar. Nomes como `fileBlock` e `diskBlock` (ou tipos distintos para os dois) teriam tornado o erro impossível de compilar.
+[[wiki/sources/filosofia-do-design-de-software-livro-completo]] (Cap. 14) conta o bug mais difícil que [[wiki/entities/john-ousterhout]] já corrigiu: no sistema operacional distribuído Sprite, a variável `block` era usada tanto para bloco físico em disco quanto para bloco lógico dentro de um arquivo. Em um ponto do código os dois sentidos se confundiram e um bloco de disco não relacionado foi zerado silenciosamente. Vários desenvolvedores leram o código com o bug sem notar o problema — o nome ambíguo fazia todo mundo assumir, por reflexo, que `block` significava o que "fazia sentido" ali. Levou 6 meses para encontrar. Com nomes como `fileBlock` e `diskBlock`, o erro seria "improvável"; tipos distintos para os dois o tornariam impossível (o texto do cap. 14 separa as duas defesas; esta página dizia antes que os nomes já tornariam o erro "impossível de compilar").
 
 **Duas propriedades de bom nome, segundo o livro:** precisão (evitar genéricos como `count`, `result`, `status` sem contexto) e consistência (mesmo nome, mesmo propósito, sempre — nunca reaproveitar um nome comum para algo com comportamento diferente).
 
 **Discordância explícita com o guia de estilo do Go:** Andrew Gerrand (Go) defende nomes curtos, às vezes de uma letra, argumentando que "nomes longos obscurecem o que o código faz". Ousterhout rebate citando um exemplo do próprio Go (`i`, `n` vs. `index`, `count`) e argumenta que legibilidade deve ser julgada por quem lê, não por quem escreve — e que a cultura Go de reaproveitar nomes curtos ambíguos (`ch` para "character" ou "channel", `d` para "data", "difference" ou "distance") é o mesmo tipo de risco que causou o bug do `block`. Concorda, porém, com uma regra do próprio Gerrand: "quanto maior a distância entre a declaração de um nome e seus usos, mais longo o nome deveria ser" — o que explica por que `i`/`j` são aceitáveis em loops curtos, mas não em variáveis de escopo amplo.
+
+## O cap. 14 em primeira mão
+
+O texto traduzido ([[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]]) detalha o que o resumo acima traz:
+
+- **Nome cria uma imagem (14.2).** Teste: quem vê o nome isolado, sem declaração nem documentação, adivinha a que ele se refere? Nomes são uma forma de [[wiki/concepts/abstracao]] e ficam pouco práticos acima de duas ou três palavras.
+- **Precisão (14.3).** `getCount` → `numActiveIndexlets`; `x`/`y` → `charIndex`/`lineIndex`; `blinkStatus` → `cursorVisible` (booleanos são predicados); `VOTED_FOR_SENTINEL_VALUE` → `NOT_YET_VOTED`; `result` só quando é mesmo o valor de retorno; `struct socket`/`struct sock` parecidos demais. Nome específico demais também erra: `delete(Range selection)` deveria ser `range`. `i`/`j` servem em laços que cabem na tela.
+- **Dois sinais de alerta.** **Nome Vago** e **Dificuldade em Escolher o Nome**; o segundo indica uma variável sem propósito claro, talvez fazendo duas coisas ([[wiki/concepts/red-flags-de-design]]).
+- **Consistência (14.4), três requisitos.** Sempre o nome comum para o propósito; nunca para outra coisa; propósito estreito o bastante para que todas as variáveis com o nome se comportem igual. Variantes ganham prefixo (`srcFileBlock`, `dstFileBlock`); `i` sempre no laço externo, `j` no aninhado.
+- **Palavras extras (14.5).** Fora `fileObject`, `filePtr`, notação húngara e o nome da classe repetido no campo (`fileBlock` em `File` vira `block`). Isso esbarra na consistência da 14.4; ver a source.
+- **Investimento (14.7).** Bom nome é aquele em que o primeiro palpite do leitor está certo; com prática, escolher custa quase nada ([[wiki/concepts/programacao-tatica-vs-estrategica]]).
 
 ## Números Mágicos: Naming Aplicado a Constantes
 
@@ -106,3 +117,4 @@ Em [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]], `hasAttribu
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.2 e 13.3: não repetir o nome no comentário; `lineWidths` → `numLinesWithLength`
 - [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-1]]: JavaScript Ninja, semana 26, vídeo 02: nodeType: número mágico em variável
 - [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]]: JavaScript Ninja, semana 26, vídeo 03: prefixos is/has para booleanos
+- [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — texto do cap. 14: imagem, precisão, consistência, palavras extras, Go; corrige "impossível de compilar"

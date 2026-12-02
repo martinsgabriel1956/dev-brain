@@ -3,8 +3,8 @@ type: concept
 title: "Primitive Obsession"
 aliases: ["uso exacerbado de tipos primitivos", "obsessão por primitivos"]
 date_created: 2026-08-18
-date_updated: 2026-09-30
-source_count: 2
+date_updated: 2026-12-02
+source_count: 3
 tags: [primitive-obsession, code-smells, tipagem, validacao, clean-code]
 skill: tech-mentor-backend
 status: stub
@@ -43,7 +43,12 @@ O exemplo mais forte citado na fonte é **dinheiro**: em vez de circular como `s
 
 [[wiki/concepts/code-smells]] · [[wiki/concepts/naming]] · [[wiki/concepts/data-clumps]] (agrupar dados relacionados também reduz a superfície de validação repetida)
 
+## O bug do `block` no Sprite (Ousterhout, cap. 14)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] (14.1) é um caso de primitive obsession com custo medido em tempo: número de bloco físico e número de bloco lógico eram o mesmo inteiro com o mesmo nome, e a troca zerou um bloco do disco. O autor levou seis meses para achar. A correção que ele chama de melhor é a desta página: um tipo para cada.
+
 ## Key Sources
 
 - [[wiki/sources/9-code-smells-como-identificar-codigo-ruim]]
 - [[wiki/sources/o-que-diferencia-pleno-de-junior-decisoes-legibilidade-modelagem]] — `double preco`/`int estoque` sem restrição permitem valores negativos
+- [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — 14.1: bloco físico e bloco lógico como o mesmo inteiro
