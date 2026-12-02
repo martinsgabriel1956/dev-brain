@@ -3,8 +3,8 @@ type: concept
 title: "Living Documentation"
 aliases: ["documentação viva", "docs from tests", "cucumber report", "structurizr"]
 date_created: 2026-04-22
-date_updated: 2026-11-15
-source_count: 5
+date_updated: 2026-12-02
+source_count: 6
 tags: [testes, documentação, bdd, openapi, ci, living-docs, readme, agents-md]
 skill: tech-mentor-testing
 status: stable
@@ -103,6 +103,10 @@ Esse "evite" é exatamente o contexto do [[wiki/concepts/checklist-primeiro-dia-
 
 [[wiki/entities/nasser|Násser]] compartilha o arquivo do Figma por link e continua editando; quem tem o link recebe as mudanças "em tempo real". "Não esperar [...] um documento ficar totalmente perfeito para você disponibilizar ele" ([[wiki/sources/style-guide-documentacao-padronizacao-elementos-visao-do-desenvolvedor]]). É um sentido mais solto que o desta página: a doc é viva por ser o próprio artefato de trabalho, não por ser executável.
 
+## Escala do método: comentários escritos com o código (Ousterhout, cap. 15)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] dá a versão de menor escala do mesmo princípio: documentação escrita fora do fluxo do código fica para depois e envelhece. Lá, o comentário de interface é escrito antes do corpo e evolui junto durante a codificação e os testes (15.2); adiar para "quando o código estabilizar" quase sempre vira nunca (15.1). A ligação com Living Documentation é leitura da wiki.
+
 ## Key Sources
 
 - [[wiki/sources/living-documentation]]
@@ -110,3 +114,4 @@ Esse "evite" é exatamente o contexto do [[wiki/concepts/checklist-primeiro-dia-
 - [[wiki/sources/7-habitos-programador-altamente-eficaz]] — relato pessoal de aprender comportamento de sistemas legados só pela leitura de testes
 - [[wiki/sources/por-que-code-bases-degradam-estrategias-code-rot]] — teste cujo título enforça uma regra de negócio ("um usuário não pode criar mais que quatro produtos") documenta *e* garante a regra; parte do arsenal para reduzir a dependência do [[wiki/concepts/bus-factor|Dev Gandalf]]
 - [[wiki/sources/style-guide-documentacao-padronizacao-elementos-visao-do-desenvolvedor]] — style guide do Figma compartilhado por link e evoluído (sentido solto)
+- [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — cap. 15: comentários escritos junto do código, nunca acumulados

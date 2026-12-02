@@ -4,7 +4,7 @@ title: "Comentários Como Ferramenta de Design"
 aliases: ["write the comments first", "escrever comentários primeiro", "comments as design tool", "interface comment", "implementation comment"]
 date_created: 2026-07-29
 date_updated: 2026-12-02
-source_count: 8
+source_count: 9
 tags: [comentarios, documentacao, design, ousterhout, clean-code, abstracao]
 skill: tech-mentor-backend
 status: draft
@@ -25,7 +25,7 @@ Ousterhout rebate: código não consegue expressar tudo que importa (por que uma
 ## Quatro desculpas para não escrever comentários (Cap. 12) — e por que não seguram
 
 1. **"Código bom se autodocumenta"** — falso para a parte informal da interface (nem tudo que importa é dedutível lendo o corpo do método).
-2. **"Não tenho tempo"** — digitar código provavelmente não passa de ~10% do tempo de desenvolvimento; supondo que comentar leve o mesmo tempo, os comentários acrescentam no máximo ~10% (corrigido em 2026-12-01; a wiki dizia ~5%).
+2. **"Não tenho tempo"** — digitar código provavelmente não passa de ~10% do tempo de desenvolvimento; supondo que comentar leve o mesmo tempo, os comentários acrescentam no máximo ~10% (conta da 12.2, corrigida em 2026-12-01; os ~5% que a wiki tinha são da conta da 15.5, com outra premissa: ver "Cap. 15 em primeira mão").
 3. **"Comentários ficam desatualizados"** — grandes mudanças na documentação só acompanham grandes mudanças no código, que custam mais; a revisão de código pega os obsoletos (ver seção de manutenção abaixo).
 4. **"Todo comentário que já vi é ruim"** — a única desculpa com algum mérito real, segundo o autor; solução é aprender a escrever bem, não desistir.
 
@@ -38,7 +38,7 @@ Regra de ouro para não repetir o código: depois de escrever um comentário, pe
 
 ## Escrever os comentários primeiro (Cap. 15)
 
-Processo descrito pelo autor: comentário de interface da classe → assinaturas e comentários dos métodos públicos mais importantes (corpo vazio) → variáveis de instância com comentário → só então os corpos dos métodos, com comentários de implementação conforme necessário. Três benefícios: (1) o contexto de design está fresco na cabeça, produzindo comentários melhores; (2) a escrita do comentário funciona como teste de design — comentário difícil de deixar curto e completo é sinal de abstração ruim (red flag **Hard to Describe**); (3) o processo fica mais agradável, porque achar a descrição mais simples e completa possível é uma fonte de satisfação, não drudge work adiado para o fim do projeto.
+Processo descrito pelo autor: comentário de interface da classe → assinaturas e comentários dos métodos públicos mais importantes (corpo vazio) → algumas iterações sobre esses comentários → variáveis de instância com comentário → só então os corpos dos métodos, com comentários de implementação conforme necessário. Três benefícios: (1) o contexto de design está fresco na cabeça, produzindo comentários melhores; (2) a escrita do comentário funciona como teste de design — comentário difícil de deixar curto e completo é sinal de abstração ruim (red flag **Hard to Describe**); (3) o processo fica mais agradável, porque achar a descrição mais simples e completa possível é uma fonte de satisfação, não drudge work adiado para o fim do projeto.
 
 ## Comentário Como Sintoma de Naming Fraco (Visão Convergente com Clean Code, Neste Ponto)
 
@@ -83,6 +83,10 @@ A 3.2 lista "escrever uma boa documentação" entre os investimentos proativos d
 
 [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] traz o texto do cap. 13. Confirma a lista do TL;DR acima: unidades (13.3), pré-condições e efeitos colaterais (13.5) são exemplos do cap. 13, não do 12. Acrescenta: (1) **quatro categorias** de comentário: interface, membro de estrutura de dados, implementação e entre módulos ([[wiki/concepts/documentacao-intermodular]]); as duas primeiras são as importantes, e toda classe, variável de classe e método deve ter comentário (13.1). (2) **Nível de detalhe diferente do código**: abaixo dele, o comentário dá precisão (unidade, limites inclusivos ou exclusivos, nulo, quem libera o recurso, invariantes; 13.3); acima, dá intuição (o propósito de um bloco; 13.4). No mesmo nível, repete o código. (3) Usar no comentário palavras diferentes das do nome (13.2). (4) Documentar variáveis com substantivos, não verbos: o que representam, não como são manipuladas (13.3). Correção de atribuição: o `designNotes` da seção de manutenção abaixo é da 13.7, não do cap. 16.
 
+## Cap. 15 em primeira mão (2026-12-02)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] traz o texto do cap. 15 e completa a seção "Escrever os comentários primeiro" acima. (1) **O processo tem iteração:** depois dos comentários de interface e assinaturas com corpo vazio, o autor faz "algumas iterações" até a estrutura parecer certa, antes das variáveis de instância e dos corpos; método novo descoberto no caminho ganha o comentário de interface antes do corpo (15.2). Resultado: "Nunca há um acúmulo de comentários não escritos". (2) **Por que adiar falha** (15.1): adiar vira nunca, e o comentário escrito no fim, de memória fraca e olhando o código, repete o código. (3) **Canário na mina de carvão** (15.3): o comentário de interface completo mede a profundidade; se precisa descrever os principais recursos da implementação, o método é raso; comentário longo de variável sugere decomposição errada. Quadro **Difícil de Descrever**. A medida só vale se o comentário for completo e claro. (4) **Custo:** a 15.5 estima digitar código e comentários juntos em ≤10% do tempo, e os comentários em ≤5%. **Os ~5% que esta página tinha vêm daqui**, e a frase "mesmo assumindo metade das linhas sendo comentário" também; a correção para ~10% feita no ingest do cap. 12 vale para a conta da 12.2, que usa outra premissa (só código ≤10%, comentários somam outros ≤10%). O livro traz as duas contas sem conciliar; ambas são estimativas sem dado. A 15.5 acrescenta uma hipótese: comentar primeiro estabiliza as abstrações e "é possível" que saia mais rápido no geral.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — Caps. 12, 13 e 15 (as quatro desculpas, interface vs. implementação, escrever comentários primeiro, discordância com Clean Code)
@@ -93,3 +97,4 @@ A 3.2 lista "escrever uma boa documentação" entre os investimentos proativos d
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — texto do cap. 12: as quatro desculpas, comentários e abstração, custo de ~10% (corrige ~5%), resposta a *Clean Code*
 - [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: não comentar como erro de iniciante; caso do código de 2014
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — texto do cap. 13: quatro categorias, precisão × intuição, `IndexLookup`, `designNotes` (13.7)
+- [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — texto do cap. 15: processo com iteração, adiar vira nunca, canário na mina de carvão, quadro Difícil de Descrever, custo de ~5% (origem do número)

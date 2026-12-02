@@ -3,8 +3,8 @@ type: concept
 title: "TDD — Test-Driven Development"
 aliases: ["test driven development", "red green refactor", "desenvolvimento guiado por testes"]
 date_created: 2026-04-22
-date_updated: 2026-10-14
-source_count: 38
+date_updated: 2026-12-02
+source_count: 39
 tags: [testes, tdd, design, red-green-refactor, qualidade, dora, emergent-design]
 skill: tech-mentor-testing
 status: stable
@@ -153,6 +153,10 @@ Ambos insistem numa distinção que DHH, na leitura deles, mistura: **design de 
 
 [[wiki/sources/como-ser-otimo-programador-sem-usar-o-cerebro]] apresenta um relato anedótico de desencanto com TDD dogmático ([[wiki/concepts/dogmatismo-em-metodologias]]) e uma crítica específica: o problema não é saber a especificação, mas testar pequenos métodos cujo design ainda não existe, gerando testes reescritos. Proposta: testar a **classe** como menor unidade ([[wiki/concepts/classe-como-unidade-de-teste]]). Posição opinativa, sem evidência empírica.
 
+## Comentários primeiro (Ousterhout) × TDD
+
+[[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] propõe escrever o comentário de interface e a assinatura antes do corpo do método. Parece test-first (especificação antes do código), mas a direção é oposta à do TDD: no cap. 15, a abstração inteira é desenhada e iterada antes da implementação; no TDD, o design emerge um teste de cada vez ([[wiki/concepts/emergent-design]]). No cap. 19, resumido em [[wiki/sources/filosofia-do-design-de-software-livro-completo]], Ousterhout chama o TDD de tático justamente por isso. A comparação é da wiki; o cap. 15 não fala de TDD.
+
 ## Key Sources
 
 - [[wiki/sources/tdd]]
@@ -196,3 +200,4 @@ Ambos insistem numa distinção que DHH, na leitura deles, mistura: **design de 
 ## Key sources (adição 2026-10-14)
 
 - [[wiki/sources/como-sair-do-ciclo-de-bugs-e-retrabalho-andre-casciotti]] — teste unitário como prova de correção e detector de mudança de entrada/saída em bugs, sem exigir cobertura total ([[wiki/concepts/provar-que-corrigiu]], [[wiki/concepts/analise-de-impacto-da-correcao]])
+- [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — comentários de interface antes do código como contraponto ao design emergente do TDD (comparação da wiki)

@@ -4,7 +4,7 @@ title: "John Ousterhout"
 aliases: ["ousterhout", "philosophy of software design"]
 date_created: 2026-07-09
 date_updated: 2026-12-02
-source_count: 19
+source_count: 20
 tags: [autor, complexidade, arquitetura, deep-modules, professor]
 skill: tech-mentor-backend
 status: draft
@@ -92,6 +92,10 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 
 [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] conta o bug mais difícil que ele já corrigiu (o `block` do Sprite, seis meses), dá as duas propriedades de bom nome (precisão e consistência) e discorda do estilo Go de Andrew Gerrand, concordando com uma regra dele: nome mais longo quanto mais longe a declaração do uso. Ver [[wiki/concepts/naming]].
 
+## Cap. 15: escreva os comentários primeiro (2026-12-02)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] descreve o processo do autor (comentário da classe, comentários de interface e assinaturas com corpo vazio, iterações, variáveis de instância, só então os corpos) e os três benefícios: comentários melhores, design melhor (o comentário como "canário na mina de carvão da complexidade", quadro **Difícil de Descrever**) e prazer em comentar. Estima o custo de comentar em ~5% do tempo e pede ao leitor que teste e conte se a experiência coincide com a dele. Ver [[wiki/concepts/comentarios-como-ferramenta-de-design]].
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -113,3 +117,4 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — texto do cap. 12, as quatro desculpas e a resposta a *Clean Code*
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — texto do cap. 13, como escrever comentários e o `designNotes` do RAMCloud
 - [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — texto do cap. 14, o bug do `block` no Sprite, precisão e consistência de nomes, resposta ao estilo Go
+- [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — texto do cap. 15, comentários primeiro como ferramenta de design, quadro Difícil de Descrever, custo de ~5%

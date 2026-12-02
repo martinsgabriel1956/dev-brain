@@ -4,7 +4,7 @@ title: "Interface Formal e Informal (Ousterhout)"
 aliases: ["interface formal", "interface informal", "formal and informal interface", "interface vs implementação", "interface e implementação"]
 date_created: 2026-11-25
 date_updated: 2026-12-02
-source_count: 4
+source_count: 5
 tags: [design, ousterhout, interface, modulo-profundo, documentacao, contrato]
 skill: tech-mentor-backend
 status: stub
@@ -58,9 +58,14 @@ A 12.1 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-c
 
 A 13.5 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] transforma a parte informal em lista. Para uma classe: a abstração em alto nível, o que cada instância representa e as limitações (ex.: só uma *thread*). Para um método: comportamento visto por quem chama; cada argumento e o retorno com restrições e dependências entre eles; efeitos colaterais; exceções; pré-condições. Nada de implementação. O critério de inclusão é o mesmo do cap. 4, aplicado na 13.9: a função de comparação do `IndexLookup` entra (o usuário precisa saber), o formato das mensagens e o tratamento de falhas escondidas não.
 
+## Escrever a parte informal antes do corpo (cap. 15)
+
+A 15.2 de [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] põe a parte informal no começo do processo: comentários de interface e assinaturas dos métodos públicos com corpo vazio, iterados até a estrutura parecer certa. Escrever o comentário de interface antes do corpo ajuda a focar na abstração "sem se distrair com a sua implementação", o que evita a contaminação descrita na 13.5.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-04-modulos-devem-ser-profundos]]: definição de interface e implementação (4.1), parte formal e informal (4.2), nota de rodapé sobre especificação formal
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — cap. 8: parâmetros de configuração aumentam a interface
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.1: declaração sem comentário não é abstração suficiente; exemplo do `substring`
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.5: checklist do comentário de interface de classe e de método; 13.9: o que entra
+- [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — 15.2: comentário de interface e assinatura antes do corpo
