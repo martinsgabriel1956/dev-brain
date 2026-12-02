@@ -3,8 +3,8 @@ type: concept
 title: "Efeito Colateral"
 aliases: ["side effect", "efeitos colaterais", "funções puras"]
 date_created: 2026-04-25
-date_updated: 2026-12-01
-source_count: 10
+date_updated: 2026-12-02
+source_count: 11
 tags: [efeito-colateral, software-design, clean-code, funcional]
 skill: tech-mentor-backend
 status: stub
@@ -53,6 +53,10 @@ Em [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]], o mes
 
 Em [[wiki/sources/javascript-ninja-arrays-slice-e-splice]], o par mais confundível: `slice` "não modifica o array principal" e `splice` "modifica o array principal". A aula pede "muito cuidado ao utilizar os dois".
 
+## Efeito colateral na documentação de interface (Ousterhout, cap. 13)
+
+A 13.5 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] dá uma definição pelo lado de quem chama: efeito colateral é "qualquer consequência do método que afeta o comportamento futuro do sistema, mas que não faz parte do resultado", como guardar um valor numa estrutura interna que outras chamadas vão ler ou gravar no sistema de arquivos. Todo efeito colateral deve estar no comentário de interface, porque a assinatura não o mostra.
+
 ## Key sources
 
 - [[wiki/sources/acoplamento-abstracao-estado]]
@@ -90,3 +94,4 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]
 - [[wiki/sources/javascript-ninja-arrays-tostring-concat-unshift-shift]]: JavaScript Ninja, semana 13, vídeo 01: concat sem efeito × push, unshift e shift com
 - [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice sem efeito × splice com
 - [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]]: JavaScript Ninja, semana 20, vídeo 03: coleção viva do DOM como "efeito colateral"
+- [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.5: definição de efeito colateral e obrigação de documentá-lo na interface

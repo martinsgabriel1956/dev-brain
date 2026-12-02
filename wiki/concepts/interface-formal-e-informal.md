@@ -3,8 +3,8 @@ type: concept
 title: "Interface Formal e Informal (Ousterhout)"
 aliases: ["interface formal", "interface informal", "formal and informal interface", "interface vs implementação", "interface e implementação"]
 date_created: 2026-11-25
-date_updated: 2026-12-01
-source_count: 3
+date_updated: 2026-12-02
+source_count: 4
 tags: [design, ousterhout, interface, modulo-profundo, documentacao, contrato]
 skill: tech-mentor-backend
 status: stub
@@ -54,8 +54,13 @@ Cada [[wiki/concepts/parametro-de-configuracao]] é parte da interface: o usuár
 
 A 12.1 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]]) volta à divisão: só uma pequena parte da interface, como as assinaturas, pode ser especificada no código. A descrição de alto nível do método, o significado do resultado e as condições em que faz sentido chamá-lo só cabem em comentários. Exemplo: a declaração de um `substring(start, end)` não diz se `end` entra nem o que acontece se `start > end`. A conclusão é mais forte que a do cap. 4: sem comentários, a única abstração de um método é a declaração, e ela não basta.
 
+## O que vai no comentário de interface (cap. 13)
+
+A 13.5 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] transforma a parte informal em lista. Para uma classe: a abstração em alto nível, o que cada instância representa e as limitações (ex.: só uma *thread*). Para um método: comportamento visto por quem chama; cada argumento e o retorno com restrições e dependências entre eles; efeitos colaterais; exceções; pré-condições. Nada de implementação. O critério de inclusão é o mesmo do cap. 4, aplicado na 13.9: a função de comparação do `IndexLookup` entra (o usuário precisa saber), o formato das mensagens e o tratamento de falhas escondidas não.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-04-modulos-devem-ser-profundos]]: definição de interface e implementação (4.1), parte formal e informal (4.2), nota de rodapé sobre especificação formal
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — cap. 8: parâmetros de configuração aumentam a interface
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.1: declaração sem comentário não é abstração suficiente; exemplo do `substring`
+- [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.5: checklist do comentário de interface de classe e de método; 13.9: o que entra

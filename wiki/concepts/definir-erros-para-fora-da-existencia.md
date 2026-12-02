@@ -3,8 +3,8 @@ type: concept
 title: "Definir Erros Para Fora da Existência"
 aliases: ["define errors out of existence", "elimine os erros por definição", "defina os erros para fora da existência"]
 date_created: 2026-07-29
-date_updated: 2026-12-01
-source_count: 5
+date_updated: 2026-12-02
+source_count: 6
 tags: [complexidade, design, ousterhout, exceptions, error-handling]
 skill: tech-mentor-backend
 status: draft
@@ -67,6 +67,10 @@ A tradução do capítulo ([[wiki/sources/filosofia-do-design-de-software-cap-10
 
 Leitura da wiki: a semântica "garantir que não existe" do `unset` corrigido é a de `rm -f`, `mkdir -p` e `DROP TABLE IF EXISTS` [external, conhecimento geral], e se parece com [[wiki/concepts/idempotencia]] definida pelo estado final. O `substring` do JavaScript não lança exceção, mas troca os argumentos quando `a > b`, o que difere da semântica proposta ([[wiki/concepts/metodos-de-string-javascript]]).
 
+## `Buffer::copy` documentado (cap. 13)
+
+A 13.5 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] mostra o comentário de interface de um método que segue este conceito: `Buffer::copy` retorna o número de bytes copiados, que pode ser menor que `length` se o intervalo passar do fim do buffer, e 0 se não houver sobreposição. O caso que seria erro vira resultado documentado.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — Cap. 10 completo (definir para fora da existência, mascarar, agregar, travar)
@@ -74,3 +78,4 @@ Leitura da wiki: a semântica "garantir que não existe" do `unset` corrigido é
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] — 6.8 anuncia o cap. 10: exceções como fonte de casos especiais
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — introdução do cap. 8: lançar exceção como empurrar complexidade para cima
 - [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — tradução do cap. 10 em primeira mão: as quatro técnicas, o limite da 10.9 e a correção do custo no RAMCloud
+- [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.5: `Buffer::copy` documenta o intervalo fora do buffer como resultado, não erro
