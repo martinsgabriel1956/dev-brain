@@ -3,8 +3,8 @@ type: entity
 title: "MDN Web Docs"
 aliases: ["MDN", "Mozilla Developer Network", "MDN da Firefox", "developer.mozilla.org"]
 date_created: 2026-11-16
-date_updated: 2026-12-01
-source_count: 14
+date_updated: 2026-12-02
+source_count: 18
 tags: [documentacao, web, html, css, javascript, referencia, mozilla]
 skill: tech-mentor-frontend
 status: stub
@@ -34,3 +34,7 @@ Em [[wiki/sources/javascript-ninja-estrutura-lexica]], [[wiki/entities/fernando-
 - [[wiki/sources/javascript-ninja-sync-vs-async]]: JavaScript Ninja, semana 21, vídeo 01: referência das precisões sobre o modelo de execução (tasks, event loop na thread principal)
 - [[wiki/sources/javascript-ninja-settimeout]]: JavaScript Ninja, semana 21, vídeo 02: referência das precisões sobre o atraso mínimo dos timers e o setInterval
 - [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]]: JavaScript Ninja, semana 21, vídeo 03: referência das precisões sobre ids de timer compartilhados e acesso por nome no window
+- [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]]: JavaScript Ninja, semana 22, vídeo 01: referência das precisões sobre Function.length, name e toString
+- [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]]: JavaScript Ninja, semana 22, vídeo 02: referência das precisões sobre call/apply com null e spread
+- [[wiki/sources/javascript-ninja-prototype]]: JavaScript Ninja, semana 22, vídeo 03: referência das precisões sobre a cadeia de protótipos
+- [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: JavaScript Ninja, semana 22, vídeo 04: referência das precisões sobre array-like e NodeList.forEach

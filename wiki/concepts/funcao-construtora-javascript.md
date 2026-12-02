@@ -3,8 +3,8 @@ type: concept
 title: "Função construtora e operador new (JavaScript)"
 aliases: ["função construtora", "construtor", "constructor function", "operador new", "new", "palavra-chave new", "new Object"]
 date_created: 2026-11-30
-date_updated: 2026-12-01
-source_count: 4
+date_updated: 2026-12-02
+source_count: 6
 tags: [javascript, funcoes, objetos, new, this, prototipo, es5]
 skill: lang-dynamic
 status: stub
@@ -61,9 +61,15 @@ Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], o `Person
 
 Em [[wiki/sources/javascript-ninja-objeto-regexp]], `RegExp` "funciona mais ou menos exatamente como os outros construtores": `new RegExp('nando')` equivale ao literal `/nando/`, como `new Object()` a `{}`; o literal é "uma forma mais rápida". `[external]` `RegExp('a', 'g')` sem `new` também cria a regex (verificado no Node 22).
 
+## No JavaScript Ninja, semana 22, vídeos 01 e 03 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]], revisão: "quando você usa o new, você cria um novo objeto, que é aquele this". Em [[wiki/sources/javascript-ninja-prototype]], enfim o `prototype` do construtor: `this.name`/`this.lastName` no corpo e `MyFunction.prototype.fullName` fora dele; a instância herda o método, e o que se adiciona ao protótipo depois do `new` aparece nas instâncias antigas (verificado). Propriedade própria do construtor vence a do protótipo, mas não é proteção: dá para reatribuir na instância. `[external]` Método no protótipo existe uma vez; no construtor, uma cópia por instância.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: new Object, construtor próprio com this.prop1/prop2, construtor sem new vaza para o window
 - [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: use strict faz o construtor sem new lançar TypeError
 - [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: JavaScript Ninja, semana 16, vídeo 02: Person sem new vaza para window; com use strict lança TypeError
 - [[wiki/sources/javascript-ninja-objeto-regexp]]: JavaScript Ninja, semana 19, vídeo 03: RegExp como construtor nativo
+- [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]]: JavaScript Ninja, semana 22, vídeo 01: new cria o objeto que é o this
+- [[wiki/sources/javascript-ninja-prototype]]: JavaScript Ninja, semana 22, vídeo 03: métodos em Construtor.prototype; protótipo vivo

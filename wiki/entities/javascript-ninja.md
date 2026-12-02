@@ -3,8 +3,8 @@ type: entity
 title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
-date_updated: 2026-12-01
-source_count: 66
+date_updated: 2026-12-02
+source_count: 70
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -155,6 +155,13 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-settimeout]] (vídeo 02): exemplos práticos de "jogar eventos na fila" com [[wiki/concepts/settimeout-e-setinterval]]. `setTimeout(callback, 1000)` entre os logs de início e fim sai por último; `setInterval` "não para" e, a 100 ms, "mais de 600 vezes" na fila deixariam a aplicação lenta; `setTimeout` recursivo com um `counter` fora da função e um `if` de uma linha para parar no dez; as duas premissas da recursão. O `setInterval` não acumula callbacks atrasados; recursão direta estoura a pilha com `RangeError`, e o `setTimeout` recursivo não cresce a pilha. O vídeo 03 promete explicar por que preferir o `setTimeout` recursivo.
 - [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]] (vídeo 03): `setTimeout` recursivo × `setInterval`: o primeiro só agenda a próxima volta depois da anterior, e a recomendação é usá-lo sempre, com `setInterval` só para intervalos longos ("a diferença deles é performance"); `clearTimeout`/`clearInterval` com o id guardado em `temporizador`, num botão "Parar cronômetro"; nova boa prática do curso: `data-js` para o JavaScript e classe só para o CSS; o `id` "cria uma global". Desafio 21. A diferença é de ritmo (pausa após cada execução × ritmo fixo), não de performance; o id é um inteiro sequencial compartilhado, e `clearTimeout` também para um `setInterval`.
 
+## Semana 22
+
+- [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]] (vídeo 01, depois da revisão do desafio 21): funções como objeto. `name`; `length` conta os parâmetros declarados; `toString` (array junta com vírgula, objeto dá `[object Object]`, função devolve o código); `call` invoca escolhendo o `this` ([[wiki/concepts/call-e-apply-javascript]]). `length` ignora parâmetros com padrão e o rest; o erro sem `call` vem do modo estrito (`this` é `undefined`), não do `window`.
+- [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]] (vídeo 02): argumentos no `call` depois do `this`; `null` quando não há `this` (a aula diz que a própria função vira o `this`: é o global fora do estrito, `null` dentro); `apply` recebe os argumentos num array ou array-like. Hoje o spread cobre o `apply`.
+- [[wiki/sources/javascript-ninja-prototype]] (vídeo 03): `prototype` dos objetos padrão; `MyFunction.prototype.fullName` estende o construtor; o protótipo é "vivo" para instâncias já criadas; propriedade própria vence a do protótipo. Ela não protege valor nenhum (dá para reatribuir na instância).
+- [[wiki/sources/javascript-ninja-array-like-e-editorconfig]] (vídeo 04): [[wiki/concepts/array-like-javascript|array-like]] (`arguments`, `querySelectorAll`); `thisArg` do `forEach`; `Array.prototype.forEach.call(arguments)` e `reduce.call`; [[wiki/concepts/editorconfig]] no repositório a partir do desafio 22. `Array.from` e o `forEach` do `NodeList` ficam de fora.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -224,3 +231,7 @@ Em [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]], o terceiro v
 - [[wiki/sources/javascript-ninja-sync-vs-async]]: semana 21, vídeo 01: sync vs async; thread única, bloqueio, event loop e callback de evento
 - [[wiki/sources/javascript-ninja-settimeout]]: semana 21, vídeo 02: setTimeout, setInterval e setTimeout recursivo com condição de parada
 - [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]]: semana 21, vídeo 03: setTimeout recursivo × setInterval, clearTimeout/clearInterval, data-js; desafio 21
+- [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]]: semana 22, vídeo 01: length, name, toString e call
+- [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]]: semana 22, vídeo 02: argumentos no call, null como this e apply
+- [[wiki/sources/javascript-ninja-prototype]]: semana 22, vídeo 03: prototype em construtores, protótipo vivo e ordem de leitura
+- [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: semana 22, vídeo 04: array-like, métodos emprestados com call e EditorConfig; desafio 22

@@ -3,8 +3,8 @@ type: concept
 title: "HTMLCollection e NodeList"
 aliases: ["HTMLCollection", "NodeList", "coleção viva", "live collection", "coleção estática", "getElementsByClassName", "getElementsByTagName", "getElementsByName"]
 date_created: 2026-12-01
-date_updated: 2026-12-01
-source_count: 2
+date_updated: 2026-12-02
+source_count: 3
 tags: [javascript, dom, htmlcollection, nodelist, array-like, navegador, frontend]
 skill: lang-dynamic
 status: stub
@@ -38,7 +38,12 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]], `getElementsBy
 
 Em [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]], os três `getElementsBy*` são "dinâmicos": com um input novo na página, `$inputs.length` vai de 2 a 3 sem nova atribuição, o que a aula chama de "efeito colateral". `querySelector`/`querySelectorAll` são "estáticos": continua 2 até reatribuir. A partir daí o curso usa só os dois. Verificado no navegador: `getElementsByName` devolve **NodeList** viva (a aula diz HTMLCollection), e `querySelectorAll` NodeList estática.
 
+## No JavaScript Ninja, semana 22, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-array-like-e-editorconfig]], o resultado de `document.querySelectorAll` entra como exemplo de [[wiki/concepts/array-like-javascript|array-like]] que "não herda daquele Array.prototype". `[external]` O `NodeList` tem `forEach` nativo nos navegadores atuais; `map`/`filter`/`reduce` exigem `Array.from` ou `call`.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: getElementsByClassName/TagName devolvem HTMLCollection array-like
 - [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]]: JavaScript Ninja, semana 20, vídeo 03: getElementsBy* dinâmicos × querySelectorAll estático; getElementsByName é NodeList viva
+- [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: JavaScript Ninja, semana 22, vídeo 04: querySelectorAll como array-like

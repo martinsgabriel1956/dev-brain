@@ -3,8 +3,8 @@ type: concept
 title: "arguments (JavaScript)"
 aliases: ["arguments", "objeto arguments", "arguments object", "array-like", "objeto array-like", "rest parameter", "...args"]
 date_created: 2026-11-30
-date_updated: 2026-12-01
-source_count: 4
+date_updated: 2026-12-02
+source_count: 5
 tags: [javascript, funcoes, arguments, parametros, array-like, rest-parameter, es5]
 skill: lang-dynamic
 status: stub
@@ -54,9 +54,14 @@ Em [[wiki/sources/javascript-ninja-regex-parte-3]], `console.log(arguments)` den
 
 Em [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]], a HTMLCollection "funciona como array e como arguments": dá para percorrer com `for`, mas, como o `arguments`, "não tem método de array" ([[wiki/concepts/htmlcollection-e-nodelist]]).
 
+## No JavaScript Ninja, semana 22, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-array-like-e-editorconfig]], o `arguments` como exemplo de [[wiki/concepts/array-like-javascript|array-like]]: tem `length`, mas "arguments.forEach não é a função"; a saída é `Array.prototype.forEach.call(arguments, ...)` e `Array.prototype.reduce.call(arguments, ...)` ([[wiki/concepts/call-e-apply-javascript]]). `Array.from`, spread e rest ficam de fora (ES2015).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-objeto-arguments]]: JavaScript Ninja, semana 15, vídeo 03: arguments implícito, array-like, acesso por índice, não nomear parâmetro como arguments
 - [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: use strict adotado; arguments como nome vira SyntaxError
 - [[wiki/sources/javascript-ninja-regex-parte-3]]: JavaScript Ninja, semana 17, vídeo 03: arguments da função do replace
 - [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: HTMLCollection comparada ao arguments
+- [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: JavaScript Ninja, semana 22, vídeo 04: forEach e reduce emprestados para o arguments

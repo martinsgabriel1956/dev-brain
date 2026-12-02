@@ -3,8 +3,8 @@ type: concept
 title: "Funções em JavaScript"
 aliases: ["função", "function", "arrow function", "função anônima", "callback", "argumento", "parâmetro", "return"]
 date_created: 2026-11-16
-date_updated: 2026-12-01
-source_count: 38
+date_updated: 2026-12-02
+source_count: 40
 tags: [javascript, funcoes, arrow-function, callback, lang-dynamic]
 skill: tech-mentor-frontend
 status: stub
@@ -157,6 +157,10 @@ Em [[wiki/sources/javascript-ninja-objeto-arguments]], toda função recebe um `
 
 Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], `myFunction(a, a, b)` com `(1, 2, 3)` ignora o primeiro `a` e devolve 5; com `'use strict'`, `SyntaxError: Duplicate parameter name not allowed in this context` ([[wiki/concepts/modo-estrito-javascript]]). `[external]` Arrow functions e funções com parâmetro padrão, rest ou desestruturação proíbem duplicados mesmo sem a diretiva.
 
+## No JavaScript Ninja, semana 22, vídeos 01 e 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]], a função como objeto, com propriedades e métodos próprios: `name`; `length`, que "conta a quantidade de parâmetros que essa função pode receber" (`[external]` para no primeiro parâmetro com valor padrão e ignora o rest: `(function (a, b = 1, ...r) {}).length` é `1`, verificado); `toString`, que devolve o código da função "inclusive com os parâmetros"; e `call`, que invoca escolhendo o `this`. Em [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]], o `apply`, que recebe os argumentos num array ([[wiki/concepts/call-e-apply-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-2-media-queries-formulario-javascript-ecoleta]]: registrar x executar, argumento, anônima, arrow, referência
@@ -197,3 +201,5 @@ Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], `myFun
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: a mesma função como função, método ou construtor
 - [[wiki/sources/javascript-ninja-objeto-arguments]]: JavaScript Ninja, semana 15, vídeo 03: arguments implícito; parâmetro sem argumento é undefined
 - [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: JavaScript Ninja, semana 16, vídeo 03: parâmetros duplicados; SyntaxError no modo estrito
+- [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]]: JavaScript Ninja, semana 22, vídeo 01: name, length, toString e call
+- [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]]: JavaScript Ninja, semana 22, vídeo 02: argumentos no call e apply
