@@ -150,6 +150,10 @@ Tradução do usuário do capítulo 13 de *A Philosophy of Software Design*, de 
 - O `designNotes` tem o defeito que o próprio autor aponta: fica longe do código. É o mesmo problema que [[wiki/concepts/adr-architecture-decision-record]] tenta resolver por outro caminho (registro datado da decisão). ADRs e `designNotes` são concorrentes ou complementares (um guarda por que se decidiu, o outro o que vale hoje)?
 - A 13.6 aceita citar um bug pelo ID do rastreador. Se o rastreador muda (migração de Jira para GitHub Issues), o comentário perde o sentido. Isso não contradiz o "documentação no código, não fora" do cap. 16?
 
+## Próximo capítulo
+
+[[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]]: o cap. 14 trata dos nomes, que a 13.2 e a 13.3 já usavam junto com os comentários (`textHorizontalPadding`, `numLinesWithLength`).
+
 ## Raw Quotes
 
 > "os comentários devem descrever coisas que não são óbvias no código."

@@ -4,7 +4,7 @@ title: "Abstração"
 aliases: ["abstraction", "esconder detalhes", "contrato genérico"]
 date_created: 2026-04-25
 date_updated: 2026-12-02
-source_count: 16
+source_count: 17
 tags: [abstracao, software-design, clean-code, arquitetura, interfaces]
 skill: tech-mentor-backend
 status: stable
@@ -107,6 +107,10 @@ O exemplo é o sistema de arquivos. A escolha dos blocos no disco pode ficar esc
 
 [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] (introdução e 13.5): "A única maneira de descrever uma abstração é por meio de comentários", porque o código é baixo nível demais e inclui detalhes que não deviam aparecer. O usuário de um módulo deve entender a abstração lendo só as declarações externas e seus comentários. A 13.4 liga escrever comentários de alto nível ao próprio ato de abstrair: achar a coisa mais simples que explica tudo no código.
 
+## Nomes são abstrações (Ousterhout, cap. 14)
+
+A 14.2 de [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] trata o nome como uma forma de abstração: uma maneira simplificada de pensar numa entidade mais complexa, que destaca o importante e omite o resto. O teste: quem vê o nome isolado adivinha a que ele se refere? Com duas ou três palavras de limite, escolher o nome é escolher o que importa. Ver [[wiki/concepts/naming]].
+
 ## Key sources
 
 - [[wiki/sources/code-was-never-the-hard-part-reacao-lucas-montana]] — linguagem natural como nova camada no topo da cadeia assembly→C→bytecode/JVM
@@ -128,3 +132,4 @@ O exemplo é o sistema de arquivos. A escolha dos blocos no disco pode ficar esc
 - [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]] — abstração deve mudar a cada camada (introdução do cap. 7)
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — cap. 12: sem comentários não há abstração, só a declaração
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.5: a única forma de descrever uma abstração é com comentários
+- [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — 14.2: nome como forma de abstração

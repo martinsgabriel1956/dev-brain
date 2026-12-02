@@ -3,8 +3,8 @@ type: concept
 title: "Go — Fundamentos da Linguagem"
 aliases: ["golang fundamentos", "go tipos", "go slices", "go zero values"]
 date_created: 2026-04-24
-date_updated: 2026-07-31
-source_count: 7
+date_updated: 2026-12-02
+source_count: 8
 tags: [go, fundamentos, tipos, slices, maps, structs, zero-values, cloud-native, filosofia-de-linguagem, bitwise]
 skill: lang-systems
 status: stable
@@ -109,6 +109,10 @@ O Go Developer Survey oficial do Google confirma esse padrão de adoção com da
 - [[wiki/concepts/ponte-fullstack-para-especializacao]] — estratégia de carreira para quem quer entrar no ecossistema Go vindo de outra stack
 - [[wiki/concepts/rust-fundamentos]] — o lado Rust do contraste pragmatismo vs. expressividade
 
+## Nomes curtos e a crítica de Ousterhout
+
+[[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] (14.6) discute o estilo Go de nomes curtos defendido por Andrew Gerrand (`RuneCount` com `b`, `i`, `n`). Ousterhout acha `count` mais claro que `n` e critica a cultura de reaproveitar o mesmo nome curto para coisas diferentes (`ch` para caractere ou canal, `d` para dados, diferença ou distância). Concorda que o tamanho do nome deve crescer com a distância entre declaração e uso. `[external]` O guia de revisão do Go recomenda nomes de variáveis curtos (https://go.dev/wiki/CodeReviewComments#variable-names).
+
 ## Key Sources
 
 - [[wiki/sources/go-fundamentos]]
@@ -118,3 +122,4 @@ O Go Developer Survey oficial do Google confirma esse padrão de adoção com da
 - [[wiki/sources/algoritmo-decode-utf8-com-tdd]] — bitmask/bitwise (`&`, `\|`, `<<`) aplicado a um caso real: decode de UTF-8 byte a byte
 - [[wiki/sources/ponteiros-cpp-go-csharp]] — sintaxe de ponteiro idêntica à de C/C++, protegida por escape analysis: variável local que escapa da função é realocada na heap automaticamente
 - [[wiki/sources/golang-profissional-sem-grandes-frameworks]] — pragmatismo aplicado a dependências (ausência de framework dominante, ~80% stdlib) e a generics (uso pontual, não abstração generalizada)
+- [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — 14.6: estilo Go de nomes curtos e a resposta de Ousterhout

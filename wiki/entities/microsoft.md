@@ -3,8 +3,8 @@ type: entity
 title: "Microsoft"
 aliases: []
 date_created: 2026-07-16
-date_updated: 2026-11-21
-source_count: 14
+date_updated: 2026-12-02
+source_count: 15
 tags: [empresa, custo-ia, token-economics, demissao, capital-de-tokens]
 skill: tech-mentor-ai
 status: stub
@@ -79,3 +79,11 @@ Em [[wiki/sources/frontpush-introducao-hospedagem-de-websites-url-localhost-port
 ## Microsoft como empregadora (rumor)
 
 Em [[wiki/sources/big-techs-salarios-vagas-processo-de-aplicacao]], parte da FANG; "tranquilo de se trabalhar", rumor declarado como tal.
+
+## Notação húngara (Ousterhout, cap. 14)
+
+Na 14.5 de [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]], a notação húngara aparece como o caso extremo de informação de tipo no nome, "usada por muitos anos na Microsoft na programação em C" (`arru8NumberList`). O autor já usou e não recomenda mais: a IDE mostra o tipo. `[external]` Joel Spolsky separa a "Apps Hungarian", que codifica o tipo semântico, da "Systems Hungarian", que codifica o tipo da linguagem (https://www.joelonsoftware.com/2005/05/11/making-wrong-code-look-wrong/).
+
+## Key sources (adição 2026-12-02)
+
+- [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — 14.5: notação húngara

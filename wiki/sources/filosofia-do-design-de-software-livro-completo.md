@@ -72,7 +72,7 @@ Ingestão do livro inteiro (22 capítulos), lido diretamente do epub original (n
 **Confidence:** alta.
 
 **Claim:** Nomes precisos e usados de forma consistente evitam bugs reais, não só melhoram legibilidade — Ousterhout discorda explicitamente do guia de estilo de nomenclatura do Go (que recomenda nomes curtos, até de uma letra).
-**Evidence:** Cap. 14. Conta a história de um bug de 6 meses no sistema operacional distribuído Sprite: a variável `block` era usada tanto para bloco físico em disco quanto para bloco lógico dentro de um arquivo — os dois sentidos se confundiram em um ponto do código e um bloco de disco não relacionado foi zerado. O autor cita e rebate Andrew Gerrand (Go): "long names obscure what the code does" — para Ousterhout, legibilidade é julgada por quem lê, não por quem escreve, e nomes ambíguos (`ch`, `d`) tendem à confusão do mesmo tipo do bug do `block`.
+**Evidence:** Cap. 14. Conta a história de um bug de 6 meses no sistema operacional distribuído Sprite: a variável `block` era usada tanto para bloco físico em disco quanto para bloco lógico dentro de um arquivo — os dois sentidos se confundiram em um ponto do código e um bloco de disco não relacionado foi zerado. O autor cita e rebate Andrew Gerrand (Go): "long names obscure what the code does" — para Ousterhout, legibilidade é julgada por quem lê, não por quem escreve, e nomes ambíguos (`ch`, `d`) tendem à confusão do mesmo tipo do bug do `block`. *O texto do cap. 14 ([[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]]) confere. Acrescenta a imagem que o nome cria (14.2), os exemplos de precisão (`getCount`, `blinkStatus`, `result`, `selection`), os três requisitos de consistência (14.4), as palavras extras (14.5) e a concordância com Gerrand sobre distância entre declaração e uso. Os 6 meses são o tempo para achar o bug.*
 **Confidence:** alta — terceira discordância explícita e nomeada (desta vez com a comunidade Go, não com Robert Martin).
 
 **Claim:** Ao modificar código existente, "ficar estratégico" significa deixar o sistema com a estrutura que teria se tivesse sido projetado desde o início considerando aquela mudança — não fazer "a menor alteração possível que funcione".
@@ -133,6 +133,7 @@ O capítulo 1 e a seção 1.1 também existem como tradução do usuário, compa
 - Cap. 11: [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]], com [[wiki/concepts/projetar-duas-vezes]], a classe de texto em três interfaces, implementações candidatas e o aparte sobre pessoas inteligentes
 - Cap. 12: [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]], com as quatro desculpas, comentários e abstração (`substring`), custo de ~10%, documentação contra carga cognitiva e incógnitas desconhecidas, e a resposta a *Clean Code*
 - Cap. 13: [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]], com precisão × intuição, as quatro categorias de comentário, o `IndexLookup`, comentários de implementação (o quê e por quê) e [[wiki/concepts/documentacao-intermodular]]
+- Cap. 14: [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]], com o bug do `block`, precisão e consistência de nomes, palavras extras e o estilo Go
 
 ## Open Questions
 
