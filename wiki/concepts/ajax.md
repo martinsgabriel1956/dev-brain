@@ -3,8 +3,8 @@ type: concept
 title: "AJAX"
 aliases: ['Asynchronous JavaScript and XML']
 date_created: 2026-10-14
-date_updated: 2026-11-16
-source_count: 3
+date_updated: 2026-12-02
+source_count: 7
 tags: [ajax, javascript, web, historia]
 skill: tech-mentor-frontend
 status: draft
@@ -18,8 +18,16 @@ Em [[wiki/sources/frontpush-javascript-assincrono-sincrono-vs-assincrono]], [[wi
 
 Em [[wiki/sources/frontpush-ajax-xmlhttprequest-open-send-readystate]], [[wiki/entities/nasser|Násser]] define AJAX como "Asynchronous JavaScript XML [...] o uso do objeto XML HTTP request" e mostra na prática: `new XMLHttpRequest()`, `open`/`send` contra a API do GitHub, `onreadystatechange` e `JSON.parse(responseText)`. Vende como alternativa ao "clássico do F5". O nome completo tem "and", e a técnica não é "simplesmente o JavaScript assíncrono". Ver [[wiki/concepts/xmlhttprequest]].
 
+## No JavaScript Ninja, semana 28 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], [[wiki/entities/fernando-daciuk|Fernando Daciuk]] abre a semana com o nome por extenso, "Asynchronous JavaScript and XML", e avisa que o XML ficou só no nome: a resposta "pode ser qualquer coisa" (texto, HTML, JSON). Serve para trazer dados "sem que você precise recarregar toda a tela", de preferência do mesmo domínio ou de outro servidor "que permita" ([[wiki/concepts/cors]]). Os vídeos seguintes cobrem o ciclo do [[wiki/concepts/xmlhttprequest|XHR]] ([[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]), a leitura da resposta ([[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]) e o `try/catch` para quando ela não é JSON ([[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]).
+
 ## Key sources
 
 - [[wiki/sources/historia-do-front-end-akita-ep4]]
 - [[wiki/sources/frontpush-javascript-assincrono-sincrono-vs-assincrono]]: FrontPUSH, JavaScript aula 12: AJAX como primeiro exemplo de assíncrono
 - [[wiki/sources/frontpush-ajax-xmlhttprequest-open-send-readystate]]: FrontPUSH, JavaScript aula 14: AJAX na prática com XHR
+- [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network
+- [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]: JavaScript Ninja, semana 28, vídeo 02: onreadystatechange, readyState 0 a 4 e status
+- [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]: JavaScript Ninja, semana 28, vídeo 03: isRequestOk, responseText com JSON.parse e responseXML
+- [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw e try/catch

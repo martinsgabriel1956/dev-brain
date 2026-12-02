@@ -3,8 +3,8 @@ type: concept
 title: "Exceção vs. Erro"
 aliases: ["erro vs exceção", "exception vs error", "erro de domínio", "exceção de sistema"]
 date_created: 2026-06-01
-date_updated: 2026-12-01
-source_count: 4
+date_updated: 2026-12-02
+source_count: 5
 tags: [fundamentos, backend, resiliencia, dominio, excecao, nodejs]
 skill: tech-mentor-backend
 status: draft
@@ -82,9 +82,14 @@ O cap. 10 de *A Philosophy of Software Design* ([[wiki/sources/filosofia-do-desi
 
 O livro também separa as duas categorias, com outras palavras: a exceção que aborta a requisição atual e segue para a próxima deve ser "claramente diferenciada das exceções que são fatais para todo o sistema" (10.7). E "mascarar" tem outro sentido lá: resolver a condição embaixo, como o TCP reenviando pacotes ([[wiki/concepts/mascaramento-de-excecoes]]). O "mascarar o problema" desta página, engolir a falha e seguir, é o que a 10.9 chama de ir longe demais.
 
+## No JavaScript Ninja, semana 28 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]], o vocabulário do JavaScript mistura os dois: a instrução `throw` lança uma exceção, e o valor lançado costuma ser um objeto `Error` (`SyntaxError`, `TypeError`...). A aula manda procurar "erros no MDN [...] vários tipos de exceções" ([[wiki/concepts/try-catch-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/let-it-crash-nodejs-asynclocalstorage]] — distinção central da estratégia; exemplos concretos de cada categoria
 - [[wiki/sources/design-by-contract-video]] — violação de pré-condição tratada como exceção/asserção ("remédio" do contrato)
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — cap. 8: exceção lançada por comodidade como complexidade empurrada para cima
 - [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — cap. 10: definição larga de exceção, exceção que aborta a requisição vs. fatal, e o outro sentido de "mascarar"
+- [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw e try/catch

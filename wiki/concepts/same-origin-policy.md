@@ -3,8 +3,8 @@ type: concept
 title: "Same-Origin Policy"
 aliases: ["same-origin policy", "sop", "política de mesma origem", "cross-origin read", "cross-origin write"]
 date_created: 2026-11-03
-date_updated: 2026-11-16
-source_count: 3
+date_updated: 2026-12-02
+source_count: 4
 tags: [same-origin-policy, navegador, seguranca, origem, cross-origin]
 skill: tech-mentor-security
 status: draft
@@ -40,8 +40,13 @@ Origem compara protocolo, domínio e porta. [[wiki/concepts/samesite-cookie|`Sam
 
 Em [[wiki/sources/nlw-1-diego-fernandes-dia-2-back-end-express-knex-sqlite-ecoleta]], o React em `localhost:3000` chamando a API em `localhost:3333` é uma origem diferente (outra porta), daí o CORS.
 
+## No JavaScript Ninja, semana 28 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], o Ajax serve para requisições "de preferência na mesma URI [...] no mesmo domínio que você está", ou "em outro servidor que permita". A permissão é o [[wiki/concepts/cors|CORS]] do servidor de destino.
+
 ## Key sources
 
 - [[wiki/sources/csrf-cross-site-request-forgery]] — os três cenários e por que CSRF não quebra a política
 - [[wiki/sources/browser-security]] — a política como base da segurança do navegador (scheme + host + port)
 - [[wiki/sources/nlw-1-diego-fernandes-dia-2-back-end-express-knex-sqlite-ecoleta]]: porta diferente = origem diferente
+- [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network

@@ -3,8 +3,8 @@ type: concept
 title: "JSON (JavaScript Object Notation)"
 aliases: ["JSON", "JavaScript Object Notation", "res.json()", "JSON.stringify", "JSON.parse"]
 date_created: 2026-11-16
-date_updated: 2026-11-27
-source_count: 21
+date_updated: 2026-12-02
+source_count: 23
 tags: [json, javascript, api, formato-de-dados]
 skill: tech-mentor-frontend
 status: stub
@@ -78,6 +78,10 @@ Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], o `JSON.par
 
 Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], [[wiki/entities/fernando-daciuk|Fernando Daciuk]] apresenta o JSON como "a notação de objeto JavaScript": `JSON.stringify(obj)` cria "uma string [...] no padrão JSON" sem mudar o objeto, e `JSON.parse` volta para objeto. Promete os tipos que ele "não parseia" para depois. `[external]` Verificado no Node 22: `undefined` e funções somem, `NaN`/`Infinity` viram `null`, `Date` vira string, ciclo e `BigInt` dão `TypeError`, propriedades herdadas não entram; `JSON.parse(JSON.stringify(x))` é cópia profunda com essas perdas.
 
+## No JavaScript Ninja, semana 28 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]], `ajax.responseText.message` dá `undefined` porque a resposta é string; `JSON.parse(ajax.responseText)` resolve. "Eu preciso utilizar aspas, aspas duplas aqui. Por padrão, esse é o formato do JSON." Em [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]], `JSON.parse` num XML lança `SyntaxError` ("Unexpected token '<'" no Node 22), e um `try/catch` devolve o texto cru quando não é JSON ([[wiki/concepts/try-catch-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-2-media-queries-formulario-javascript-ecoleta]]: JSON x objeto JavaScript, resposta do IBGE
@@ -101,3 +105,5 @@ Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], 
 - [[wiki/sources/frontpush-spa-metodos-tradicional-vs-spa-json-api-multiplos-clientes]]: FrontPUSH, React aula 04: "o JSON todos entendem": só a informação, ~5 KB, para web, iOS e Android
 - [[wiki/sources/frontpush-spa-componentes-estrutura-app-js-componentizacao]]: FrontPUSH, React aula 05: "JSON com API fornecendo múltiplos clientes" como base da SPA
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: stringify e parse; o que o JSON perde
+- [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]: JavaScript Ninja, semana 28, vídeo 03: isRequestOk, responseText com JSON.parse e responseXML
+- [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw e try/catch

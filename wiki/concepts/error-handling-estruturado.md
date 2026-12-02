@@ -4,7 +4,7 @@ title: "Error Handling Estruturado"
 aliases: ["tratamento de erros", "error handler global", "classes de erro"]
 date_created: 2026-04-25
 date_updated: 2026-12-02
-source_count: 5
+source_count: 6
 tags: [error-handling, backend, http, portfolio, clean-code]
 skill: tech-mentor-leadership
 status: stable
@@ -97,6 +97,10 @@ O handler global é a técnica que o cap. 10 de *A Philosophy of Software Design
 
 Para iniciantes, [[wiki/entities/matheus-leandro-ferreira]] resume tratamento de erros em try-catch (Java), bibliotecas nativas e o hábito de perguntar o que pode dar errado em cada método. Para ele, antecipar erros é "sinal de maturidade como desenvolvedor".
 
+## No JavaScript Ninja, semana 28 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]], o básico no navegador ES5: `throw new Error('...')` e `try/catch` em volta do `JSON.parse` para não deixar o erro "parar a execução do código do usuário". O `catch` troca qualquer exceção pelo texto cru, sem olhar o tipo ([[wiki/concepts/try-catch-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/diferenciais-portfolio-backend-junior]]
@@ -104,3 +108,4 @@ Para iniciantes, [[wiki/entities/matheus-leandro-ferreira]] resume tratamento de
 - [[wiki/sources/nlw-2-diego-fernandes-dia-2-api-rest-node-express-knex-proffy]]: NLW #2, Diego, dia 2: try/catch só no create
 - [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — 10.7: handler global como agregação de exceções; mensagem dentro da exceção, superclasse comum
 - [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: try-catch e pensamento inverso para iniciantes
+- [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw e try/catch

@@ -4,7 +4,7 @@ title: "JavaScript assíncrono"
 aliases: ["JS assíncrono", "assincronia em JavaScript", "síncrono vs assíncrono", "código não bloqueante"]
 date_created: 2026-11-16
 date_updated: 2026-12-02
-source_count: 8
+source_count: 9
 tags: [javascript, assincrono, sincrono, event-loop, callback, promise, async-await, nao-bloqueante, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -58,6 +58,10 @@ Em [[wiki/sources/javascript-ninja-settimeout]], o `setTimeout` é a primeira fo
 
 Em [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]], 20 voltas de um `setTimeout` recursivo não travam a página ("eu consigo selecionar meu parágrafo"), "porque é um evento assíncrona". O callback do timer é uma task agendada, não um evento do DOM, mas o efeito é o mesmo: a thread fica livre entre as voltas.
 
+## No JavaScript Ninja, semana 28 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], o "A" do Ajax: assíncrono é não deixar "uma operação que demanda muito consumo de recurso bloquear" e "manter a tela principal liberada para o usuário", como eventos e `setTimeout`. A aula fala em "tela secundária"; o JavaScript da página tem uma thread só, e quem espera a rede é o navegador ([[wiki/concepts/xmlhttprequest]]).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-javascript-assincrono-sincrono-vs-assincrono]]: FrontPUSH, JavaScript aula 12: síncrono × assíncrono e as ferramentas que vêm
@@ -68,3 +72,4 @@ Em [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]], 20 voltas de um 
 - [[wiki/sources/javascript-ninja-settimeout]]: JavaScript Ninja, semana 21, vídeo 02: setTimeout como evento assíncrono criado à mão
 - [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]]: JavaScript Ninja, semana 21, vídeo 03: timers não travam a página entre as voltas
 - [[wiki/sources/javascript-ninja-debug-parte-4]]: JavaScript Ninja, semana 23, vídeo 04: for síncrono trava a página; console.time mede
+- [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network

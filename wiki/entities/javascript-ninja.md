@@ -4,7 +4,7 @@ title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
 date_updated: 2026-12-02
-source_count: 85
+source_count: 89
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -195,6 +195,15 @@ Numeração inferida: vem depois do vídeo 06 da semana 26, que lançou o desafi
 - [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]] (vídeo 01): script no `head` quebra (`document.body` é `null`); [[wiki/concepts/domcontentloaded-e-load|DOMContentLoaded]] no `document` e `load` no `window`, demo com imagem grande; `doc` passado ao IIFE; script no fim do `body` como boa prática. O bloqueio é do parser de HTML, não do HTTP 1.1.
 - [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]] (vídeo 02): `arr2 = arr` é referência; cópia com `map`, `slice()` e `Array.prototype.slice.call(nodeList)`; [[wiki/concepts/object-prototype-tostring-javascript|Object.prototype.toString.call]] para o tipo real e funções `isArray`/`isFunction`/`isObject`/`isNumber`. Desde o ES2015 o rótulo é forjável; `Array.isArray` e `Array.from` são os equivalentes atuais.
 
+## Semana 28
+
+Numeração pelo desafio lançado no vídeo 04 ("o desafio da semana 28 já está lançado"). Semana de [[wiki/concepts/ajax|Ajax]] com [[wiki/concepts/xmlhttprequest|XHR]].
+
+- [[wiki/sources/javascript-ninja-introducao-ao-ajax]] (vídeo 01): Asynchronous JavaScript and XML; os três passos (`new`, `open`, `send`); a aba Network com `document`, `script` e `xhr`; status 200 e 404. GET/POST chamados de "protocolo".
+- [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]] (vídeo 02): `onreadystatechange` (três chamadas: 2, 3, 4), `readyState` de 0 a 4, headers na aba Net, `ajax.status`. O 4 é chamado de "sucesso", mas um 404 também chega lá.
+- [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]] (vídeo 03): `isRequestOk()`; `responseText` + `JSON.parse` com `data.json`; `responseXML` (só com XML; senão `null`).
+- [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]] (vídeo 04): `SyntaxError` do `JSON.parse`, `throw new Error`, [[wiki/concepts/try-catch-javascript|try/catch]] como fallback para o texto cru; anúncio das duas últimas aulas (modularização, design patterns, testes).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -283,3 +292,7 @@ Numeração inferida: vem depois do vídeo 06 da semana 26, que lançou o desafi
 - [[wiki/sources/javascript-ninja-dom-atributos]]: JavaScript Ninja, semana 26, vídeo 06: className, getAttribute, setAttribute, parseFloat/parseInt
 - [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]]: JavaScript Ninja, semana 27, vídeo 01: DOMContentLoaded e load
 - [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: copiar arrays; toString.call
+- [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network
+- [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]: JavaScript Ninja, semana 28, vídeo 02: onreadystatechange, readyState 0 a 4 e status
+- [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]: JavaScript Ninja, semana 28, vídeo 03: isRequestOk, responseText com JSON.parse e responseXML
+- [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw e try/catch

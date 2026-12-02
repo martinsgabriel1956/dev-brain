@@ -3,8 +3,8 @@ type: concept
 title: "Headers HTTP"
 aliases: ["http headers", "cabeçalhos http", "authorization header", "content-type"]
 date_created: 2026-09-30
-date_updated: 2026-11-16
-source_count: 6
+date_updated: 2026-12-02
+source_count: 7
 tags: [http, headers, api, metadados]
 skill: tech-mentor-networking
 status: stub
@@ -45,6 +45,10 @@ Em [[wiki/sources/frontpush-api-e-protocolo-http-metodos-get-post-put-delete]], 
 
 Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], o console mostra "o cache control, ou seja, meio que são as configurações de metadata". No Axios ele está em `response.headers` (cabeçalhos da resposta), não no `config` da requisição.
 
+## No JavaScript Ninja, semana 28 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]], o `readyState` 2 é "os headers foram recebidos [...] a primeira coisa que é recebida". Na aba Net: `Content-Type: text/html` na raiz, `application/javascript` e `Content-Length: 316` no `main.js`, data, última modificação e servidor. `[external]` Pelo código, `getResponseHeader()`/`getAllResponseHeaders()` a partir do estado 2; `text/javascript` é o tipo recomendado desde a RFC 9239.
+
 ## Key sources
 - [[wiki/sources/requisicao-http-anatomia-metodos-headers-body-status-code-middleware]] — headers como frases da conversa
 - [[wiki/sources/jstack-http-e-apis-rest]]: case-insensitive, Authorization Bearer, X-Org-ID (prefixo X- desaconselhado pela RFC 6648)
@@ -52,3 +56,4 @@ Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], o console m
 - [[wiki/sources/jstack-criando-o-servidor-http]]: headers no writeHead; text/html sem charset
 - [[wiki/sources/frontpush-api-e-protocolo-http-metodos-get-post-put-delete]]: FrontPUSH, JavaScript aula 13: HEAD e cabeçalhos como metadados
 - [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]]: FrontPUSH, JavaScript aula 16: cache-control em response.headers
+- [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]: JavaScript Ninja, semana 28, vídeo 02: onreadystatechange, readyState 0 a 4 e status
