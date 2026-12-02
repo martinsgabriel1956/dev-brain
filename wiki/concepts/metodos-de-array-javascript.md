@@ -3,8 +3,8 @@ type: concept
 title: "Métodos de array em JavaScript (forEach, map, filter, reduce...)"
 aliases: ["forEach", "map", "filter", "reduce", "find", "some", "every", "métodos de array", "array methods", "pop", "push"]
 date_created: 2026-11-16
-date_updated: 2026-12-01
-source_count: 19
+date_updated: 2026-12-02
+source_count: 20
 tags: [javascript, array, foreach, map, filter, reduce, callback, imutabilidade]
 skill: lang-dynamic
 status: stub
@@ -114,6 +114,10 @@ Em [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]], o `split` (mé
 
 Em [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]], a HTMLCollection não tem métodos de array; usá-los nela fica para "mais pra frente". `[external]` `Array.from(colecao).map(e => e.tagName)` funciona (verificado no navegador); a NodeList do `querySelectorAll` já traz `forEach` ([[wiki/concepts/htmlcollection-e-nodelist]]).
 
+## No JavaScript Ninja, semana 22, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-array-like-e-editorconfig]], dois detalhes: o segundo argumento de `forEach`/`map`/`filter` é o `this` do callback, e os métodos são genéricos o bastante para rodar sobre [[wiki/concepts/array-like-javascript|array-likes]] com `Array.prototype.forEach.call(arguments, ...)` e `reduce.call`.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-arrays-e-iteracoes-foreach-map-javascript]]: FrontPUSH, JavaScript aula 07: forEach, map e a diferença entre os dois
@@ -135,3 +139,4 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]], a HTMLCollecti
 - [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: JavaScript Ninja, semana 16, vídeo 05: métodos encadeados
 - [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]]: JavaScript Ninja, semana 19, vídeo 02: split com regex gera o array
 - [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: métodos de array em HTMLCollection exigem conversão
+- [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: JavaScript Ninja, semana 22, vídeo 04: thisArg e métodos emprestados com call
