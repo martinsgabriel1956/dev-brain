@@ -4,7 +4,7 @@ title: "Comentários Como Ferramenta de Design"
 aliases: ["write the comments first", "escrever comentários primeiro", "comments as design tool", "interface comment", "implementation comment"]
 date_created: 2026-07-29
 date_updated: 2026-12-02
-source_count: 7
+source_count: 8
 tags: [comentarios, documentacao, design, ousterhout, clean-code, abstracao]
 skill: tech-mentor-backend
 status: draft
@@ -79,6 +79,10 @@ A 3.2 lista "escrever uma boa documentação" entre os investimentos proativos d
 
 [[wiki/entities/matheus-leandro-ferreira]] lista não comentar como o terceiro erro mais comum do iniciante: "comentários não são enfeites"; depois de uma semana você não sabe mais o que aquele `if` fazia. A receita: comentar enquanto desenvolve, dizendo de forma objetiva o que o bloco faz, sem exagero. O caso que ele conta, um código de 2014 sem comentário nenhum que precisou manter, é o argumento de Ousterhout sobre o custo de reconstruir intenção.
 
+## Cap. 13 em primeira mão (2026-12-02)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] traz o texto do cap. 13. Confirma a lista do TL;DR acima: unidades (13.3), pré-condições e efeitos colaterais (13.5) são exemplos do cap. 13, não do 12. Acrescenta: (1) **quatro categorias** de comentário: interface, membro de estrutura de dados, implementação e entre módulos ([[wiki/concepts/documentacao-intermodular]]); as duas primeiras são as importantes, e toda classe, variável de classe e método deve ter comentário (13.1). (2) **Nível de detalhe diferente do código**: abaixo dele, o comentário dá precisão (unidade, limites inclusivos ou exclusivos, nulo, quem libera o recurso, invariantes; 13.3); acima, dá intuição (o propósito de um bloco; 13.4). No mesmo nível, repete o código. (3) Usar no comentário palavras diferentes das do nome (13.2). (4) Documentar variáveis com substantivos, não verbos: o que representam, não como são manipuladas (13.3). Correção de atribuição: o `designNotes` da seção de manutenção abaixo é da 13.7, não do cap. 16.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — Caps. 12, 13 e 15 (as quatro desculpas, interface vs. implementação, escrever comentários primeiro, discordância com Clean Code)
@@ -88,3 +92,4 @@ A 3.2 lista "escrever uma boa documentação" entre os investimentos proativos d
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: 3.2, documentação como investimento proativo
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — texto do cap. 12: as quatro desculpas, comentários e abstração, custo de ~10% (corrige ~5%), resposta a *Clean Code*
 - [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: não comentar como erro de iniciante; caso do código de 2014
+- [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — texto do cap. 13: quatro categorias, precisão × intuição, `IndexLookup`, `designNotes` (13.7)

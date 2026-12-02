@@ -3,8 +3,8 @@ type: entity
 title: "John Ousterhout"
 aliases: ["ousterhout", "philosophy of software design"]
 date_created: 2026-07-09
-date_updated: 2026-12-01
-source_count: 17
+date_updated: 2026-12-02
+source_count: 18
 tags: [autor, complexidade, arquitetura, deep-modules, professor]
 skill: tech-mentor-backend
 status: draft
@@ -84,6 +84,10 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 
 [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] abre o bloco de documentação (caps. 12 a 16). Ousterhout rebate as quatro desculpas para não comentar, diz que sem comentários não há abstração, estima o custo em ~10% do tempo e responde a *Clean Code*: "Comentários bem escritos não são falhas". Ver [[wiki/concepts/comentarios-como-ferramenta-de-design]].
 
+## Cap. 13: comentários descrevem o que não é óbvio (2026-12-02)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] traz o "como" depois do "por quê" do cap. 12: comentários num nível de detalhe diferente do código (precisão ou intuição), interface separada de implementação (`IndexLookup`, `isReady`, `Buffer::copy`) e decisões entre módulos documentadas no `enum Status` ou num arquivo `designNotes` do RAMCloud ([[wiki/concepts/documentacao-intermodular]]).
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -103,3 +107,4 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 - [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — texto do cap. 10, quatro técnicas contra exceções, o `unset` do Tcl e o RAMCloud
 - [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] — texto do cap. 11, projetar duas vezes, a classe de texto em três interfaces e o aparte sobre pessoas inteligentes
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — texto do cap. 12, as quatro desculpas e a resposta a *Clean Code*
+- [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — texto do cap. 13, como escrever comentários e o `designNotes` do RAMCloud

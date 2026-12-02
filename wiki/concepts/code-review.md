@@ -3,8 +3,8 @@ type: concept
 title: "Code Review"
 aliases: ["revisão de código", "pull request review", "PR review"]
 date_created: 2026-07-03
-date_updated: 2026-12-01
-source_count: 27
+date_updated: 2026-12-02
+source_count: 28
 tags: [code-review, qualidade, carreira, júnior, mentoria, grill-me, babysitting-de-agentes, quality-gate, under-engineering]
 skill: tech-mentor-leadership
 status: draft
@@ -147,6 +147,10 @@ O cap. 2.1 de Ousterhout dá a razão de fundo para revisar código: "a complexi
 
 [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] (12.3) responde à desculpa "comentários ficam desatualizados" apontando a revisão de código como "um excelente mecanismo para detectar e corrigir comentários obsoletos", ao lado de manter a documentação perto do código e sem duplicação (cap. 16).
 
+## Se o revisor diz que não está óbvio, não está (cap. 13)
+
+A 13.8 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] aplica a regra do cap. 2.1 aos comentários: "óbvio" se julga do ponto de vista de quem lê o código pela primeira vez. "Se um leitor acha que não está óbvio, então não está óbvio." Em vez de discutir com o revisor, entender o que confundiu e melhorar o comentário ou o código.
+
 ## Key Sources
 
 
@@ -180,3 +184,4 @@ O cap. 2.1 de Ousterhout dá a razão de fundo para revisar código: "a complexi
 
 - [[wiki/sources/anthropic-code-review-por-agentes-sete-camadas]] descreve o pipeline em sete camadas da Anthropic para ~30 mil mudanças/dia: a pergunta passa de "alguém leu?" para "o que pode dar errado e qual checagem pega melhor?", com revisor agente de contexto limpo, consenso multiagente e humanos dimensionados por classificador. Ver [[wiki/concepts/revisao-em-camadas-queijo-suico]], [[wiki/concepts/consenso-multiagente-em-code-review]], [[wiki/concepts/classificador-de-risco-de-revisao-humana]] e [[wiki/concepts/review-md]]; limites em [[wiki/concepts/limites-empiricos-de-revisao-por-ia]].
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.3: revisão de código para pegar comentários obsoletos
+- [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.8: o revisor decide o que é óbvio

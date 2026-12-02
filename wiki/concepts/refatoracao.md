@@ -3,8 +3,8 @@ type: concept
 title: "Refatoração"
 aliases: ["refactoring", "refatorar"]
 date_created: 2026-07-15
-date_updated: 2026-11-25
-source_count: 18
+date_updated: 2026-12-02
+source_count: 19
 tags: [refactoring, clean-code, craftsmanship, design-de-software, tech-debt]
 skill: tech-mentor-backend
 status: draft
@@ -131,6 +131,10 @@ Em [[wiki/sources/nlw-2-dia-4-back-end-node-express-nunjucks-proffy]], a estrutu
 
 Em [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]], o `server.js` encolhe: dados fake vão para `fake-data.js`, as listas e a conversão de horas para `utils/format.js` e as rotas para `pages.js`. Mayk vai "bem devagar" por um feedback de que estava rápido, e confere que o erro esperado ("proffys is not defined") é o único.
 
+## `designNotes` vem do cap. 13 (2026-12-02)
+
+O `designNotes` citado acima entre as regras do cap. 16 está no texto da 13.7 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]], com o exemplo dos zumbis do RAMCloud e o do `enum Status`. Não se sabe ainda se o cap. 16 o retoma. Ver [[wiki/concepts/documentacao-intermodular]].
+
 ## Key Sources
 
 - [[wiki/sources/arquitetura-de-sacrificio]] — substituir *módulos individuais* (com boas fronteiras) é a alternativa incremental ao descarte total do sistema
@@ -154,3 +158,4 @@ Em [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]], o `server.js` enco
 ## Key sources (adição 2026-10-07)
 
 - [[wiki/sources/como-trabalhar-com-projeto-caotico-sem-surtar-andre-casciotti]] — refatorar sustenta a melhoria contínua: entregar "mais ou menos" agora com segurança de melhorar depois ([[wiki/concepts/melhor-possivel-com-o-tempo-disponivel]])
+- [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.7: origem do `designNotes`

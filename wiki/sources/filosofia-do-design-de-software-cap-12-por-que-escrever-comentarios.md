@@ -3,7 +3,7 @@ type: source
 title: "A Filosofia do Design de Software — Cap. 12: Por Que Escrever Comentários? As Quatro Desculpas"
 aliases: ["philosophy of software design cap 12", "ousterhout capítulo 12", "why write comments", "as quatro desculpas", "por que escrever comentários"]
 date_created: 2026-12-01
-date_updated: 2026-12-01
+date_updated: 2026-12-02
 source_file: /home/gabriel-martins/Documentos/dev-brain/raw/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios.md
 source_url: ""
 author: "John Ousterhout (tradução do usuário)"
@@ -17,7 +17,7 @@ status: stable
 
 ## TL;DR
 
-Tradução do usuário do capítulo 12 de *A Philosophy of Software Design*, de [[wiki/entities/john-ousterhout]], o primeiro dos capítulos sobre documentação (12 a 16). A tese: comentários são parte do design, não um acessório. Sem eles não há abstração, porque a declaração de um método não diz o bastante para quem chama. O capítulo rebate as quatro desculpas para não comentar: "código bom é autodocumentado" (12.1), "não tenho tempo" (12.2, custo de no máximo ~10% do tempo), "comentários ficam desatualizados" (12.3) e "todos os comentários que vi são inúteis" (12.4, a única com mérito). A 12.5 liga a documentação aos sintomas do cap. 2: ela reduz a carga cognitiva e as incógnitas desconhecidas, não a amplificação de mudanças. A 12.6 cita *Clean Code* ("comentários são sempre falhas") e responde que essa visão incentiva uma atitude ruim. Corrige um número da wiki: o custo é ~10%, não ~5% ([[wiki/concepts/comentarios-como-ferramenta-de-design]]). Continua o cap. 11 ([[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]]).
+Tradução do usuário do capítulo 12 de *A Philosophy of Software Design*, de [[wiki/entities/john-ousterhout]], o primeiro dos capítulos sobre documentação (12 a 16). A tese: comentários são parte do design, não um acessório. Sem eles não há abstração, porque a declaração de um método não diz o bastante para quem chama. O capítulo rebate as quatro desculpas para não comentar: "código bom é autodocumentado" (12.1), "não tenho tempo" (12.2, custo de no máximo ~10% do tempo), "comentários ficam desatualizados" (12.3) e "todos os comentários que vi são inúteis" (12.4, a única com mérito). A 12.5 liga a documentação aos sintomas do cap. 2: ela reduz a carga cognitiva e as incógnitas desconhecidas, não a amplificação de mudanças. A 12.6 cita *Clean Code* ("comentários são sempre falhas") e responde que essa visão incentiva uma atitude ruim. Corrige um número da wiki: o custo é ~10%, não ~5% ([[wiki/concepts/comentarios-como-ferramenta-de-design]]). Continua o cap. 11 ([[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]]). O cap. 13, sobre como escrever bons comentários, está em [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]].
 
 ## Key Claims
 
