@@ -3,8 +3,8 @@ type: concept
 title: "Programação Funcional"
 aliases: ["functional programming", "FP", "paradigma funcional"]
 date_created: 2026-05-31
-date_updated: 2026-11-30
-source_count: 13
+date_updated: 2026-12-02
+source_count: 15
 tags: [programacao-funcional, imutabilidade, efeitos-colaterais, clojure, scala, paradigma]
 skill: tech-mentor-backend
 status: stable
@@ -118,6 +118,10 @@ Em [[wiki/sources/javascript-ninja-escopo-de-funcoes]], o curso promete "bastant
 
 Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], `reduce` fecha o trio `map`/`filter`/`reduce`: reduz o array "a um único item" sem alterá-lo, e `reduceRight` faz a mesma dobra da direita para a esquerda.
 
+## Disciplina sobre a atribuição (Martin)
+
+Para [[wiki/entities/uncle-bob]], a funcional é o paradigma que tira a atribuição: o valor de um símbolo não muda ([[wiki/concepts/imutabilidade]]). Na arquitetura, ela disciplina onde ficam os dados e como são acessados ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]; [[wiki/concepts/paradigmas-de-programacao]]).
+
 ## Key sources (adição 2026-10-06)
 
 - [[wiki/sources/estado-global-stateless-side-effects-reprodutibilidade-galego]] — o vídeo cita a tração de FP (funções autocontidas, sem side effects) e traços de FP em Python/TypeScript; ver [[wiki/concepts/dependencia-externa-oculta]].
@@ -132,3 +136,5 @@ Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], `reduce` fecha
 - [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: forEach "mais funcional"; every como predicado
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: map, filter e encadeamento
 - [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: reduce e reduceRight
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-5-breve-historia-da-computacao]]: cálculo lambda (1936) e Lisp (1958): o primeiro paradigma a nascer, o último a ser adotado
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]: disciplina sobre a atribuição; gerencia onde ficam e como se acessam os dados

@@ -1,0 +1,23 @@
+---
+type: concept
+title: "Arquitetura de plugins"
+aliases: ["plugin architecture", "arquitetura de plug-ins", "plugar e desplugar", "detalhes como plugins"]
+date_created: 2026-12-02
+date_updated: 2026-12-02
+source_count: 1
+tags: [arquitetura-de-software, clean-architecture, polimorfismo, dependency-inversion, acoplamento, uncle-bob]
+skill: tech-mentor-backend
+status: stub
+---
+
+# Arquitetura de plugins
+
+Organização em que o núcleo (as políticas de alto nível) define interfaces e os detalhes (dispositivos, UI, banco) as implementam, podendo ser trocados sem mexer no núcleo.
+
+Exemplo de [[wiki/entities/uncle-bob]] (cap. 5 de *Clean Architecture*): o programa `copy` do UNIX lê com `getchar` e escreve com `putchar`, sem saber qual dispositivo está por trás. Trocar a entrada por reconhecimento de escrita à mão e a saída por sintetizador de voz não muda uma linha do `copy`: os drivers são plugins ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]; [[wiki/concepts/unix]]).
+
+O mecanismo é o [[wiki/concepts/polimorfismo]] usado para a [[wiki/concepts/dependency-inversion-principle|inversão de dependência]]: o fluxo de controle vai do núcleo ao detalhe, mas a dependência de código-fonte vai do detalhe ao núcleo. Levado ao sistema inteiro, UI e banco viram plugins das regras de negócio, com desenvolvimento e deploy independentes. É a forma da [[wiki/concepts/clean-architecture]] e de [[wiki/concepts/ports-adapters]].
+
+## Key Sources
+
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: `copy`, STDIN/STDOUT e a inversão que torna UI e banco plugins

@@ -4,7 +4,7 @@ title: "Sintomas de Complexidade (Ousterhout)"
 aliases: ["change amplification", "amplificação de mudanças", "cognitive load burden", "unknown unknowns", "incógnitas desconhecidas", "sintomas de complexidade de software", "sistema óbvio"]
 date_created: 2026-09-08
 date_updated: 2026-12-01
-source_count: 5
+source_count: 6
 tags: [complexidade, design, ousterhout, arquitetura, deteccao]
 skill: tech-mentor-backend
 status: draft
@@ -66,3 +66,4 @@ A 12.5 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-c
 - [[wiki/sources/filosofia-do-design-de-software-cap-04-modulos-devem-ser-profundos]] — interface claramente especificada contra incógnitas desconhecidas (4.2)
 - [[wiki/sources/filosofia-do-design-de-software-cap-05-ocultacao-de-informacao-e-vazamento]]: ocultamento reduz carga cognitiva e amplificação; vazamento oculto gera incógnita desconhecida
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.5: documentação reduz carga cognitiva e incógnitas desconhecidas
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]] — taxonomia vizinha de Martin (rigidez, fragilidade, imobilidade, viscosidade); ver [[wiki/concepts/sintomas-de-design-podre]]

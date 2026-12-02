@@ -3,8 +3,8 @@ type: concept
 title: "Low Level Design (LLD)"
 aliases: ["LLD", "Low-Level Design"]
 date_created: 2026-05-17
-date_updated: 2026-05-17
-source_count: 1
+date_updated: 2026-12-01
+source_count: 2
 tags: [system-design, arquitetura, lld, documentacao]
 skill: tech-mentor-system-design
 status: stable
@@ -40,6 +40,7 @@ Alto — diverge do código com o tempo. Requer disciplina para manter atualizad
 ## Key Sources
 
 - [[wiki/sources/low-level-design]]
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-2-o-que-e-arquitetura-de-software]] — contraponto: para Martin, detalhes de baixo nível (a tomada na planta da casa) também são arquitetura
 
 ## Conceitos Relacionados
 

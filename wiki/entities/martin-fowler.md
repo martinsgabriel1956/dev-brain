@@ -3,8 +3,8 @@ type: entity
 title: "Martin Fowler"
 aliases: ["Fowler", "martinfowler.com"]
 date_created: 2026-07-07
-date_updated: 2026-10-06
-source_count: 37
+date_updated: 2026-12-02
+source_count: 38
 tags: [thoughtworks, autor, testes, arquitetura, tech-debt, refactoring, agile]
 skill: tech-mentor-testing
 status: stable
@@ -151,3 +151,4 @@ Em [[wiki/sources/agilidade-manifesto-agil-fabio-akita]], citado como um dos 17 
 ## Key sources (adição 2026-10-06)
 
 - [[wiki/sources/introducao-arquitetura-de-software-conceitos-decisoes-kiper-academy]] — citado: arquitetura como o entendimento compartilhado dos desenvolvedores especialistas; decisões variam com a escala do contexto.
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-8-dubles-de-teste]]: "Mocks Aren't Stubs" lido em aula: exemplo do armazém, verificação de estado × comportamento

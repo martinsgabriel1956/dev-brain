@@ -3,8 +3,8 @@ type: concept
 title: "Encapsulamento"
 aliases: ["encapsulamento", "encapsulation", "information hiding"]
 date_created: 2026-08-10
-date_updated: 2026-11-26
-source_count: 8
+date_updated: 2026-12-02
+source_count: 9
 tags: [encapsulamento, separation-of-concerns, arquitetura, modularidade, backend, oop, invariante]
 skill: tech-mentor-backend
 status: draft
@@ -47,6 +47,10 @@ A nota da 5.1 de [[wiki/sources/filosofia-do-design-de-software-cap-05-ocultacao
 
 Em [[wiki/sources/javascript-ninja-iife]], a IIFE "fecha um escopo local": o que está dentro não é visível fora. `[external]` Na era ES5, a IIFE que devolve um objeto (*module pattern*) era a forma de ter estado privado em JavaScript, antes de módulos ES e campos `#privados` ([[wiki/concepts/iife]]).
 
+## Encapsulamento não é exclusivo da OO (Martin)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]], o exemplo de `point.h`: o header declara `struct Point`, `makePoint` e `distance`, e só o `.c` conhece `x` e `y`. O C++ precisou expor as variáveis-membro no header (o compilador precisa do tamanho da instância) e criou `private`/`protected`/`public` como remendo; JavaScript, Python e Lua quase não impõem encapsulamento. O argumento é sobre exclusividade da OO, não sobre o valor de encapsular.
+
 ## Key sources
 
 - [[wiki/sources/monolito-modular-transicao-mvp-empresa-madura]] — encapsulamento como isolamento de módulos via contratos
@@ -57,3 +61,4 @@ Em [[wiki/sources/javascript-ninja-iife]], a IIFE "fecha um escopo local": o que
 - [[wiki/sources/frontpush-spa-componentes-estrutura-app-js-componentizacao]]: FrontPUSH, React aula 05: componente encapsulado; o CSS importado no React é global por padrão
 - [[wiki/sources/filosofia-do-design-de-software-cap-05-ocultacao-de-informacao-e-vazamento]]: `private` ≠ ocultamento; getters e setters expõem a variável como se fosse pública
 - [[wiki/sources/javascript-ninja-iife]]: JavaScript Ninja, semana 9, vídeo 03: IIFE como escopo privado (module pattern)
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: encapsulamento perfeito em C (point.h); C++ o piorou; Martin dá zero ponto à OO

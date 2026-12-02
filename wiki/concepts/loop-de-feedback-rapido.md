@@ -3,8 +3,8 @@ type: concept
 title: "Loop de Feedback Rápido"
 aliases: ["10.000 feedbacks", "fast feedback loop", "iteração rápida"]
 date_created: 2026-09-14
-date_updated: 2026-11-25
-source_count: 2
+date_updated: 2026-12-01
+source_count: 3
 tags: [carreira, feedback, aprendizado, mentalidade, iteracao]
 skill: tech-mentor-leadership
 status: draft
@@ -57,3 +57,4 @@ A fonte propõe substituir "10.000 horas de prática" por **"10.000 feedbacks"**
 
 - [[wiki/sources/6-conselhos-carreira-programador-10-anos-experiencia]]
 - [[wiki/sources/agile-is-dead-long-live-agility-dave-thomas]] — o loop como núcleo da agilidade
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]] — viscosidade de ambiente (Martin): compilação e testes lentos empurram para atalhos

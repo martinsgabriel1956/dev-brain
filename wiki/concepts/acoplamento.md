@@ -3,8 +3,8 @@ type: concept
 title: "Acoplamento"
 aliases: ["coupling", "baixo acoplamento", "alto acoplamento"]
 date_created: 2026-04-25
-date_updated: 2026-11-27
-source_count: 22
+date_updated: 2026-12-01
+source_count: 23
 tags: [acoplamento, software-design, clean-code, arquitetura, under-engineering]
 skill: tech-mentor-backend
 status: stable
@@ -126,6 +126,10 @@ Ver [[wiki/concepts/monolito-distribuido]]: dependências externas síncronas ac
 
 [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]]: um [[wiki/concepts/metodo-de-repasse]] amarra duas classes pela assinatura (se `TextArea.insertString` muda, `TextDocument.insertString` muda junto) sem acrescentar nada. A variável de passagem faz o mesmo com cada método intermediário da cadeia, que passa a conhecer um dado que não usa ([[wiki/concepts/objeto-de-contexto]]).
 
+## Os quatro sintomas de design podre (Martin)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]], rigidez, fragilidade e imobilidade são apresentadas como efeitos do acoplamento alto: a mudança se propaga em cascata, quebra módulos distantes e impede extrair uma parte para reusar. Ver [[wiki/concepts/sintomas-de-design-podre]].
+
 ## Key sources
 
 - [[wiki/sources/medindo-e-entendendo-acoplamento-matheus-castiglioni]] — taxonomia (6 tipos + 2 categorias) e as métricas de Uncle Bob (aferente/eferente, abstração A, instabilidade I, distância D, zonas de dor/inutilidade)
@@ -143,6 +147,7 @@ Ver [[wiki/concepts/monolito-distribuido]]: dependências externas síncronas ac
 - [[wiki/sources/comunicacao-assincrona-arquiteturas-distribuidas-bernardo-lobato]] — acoplamento forte na síncrona vs. fraco na assíncrona (exemplo de autenticação)
 - [[wiki/sources/vertical-slice-organizar-codigo-por-funcionalidade-bernardo-lobato]] — autoacoplamento via domínio centralizado compartilhado e acoplamento entre slices; ver [[wiki/concepts/dominio-centralizado-vs-modelo-por-slice]] e [[wiki/concepts/acoplamento-entre-slices]]
 - [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]] — dependência como causa de complexidade; reduzir e tornar óbvia
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]] — rigidez, fragilidade e imobilidade como efeitos do acoplamento
 
 ## Key sources (adição 2026-10-05)
 

@@ -3,8 +3,8 @@ type: concept
 title: "Test Doubles"
 aliases: ["dublê de teste", "mock stub fake spy", "xunit test patterns"]
 date_created: 2026-04-22
-date_updated: 2026-11-16
-source_count: 34
+date_updated: 2026-12-02
+source_count: 35
 tags: [testes, test-doubles, mock, stub, fake, spy, dummy]
 skill: tech-mentor-testing
 status: stable
@@ -159,3 +159,4 @@ Em [[wiki/sources/jstack-criando-a-primeira-rota-da-api]], "mocks" nomeia a past
 ## Key sources (adição 2026-10-05)
 
 - [[wiki/sources/tres-tipos-de-acoplamento-que-impedem-teste-unitario-andre-casciotti]] — Exemplo do reflexo errado de mockar o detalhe interno (`IMongoCollection`) em vez de injetar a abstração do repositório ([[wiki/concepts/acoplamento-que-impede-teste-unitario]]); premissa em [[wiki/concepts/teste-unitario-sem-io]].
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-8-dubles-de-teste]]: curso de Otávio Lemos lê "Mocks Aren't Stubs": armazém de whisky, MailService; agrupa spy com os de estado

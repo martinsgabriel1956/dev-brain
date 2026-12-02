@@ -3,8 +3,8 @@ type: concept
 title: "Matriz Refatorar vs. Reescrever"
 aliases: ["refactor vs rewrite", "matriz de decisão refatoracao reescrita"]
 date_created: 2026-07-28
-date_updated: 2026-10-30
-source_count: 5
+date_updated: 2026-12-01
+source_count: 6
 tags: [tech-debt, refactoring, rewrite, decisao, arquitetura]
 skill: tech-mentor-leadership
 status: stub
@@ -52,6 +52,7 @@ Esse risco é o mesmo documentado como anti-padrão de "rewrite fantasma" na ges
 - [[wiki/sources/large-scale-vs-complex-architecture]] — caso enterprise de refatoração gradual multi-plataforma (mainframe/AS-400/Linux/Windows) como origem típica de arquitetura complexa
 - [[wiki/sources/ciclo-de-mudanca-de-arquitetura]] — custo de descobrir tarde que o TO-BE escolhido está errado, mesmo raciocínio de custo de oportunidade da matriz
 - [[wiki/sources/por-que-code-bases-degradam-estrategias-code-rot]] — descreve o padrão da "V2 do zero" como resposta tentadora à degradação, alertando que a reescrita envelhece e reapresenta os mesmos problemas se as práticas contínuas não mudarem
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-3-objetivo-da-arquitetura-limpa]] — contra a reescrita feita com os mesmos hábitos: "quando ele começa tudo de novo, ele faz tudo errado tudo de novo"
 
 ## Key sources (adição 2026-10-30)
 

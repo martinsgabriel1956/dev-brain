@@ -3,8 +3,8 @@ type: entity
 title: "Grace Hopper"
 aliases: ["Grace Hopper", "Grace Murray Hopper", "Amazing Grace"]
 date_created: 2026-09-14
-date_updated: 2026-09-14
-source_count: 1
+date_updated: 2026-12-02
+source_count: 2
 tags: [pioneira-de-linguagens-de-programacao, historia-da-computacao, compilador]
 skill: tech-mentor-ai
 status: stub
@@ -23,3 +23,4 @@ Segundo [[wiki/sources/ia-paradoxo-de-jevons-camada-de-abstracao-futuro-do-progr
 ## Key Sources
 
 - [[wiki/sources/ia-paradoxo-de-jevons-camada-de-abstracao-futuro-do-programador]]
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-5-breve-historia-da-computacao]]: primeiro compilador (1951) na linha do tempo dos paradigmas

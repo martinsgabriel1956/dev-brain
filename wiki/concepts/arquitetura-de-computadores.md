@@ -3,8 +3,8 @@ type: concept
 title: "Arquitetura e Organização de Computadores"
 aliases: ["computer architecture", "arquitetura de von neumann", "organização de computadores", "pipeline de execução", "registradores"]
 date_created: 2026-08-27
-date_updated: 2026-11-03
-source_count: 4
+date_updated: 2026-12-02
+source_count: 5
 tags: [cs-fundamentals, lang-systems, arquitetura, hardware, baixo-nivel]
 skill: cs-fundamentals
 status: stub
@@ -51,3 +51,4 @@ A Máquina Analítica de [[wiki/entities/charles-babbage]] (1837) já separava p
 
 - [[wiki/sources/historia-do-computador-da-antikythera-ao-computador-quantico]] — Máquina Analítica como precursora; lacuna sobre von Neumann
 - [[wiki/sources/por-que-cpus-nao-evoluem-como-antes-power-wall-gpus]] — power wall, microarquitetura, multicore e GPU
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-5-breve-historia-da-computacao]]: von Neumann: programa e dados na mesma memória, com uma unidade central de processamento

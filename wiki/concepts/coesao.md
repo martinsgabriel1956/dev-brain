@@ -4,7 +4,7 @@ title: "Coesão"
 aliases: ["cohesion", "alta coesão", "baixa coesão"]
 date_created: 2026-04-25
 date_updated: 2026-12-01
-source_count: 7
+source_count: 8
 tags: [coesao, software-design, clean-code, arquitetura]
 skill: tech-mentor-backend
 status: stub
@@ -66,6 +66,10 @@ Em [[wiki/sources/frontpush-modules-js-import-export-default]], `retângulo.js` 
 
 [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] lista quando dois trechos devem ficar juntos: compartilham informação; são usados juntos, nos dois sentidos (o cache usa *hash table*, mas a tabela serve a muito mais); cabem numa categoria comum; um não se entende sem o outro. O livro não usa a palavra coesão, mas os indícios funcionam como definição operacional dela. Ver [[wiki/concepts/juntar-ou-separar]].
 
+## Coesão e rigidez (curso de Otávio Lemos)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]], a coesão define onde a feature mora: num sistema coeso, ela fica em um ou dois módulos e a mudança é local; num sistema pouco coeso, está espalhada e cada alteração toca vários módulos (rigidez). Ver [[wiki/concepts/sintomas-de-design-podre]].
+
 ## Key sources
 
 - [[wiki/sources/acoplamento-abstracao-estado]]
@@ -75,3 +79,4 @@ Em [[wiki/sources/frontpush-modules-js-import-export-default]], `retângulo.js` 
 - [[wiki/sources/vertical-slice-organizar-codigo-por-funcionalidade-bernardo-lobato]] — alta coesão como benefício do Vertical Slice: todo o código de uma funcionalidade agrupado na slice
 - [[wiki/sources/frontpush-modules-js-import-export-default]]: FrontPUSH, JavaScript aula 17: módulos coesos por assunto
 - [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — cap. 9: quatro indícios de que dois trechos pertencem juntos
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]] — feature concentrada vs. espalhada; coesão contra a rigidez

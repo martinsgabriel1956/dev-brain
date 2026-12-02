@@ -3,8 +3,8 @@ type: concept
 title: "Microsserviços"
 aliases: ["microsservicos", "microservices", "arquitetura de microsserviços", "decomposição por domínio"]
 date_created: 2026-07-24
-date_updated: 2026-11-30
-source_count: 38
+date_updated: 2026-12-01
+source_count: 39
 tags: [microsservicos, arquitetura, bounded-context, distributed-monolith, circuit-breaker, resiliencia]
 skill: tech-mentor-backend
 status: draft
@@ -171,6 +171,7 @@ Na demo de [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fa
 - [[wiki/sources/arquitetura-distribuida-introducao-historico-desafios-bernardo-lobato]] — microsserviços como a explosão dos anos 2010 de [[wiki/concepts/arquitetura-distribuida]], com a nuvem; motivos, desafios e motivos errados de adoção
 - [[wiki/sources/rabbitmq-como-funciona-producer-exchange-fila-consumer-simulador]] — monolito distribuído como armadilha
 - [[wiki/sources/anti-corruption-layer-microsservicos-requisitos-arquiteturais]] — ACL na migração para microsserviços
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-2-o-que-e-arquitetura-de-software]] — citado como exemplo de estilo arquitetural, que o autor prefere não chamar de "arquitetura de software em si"
 
 ## Key sources (adição 2026-10-06)
 

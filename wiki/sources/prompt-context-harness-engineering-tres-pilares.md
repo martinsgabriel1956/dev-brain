@@ -3,7 +3,7 @@ type: source
 title: "Prompt Engineering, Context Engineering e Harness Engineering — Os Três Pilares"
 aliases: ["três pilares da ia", "prompt context harness engineering"]
 date_created: 2026-08-27
-date_updated: 2026-08-27
+date_updated: 2026-12-01
 source_count: 0
 tags: [prompt-engineering, context-engineering, harness, clean-architecture, evolucao-conceitual]
 skill: tech-mentor-ai
@@ -65,3 +65,4 @@ Transcrição didática (autor não identificado) que narra a evolução histór
 ## Key Sources (fontes citadas nesta ingestão)
 
 Nenhuma — fonte primária desta ingestão.
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-3-objetivo-da-arquitetura-limpa]] — localiza os gráficos de Martin citados de memória: estudo de caso do cap. 1 de *Clean Architecture* (cinco figuras)

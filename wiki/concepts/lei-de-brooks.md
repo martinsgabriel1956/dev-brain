@@ -3,8 +3,8 @@ type: concept
 title: "Lei de Brooks"
 aliases: ["Brooks' Law", "adicionar pessoas a projeto atrasado"]
 date_created: 2026-09-30
-date_updated: 2026-09-30
-source_count: 1
+date_updated: 2026-12-01
+source_count: 2
 tags: [lideranca, gestao-de-times, comunicacao, mythical-man-month, tamanho-de-equipe]
 skill: tech-mentor-leadership
 status: stub
@@ -27,3 +27,4 @@ status: stub
 ## Key sources
 
 - [[wiki/sources/times-menores-multiplos-papeis-ia-compressao-cruzamento-valorizacao]]
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-3-objetivo-da-arquitetura-limpa]] — caso de escala anual: time cresce ~60 vezes em oito releases e o código para de crescer (estudo de caso de *Clean Architecture*)

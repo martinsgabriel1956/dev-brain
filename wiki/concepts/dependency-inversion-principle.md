@@ -3,8 +3,8 @@ type: concept
 title: "Dependency Inversion Principle (DIP)"
 aliases: ["DIP", "dependency inversion", "inversão de dependência"]
 date_created: 2026-08-06
-date_updated: 2026-09-08
-source_count: 4
+date_updated: 2026-12-02
+source_count: 5
 tags: [solid, oop, architecture, dependency-injection, expression-problem, recompilacao]
 skill: tech-mentor-backend
 status: stub
@@ -50,9 +50,14 @@ Via [[wiki/sources/classes-vs-estruturas-de-dados-uncle-bob]]: uma forma diferen
 
 Martin nomeia o segundo padrão de Dependency Inversion: as dependências de arquivo-fonte da implementação apontam na direção **oposta** à direção da chamada. É o mesmo princípio da injeção de dependência (abstração entre módulo de alto e baixo nível), só que justificado aqui pelo custo de recompilação/redeploy em cascata, não pela testabilidade.
 
+## O poder da OO (Martin, cap. 5)
+
+Sem polimorfismo, a dependência de código-fonte segue o fluxo de controle: `main` → alto nível → médio → baixo, via `include`/`import`. Com uma interface entre dois módulos, o controle segue igual, mas no código-fonte os dois dependem da interface. Isso dá ao arquiteto controle total das dependências: regras de negócio não dependem de UI nem de banco, que viram [[wiki/concepts/arquitetura-de-plugins|plugins]] implantáveis à parte ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]).
+
 ## Key Sources
 
 - [[wiki/sources/principios-solid-ilustrados]]
 - [[wiki/sources/solid-principles-in-pictures-ugonna-thelma]]
 - [[wiki/sources/classes-vs-estruturas-de-dados-uncle-bob]] — mesmo princípio via ângulo de direção de dependência de código-fonte e recompilação em cascata
 - [[wiki/sources/clean-architecture-frontend-vue-diagrama-camadas-login]] — interface de fronteira (`Validation`, `HttpPostClient`) criada no lado do consumidor, não da implementação, num exemplo de tela Vue.js
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: polimorfismo inverte a dependência de código-fonte contra o fluxo de controle; UI e banco dependem das regras

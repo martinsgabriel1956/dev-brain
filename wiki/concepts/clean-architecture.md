@@ -3,8 +3,8 @@ type: concept
 title: "Clean Architecture"
 aliases: ["arquitetura limpa", "clean arch"]
 date_created: 2026-07-24
-date_updated: 2026-10-06
-source_count: 14
+date_updated: 2026-12-02
+source_count: 21
 tags: [clean-architecture, uncle-bob, dependency-inversion, use-case, presenter, view-model, arquitetura, dci, bce]
 skill: tech-mentor-backend
 status: draft
@@ -113,6 +113,10 @@ A mesma fonte nomeia uma divergência deliberada frente ao fluxo Controller/Pres
 
 [[wiki/sources/o-que-estudar-vale-a-pena-aprender-programar-com-ia]] traz um motivo de reestudo distinto dos já documentados nesta página: a autora relata estar revisando Clean Architecture não para reaprender o conceito em si, mas para saber **guiar seus agentes de IA** a organizar pastas e interfaces de um jeito que não acople a aplicação às escolhas que o agente tomou no começo — prevenindo gargalo quando o projeto crescer em usuários e colaboradores. É o inverso do caso já documentado em [[wiki/concepts/governanca-de-codigo-gerado-por-ia]] (onde a preocupação é auditar o que o agente já gerou): aqui a arquitetura é usada como **restrição de prompt/contexto imposta antes de o agente escrever qualquer coisa**, não como checklist de revisão posterior. Não há exemplo concreto de resultado nesta fonte — é relato de intenção/método de trabalho, não estudo de caso.
 
+## A motivação: facilidade de mudança
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-0-motivando-a-arquitetura-limpa]], [[wiki/entities/otavio-lemos]] motiva o estilo pelo custo de mudança, não pelas camadas: fazer funcionar é fácil, mas software bem estruturado muda de forma "simples e rápida", com poucos bugs e pouca gente. O primeiro corte apresentado é regras de negócio do domínio (Entidades) vs. regras de negócio da aplicação (Casos de Uso). É a promessa do livro de Martin; o custo de seguir a promessa está em [[wiki/sources/clean-architecture-ia-custo-real]] e na seção acima.
+
 ## Key Sources
 
 - [[wiki/sources/architecture-fitness-functions]] — Fitness Functions são testes automatizados que validam restrições arquiteturais — conceito de *Building Evolutionary Architectures* (Ford, Parsons, Kua). Em vez de ADRs que ninguém lê, você escreve...
@@ -128,7 +132,14 @@ A mesma fonte nomeia uma divergência deliberada frente ao fluxo Controller/Pres
 - [[wiki/sources/arquitetura-limpa-por-que-e-tao-popular]] — exemplo prático de DI (`CreateUser`/`UserRepository`/adapter Postgres), custo de debugar implementação "escondida" atrás da interface, boilerplate, atrito com frameworks opinativos, e leitura de que a popularidade vem mais da fama de Uncle Bob que de mérito técnico exclusivo
 - [[wiki/sources/clean-architecture-frontend-vue-diagrama-camadas-login]] — aplicação a um componente de tela (login, Vue.js): Main como composition root implementado via Factory, e a divergência pragmática de fundir Presenter/View em frameworks reativos
 - [[wiki/sources/vertical-slice-organizar-codigo-por-funcionalidade-bernardo-lobato]] — contraste: camadas/centralização de domínio vs. slices com modelo próprio; ver [[wiki/concepts/vertical-slice-architecture]]
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-0-motivando-a-arquitetura-limpa]] — aula 0 do curso de Otávio Lemos: a motivação pela facilidade de mudança e o corte domínio × aplicação
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]] — aula 1 do curso de Otávio Lemos: os quatro sintomas de design podre como motivação para a arquitetura
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-2-o-que-e-arquitetura-de-software]] — aula 2 do curso de Otávio Lemos: cap. 1 do livro, arquitetura e design como a mesma coisa
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-3-objetivo-da-arquitetura-limpa]] — aula 3 do curso de Otávio Lemos: objetivo (minimizar recursos humanos) e os cinco gráficos do estudo de caso do cap. 1
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-4-os-dois-valores-do-software]] — aula 4 do curso de Otávio Lemos: cap. 2 do livro, comportamento × estrutura
 
 ## Key sources (adição 2026-10-06)
 
 - [[wiki/sources/introducao-arquitetura-de-software-conceitos-decisoes-kiper-academy]] — listada com hexagonal, Onion e MVC como decisão de design de código ([[wiki/concepts/dimensoes-de-decisao-arquitetural]]).
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]: os três paradigmas mapeados para os interesses da arquitetura
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: inversão de dependência via polimorfismo como mecanismo central

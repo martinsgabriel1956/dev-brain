@@ -3,8 +3,8 @@ type: concept
 title: "Ports Adapters"
 aliases: []
 date_created: 2026-09-22
-date_updated: 2026-10-06
-source_count: 4
+date_updated: 2026-12-02
+source_count: 5
 tags: [ports-adapters]
 skill: tech-mentor-backend
 status: stub
@@ -35,3 +35,4 @@ Página não nasceu de um ingest próprio; TL;DR acima é reconstruído apenas a
 ## Key sources (adição 2026-10-06)
 
 - [[wiki/sources/introducao-arquitetura-de-software-conceitos-decisoes-kiper-academy]] — interface de pagamento implementada por adapters (PicPay/Itaú) para a cobrança não depender do provedor.
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: UI e banco como plugins das regras de negócio, pela inversão de dependência

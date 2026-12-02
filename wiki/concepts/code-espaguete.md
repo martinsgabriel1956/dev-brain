@@ -3,8 +3,8 @@ type: concept
 title: "Código Espaguete"
 aliases: ["code espaguete", "codigo espaguete", "spaghetti code", "codigo sopa"]
 date_created: 2026-08-10
-date_updated: 2026-11-25
-source_count: 4
+date_updated: 2026-12-02
+source_count: 5
 tags: [code-espaguete, acoplamento, legado, arquitetura, backend, anti-patterns, fluxo-de-controle]
 skill: tech-mentor-backend
 status: draft
@@ -39,3 +39,4 @@ A 3.4 de *A Philosophy of Software Design* usa o código espaguete contra a idei
 - [[wiki/sources/codigo-espaguete-wikipedia]] — definição formal (fluxo de controle convoluto), etimologia via Hamming, família de anti-padrões e ponte para Big Ball of Mud
 - [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]] — contexto histórico: a crítica ao `goto` dentro da [[wiki/concepts/programacao-procedural|programação estruturada]]
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: 3.4, código espaguete como estado quase irreversível
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-7-programacao-estruturada]]: o goto visto pela provabilidade, não só pela legibilidade; programa "macarrônico"

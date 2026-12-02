@@ -3,8 +3,8 @@ type: concept
 title: "Arquitetura de Software"
 aliases: ["software architecture", "decisao arquitetural"]
 date_created: 2026-07-03
-date_updated: 2026-10-06
-source_count: 14
+date_updated: 2026-12-01
+source_count: 18
 tags: [arquitetura, carreira, fundamentos, ia, pos-graduacao]
 skill: tech-mentor-leadership
 status: draft
@@ -74,6 +74,14 @@ Nenhum desses livros foi lido/ingerido diretamente ainda no wiki — são citaç
 
 [[wiki/sources/ciclo-de-mudanca-de-arquitetura]] formaliza, num nível mais operacional que as seções acima, o processo pelo qual uma decisão arquitetural concreta (trocar padrão de mensageria, adotar Event Sourcing, migrar banco) deveria passar: avaliar 100% o AS-IS (tecnologia + regras de negócio) → desenhar o TO-BE → validar com POC na escala real → migrar em coexistência com o legado → a migração concluída vira o novo AS-IS. Ver [[wiki/concepts/ciclo-de-mudanca-de-arquitetura]]. Essa fonte reforça, de um ângulo prático de execução, o mesmo ponto já registrado acima (via [[wiki/sources/filosofia-do-design-de-software-introducao]]) de que design arquitetural é processo contínuo — aqui aplicado ao nível de ciclo de migração, não de decisão de design dentro de um projeto em andamento.
 
+## Arquitetura e design são a mesma coisa (Martin)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-2-o-que-e-arquitetura-de-software]], [[wiki/entities/otavio-lemos]] segue o cap. 1 de *Clean Architecture*: o uso comum chama de arquitetura o alto nível "divorciado" dos detalhes e de design o baixo nível, mas os dois formam "um tecido contínuo que define a forma do sistema", um contínuo de decisões do mais alto ao mais baixo nível. A planta de uma casa mostra os cômodos e também cada tomada. O autor separa desse conceito os *estilos* arquiteturais (cliente-servidor, microsserviços), que prefere não chamar de arquitetura. Contraste com [[wiki/concepts/dimensoes-de-decisao-arquitetural]], que separa estrutura de design de código.
+
+## Objetivo: minimizar os recursos humanos (Martin)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-3-objetivo-da-arquitetura-limpa]], o objetivo da arquitetura é "minimizar os recursos humanos necessários para construir e manter" o sistema, e a qualidade do design se mede pelo esforço: baixo e estável ao longo da vida do sistema é bom design; crescente é design ruim. O estudo de caso do cap. 1 de *Clean Architecture* mostra o contrário: ~60 vezes mais engenheiros em oito releases, código estagnado e custo por linha dezenas de vezes maior.
+
 ## Key Sources
 
 - [[wiki/sources/arquitetura-de-sacrificio]] — a arquitetura certa é função da escala do momento; projetar para a substituição futura (não para a longevidade eterna) é uma decisão arquitetural legítima
@@ -89,6 +97,10 @@ Nenhum desses livros foi lido/ingerido diretamente ainda no wiki — são citaç
 - [[wiki/sources/objetos-vs-estruturas-de-dados-clean-architecture]] — fluxo detalhado de Clean Architecture numa aplicação web e a distinção objeto vs. estrutura de dados que o sustenta
 - [[wiki/sources/como-projetar-sistemas-encurtador-de-urls-passo-a-passo]] — definição de abertura ("determinar componentes, definir comunicação, garantir requisitos e padrões de qualidade") e a palavra-chave **tradeoff** como fio condutor de toda decisão arquitetural, demonstrada passo a passo sobre um encurtador de URL
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — camadas adjacentes devem ter abstrações diferentes (Cap. 7); pass-through methods, decorators e variáveis de contexto
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-0-motivando-a-arquitetura-limpa]] — aula 0 do curso de Arquitetura Limpa de Otávio Lemos: arquitetura como saber "onde vai cada elemento" para que uma mudança "não seja um parto"
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-2-o-que-e-arquitetura-de-software]] — aula 2 do curso de Otávio Lemos: arquitetura = design, contínuo de decisões; estilos à parte
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-3-objetivo-da-arquitetura-limpa]] — aula 3 do curso de Otávio Lemos: objetivo da arquitetura e o estudo de caso de oito releases
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-4-os-dois-valores-do-software]] — aula 4 do curso de Otávio Lemos: a estrutura como o maior dos dois valores do software; ver [[wiki/concepts/dois-valores-do-software]]
 
 ## Key sources (adição 2026-10-06)
 

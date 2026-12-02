@@ -3,8 +3,8 @@ type: concept
 title: "Tech Debt"
 aliases: []
 date_created: 2026-09-22
-date_updated: 2026-10-09
-source_count: 4
+date_updated: 2026-12-01
+source_count: 6
 tags: [tech-debt]
 skill: tech-mentor-leadership
 status: stub
@@ -36,3 +36,5 @@ Página não nasceu de um ingest próprio; TL;DR acima é reconstruído apenas a
 - [[wiki/sources/anti-corruption-layer-microsservicos-requisitos-arquiteturais]] — Caso: ACL que sobrevive à migração
 
 - [[wiki/sources/como-acabar-com-inseguranca-ao-entregar-codigo-andre-casciotti]] — Gambiarra por pressa só é aceitável se consciente e reportada ([[wiki/concepts/escolhas-conscientes-sob-pressao]])
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-3-objetivo-da-arquitetura-limpa]] — a gambiarra "para limpar depois" como falácia da lebre; posição mais dura que a de dívida consciente
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-4-os-dois-valores-do-software]] — priorizar só comportamento gasta o valor maior, a estrutura; ver [[wiki/concepts/dois-valores-do-software]]

@@ -3,8 +3,8 @@ type: concept
 title: "Compilador"
 aliases: ["compiler", "compilação", "interpretador", "AST", "análise léxica"]
 date_created: 2026-06-26
-date_updated: 2026-11-24
-source_count: 12
+date_updated: 2026-12-02
+source_count: 13
 tags: [cs-fundamentals, compiladores, interpretadores, ast, linguagens-de-programacao]
 skill: cs-fundamentals
 status: draft
@@ -132,3 +132,4 @@ Em [[wiki/sources/javascript-ninja-estrutura-lexica]], as regras que o lexer de 
 - [[wiki/sources/por-que-c-e-alto-nivel-abstracao-portabilidade-hardware]] — compilador como carregador do peso da portabilidade (um por arquitetura); limite: não gera de forma consistente certas instruções otimizadas
 - [[wiki/sources/frontpush-instalacao-sass-live-sass-compiler-scout-app]]: Sass compilado para CSS (FrontPUSH)
 - [[wiki/sources/javascript-ninja-estrutura-lexica]]: JavaScript Ninja, semana 2, vídeo 03: regras léxicas de JavaScript (o que o lexer aplica)
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-5-breve-historia-da-computacao]]: Grace Hopper (1951) e o compilador FORTRAN (1957) na linha do tempo
