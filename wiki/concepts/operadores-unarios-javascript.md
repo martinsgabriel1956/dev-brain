@@ -3,8 +3,8 @@ type: concept
 title: "Operadores unários em JavaScript"
 aliases: ["operador unário", "unary operators", "mais unário", "menos unário", "unary plus", "unary minus", "+x", "-x", "typeof", "void", "delete"]
 date_created: 2026-11-24
-date_updated: 2026-12-01
-source_count: 6
+date_updated: 2026-12-02
+source_count: 7
 tags: [javascript, operadores, operadores-unarios, coercao, efeito-colateral, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -61,6 +61,10 @@ Em [[wiki/sources/javascript-ninja-typeof]], o [[wiki/concepts/typeof-javascript
 
 Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], o `delete` em detalhe: apaga propriedade, devolve `false` para variável no modo normal e dá erro no estrito ([[wiki/concepts/operador-delete-javascript]]).
 
+## No JavaScript Ninja, semana 26, vídeo 06 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-dom-atributos]], somar dois `getAttribute` concatena (`'1' + '2.2'` → `"12.2"`); a saída é "o sinal de mais", ou `parseFloat` (3.2) e `parseInt(_, 10)` (3), apresentados ali pela primeira vez. Verificado no Chrome 156.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-operadores-unarios]]: JavaScript Ninja, semana 2, vídeo 02: + e - unários, concatenação, ++/-- com efeito colateral
@@ -69,3 +73,4 @@ Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], o `del
 - [[wiki/sources/javascript-ninja-wrapper-objects]]: JavaScript Ninja, semana 10, vídeo 01: Boolean() = !!; Number() = + unário
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: typeof como operador unário
 - [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: JavaScript Ninja, semana 16, vídeo 03: delete
+- [[wiki/sources/javascript-ninja-dom-atributos]]: JavaScript Ninja, semana 26, vídeo 06: + unário, parseFloat e parseInt em atributos

@@ -4,7 +4,7 @@ title: "Array-like (JavaScript)"
 aliases: ["array-like", "objeto array-like", "array-like object", "Array.from", "métodos genéricos de array", "Array.prototype.forEach.call"]
 date_created: 2026-12-02
 date_updated: 2026-12-02
-source_count: 2
+source_count: 4
 tags: [javascript, arrays, array-like, arguments, dom, call, apply]
 skill: lang-dynamic
 status: stub
@@ -40,7 +40,13 @@ Os métodos de `Array.prototype` são **genéricos** pela especificação: leem 
 
 Em [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]], o `apply` aceita "um array, ou um array-like, de argumentos". Em [[wiki/sources/javascript-ninja-array-like-e-editorconfig]], a aula do tema: o `arguments` "não é um array de verdade; ele é um array-like", "arguments.forEach não é a função", e o mesmo vale para o resultado de `querySelectorAll`; a saída é `Array.prototype.forEach.call(arguments, ...)` e `reduce.call`. A aula não cita `Array.from`, que é ES2015.
 
+## No JavaScript Ninja, semana 26 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-dom-o-que-e-e-como-percorrer-a-arvore]], a NodeList do `childNodes` "não é um array. Lembra que a gente conversou sobre array-like [...]?" Em [[wiki/sources/javascript-ninja-dom-metodos-parte-1]], `querySelectorAll('header')` traz "o array-like [...] que vai ter a propriedade length", usado só para contar os headers depois do `cloneNode`.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]]: JavaScript Ninja, semana 22, vídeo 02: apply aceita array-like
 - [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: JavaScript Ninja, semana 22, vídeo 04: arguments e querySelectorAll como array-like; forEach/reduce emprestados
+- [[wiki/sources/javascript-ninja-dom-o-que-e-e-como-percorrer-a-arvore]]: JavaScript Ninja, semana 26, vídeo 01: childNodes como array-like
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-1]]: JavaScript Ninja, semana 26, vídeo 04: querySelectorAll(...).length para contar clones

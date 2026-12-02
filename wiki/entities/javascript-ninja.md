@@ -4,7 +4,7 @@ title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
 date_updated: 2026-12-02
-source_count: 77
+source_count: 83
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -177,6 +177,17 @@ A semana 24 não foi ingerida; o vídeo 01 menciona a revisão do desafio 24.
 - [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]] (vídeo 02): o `false` do `addEventListener` é o `useCapture`; bubbling e captura demonstrados com `div > a > span`; a função `on(element, event, callback)`, como o `.on` do jQuery.
 - [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]] (vídeo 03): listeners cumulativos; `onclick` como propriedade sobrescreve; `removeEventListener` e a função `off` exigem a mesma função; [[wiki/concepts/eventos-de-formulario-e-teclado|input, keyup, keydown e change]]; desafio 25. Remover sem callback lança `TypeError`, não é ignorado.
 
+## Semana 26
+
+Numeração pelo desafio lançado no vídeo 06 ("desafio da semana 26"). A semana 24 (só exercícios) não foi ingerida.
+
+- [[wiki/sources/javascript-ninja-dom-o-que-e-e-como-percorrer-a-arvore]] (vídeo 01, depois de uma semana "apenas [com] o nosso desafio"): o que é o DOM, árvore genealógica de nós; [[wiki/concepts/travessia-do-dom|parentNode, childNodes, firstChild, lastChild e siblings]]; a quebra de linha entre tags é nó de texto (sete filhos para três elementos). `childNodes` é NodeList viva.
+- [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-1]] (vídeo 02): [[wiki/concepts/tipos-de-no-dom|nodeType, nodeValue e nodeName]]; comentário HTML é nó; encadear `firstChild.nextSibling.nodeValue`; o [[wiki/entities/can-i-use|Can I Use]]. As "variáveis" para os números já existem (`Node.ELEMENT_NODE`).
+- [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]] (vídeo 03): `children` (HTMLCollection, "não é padronizada"; hoje é), `firstElementChild` e irmãos só de elementos, `childElementCount`; `hasAttribute`/`hasAttributes` e o prefixo `has`.
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-1]] (vídeo 04): `appendChild` move um nó existente; `insertBefore`; `cloneNode(true/false)`; `hasChildNodes`. O clone não leva listeners.
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-2]] (vídeo 05): `removeChild`, `replaceChild(novo, antigo)`, `createTextNode` (método do `document`) e `createElement`.
+- [[wiki/sources/javascript-ninja-dom-atributos]] (vídeo 06): [[wiki/concepts/atributos-vs-propriedades-dom|atributos como propriedades]], `className`, getters e setters, `getAttribute` (string), `parseFloat`/`parseInt`, `setAttribute`; desafio 26. `class` era reservada desde o ES1, e `value`/`href` divergem do atributo.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -257,3 +268,9 @@ A semana 24 não foi ingerida; o vídeo 01 menciona a revisão do desafio 24.
 - [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]]: semana 25, vídeo 01: scripts e eventos inline, void, eventos da MDN
 - [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: semana 25, vídeo 02: useCapture e a função on
 - [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: semana 25, vídeo 03: listeners cumulativos, removeEventListener, eventos de formulário; desafio 25
+- [[wiki/sources/javascript-ninja-dom-o-que-e-e-como-percorrer-a-arvore]]: JavaScript Ninja, semana 26, vídeo 01: o que é DOM; parentNode, childNodes, first/lastChild, siblings
+- [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-1]]: JavaScript Ninja, semana 26, vídeo 02: nodeType, nodeValue, nodeName; Can I Use
+- [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]]: JavaScript Ninja, semana 26, vídeo 03: children, propriedades só de elementos, childElementCount, hasAttribute(s)
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-1]]: JavaScript Ninja, semana 26, vídeo 04: appendChild, insertBefore, cloneNode, hasChildNodes
+- [[wiki/sources/javascript-ninja-dom-metodos-parte-2]]: JavaScript Ninja, semana 26, vídeo 05: removeChild, replaceChild, createTextNode, createElement
+- [[wiki/sources/javascript-ninja-dom-atributos]]: JavaScript Ninja, semana 26, vídeo 06: className, getAttribute, setAttribute, parseFloat/parseInt

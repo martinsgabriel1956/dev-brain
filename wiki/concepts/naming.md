@@ -4,7 +4,7 @@ title: "Naming"
 aliases: ["nomeação", "naming things", "nomear variáveis", "nomes ruins"]
 date_created: 2026-04-26
 date_updated: 2026-12-02
-source_count: 14
+source_count: 16
 tags: [naming, clean-code, craftsmanship, legibilidade, carreira]
 skill: tech-mentor-leadership
 status: draft
@@ -84,6 +84,10 @@ A 12.1 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-c
 
 [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] (13.2) pede usar no comentário palavras diferentes das do nome: "Fazer o downcast de PARAMETER para TYPE" só acrescenta "para". Na 13.3, o comentário vago de `lineWidths` leva também a trocar o nome por `numLinesWithLength`, e "largura" por "comprimento" para sugerir caracteres em vez de pixels. Nome e comentário trabalham juntos: o nome melhora, o comentário diz o que o nome não comporta (o que significa ausência de entrada).
 
+## Booleanos com is e has (JavaScript Ninja, semana 26)
+
+Em [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]], `hasAttribute` retoma a regra da aula de boas práticas: funções que retornam booleano começam com `is` ou `has` ("o has é o verbo ter"), e o DOM segue o padrão (`hasAttribute`, `hasAttributes`, `hasChildNodes`). Em [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-1]], `nodeType` devolve números que "você não vai gravar de cabeça": guardar em variáveis com nome; `[external]` o navegador já dá `Node.ELEMENT_NODE` e afins.
+
 ## Key Sources
 
 - [[wiki/sources/two-hard-things-martin-fowler]] — origem (incerta) e curadoria da citação de Phil Karlton sobre naming como um dos dois problemas difíceis
@@ -100,3 +104,5 @@ A 12.1 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-c
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.1 e 12.6: nomes reduzem, mas não substituem, comentários
 - [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: exemplo f(a,b) × calcular_total_com_frete; consistência de convenção
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.2 e 13.3: não repetir o nome no comentário; `lineWidths` → `numLinesWithLength`
+- [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-1]]: JavaScript Ninja, semana 26, vídeo 02: nodeType: número mágico em variável
+- [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]]: JavaScript Ninja, semana 26, vídeo 03: prefixos is/has para booleanos

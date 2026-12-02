@@ -3,8 +3,8 @@ type: concept
 title: "Getter e setter (JavaScript)"
 aliases: ["getter", "setter", "get e set", "propriedade de acesso", "accessor property", "Object.defineProperty get set"]
 date_created: 2026-12-01
-date_updated: 2026-12-01
-source_count: 1
+date_updated: 2026-12-02
+source_count: 2
 tags: [javascript, objetos, getter, setter, propriedades, encapsulamento, es5, dom]
 skill: lang-dynamic
 status: stub
@@ -36,6 +36,11 @@ Muitas propriedades do DOM são getters/setters no protótipo: `input.value`, `e
 
 Em [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]], [[wiki/entities/fernando-daciuk|Fernando Daciuk]] apresenta getter e setter pelo `value` de um input: "sempre que eu utilizo somente o value [...] eu estou utilizando um getter"; com `input.value = 'Fernando Daciuk'`, "eu estou utilizando ele como setter". Pelo nome: "tudo que começou com get significa que está pegando algum dado", e começar "com set [...] significa que você está atribuindo". A aula não mostra como criar um getter próprio.
 
+## No JavaScript Ninja, semana 26 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-dom-atributos]], os atributos refletidos "são getters e setters": `main.className` lê, `main.className = 'ross'` troca a classe. "Quando você usa a atribuição, o sinal de igual, ele vira um setter." Ver [[wiki/concepts/atributos-vs-propriedades-dom]].
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]]: JavaScript Ninja, semana 20, vídeo 04: value do input como getter e setter; prefixos get e set
+- [[wiki/sources/javascript-ninja-dom-atributos]]: JavaScript Ninja, semana 26, vídeo 06: className como getter e setter
