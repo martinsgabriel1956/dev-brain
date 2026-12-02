@@ -4,7 +4,7 @@ title: "call e apply (JavaScript)"
 aliases: ["call", "apply", "Function.prototype.call", "Function.prototype.apply", "fn.call", "fn.apply", "thisArg", "métodos emprestados", "method borrowing"]
 date_created: 2026-12-02
 date_updated: 2026-12-02
-source_count: 4
+source_count: 5
 tags: [javascript, funcoes, call, apply, this, array-like]
 skill: lang-dynamic
 status: stub
@@ -41,9 +41,14 @@ Verificado no Node 22.23.
 
 Em [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]], "a tradução de call significa chamar": `fn.call()` é `fn()`, e o primeiro argumento "é o this daquela função" (`myFunction.call(obj)` mostra `Daciuk`, `call(obj2)` mostra `Silva`). Em [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]], os argumentos seguintes vão para os parâmetros; `null` quando não se quer `this` (a aula diz que aí "a própria função" vira o `this`, o que é falso); e o `apply`, para quando os argumentos vêm num array: "você só passa dois". Em [[wiki/sources/javascript-ninja-array-like-e-editorconfig]], o uso prometido: `Array.prototype.forEach.call(arguments, ...)` e `reduce.call`, "pra enganar, entre aspas, o JavaScript".
 
+## No JavaScript Ninja, semana 27, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], dois usos de método emprestado: `Array.prototype.slice.call(divs)` e `Object.prototype.toString.call(x)`, "usar o call para passar quem é o this" ([[wiki/concepts/object-prototype-tostring-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]]: JavaScript Ninja, semana 22, vídeo 01: call invoca e define o this
 - [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]]: JavaScript Ninja, semana 22, vídeo 02: argumentos no call, null como this, apply com array
 - [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: JavaScript Ninja, semana 22, vídeo 04: métodos de Array.prototype emprestados com call/apply
 - [[wiki/sources/javascript-ninja-debug-parte-1]]: JavaScript Ninja, semana 23, vídeo 01: Array.prototype.reduce.call(arguments) como exemplo de debug
+- [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: slice.call e toString.call

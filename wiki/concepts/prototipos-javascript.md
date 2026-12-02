@@ -4,7 +4,7 @@ title: "Protótipos e cadeia de protótipos (JavaScript)"
 aliases: ["prototype", "Object.prototype", "cadeia de protótipos", "encadeamento de protótipos", "prototype chain", "herança prototípica", "prototypal inheritance", "Object.create", "__proto__", "Object.getPrototypeOf", "hasOwnProperty", "shadowing", "herança pai e filho"]
 date_created: 2026-11-27
 date_updated: 2026-12-02
-source_count: 8
+source_count: 9
 tags: [javascript, objetos, prototipo, heranca, object-create]
 skill: lang-dynamic
 status: stub
@@ -69,6 +69,10 @@ Em [[wiki/sources/javascript-ninja-objeto-string]], `length` é chamada de "a ú
 
 Em [[wiki/sources/javascript-ninja-prototype]], o protótipo pelo construtor: `MyFunction.prototype.fullName` vira método das instâncias; adicionar ao protótipo depois do `new` aparece nelas ("mantém esse objeto vivo", verificado); a leitura procura "no objeto" e depois "no protótipo", então `this.age` própria esconde `prototype.age` (shadowing, verificado). A aula volta a chamar `Array.prototype` de "protótipo do array". Em [[wiki/sources/javascript-ninja-array-like-e-editorconfig]], os métodos "pendurados no prototype" emprestados a [[wiki/concepts/array-like-javascript|array-likes]] com `call`.
 
+## No JavaScript Ninja, semana 27, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], `Array.prototype.toString` dá `"1,2,3"` e esconde o de `Object.prototype`; pegar o de `Object.prototype` com `call` devolve `[object Array]` ([[wiki/concepts/object-prototype-tostring-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: Object.create sem argumento, Object.prototype, encadeamento de protótipos
@@ -79,3 +83,4 @@ Em [[wiki/sources/javascript-ninja-prototype]], o protótipo pelo construtor: `M
 - [[wiki/sources/javascript-ninja-objeto-string]]: JavaScript Ninja, semana 16, vídeo 04: métodos de string em String.prototype
 - [[wiki/sources/javascript-ninja-prototype]]: JavaScript Ninja, semana 22, vídeo 03: Construtor.prototype, protótipo vivo, ordem de leitura
 - [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: JavaScript Ninja, semana 22, vídeo 04: métodos de Array.prototype usados com call
+- [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: Object.prototype.toString emprestado para ler o tipo

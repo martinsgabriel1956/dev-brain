@@ -4,7 +4,7 @@ title: "JavaScript"
 aliases: ["JS", "Javascript"]
 date_created: 2026-11-16
 date_updated: 2026-12-02
-source_count: 106
+source_count: 108
 tags: [linguagem, javascript, ecmascript, frontend, backend, web]
 skill: lang-dynamic
 status: stub
@@ -273,6 +273,10 @@ Semana de eventos do DOM: [[wiki/concepts/operador-void-javascript]], [[wiki/con
 
 A API do [[wiki/concepts/dom]] não é parte do ECMAScript: é especificada pelo WHATWG em Web IDL, e a aula lembra que ela "não serve somente para JavaScript" ([[wiki/sources/javascript-ninja-dom-o-que-e-e-como-percorrer-a-arvore]]). Do lado da linguagem: `class` como palavra reservada (o motivo do `className`) e `parseFloat`/`parseInt(_, 10)` para converter strings de atributos ([[wiki/sources/javascript-ninja-dom-atributos]]).
 
+## No JavaScript Ninja, semana 27 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]], a posição dos scripts e os eventos `DOMContentLoaded` e `load` ([[wiki/concepts/domcontentloaded-e-load]]). Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], copiar arrays com `slice`/`map`/`slice.call` e o tipo real com [[wiki/concepts/object-prototype-tostring-javascript|Object.prototype.toString.call]].
+
 ## Key sources
 
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, módulo de JavaScript, aula 01: o que é JS e o que é ES6+
@@ -381,3 +385,5 @@ A API do [[wiki/concepts/dom]] não é parte do ECMAScript: é especificada pelo
 - [[wiki/sources/javascript-ninja-dom-metodos-parte-1]]: JavaScript Ninja, semana 26, vídeo 04: appendChild, insertBefore, cloneNode, hasChildNodes
 - [[wiki/sources/javascript-ninja-dom-metodos-parte-2]]: JavaScript Ninja, semana 26, vídeo 05: removeChild, replaceChild, createTextNode, createElement
 - [[wiki/sources/javascript-ninja-dom-atributos]]: JavaScript Ninja, semana 26, vídeo 06: className, getAttribute, setAttribute, parseFloat/parseInt
+- [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]]: JavaScript Ninja, semana 27, vídeo 01: DOMContentLoaded e load
+- [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: copiar arrays; toString.call

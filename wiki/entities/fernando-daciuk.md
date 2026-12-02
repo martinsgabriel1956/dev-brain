@@ -4,7 +4,7 @@ title: "Fernando Daciuk"
 aliases: ["Daciuk", "da2k"]
 date_created: 2026-11-24
 date_updated: 2026-12-02
-source_count: 83
+source_count: 85
 tags: [pessoa, instrutor, javascript, educacao]
 skill: lang-dynamic
 status: stub
@@ -212,6 +212,10 @@ Três vídeos sobre eventos: inline e `void` ("o HTML permite fazer isso, mas n�
 
 Semana da API do DOM, "uma enxurrada de conteúdo": percorrer a árvore, tipos de nó, métodos que mudam a árvore e atributos ([[wiki/sources/javascript-ninja-dom-o-que-e-e-como-percorrer-a-arvore]] a [[wiki/sources/javascript-ninja-dom-atributos]]). Repete a regra do `data-js` e a de nomes `is`/`has` para booleanos. Chama `children` de não padronizada e diz que `class` "vai ser utilizada na próxima versão"; as duas afirmações estão desatualizadas hoje.
 
+## Semana 27
+
+Dicas de eventos ("a posição dos scripts no HTML importa", `DOMContentLoaded` e `load`) e duas "técnicas ninja para algumas maracutaias no JavaScript": copiar arrays e array-likes, e o tipo real com `Object.prototype.toString.call` ([[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]], [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]). Atribui o bloqueio do `<script>` ao HTTP 1.1, quando é regra do parser de HTML.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis com `var` e os tipos de dados
@@ -297,3 +301,5 @@ Semana da API do DOM, "uma enxurrada de conteúdo": percorrer a árvore, tipos d
 - [[wiki/sources/javascript-ninja-dom-metodos-parte-1]]: JavaScript Ninja, semana 26, vídeo 04: appendChild, insertBefore, cloneNode, hasChildNodes
 - [[wiki/sources/javascript-ninja-dom-metodos-parte-2]]: JavaScript Ninja, semana 26, vídeo 05: removeChild, replaceChild, createTextNode, createElement
 - [[wiki/sources/javascript-ninja-dom-atributos]]: JavaScript Ninja, semana 26, vídeo 06: className, getAttribute, setAttribute, parseFloat/parseInt
+- [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]]: JavaScript Ninja, semana 27, vídeo 01: DOMContentLoaded e load
+- [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: copiar arrays; toString.call

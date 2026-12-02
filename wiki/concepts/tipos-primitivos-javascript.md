@@ -3,8 +3,8 @@ type: concept
 title: "Tipos Primitivos em JavaScript"
 aliases: ["8 tipos de javascript", "typeof javascript", "primitive types javascript", "Object.prototype.toString"]
 date_created: 2026-07-10
-date_updated: 2026-12-01
-source_count: 27
+date_updated: 2026-12-02
+source_count: 28
 tags: [javascript, tipagem, type-checking, fundamentos]
 skill: lang-dynamic
 status: draft
@@ -149,6 +149,10 @@ Em [[wiki/sources/javascript-ninja-regex-parte-2]], a recapitulação repete "o 
 
 Em [[wiki/sources/javascript-ninja-objeto-regexp]], a regex aparece como "um tipo de dado" e "um objeto". `[external]` `typeof /a/` é `'object'` e `/a/ instanceof RegExp` é `true` (verificado no Node 22): regex não é primitivo, ao contrário do "tipo primitivo" dito na semana 17.
 
+## No JavaScript Ninja, semana 27, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], `Object.prototype.toString.call` é "a maneira mais segura" de saber o tipo, com helpers `isArray`, `isFunction`, `isObject`, `isNumber`. `[external]` Desde o ES2015 o rótulo vem de `Symbol.toStringTag` e pode ser forjado; o `[[Class]]` da tabela acima é a explicação ES5 ([[wiki/concepts/object-prototype-tostring-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/8-tipos-de-javascript]]
@@ -178,3 +182,4 @@ Em [[wiki/sources/javascript-ninja-objeto-regexp]], a regex aparece como "um tip
 - [[wiki/sources/javascript-ninja-regex-parte-1]]: JavaScript Ninja, semana 17, vídeo 01: diz que regex é primitivo; é objeto RegExp
 - [[wiki/sources/javascript-ninja-regex-parte-2]]: JavaScript Ninja, semana 17, vídeo 02: repete regex como primitivo
 - [[wiki/sources/javascript-ninja-objeto-regexp]]: JavaScript Ninja, semana 19, vídeo 03: regex é objeto, não primitivo
+- [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: toString.call e funções is*
