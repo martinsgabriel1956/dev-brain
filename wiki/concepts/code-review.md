@@ -4,7 +4,7 @@ title: "Code Review"
 aliases: ["revisão de código", "pull request review", "PR review"]
 date_created: 2026-07-03
 date_updated: 2026-12-02
-source_count: 28
+source_count: 29
 tags: [code-review, qualidade, carreira, júnior, mentoria, grill-me, babysitting-de-agentes, quality-gate, under-engineering]
 skill: tech-mentor-leadership
 status: draft
@@ -151,6 +151,10 @@ O cap. 2.1 de Ousterhout dá a razão de fundo para revisar código: "a complexi
 
 A 13.8 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] aplica a regra do cap. 2.1 aos comentários: "óbvio" se julga do ponto de vista de quem lê o código pela primeira vez. "Se um leitor acha que não está óbvio, então não está óbvio." Em vez de discutir com o revisor, entender o que confundiu e melhorar o comentário ou o código.
 
+## Autorrevisão do diff antes do commit (Ousterhout, cap. 16)
+
+A 16.5 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] propõe uma revisão antes da revisão: alguns minutos, antes de cada commit, para ler todas as mudanças e conferir se cada uma está refletida na documentação. A mesma leitura pega código de depuração esquecido e TODOs não resolvidos. Fecha o que a 12.3 deixou para o revisor (comentários obsoletos) com um passo do próprio autor.
+
 ## Key Sources
 
 
@@ -179,6 +183,7 @@ A 13.8 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-deve
 - [[wiki/sources/migrations-flyway-spring-boot-versionamento-de-banco]] — migrations são código versionado: scripts novos passam por PR em vez de edição direta do banco ([[wiki/concepts/imutabilidade-de-migration]])
 - [[wiki/sources/filosofia-do-design-de-software-cap-01-traducao-revisada]] — tradução revisada da 1.1: revisar código para aprender design, não só para garantir qualidade
 - [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]] — a complexidade é julgada por quem lê, não por quem escreve
+- [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — 16.5: revisar o próprio diff antes do commit (documentação, código de depuração, TODOs)
 
 ## Key sources (adição 2026-10-26)
 

@@ -3,8 +3,8 @@ type: concept
 title: "Tech Debt como Ferramenta"
 aliases: ["tech debt deliberado", "dívida técnica estratégica", "ship with debt"]
 date_created: 2026-04-26
-date_updated: 2026-11-25
-source_count: 20
+date_updated: 2026-12-02
+source_count: 21
 tags: [tech-debt, carreira, craftsmanship, estrategia, velocidade, under-engineering, alocacao-de-tempo, medicao]
 skill: tech-mentor-leadership
 status: draft
@@ -140,6 +140,10 @@ Ver também: o mesmo capítulo **usa** o termo "technical debt" (o texto diz que
 
 O cap. 2.4 dá o argumento que o cap. 3 usa: a complexidade se acumula em pequenas concessões e, depois de acumulada, nenhuma correção isolada faz diferença. Por isso ele pede "tolerância zero" na entrada, em vez de confiar no pagamento posterior ([[wiki/concepts/complexidade-incremental]], [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]]). Isso é mais restritivo que o quadrante de Fowler, que admite dívida deliberada e prudente; Ousterhout não discute essa exceção no cap. 2.
 
+## Quando a gambiarra é aceitável (Ousterhout, cap. 16)
+
+A 16.1 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] dá os dois casos em que o autor aceita a solução rápida e malfeita: refatoração "do jeito certo" de três meses contra duas horas, sob prazo apertado; e refatoração que criaria incompatibilidades para muitas pessoas e equipes. Mesmo aí, pede uma alternativa quase tão limpa que caiba em dias, ou tempo agendado com o chefe para voltar depois, e que toda organização reserve uma pequena fração do esforço para limpeza. Em termos dos quadrantes de Cunningham da skill, é dívida deliberada e prudente com plano de pagamento ([skill: tech-mentor-backend, `references/software-craftsmanship.md`]; leitura da wiki).
+
 ## Key Sources
 
 - [[wiki/sources/fatores-nao-tecnicos-codigo-ruim-bons-desenvolvedores-bernardo-lobato]] — framework de quatro fatores não técnicos; reforça "tornar a dívida visível" sem normalizar atalho como desculpa
@@ -162,3 +166,4 @@ O cap. 2.4 dá o argumento que o cap. 3 usa: a complexidade se acumula em pequen
 - [[wiki/sources/test-debt-xunitpatterns]] — verbete de glossário isolando a definição formal de "test debt" e a origem do vocabulário de "dívida" (lista Industrial XP)
 - [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]] — complexidade incremental e tolerância zero (cap. 2.4)
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: texto do cap. 3; corrige que Ousterhout não cunha "dívida técnica" e que o "para sempre" não se limita à dívida imprudente
+- [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — 16.1: gambiarra aceita com prazo de 3 meses × 2 horas ou incompatibilidade entre equipes; fração do esforço para limpeza

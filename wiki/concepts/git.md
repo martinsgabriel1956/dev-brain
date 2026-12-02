@@ -4,7 +4,7 @@ title: "Git"
 aliases: ["git", "git init", ".git", "controle de versão"]
 date_created: 2026-08-11
 date_updated: 2026-12-02
-source_count: 10
+source_count: 11
 tags: [git, controle-de-versao, cli, tech-mentor-leadership]
 skill: tech-mentor-infra
 status: stub
@@ -50,6 +50,10 @@ Em [[wiki/sources/javascript-ninja-metodos-de-objeto-continuacao]], o git aparec
 
 [[wiki/entities/matheus-leandro-ferreira]]: não versione no Google Drive ou no OneDrive. Git não é só backup, é como acompanhar a evolução do projeto. O mínimo para o iniciante é commit, push, pull e branch. SVN ainda funciona, mas é antigo. Repositórios no [[wiki/entities/github]] servem de portfólio para recrutador.
 
+## Log de commits como documentação (Ousterhout, cap. 16)
+
+A 16.3 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] diz que o log de commits "raramente" é o lugar onde o desenvolvedor procura informação, e manda pôr no código o que importar no futuro. A 16.4 conta com o histórico de versão para outra coisa: descobrir o que aconteceu com um comentário central quando uma referência a ele quebra. A 16.5 pede revisar o diff antes de cada commit.
+
 ## Key Sources
 
 - [[wiki/sources/comandos-basicos-linux-todo-dev-precisa-conhecer-galego]]
@@ -62,3 +66,4 @@ Em [[wiki/sources/javascript-ninja-metodos-de-objeto-continuacao]], o git aparec
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, JavaScript aula 01: Git na próxima aula
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-continuacao]]: JavaScript Ninja, semana 3, vídeo 03: remotes, branch por desafio, commit e push
 - [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: Git como erro de iniciante; mínimo commit/push/pull/branch
+- [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — 16.3–16.5: log não é documentação; histórico para rastrear comentário movido; diff antes do commit

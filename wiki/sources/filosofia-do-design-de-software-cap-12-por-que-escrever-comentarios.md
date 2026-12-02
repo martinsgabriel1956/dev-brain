@@ -139,3 +139,7 @@ Tradução do usuário do capítulo 12 de *A Philosophy of Software Design*, de 
 > "Se os usuários precisarem ler o código de um método para usá-lo, então não há abstração"
 
 > "Comentários bem escritos não são falhas."
+
+## Nota: o cap. 16 e a pergunta do `end` (2026-12-02)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] responde em parte à pergunta aberta sobre a troca de `end` exclusivo por inclusivo: a 16.6 diz que comentários abstratos só mudam com mudanças de comportamento, e essa troca é uma mudança de comportamento na interface. O comentário preciso tem de mudar; a ajuda do cap. 16 é a 16.5, revisar o diff antes do commit para pegar o comentário que ficou para trás.

@@ -3,8 +3,8 @@ type: concept
 title: "Atomic Commits"
 aliases: ["commit atômico", "commits pequenos", "PR pequeno", "unidade funcional de commit"]
 date_created: 2026-04-22
-date_updated: 2026-09-29
-source_count: 5
+date_updated: 2026-12-02
+source_count: 6
 tags: [git, commits, hábitos, craftsmanship, code-review, qualidade]
 skill: tech-mentor-leadership
 status: stable
@@ -77,6 +77,10 @@ Não existe número mágico de linhas, mas o princípio é: **um PR deve ser rev
 
 [[wiki/sources/como-ser-otimo-programador-sem-usar-o-cerebro]] vê os commits atômicos como forma de **forçar o planejamento**: mapear de antemão o conjunto exato de commits pequenos obriga a decompor a tarefa; o custo é pago "em moeda mental" no início ([[wiki/concepts/pensar-na-hora-certa]]). O apresentador prefere o menor commit possível para facilitar `cherry-pick`, independentemente de squash/rebase/merge, e observa que dividir a tarefa não depende de como se usa o Git.
 
+## A mensagem de commit não substitui o comentário (Ousterhout, cap. 16)
+
+A 16.3 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] limita o papel da mensagem de commit: informação de que desenvolvedores vão precisar no futuro, como o problema sutil que motivou uma mudança, vai no código, porque quase ninguém vasculha o log e achar a mensagem certa é tedioso. Sem isso, alguém desfaz a mudança e recria o bug. Uma cópia na mensagem é aceitável. Não contradiz esta página: a mensagem continua servindo ao revisor e ao histórico; só não é o lugar da explicação para quem vai mexer no código (leitura da wiki).
+
 ## Key Sources
 
 - [[wiki/sources/habitos-ruins-de-programador]]
@@ -84,3 +88,4 @@ Não existe número mágico de linhas, mas o princípio é: **um PR deve ser rev
 - [[wiki/sources/git-rebase-na-pratica]] — demonstração prática de rebase e histórico linear
 - [[wiki/sources/git-flow-farsa-solucao-maturidade-rebase-lucas-montano]] — um-arquivo-um-commit como facilitador de conflitos de rebase num fluxo só-main
 - [[wiki/sources/como-ser-otimo-programador-sem-usar-o-cerebro]] — planejamento via commits atômicos; menor commit para cherry-pick
+- [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — 16.3: informação para o mantenedor futuro vai no código, não só na mensagem de commit

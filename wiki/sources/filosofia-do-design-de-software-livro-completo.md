@@ -152,3 +152,7 @@ O capítulo 1 e a seção 1.1 também existem como tradução do usuário, compa
 > "Depth is more important than length: first make functions deep, then try to make them short enough to be easily read. Don't sacrifice depth for length." (Cap. 9, resposta direta a *Clean Code*)
 
 > "Code that hasn't been executed doesn't work." (Cap. 10, sobre por que código de tratamento de exceção raramente funciona na primeira tentativa real)
+
+## Nota: texto do cap. 16 (2026-12-02)
+
+O resumo do cap. 16 confere com [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] quanto à régua estratégica e às regras de manutenção (perto do código, fora do `.h`, no código e não no commit, sem duplicação, diff antes do commit). Duas correções: o `designNotes` aparece na 16.4 só como remissão à 13.7, e os zumbis do RAMCloud não estão no cap. 16 (são da 13.7). O resumo omite a 16.6 (comentários de alto nível são mais fáceis de manter), as exceções de prazo da 16.1 e a referência a documentação externa da 16.4.
