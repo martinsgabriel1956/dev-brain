@@ -3,8 +3,8 @@ type: concept
 title: "Observer Pattern"
 aliases: ["observer", "pub/sub pattern", "event listener pattern"]
 date_created: 2026-05-05
-date_updated: 2026-11-03
-source_count: 7
+date_updated: 2026-12-03
+source_count: 8
 tags: [design-patterns, behavioral, observer, gof, event-driven, pub-sub]
 skill: tech-mentor-backend
 status: stable
@@ -123,6 +123,10 @@ function createGame() {
 
 [[wiki/sources/cinco-design-patterns-strategy-observer-adapter-state-machine-retry-circuit-breaker]] descreve um emissor que encerra o trabalho ao emitir e não sabe quem ouve: em vez de `finalizarCompra` chamar `saveAnalytics` de forma síncrona, emite um evento que o analytics pode ou não ouvir. A implementação sugerida vai de solução nativa na cloud até Redis ou BullMQ. Pela distinção desta página, isso está mais perto de Pub/Sub ou de fila do que do Observer clássico, em que o subject conhece os observers e, nos exemplos acima, os chama em sequência no mesmo processo (inferência da wiki). Em [[wiki/concepts/bullmq]], cada job vai para um único worker, então não há uma cópia por ouvinte.
 
+## O custo para quem lê (Ousterhout, cap. 18)
+
+A 18.2 de [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] aponta o lado de leitura do desacoplamento: na programação orientada a eventos, os handlers nunca são chamados diretamente, e qual roda depende do que foi registrado em tempo de execução, então o fluxo de controle some e é difícil convencer-se de que o código funciona. O livro não proíbe o estilo; pede que o comentário de interface de cada handler diga quando ele é invocado. Leitura da wiki: a vantagem listada em Trade-offs (emissor não conhece ouvintes) e a obscuridade são o mesmo fato ([[wiki/concepts/codigo-obvio]]).
+
 ## Key Sources
 
 - [[wiki/sources/sete-padroes-de-design-de-software]]
@@ -132,3 +136,4 @@ function createGame() {
 - [[wiki/sources/tres-estagios-de-acoplamento-observer-pattern-na-pratica]] — Observer como terceiro estágio de desacoplamento (vs. acoplamento estático via Factory); implementação `subscribe`/`notifySubscribers` sem `update()` padronizado; trade-off complexidade vs. número de observers
 - [[wiki/sources/design-pattern-observer-codigo-fonte-tv]] — implementação em TypeScript/Deno com `Subject`/`Observer` genéricos e exemplo de notificação de vídeo do YouTube com dois tipos de observer (`Subscriber` e `Feed`)
 - [[wiki/sources/cinco-design-patterns-strategy-observer-adapter-state-machine-retry-circuit-breaker]] — compra finalizada e analytics como ouvinte opcional; Observer como caso mais específico que event driven; uso amplo do termo, perto de pub/sub
+- [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — 18.2: orientação a eventos esconde o fluxo de controle; documentar quando o handler é invocado

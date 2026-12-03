@@ -4,7 +4,7 @@ title: "Consistência no Design de Software"
 aliases: ["consistência de código", "consistency (Ousterhout)", "convenções de código", "alavancagem cognitiva", "when in rome", "em Roma, faça como os romanos", "não mude as convenções existentes"]
 date_created: 2026-12-03
 date_updated: 2026-12-03
-source_count: 1
+source_count: 2
 tags: [design, ousterhout, consistencia, convencoes, style-guide, carga-cognitiva, code-review, pre-commit]
 skill: tech-mentor-backend
 status: draft
@@ -47,6 +47,11 @@ Definir convenções, escrever verificadores, procurar precedentes e educar nas 
 - **Com o linter.** A skill quer formatação fora do review ("zero PR comments sobre formatação") `[skill: tech-mentor-backend]`; Ousterhout quer revisores detalhistas. O que a ferramenta pega sai do review; o resto fica.
 - **Não é padronização universal.** Consistência é dentro de um sistema; não é uma arquitetura para todos os sistemas ([[wiki/concepts/mito-da-padronizacao-de-arquitetura]]).
 
+## Segunda técnica de código óbvio (cap. 18)
+
+A 18.1 de [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] cita a consistência como a segunda das duas técnicas mais importantes: coisas semelhantes feitas do mesmo jeito deixam o leitor reconhecer padrões e tirar conclusões seguras sem análise. A 18.3 a põe como a segunda maneira de dar informação ao leitor: aproveitar o que ele já sabe, seguindo convenções e expectativas. O `RaftClient` (18.2) é o caso oposto: o código viola a convenção de que a aplicação termina quando `main` retorna ([[wiki/concepts/codigo-obvio]]).
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — cap. 17: níveis, documentar, impor (script pre-commit), "Em Roma", não mudar convenções, excesso de consistência
+- [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — 18.1 e 18.3: consistência como técnica de código óbvio; violar expectativas exige documentação

@@ -4,7 +4,7 @@ title: "Code Review"
 aliases: ["revisão de código", "pull request review", "PR review"]
 date_created: 2026-07-03
 date_updated: 2026-12-03
-source_count: 30
+source_count: 31
 tags: [code-review, qualidade, carreira, júnior, mentoria, grill-me, babysitting-de-agentes, quality-gate, under-engineering]
 skill: tech-mentor-leadership
 status: draft
@@ -159,6 +159,10 @@ A 16.5 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codi
 
 A 17.2 de [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] põe o code review ao lado do verificador automático: impõe convenções e educa novatos, e quanto mais detalhista o revisor, mais rápido a equipe aprende. A skill puxa para o outro lado na formatação ("zero PR comments sobre formatação", com ESLint + Prettier no pre-commit) `[skill: tech-mentor-backend]`. Conciliação da wiki: o que a ferramenta verifica sai do review; o review fica com as convenções que ela não pega ([[wiki/concepts/consistencia-no-design-de-software]]).
 
+## O revisor define o óbvio (cap. 18)
+
+A introdução de [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] faz do review a melhor maneira de medir obviedade: "Se alguém que estiver lendo o seu código disser que ele não é óbvio, então ele não é óbvio, não importa o quão claro possa parecer para você." Repete a 13.8 e acrescenta o ganho para o autor: entender o que tornou o código não óbvio ensina a escrever melhor. Ver [[wiki/concepts/codigo-obvio]].
+
 ## Key Sources
 
 
@@ -195,3 +199,4 @@ A 17.2 de [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] p
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.3: revisão de código para pegar comentários obsoletos
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.8: o revisor decide o que é óbvio
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — 17.2: review impõe convenções e ensina novatos; revisor detalhista
+- [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — intro: o review é a régua do óbvio; a opinião do revisor vence a do autor

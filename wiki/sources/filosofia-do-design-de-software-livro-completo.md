@@ -160,3 +160,7 @@ O resumo do cap. 16 confere com [[wiki/sources/filosofia-do-design-de-software-c
 ## Nota: texto do cap. 17 (2026-12-03)
 
 O resumo do cap. 17 confere com [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]]: alavancagem cognitiva, documentar as convenções, o script pre-commit contra *carriage return* (terminadores Unix × Windows), "Em Roma, faça como os romanos" e não mudar convenção por "ideia melhor". Faltam no resumo os cinco níveis da 17.1 (nomes, estilo, interfaces, padrões de projeto, invariantes), o code review como forma de impor convenções e a 17.3: consistência demais (mesmo nome ou mesmo padrão para coisas diferentes) também gera complexidade. Ver [[wiki/concepts/consistencia-no-design-de-software]].
+
+## Nota: texto do cap. 18 (2026-12-03)
+
+Este resumo não tem claim do cap. 18; salta do 17 para o 19. O único rastro dele na wiki era a linha *Nonobvious Code* do apêndice, em [[wiki/concepts/red-flags-de-design]]. O texto está em [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]]: código óbvio como remédio para a obscuridade, o review como régua, nomes, consistência, espaço em branco e comentários (18.1); orientação a eventos, contêineres genéricos (`Pair`), tipo declarado ≠ tipo alocado e o `RaftClient` que viola expectativas (18.2); e as três maneiras de dar informação ao leitor (18.3). A classe `Buffer` do exemplo de espaço em branco (`allocAux`) é a mesma do estudo de caso de desempenho do cap. 20. Ver [[wiki/concepts/codigo-obvio]].
