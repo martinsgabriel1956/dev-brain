@@ -3,8 +3,8 @@ type: concept
 title: "Módulos no Node.js (CommonJS e ESM)"
 aliases: ["CommonJS", "CJS", "require", "module.exports", "ES Modules", "ESM", "import/export", "módulos do Node"]
 date_created: 2026-11-16
-date_updated: 2026-11-17
-source_count: 5
+date_updated: 2026-12-03
+source_count: 7
 tags: [nodejs, javascript, modulos, commonjs, esm, require, import, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -58,6 +58,10 @@ Em [[wiki/sources/jstack-controller-de-usuarios-e-sistema-de-rotas]], mover o c�
 
 Em [[wiki/sources/frontpush-modules-js-import-export-default]], [[wiki/entities/nasser|Násser]] usa ESM direto no navegador: `<script type="module">`, `export function` e `import { areaRetangulo } from "./retângulo.js"`, e depois um objeto como `export default` importado com nome livre. Diferenças em relação ao Node: o navegador exige servidor (o `file://` tem origem `null` e o `import` cai no CORS), `./` e extensão no caminho; o módulo tem escopo próprio, *strict mode* e `defer` implícito. `import * as nome` resolve o "não sei o nome da função" sem agrupar tudo num default, que atrapalha o [[wiki/concepts/tree-shaking]].
 
+## No JavaScript Ninja, semana 29 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-module-pattern]], a modularização ainda é a da era ES5 no navegador: arquivo próprio, IIFE, um global (`window.DOM`) e a ordem dos `<script>` como dependência ("a gente vai sempre chamar as nossas libs [...] antes do nosso código"). Em [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]], o objeto retornado com `getMessage` e `replaceCEP` faz o papel de um `export`. `[external]` `require`/`module.exports` e `import`/`export` trocam o global e a ordem por dependências declaradas ([[wiki/concepts/module-pattern]]).
+
 ## Key sources
 
 - [[wiki/sources/jstack-o-que-sao-modulos]]: três tipos de módulo; require, module.exports e exports; require('os')
@@ -65,3 +69,5 @@ Em [[wiki/sources/frontpush-modules-js-import-export-default]], [[wiki/entities/
 - [[wiki/sources/jstack-controller-de-usuarios-e-sistema-de-rotas]]: require relativo ao arquivo; maiúsculas no nome
 - [[wiki/sources/frontpush-modules-js-import-export-default]]: FrontPUSH, JavaScript aula 17: ESM no navegador, type=module, named × default
 - [[wiki/sources/frontpush-o-que-preciso-saber-de-javascript-antes-do-react]]: FrontPUSH, React aula 02: Modules JS "importando para uma SPA"
+- [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: módulo à mão no navegador: arquivo, IIFE, window.DOM
+- [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: return com os métodos públicos no papel do export

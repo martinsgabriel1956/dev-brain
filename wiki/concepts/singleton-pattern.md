@@ -3,8 +3,8 @@ type: concept
 title: "Singleton Pattern"
 aliases: ["singleton"]
 date_created: 2026-05-05
-date_updated: 2026-11-16
-source_count: 9
+date_updated: 2026-12-03
+source_count: 11
 tags: [design-patterns, creational, singleton, gof]
 skill: tech-mentor-backend
 status: stable
@@ -63,6 +63,10 @@ Use quando a unicidade é **genuinamente necessária**, não para ter estado glo
 
 [[wiki/sources/jstack-o-que-sao-modulos]] apresenta `require`/`module.exports`. Como o Node executa cada módulo uma vez e devolve o mesmo objeto nos `require` seguintes, `module.exports = new Database()` já é um singleton por processo, sem classe especial. Ver [[wiki/concepts/modulos-nodejs]].
 
+## No JavaScript Ninja, semana 29 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-module-pattern]] e [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]], `window.app = app()` executa a função uma vez e guarda o objeto num global. `[external]` Com a forma clássica do [[wiki/concepts/module-pattern|module pattern]] (IIFE), o módulo é por construção um singleton; a função `app` da aula, chamada de novo, criaria outro estado.
+
 ## Key Sources
 
 - [[wiki/sources/sete-padroes-de-design-de-software]]
@@ -80,3 +84,5 @@ Use quando a unicidade é **genuinamente necessária**, não para ter estado glo
 ## Key sources (adição 2026-10-06)
 
 - [[wiki/sources/estado-global-stateless-side-effects-reprodutibilidade-galego]] — em JS o módulo se comporta como singleton: variável de topo (`port = 3000`) vira global do sistema; mutável por requisição é problema ([[wiki/concepts/estado-global-em-servidor]]); constante é OK ([[wiki/concepts/estado-global-inofensivo]]).
+- [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: função app chamada uma vez (app().init())
+- [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: window.app = app(): uma instância só

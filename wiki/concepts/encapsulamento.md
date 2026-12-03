@@ -3,8 +3,8 @@ type: concept
 title: "Encapsulamento"
 aliases: ["encapsulamento", "encapsulation", "information hiding"]
 date_created: 2026-08-10
-date_updated: 2026-12-02
-source_count: 9
+date_updated: 2026-12-03
+source_count: 11
 tags: [encapsulamento, separation-of-concerns, arquitetura, modularidade, backend, oop, invariante]
 skill: tech-mentor-backend
 status: draft
@@ -51,6 +51,10 @@ Em [[wiki/sources/javascript-ninja-iife]], a IIFE "fecha um escopo local": o que
 
 Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]], o exemplo de `point.h`: o header declara `struct Point`, `makePoint` e `distance`, e só o `.c` conhece `x` e `y`. O C++ precisou expor as variáveis-membro no header (o compilador precisa do tamanho da instância) e criou `private`/`protected`/`public` como remendo; JavaScript, Python e Lua quase não impõem encapsulamento. O argumento é sobre exclusividade da OO, não sobre o valor de encapsular.
 
+## No JavaScript Ninja, semana 29 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-module-pattern]] e [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]], o encapsulamento chega com nome de padrão: a função `app` guarda variáveis e funções no próprio escopo e devolve um objeto com o que deve ser público ([[wiki/concepts/module-pattern]]). No vídeo 02, o [[wiki/concepts/revealing-module-pattern|revealing module pattern]] "vai revelar somente os métodos que a gente precisa", e quem usa `window.app` não alcança o resto. A privacidade vem de [[wiki/concepts/closure-javascript|closure]], não de palavra-chave.
+
 ## Key sources
 
 - [[wiki/sources/monolito-modular-transicao-mvp-empresa-madura]] — encapsulamento como isolamento de módulos via contratos
@@ -62,3 +66,5 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-
 - [[wiki/sources/filosofia-do-design-de-software-cap-05-ocultacao-de-informacao-e-vazamento]]: `private` ≠ ocultamento; getters e setters expõem a variável como se fosse pública
 - [[wiki/sources/javascript-ninja-iife]]: JavaScript Ninja, semana 9, vídeo 03: IIFE como escopo privado (module pattern)
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: encapsulamento perfeito em C (point.h); C++ o piorou; Martin dá zero ponto à OO
+- [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: função app como módulo com estado no próprio escopo
+- [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: revealing module pattern: só getMessage e replaceCEP públicos

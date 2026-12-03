@@ -3,8 +3,8 @@ type: entity
 title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
-date_updated: 2026-12-02
-source_count: 89
+date_updated: 2026-12-03
+source_count: 91
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -204,6 +204,13 @@ Numeração pelo desafio lançado no vídeo 04 ("o desafio da semana 28 já est�
 - [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]] (vídeo 03): `isRequestOk()`; `responseText` + `JSON.parse` com `data.json`; `responseXML` (só com XML; senão `null`).
 - [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]] (vídeo 04): `SyntaxError` do `JSON.parse`, `throw new Error`, [[wiki/concepts/try-catch-javascript|try/catch]] como fallback para o texto cru; anúncio das duas últimas aulas (modularização, design patterns, testes).
 
+## Semana 29
+
+Numeração pelo desafio lançado no vídeo 02 ("o desafio da semana 29 já está lançado"). Semana de [[wiki/concepts/module-pattern|module pattern]].
+
+- [[wiki/sources/javascript-ninja-module-pattern]] (vídeo 01): a lib `DOM` em `DOM.js` com IIFE, carregada antes; `DOM is not defined`; `window.DOM = DOM` e `window.DOM` como parâmetro; a função `app` com `init`; variáveis do `init` sobem para o escopo de `app`.
+- [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]] (vídeo 02): [[wiki/concepts/revealing-module-pattern|revealing module pattern]] com `getMessage` e `replaceCEP`; `window.app = app()`; [[wiki/concepts/closure-javascript|closure]] com nome. O curso vai passar das 30 aulas; testes anunciados.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -296,3 +303,5 @@ Numeração pelo desafio lançado no vídeo 04 ("o desafio da semana 28 já est�
 - [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]: JavaScript Ninja, semana 28, vídeo 02: onreadystatechange, readyState 0 a 4 e status
 - [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]: JavaScript Ninja, semana 28, vídeo 03: isRequestOk, responseText com JSON.parse e responseXML
 - [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw e try/catch
+- [[wiki/sources/javascript-ninja-module-pattern]]: semana 29, vídeo 01: module pattern (lib DOM em arquivo, window.DOM, função app)
+- [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: semana 29, vídeo 02: revealing module pattern e closure; desafio 29

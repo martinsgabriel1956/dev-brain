@@ -3,8 +3,8 @@ type: concept
 title: "window e BOM (Browser Object Model)"
 aliases: ["window", "BOM", "Browser Object Model", "objeto global do navegador", "location", "globalThis"]
 date_created: 2026-11-16
-date_updated: 2026-12-01
-source_count: 9
+date_updated: 2026-12-03
+source_count: 11
 tags: [javascript, navegador, window, bom, location, dom, web-apis]
 skill: lang-dynamic
 status: stub
@@ -70,6 +70,10 @@ Em [[wiki/sources/javascript-ninja-settimeout]], `setTimeout` "na verdade [...] 
 
 Em [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]], o `id` "cria uma global [...] uma referência àquele elemento", motivo para não usá-lo como gancho do JavaScript (mostrado na próxima aula). Verificado no Chromium do app: `<p id="paragrafo">` vira `window.paragrafo`, o mesmo nó do `getElementById`. É o acesso por nome do `window`, legado do HTML; qualquer variável global com o mesmo nome o esconde.
 
+## No JavaScript Ninja, semana 29, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-module-pattern]], `window` é o canal entre arquivos: a lib termina com `window.DOM = DOM` ("estou criando uma propriedade do meu objeto") e o consumidor recebe `window.DOM` como parâmetro da IIFE. `window` e `document` também podem entrar como parâmetros da lib, "até para manter boas práticas". No vídeo 02, `window.app = app()` ([[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-dom-parte-1-arvore-de-elementos-queryselector]]: FrontPUSH, JavaScript aula 08: window, location e document
@@ -81,3 +85,5 @@ Em [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]], o `id` "cria uma
 - [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: window.document e o DOM; confirm
 - [[wiki/sources/javascript-ninja-settimeout]]: JavaScript Ninja, semana 21, vídeo 02: setTimeout como método de window
 - [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]]: JavaScript Ninja, semana 21, vídeo 03: id vira propriedade do window
+- [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: window.DOM como ponte entre arquivos
+- [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: window.app = app()
