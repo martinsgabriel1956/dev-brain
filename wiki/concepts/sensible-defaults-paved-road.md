@@ -3,8 +3,8 @@ type: concept
 title: "Sensible Defaults / Paved Road"
 aliases: ["sensible defaults", "paved road", "estrada pavimentada", "padroes sensatos", "golden path"]
 date_created: 2026-08-12
-date_updated: 2026-11-27
-source_count: 3
+date_updated: 2026-12-03
+source_count: 4
 tags: [platform-engineering, sensible-defaults, paved-road, golden-path, autonomia, netflix]
 skill: tech-mentor-infra
 status: draft
@@ -46,8 +46,13 @@ Princípio (formalizado depois como **golden path** em IDPs `[skill: tech-mentor
 
 [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] (8.2) volta ao valor padrão: quando um [[wiki/concepts/parametro-de-configuracao]] é inevitável, ele deve ter um padrão razoável, para que o usuário só precise mexer "em condições excepcionais". Antes disso vem a pergunta se o parâmetro precisa existir: se o módulo calcula um valor melhor que o usuário, não exporte. Ver [[wiki/concepts/puxar-complexidade-para-baixo]].
 
+## Padrões como forma de minimizar o que importa (cap. 21)
+
+A 21.2 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] põe os valores padrão entre as formas de fazer o mínimo de coisas importar: poucos parâmetros para construir um objeto, ou padrões que reflitam os casos mais comuns. A 21.4 volta à E/S do Java como exemplo do erro oposto: obrigar a pedir buffer, quando quase todo mundo quer. `[external]` `Files.newBufferedReader` (Java 7) já entrega leitura com buffer numa chamada (de memória).
+
 ## Key sources
 
 - [[wiki/sources/talk-about-platforms-evan-bottcher]] — Evan Bottcher, *What I Talk About When I Talk About Platforms* (2018)
 - [[wiki/sources/filosofia-do-design-de-software-cap-05-ocultacao-de-informacao-e-vazamento]] — valores padrão em APIs como ocultação parcial (5.7)
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — 8.2: padrões razoáveis para parâmetros de configuração que não puderam ser eliminados
+- [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.2 e 21.4: padrões do caso comum minimizam o que importa; a E/S do Java como contraexemplo

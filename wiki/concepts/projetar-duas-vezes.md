@@ -3,8 +3,8 @@ type: concept
 title: "Projetar Duas Vezes (Design It Twice)"
 aliases: ["design it twice", "design duas vezes", "projete duas vezes"]
 date_created: 2026-07-29
-date_updated: 2026-12-02
-source_count: 4
+date_updated: 2026-12-03
+source_count: 5
 tags: [design, ousterhout, processo, decisao-tecnica]
 skill: tech-mentor-backend
 status: stable
@@ -67,9 +67,14 @@ A 3.2 já pede o exercício antes do cap. 11, como exemplo de investimento proat
 
 O processo da 15.2 de [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] (comentários de interface e assinaturas com corpo vazio, com "algumas iterações" antes de implementar) é um jeito barato de fazer o esboço que este princípio pede: "só os métodos mais importantes" de cada alternativa. A ligação é leitura da wiki; o cap. 15 não cita o 11.
 
+## Várias opções revelam o que importa (cap. 21)
+
+A 21.1 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] usa projetar duas vezes como meio de [[wiki/concepts/decidir-o-que-importa]]: com várias opções é mais fácil ver o que é mais importante. O exemplo é o nome de variável: listar palavras candidatas e ficar com as que carregam mais informação.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] — texto do cap. 11, primeira mão; corrige "frequentemente leva a uma terceira alternativa"
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — resumo do cap. 11
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: 3.2, alternativas de design como investimento proativo
 - [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — 15.2: iterar sobre comentários de interface antes do código como forma de esboço
+- [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.1: ter várias opções ajuda a decidir o que importa; o nome de variável como exemplo

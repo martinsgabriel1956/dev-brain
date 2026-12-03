@@ -4,7 +4,7 @@ title: "Ocultamento de Informação (Information Hiding)"
 aliases: ["information hiding", "ocultação de informação", "information leakage", "vazamento de informação", "back-door leakage", "vazamento pela porta dos fundos"]
 date_created: 2026-07-29
 date_updated: 2026-12-03
-source_count: 9
+source_count: 10
 tags: [arquitetura, complexidade, design, ousterhout, information-hiding, parnas]
 skill: tech-mentor-backend
 status: stable
@@ -94,6 +94,10 @@ As respostas da 13.9 em [[wiki/sources/filosofia-do-design-de-software-cap-13-co
 
 [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] aplica o princípio em dois lugares. Na 19.1, variáveis de instância lidas e escritas por pai e filhas são vazamento de informação dentro da hierarquia; o remédio é deixar certas variáveis inteiramente sob métodos do pai. Na 19.6, getters e setters expõem a implementação e violam o ocultamento mesmo com a variável `private` ([[wiki/concepts/getters-e-setters]]).
 
+## Ocultar é decidir que não importa (cap. 21)
+
+A 21.2 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] usa o ocultamento como exemplo de minimizar onde algo importa: informação escondida num módulo não importa para o código de fora. A 21.4 dá o limite: esconder o que importa é o segundo erro, e gera *unknown unknowns*. Ver [[wiki/concepts/decidir-o-que-importa]].
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — Cap. 5, exemplos de servidor HTTP (leitura+parsing, parâmetros, defaults em respostas)
@@ -106,3 +110,4 @@ As respostas da 13.9 em [[wiki/sources/filosofia-do-design-de-software-cap-13-co
 - [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — 9.1: informação compartilhada como motivo para juntar; ocultamento como critério da 9.9
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.9: o que a documentação de interface esconde; 13.7: decisões que vazam entre módulos
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.1 e 19.6: vazamento na hierarquia de herança; getters e setters como exposição
+- [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.2 e 21.4: informação oculta não importa fora do módulo; esconder o que importa é erro

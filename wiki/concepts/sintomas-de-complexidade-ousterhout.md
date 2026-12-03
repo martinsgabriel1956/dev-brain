@@ -3,8 +3,8 @@ type: concept
 title: "Sintomas de Complexidade (Ousterhout)"
 aliases: ["change amplification", "amplificação de mudanças", "cognitive load burden", "unknown unknowns", "incógnitas desconhecidas", "sintomas de complexidade de software", "sistema óbvio"]
 date_created: 2026-09-08
-date_updated: 2026-12-01
-source_count: 6
+date_updated: 2026-12-03
+source_count: 7
 tags: [complexidade, design, ousterhout, arquitetura, deteccao]
 skill: tech-mentor-backend
 status: draft
@@ -59,6 +59,10 @@ A 5.1 dá os dois benefícios do [[wiki/concepts/ocultamento-de-informacao]] em 
 
 A 12.5 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]]) diz que boa documentação ajuda com os dois últimos sintomas: reduz a carga cognitiva, ao entregar a informação necessária e deixar ignorar o resto, e reduz as incógnitas desconhecidas, ao esclarecer a estrutura do sistema e o que é relevante para uma mudança. O texto não diz que ajuda com a amplificação de mudanças; para essa, o remédio continua sendo o design (ocultamento, menos dependências).
 
+## Os dois erros do cap. 21 e os sintomas
+
+[[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] liga cada erro de [[wiki/concepts/decidir-o-que-importa]] a um sintoma: tratar coisas demais como importantes aumenta a carga cognitiva; não reconhecer que algo importa esconde informação essencial e gera incógnitas desconhecidas.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]]: texto do cap. 2.2, com a Figura 2.1, a comparação entre os sintomas e o objetivo de sistema óbvio
@@ -67,3 +71,4 @@ A 12.5 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-c
 - [[wiki/sources/filosofia-do-design-de-software-cap-05-ocultacao-de-informacao-e-vazamento]]: ocultamento reduz carga cognitiva e amplificação; vazamento oculto gera incógnita desconhecida
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.5: documentação reduz carga cognitiva e incógnitas desconhecidas
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]] — taxonomia vizinha de Martin (rigidez, fragilidade, imobilidade, viscosidade); ver [[wiki/concepts/sintomas-de-design-podre]]
+- [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.4: não reconhecer o que importa gera unknown unknowns; tratar demais como importante gera carga cognitiva

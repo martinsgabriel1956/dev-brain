@@ -4,7 +4,7 @@ title: "John Ousterhout"
 aliases: ["ousterhout", "philosophy of software design"]
 date_created: 2026-07-09
 date_updated: 2026-12-03
-source_count: 25
+source_count: 26
 tags: [autor, complexidade, arquitetura, deep-modules, professor]
 skill: tech-mentor-backend
 status: draft
@@ -116,6 +116,10 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 
 [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]]: design limpo e desempenho são compatíveis. O autor recusa otimizar tudo e ignorar desempenho ([[wiki/concepts/operacoes-caras]], [[wiki/concepts/microbenchmark]]), pede medição antes e depois e, sem correção fundamental, [[wiki/concepts/projetar-em-torno-do-caminho-critico|projeta em torno do caminho crítico]]. Os exemplos são do [[wiki/entities/ramcloud]]: o *kernel bypass* e a classe `Buffer`, 2× mais rápida e 20% menor depois do reprojeto.
 
+## Cap. 21: decida o que importa (2026-12-03)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]]: o autor relê o livro como a arte de separar o que importa do que não importa ([[wiki/concepts/decidir-o-que-importa]]). Achar o que importa por [[wiki/concepts/alavancagem-no-design|pontos de alavancagem]], várias opções ou uma hipótese testada; fazer o mínimo de coisas importar; enfatizar por destaque, repetição e centralidade; evitar os dois erros (tratar demais como importante, não reconhecer o que importa). Fecha definindo bom gosto como esse discernimento ([[wiki/concepts/taste-dev]]).
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -143,3 +147,4 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 - [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — cap. 18: código óbvio, espaço em branco, eventos, `Pair`, `RaftClient`, três maneiras de dar informação
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — cap. 19: herança, ágil, testes unitários, TDD, padrões de projeto, getters e setters
 - [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] — cap. 20: operações caras, medir antes e depois, caminho crítico, `Buffer` do RAMCloud
+- [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — cap. 21: alavancagem, hipótese, minimizar o que importa, destaque/repetição/centralidade, os dois erros, bom gosto

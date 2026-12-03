@@ -3,8 +3,8 @@ type: concept
 title: "Taste (Dev)"
 aliases: ["taste", "dev taste", "julgamento estético", "julgamento de qualidade"]
 date_created: 2026-06-09
-date_updated: 2026-06-09
-source_count: 1
+date_updated: 2026-12-03
+source_count: 2
 tags: [carreira, produto, qualidade, julgamento, product-engineer]
 skill: tech-mentor-ai
 status: stable
@@ -67,6 +67,11 @@ Sem esses três insumos, taste não tem onde se exercitar — e, portanto, não 
 
 ---
 
+## Bom gosto segundo Ousterhout (2026-12-03)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] dá uma definição mais estreita, aplicada a design: "bom gosto" é a capacidade de discernir o que é importante do que não é, e é parte essencial de se tornar um bom designer de software. A 21.1 sugere que se treina: assumir uma hipótese sobre o que importa, construir e refletir sobre o acerto ou o erro. Ver [[wiki/concepts/decidir-o-que-importa]]. As fontes de carreira desta página falam de julgamento de produto; a de Ousterhout, de julgamento de design. São o mesmo músculo em domínios diferentes.
+
 ## Key Sources
 
 - [[wiki/sources/product-engineer-vale-do-silicio-2026]]
+- [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.5: bom gosto como discernir o que importa; 21.1: treina-se com hipótese e reflexão

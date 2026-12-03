@@ -4,7 +4,7 @@ title: "Naming"
 aliases: ["nomeação", "naming things", "nomear variáveis", "nomes ruins"]
 date_created: 2026-04-26
 date_updated: 2026-12-03
-source_count: 19
+source_count: 20
 tags: [naming, clean-code, craftsmanship, legibilidade, carreira]
 skill: tech-mentor-leadership
 status: draft
@@ -107,6 +107,10 @@ A 17.1 de [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] a
 
 A 18.1 de [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] põe bons nomes como a primeira das duas técnicas mais importantes para código óbvio: nome vago obriga o leitor a ler todo o código para deduzir o significado. A 18.2 dá o contraexemplo do `Pair`: `result.getKey()` e `result.getValue()` são nomes que o contêiner genérico impõe e que não dizem nada; a 18.3 resume que o leitor não sabe que `getKey()` é o termo atual ([[wiki/concepts/codigo-obvio]]).
 
+## Nome como decisão do que importa (cap. 21)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] relê a escolha de nomes como [[wiki/concepts/decidir-o-que-importa]] em miniatura: as poucas palavras que transmitem mais informação são os aspectos da variável que mais importam. Método da 21.1: listar mentalmente palavras relacionadas e escolher as que dizem mais ([[wiki/concepts/projetar-duas-vezes]]). A 21.3 põe nomes entre os lugares de destaque, onde o importante deve aparecer.
+
 ## Key Sources
 
 - [[wiki/sources/two-hard-things-martin-fowler]] — origem (incerta) e curadoria da citação de Phil Karlton sobre naming como um dos dois problemas difíceis
@@ -128,3 +132,4 @@ A 18.1 de [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-
 - [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — texto do cap. 14: imagem, precisão, consistência, palavras extras, Go; corrige "impossível de compilar"
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — 17.1 e 17.3: nomes como primeiro nível de consistência; mesmo nome para coisas diferentes; camel × snake case por "Em Roma"
 - [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — 18.1 e 18.2: nomes como técnica de código óbvio; `getKey()`/`getValue()` do `Pair`
+- [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.1 e 21.3: listar palavras candidatas e ficar com as que dizem mais; nomes como lugar de destaque

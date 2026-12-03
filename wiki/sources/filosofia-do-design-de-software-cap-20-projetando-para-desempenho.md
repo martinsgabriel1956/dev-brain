@@ -158,6 +158,10 @@ Tradução do usuário do capítulo 20 de *A Philosophy of Software Design*, de 
 - O que separa a melhoria de 2× entre menos condições e menos chamadas? Sem essa separação, o argumento de que camadas rasas custam desempenho fica sem número próprio.
 - Em linguagens com GC e JIT (Java, JavaScript), o caminho crítico com um `if` só ainda dá ganhos dessa ordem, ou o JIT já especializa o caso comum sozinho?
 
+## Próximo capítulo
+
+[[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]]: o cap. 21 generaliza o 20. A introdução usa o caminho crítico da 20.4 como exemplo de estruturar o módulo em torno do que importa, e a 21.1 chama o desempenho de restrição externa. Ver [[wiki/concepts/decidir-o-que-importa]].
+
 ## Raw Quotes
 
 > "As intuições dos programadores sobre desempenho não são confiáveis."
