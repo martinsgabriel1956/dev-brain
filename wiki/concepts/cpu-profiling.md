@@ -3,8 +3,8 @@ type: concept
 title: "CPU Profiling"
 aliases: ["cpu profile", "perfil de cpu", ".cpuprofile", "profiler de cpu", "node inspector profiler"]
 date_created: 2026-11-11
-date_updated: 2026-11-11
-source_count: 1
+date_updated: 2026-12-03
+source_count: 2
 tags: [performance, cpu-profiling, nodejs, v8, diagnostico, observabilidade]
 skill: lang-dynamic
 status: draft
@@ -51,7 +51,12 @@ Em [[wiki/sources/cpu-profiling-nodejs-inspector-autocannon-erick-wendel]], o pr
 - O profile diz onde a CPU foi gasta, não onde a requisição esperou. Espera de I/O e de banco pede tracing: ver [[wiki/concepts/opentelemetry]] e [[wiki/concepts/observabilidade]].
 - Gravar tem custo, então números absolutos medidos com o profiler ligado não valem para produção.
 
+## Medir a fundo, não só no alto nível (Ousterhout, cap. 20)
+
+A 20.2 de [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] justifica o profiling: a medição de alto nível diz que o sistema está lento, mas não por quê; é preciso medir a fundo até um pequeno número de pontos onde o sistema gasta muito tempo. O profile acha o trecho; a medição isolada da operação é o [[wiki/concepts/microbenchmark]]. Para o que fazer depois, ver [[wiki/concepts/projetar-em-torno-do-caminho-critico]].
+
 ## Key sources
 
 - [[wiki/sources/cpu-profiling-nodejs-inspector-autocannon-erick-wendel]]: `node:inspector/promises`, teste com autocannon e a remoção do `cloneDeep`.
 - [[wiki/sources/performance-methods]]: flame graph como ferramenta de CPU profiling.
+- [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] — 20.2: medir a fundo para achar os pontos específicos; linha de base antes de mudar

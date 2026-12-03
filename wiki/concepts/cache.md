@@ -3,8 +3,8 @@ type: concept
 title: "Cache"
 aliases: ["caching", "cache de aplicação"]
 date_created: 2026-06-26
-date_updated: 2026-11-30
-source_count: 23
+date_updated: 2026-12-03
+source_count: 24
 tags: [cache, performance, redis, arquitetura, backend, grande-rollback, buffer]
 skill: tech-mentor-backend
 status: stable
@@ -127,8 +127,13 @@ No Next 16, `'use cache'` marca função, componente ou página como cacheável,
 
 Em [[wiki/sources/frontpush-como-usar-svg-img-background-object-inline]]: o inline poupa a requisição, mas o SVG vai junto com cada HTML; `<img>`, background e sprite `<use>` ficam no cache do navegador e servem a várias páginas ([[wiki/concepts/formas-de-inserir-svg]]).
 
+## Cache como correção fundamental (Ousterhout, cap. 20)
+
+A 20.3 de [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] cita a introdução de um cache como exemplo de correção "fundamental" de desempenho, que deve ser preferida a reprojetar o código em torno do caminho crítico ([[wiki/concepts/projetar-em-torno-do-caminho-critico]]). Na outra ponta, a 20.1 lista o *cache miss* do processador (DRAM → cache) entre as [[wiki/concepts/operacoes-caras]]: algumas centenas de instruções, e em muitos programas pesa tanto quanto a computação.
+
 ## Key sources (adição 2026-10-06)
 
 - [[wiki/sources/introducao-arquitetura-de-software-conceitos-decisoes-kiper-academy]] — cache como troca de frescor por latência/custo; ver [[wiki/concepts/tolerancia-a-desatualizacao-de-cache]].
 - [[wiki/sources/frontpush-como-usar-svg-img-background-object-inline]]: FrontPUSH, mini curso de CSS Animations, propriedades SVG aula 02: inline × arquivo cacheável
 - [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]]: `use cache` + `cacheLife` no Next 16; microcache de 1 s
+- [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] — 20.3: cache como correção fundamental; 20.1: *cache miss* como operação cara

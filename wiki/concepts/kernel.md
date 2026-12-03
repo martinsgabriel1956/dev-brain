@@ -3,8 +3,8 @@ type: concept
 title: "Kernel"
 aliases: ["kernel", "núcleo do SO", "kernel mode", "ring 0"]
 date_created: 2026-04-22
-date_updated: 2026-09-30
-source_count: 4
+date_updated: 2026-12-03
+source_count: 5
 tags: [sistema-operacional, kernel, cs-fundamentals]
 skill: cs-fundamentals
 status: stable
@@ -73,9 +73,14 @@ Para o contexto de propósito/mercado de cada SO que roda um destes kernels (nã
 
 [[wiki/sources/omxterm-terminal-web-pty-websocket-ssh-deploy-docker-traefik-otavio-miranda]]: cada tecla digitada vai ao kernel e volta (echo) pela [[wiki/concepts/line-discipline]], que também faz buffer/edição de linha antes de entregar dados a um processo; PTY master/slave são arquivos especiais tratados pelo kernel ([[wiki/concepts/pty-pseudoterminal]]).
 
+## Kernel bypass no RAMCloud (Ousterhout, cap. 20)
+
+A 20.1 de [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] conta que o [[wiki/entities/ramcloud]] usou hardware de rede especial para ignorar o kernel e falar direto com o controlador de rede, porque medições mostraram que a rede via kernel seria lenta demais para a latência que o sistema buscava. Cada passagem pelo kernel (troca de modo, cópias) custa; numa ida e volta de 10–50 µs no data center, isso pesa. A complexidade foi aceita por haver evidência clara, e a 20.3 chama a decisão de correção fundamental. `[external]` A técnica é conhecida como *kernel bypass* (DPDK, RDMA).
+
 ## Key Sources
 
 - [[wiki/sources/omxterm-terminal-web-pty-websocket-ssh-deploy-docker-traefik-otavio-miranda]] — line discipline e PTY como serviços do kernel
 - [[wiki/sources/sistema-operacional-por-baixo-dos-panos]]
 - [[wiki/sources/como-sistemas-operacionais-funcionam]]
 - [[wiki/sources/8-sistemas-operacionais-explicados]] — panorama comparativo de propósito/mercado dos SOs que rodam sobre estes kernels
+- [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] — 20.1: *kernel bypass* no RAMCloud como correção fundamental

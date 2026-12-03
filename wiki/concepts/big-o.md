@@ -3,8 +3,8 @@ type: concept
 title: "Big O"
 aliases: ["complexidade de algoritmos", "Big-O notation", "O(n)", "complexidade assintótica"]
 date_created: 2026-06-26
-date_updated: 2026-10-09
-source_count: 18
+date_updated: 2026-12-03
+source_count: 19
 tags: [cs-fundamentals, algoritmos, big-o, complexidade, performance]
 skill: cs-fundamentals
 status: draft
@@ -101,6 +101,10 @@ O(1) pode ser mais lento que O(n) para entradas pequenas se a constante for gran
 - [[wiki/concepts/complexidade-computacional]] — Big O é a notação; complexidade computacional é a área que a usa para medir tempo e espaço e classificar problemas
 - [[wiki/concepts/determinismo-vs-nao-determinismo]] — "tempo razoável" tem significado diferente em máquinas determinísticas e não-determinísticas (P vs NP)
 
+## Complexidade como correção fundamental (Ousterhout, cap. 20)
+
+A 20.3 de [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] põe a troca de algoritmo ("uma árvore balanceada em vez de uma lista") entre as correções fundamentais de desempenho, ao lado do cache, e a prefere a qualquer ajuste fino. A 20.1 compara tabela hash e mapa ordenado (O(1) médio × O(log n)) com um fator de 5–10× que é estimativa, não dado; ver "Big O ≠ tempo real" acima.
+
 ## Key sources
 
 - [[wiki/sources/10-conceitos-fundamentais-computacao]]
@@ -121,3 +125,4 @@ O(1) pode ser mais lento que O(n) para entradas pequenas se a constante for gran
 - [[wiki/sources/como-calcular-complexidade-de-algoritmos-big-o-em-3-passos]] — método operacional de 3 passos (achar loops → checar complexidade de funções nativas via documentação → descartar constantes); heurística de 10⁷–10⁸ operações/segundo para prever se uma solução passa dentro do limite de tempo; segundo exemplo concreto de `sort()` tornando uma solução "mais curta" assintoticamente pior
 - [[wiki/sources/ordenacao-selection-quicksort-bubble-sort-live-coding]] — Selection Sort como exemplo de `for` dentro de `for` = O(n²); regra de descarte de constantes ([[wiki/concepts/descarte-de-constantes-big-o]]); quadro ilustrativo de tempos a 10 ops/s para n = 1000 (O(log n) ≈ 1 s … O(n²) ≈ 27 h); ressalva de que o hardware invalida tempos absolutos
 - [[wiki/sources/o-que-e-um-algoritmo-propriedades-pseudocodigo-sistemas-de-recomendacao]] — a fonte define algoritmo sem tratar custo; complexidade é a lacuna (ver [[wiki/concepts/algoritmo]])
+- [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] — 20.1 e 20.3: troca de algoritmo como correção fundamental; hash × mapa ordenado

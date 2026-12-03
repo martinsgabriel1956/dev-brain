@@ -164,6 +164,10 @@ Tradução do usuário do capítulo 19 de *A Philosophy of Software Design*, de 
 - A recomendação de separar o estado do pai do das filhas (19.1) é, na prática, tornar as variáveis do pai privadas e dar às filhas só métodos protegidos? O livro não dá exemplo de código.
 - "Evite getters e setters": em código de fronteira (DTOs, serialização, ORMs que exigem acessores), qual é a alternativa? O livro não trata o caso.
 
+## Próximo capítulo
+
+[[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]]: o cap. 20 mostra que design limpo e desempenho são compatíveis: operações caras, medir antes e depois e [[wiki/concepts/projetar-em-torno-do-caminho-critico|projetar em torno do caminho crítico]], com o `Buffer` do RAMCloud. As classes rasas criticadas na 19.1 e na 19.6 também custam desempenho (20.1).
+
 ## Raw Quotes
 
 > "Isso é programação tática pura e simples, com todas as suas desvantagens."

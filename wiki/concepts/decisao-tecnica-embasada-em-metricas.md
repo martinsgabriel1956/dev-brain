@@ -3,8 +3,8 @@ type: concept
 title: "Decisão Técnica Embasada em Métricas"
 aliases: ["decisão embasada em números", "justificar adoção com números", "decisão baseada em dados"]
 date_created: 2026-11-03
-date_updated: 2026-11-30
-source_count: 4
+date_updated: 2026-12-03
+source_count: 5
 tags: [decisao-arquitetural, metricas, prova-de-conceito, over-engineering, comunicacao]
 skill: tech-mentor-backend
 status: stub
@@ -50,9 +50,14 @@ Na [[wiki/sources/frontpush-dashboards-introducao-para-que-serve-utilidades-tipo
 
 [[wiki/entities/valdemar-neto]] contrasta a decisão reativa ("vamos usar NoSQL, MongoDB", do dia para a noite, num ERP altamente relacional) com dois ou três dias estudando o modelo de dados, que "ia salvar sei lá quantos dias pro futuro". Antes de refatorar, ele pergunta qual métrica vai melhorar ([[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]).
 
+## Medir antes e depois de otimizar (Ousterhout, cap. 20)
+
+A 20.2 de [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]]: "as intuições dos programadores sobre desempenho não são confiáveis", mesmo as de experientes. Medir antes serve para achar os poucos pontos específicos onde o tempo é gasto (a medição de alto nível só diz que está lento) e para ter linha de base. Depois da mudança, meça de novo; sem diferença mensurável, reverta, a menos que tenha simplificado: "Não faz sentido manter a complexidade, a menos que ela proporcione um aumento significativo de velocidade." Ver [[wiki/concepts/microbenchmark]].
+
 ## Key Sources
 
 - [[wiki/sources/como-evitar-overengineering-kiss-yagni-decisoes-embasadas-abordagem-evolutiva]]
 - [[wiki/sources/cpu-profiling-nodejs-inspector-autocannon-erick-wendel]]: cada linha alterada medida no mesmo teste de carga (2000, 11.000, 13.000) e uma rodada repetida para separar ruído de ganho
 - [[wiki/sources/frontpush-dashboards-introducao-para-que-serve-utilidades-tipos]]: FrontPUSH, dashboards aula 01: dashboards como apoio à decisão de negócio
 - [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]: decisão reativa (MongoDB em ERP relacional) vs. consciente
+- [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] — 20.2: medir antes e depois; reverter mudanças sem ganho, a menos que simplifiquem

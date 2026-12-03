@@ -3,8 +3,8 @@ type: concept
 title: "Método de Repasse (Pass-Through Method)"
 aliases: ["pass-through method", "método pass-through", "métodos de repasse", "método passa-através"]
 date_created: 2026-11-27
-date_updated: 2026-11-27
-source_count: 2
+date_updated: 2026-12-03
+source_count: 3
 tags: [design, ousterhout, red-flag, pass-through, modulo-profundo, refatoracao]
 skill: tech-mentor-backend
 status: draft
@@ -56,7 +56,12 @@ A pergunta-guia: por quais recursos e abstrações cada uma das classes é respo
 - [[wiki/concepts/objeto-de-contexto]]: a versão do problema com variáveis, em vez de métodos.
 - [[wiki/concepts/red-flags-de-design]]: *Pass-Through Method* no catálogo do apêndice.
 
+## O `Buffer::allocateAppend` do RAMCloud (cap. 20)
+
+A 20.4 de [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] mostra um repasse que também custava desempenho: `Buffer::alloc` → `Buffer::allocateAppend` → `Buffer::Allocation::allocateAppend`, três métodos com assinaturas idênticas e a mesma abstração. `Buffer::allocateAppend` era "quase um método de repasse"; sua única contribuição era criar uma alocação nova se preciso, e o retorno dele ainda precisava ser testado por quem chamava. O reprojeto juntou tudo em `Buffer::alloc`, com um teste só ([[wiki/concepts/projetar-em-torno-do-caminho-critico]]).
+
 ## Key sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]]: quadro do red flag, `TextDocument`, Figura 7.1 e casos aceitáveis (7.1 e 7.2)
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]]: primeira menção na wiki (13 de 15 métodos)
+- [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] — 20.4: `Buffer::allocateAppend` como quase repasse no caminho crítico

@@ -3,8 +3,8 @@ type: concept
 title: "Hashmap"
 aliases: ["hash map", "hash table", "dicionário", "mapa", "dictionary"]
 date_created: 2026-06-01
-date_updated: 2026-11-30
-source_count: 8
+date_updated: 2026-12-03
+source_count: 9
 tags: [cs-fundamentals, estruturas-de-dados, hashmap, performance, big-o]
 skill: cs-fundamentals
 status: draft
@@ -81,6 +81,10 @@ Um **set** é a mesma estrutura por baixo (hash table), mas guarda só a chave, 
 
 Em [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], "chave + valor + acesso rápido" faz a intuição gritar hashmap (O(1), sem varrer uma lista). O problema é que hashmap é *in memory*: reiniciou o servidor, perdeu todas as URLs. Daí a busca por algo "que se assemelhe a um hashmap mas não seja in memory", ou seja, um banco [[wiki/concepts/chave-valor]]. Exemplo didático de [[wiki/concepts/encurtador-de-url]].
 
+## Hash × mapa ordenado (Ousterhout, cap. 20)
+
+A 20.1 de [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] usa o hashmap como exemplo de escolha "naturalmente eficiente": tabela hash e mapa ordenado são igualmente simples de usar, mas a hash "pode facilmente ser de 5 a 10 vezes mais rápida"; use-a a menos que precise da ordenação. O fator é do autor, sem medição; para coleções pequenas, a diferença pode sumir ([[wiki/concepts/big-o]]). Ver [[wiki/concepts/operacoes-caras]].
+
 ## Key sources
 
 - [[wiki/sources/code-was-never-the-hard-part-reacao-lucas-montana]] — heurística dos três níveis de profundidade (Map → hash table → resolução de colisão de hash)
@@ -91,3 +95,4 @@ Em [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], "chav
 - [[wiki/sources/resolvendo-3-problemas-classicos-entrevista-coding-dsa]] — hash set para membership check O(1) (Longest Consecutive Sequence) e hash map de frequências como pré-passo de [[wiki/concepts/bucket-sort]] (Top K Frequent Elements); citação de dictionary/hashmap como a estrutura mais usada no dia a dia de programação, mais que árvore binária
 - [[wiki/sources/como-ficar-bom-em-leetcode]] — hash map como padrão que "resolve quase tudo"; entre os primeiros a treinar depois de two pointer
 - [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: hashmap como intuição; persistência leva a chave-valor
+- [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] — 20.1: hash × mapa ordenado como escolha naturalmente eficiente
