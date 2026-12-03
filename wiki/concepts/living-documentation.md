@@ -3,8 +3,8 @@ type: concept
 title: "Living Documentation"
 aliases: ["documentação viva", "docs from tests", "cucumber report", "structurizr"]
 date_created: 2026-04-22
-date_updated: 2026-12-02
-source_count: 7
+date_updated: 2026-12-03
+source_count: 10
 tags: [testes, documentação, bdd, openapi, ci, living-docs, readme, agents-md]
 skill: tech-mentor-testing
 status: stable
@@ -111,6 +111,10 @@ Esse "evite" é exatamente o contexto do [[wiki/concepts/checklist-primeiro-dia-
 
 A 16.2 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] dá a regra que esta página aplica em escala de sistema: "quanto mais distante um comentário estiver do seu código associado, menor a probabilidade de ele ser atualizado corretamente". A 16.6 acrescenta a outra saída: comentários mais abstratos que o código só mudam quando muda o comportamento geral. A skill lista a wiki separada do código como anti-padrão e "docs no repositório, mesma PR que o código" como prática ([skill: tech-mentor-backend, `references/software-craftsmanship.md`]).
 
+## Testes como documentação no JavaScript Ninja, semana 33
+
+Em [[wiki/sources/javascript-ninja-red-green-blue]], [[wiki/sources/javascript-ninja-escrevendo-mais-testes]] e [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]], a lista de `it` que o [[wiki/entities/mocha|Mocha]] imprime é a documentação do módulo ("o módulo de soma deveria ser uma função [...] deveria retornar um erro se receber somente um parâmetro"), útil porque "depois de um tempo [...] você esquece como ele está funcionando". É a versão para devs da ideia desta página; a especificação legível por negócio fica com o [[wiki/concepts/bdd|BDD]].
+
 ## Key Sources
 
 - [[wiki/sources/living-documentation]]
@@ -120,3 +124,6 @@ A 16.2 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codi
 - [[wiki/sources/style-guide-documentacao-padronizacao-elementos-visao-do-desenvolvedor]] — style guide do Figma compartilhado por link e evoluído (sentido solto)
 - [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — cap. 15: comentários escritos junto do código, nunca acumulados
 - [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — 16.2/16.6: distância do código reduz a chance de atualização; alto nível envelhece melhor
+- [[wiki/sources/javascript-ninja-red-green-blue]]: JavaScript Ninja, semana 33, vídeo 03: baby steps (return 10), testes de erro com return new Error
+- [[wiki/sources/javascript-ninja-escrevendo-mais-testes]]: JavaScript Ninja, semana 33, vídeo 04: isNumber com toString.call, refactor, testes como documentação
+- [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]]: JavaScript Ninja, semana 33, vídeo 06: hooks do Mocha, done, Istanbul e os limites da cobertura

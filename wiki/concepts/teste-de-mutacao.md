@@ -3,8 +3,8 @@ type: concept
 title: "Teste de Mutação"
 aliases: ["mutation testing", "testes de mutação", "mutation test"]
 date_created: 2026-05-31
-date_updated: 2026-08-11
-source_count: 5
+date_updated: 2026-12-03
+source_count: 6
 tags: [teste-de-mutacao, qualidade, testes, harness, cobertura]
 skill: tech-mentor-backend
 status: stable
@@ -79,6 +79,10 @@ Mutation testing é um componente do [[harness-de-qualidade]] e da [[pipeline-de
 
 [[wiki/sources/quatro-tecnicas-ci-cd-gate-qualidade-codigo-ia-uncle-bob]] dá um exemplo numérico do ciclo descrito acima: de 400 mutações geradas pela ferramenta `mutmut` (Python, `pip install mutmut`), 50 sobrevivem — essas 50 sobreviventes são, na prática, o próximo sprint de testes a escrever, não um relatório para arquivar. A fonte cita como meta de exemplo para gate de CI 85% de cobertura combinado com 60% de mutation score — os dois números juntos, não isolados, ecoando a mesma razão pela qual [[wiki/entities/uncle-bob]] cita cobertura e mutation testing lado a lado: cobertura sozinha não distingue "linha executada" de "linha testada de verdade".
 
+## O argumento num exemplo JavaScript (JavaScript Ninja, semana 33)
+
+Em [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]], o `sum` chega a 100% de [[wiki/concepts/cobertura-de-codigo|cobertura]] e a aula avisa que um teste sem asserção "não vai testar nada" e cobre do mesmo jeito. A ingestão achou um exemplo melhor: com os mesmos 100%, `sum(0, 5)` devolve erro, porque a checagem é `!num1`. Nenhum mutante seria morto por um teste com zero, porque esse teste não existe; mutação mede a força das asserções que existem, não os casos que faltam.
+
 ## Key Sources
 
 - [[wiki/sources/conteudo-tecnico-ia-robustez-sistemas]]
@@ -86,3 +90,4 @@ Mutation testing é um componente do [[harness-de-qualidade]] e da [[pipeline-de
 - [[wiki/sources/uncle-bob-direito-de-nao-ler-codigo-agentes-ia]] — mutation testing como um dos cinco pilares do harness que Uncle Bob usa em vez de ler código
 - [[wiki/sources/quatro-tecnicas-ci-cd-gate-qualidade-codigo-ia-uncle-bob]] — exemplo numérico com `mutmut` (400 mutações, 50 sobreviventes) e meta de gate combinando cobertura + mutation score
 - [[wiki/sources/ninguem-mais-revisa-codigo-ia-migracao-review-galego]] — mutation testing entre as métricas objetivas que sustentam não ler o código, com a ressalva de que métrica verde dá probabilidade, não garantia
+- [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]]: JavaScript Ninja, semana 33, vídeo 06: hooks do Mocha, done, Istanbul e os limites da cobertura

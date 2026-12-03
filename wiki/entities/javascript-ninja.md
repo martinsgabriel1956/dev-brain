@@ -4,7 +4,7 @@ title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
 date_updated: 2026-12-03
-source_count: 103
+source_count: 109
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -238,6 +238,17 @@ Numeração pelo desafio lançado no vídeo 06 ("o desafio da semana 32"; a fala
 - [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]] (vídeo 05): `app.post`, `body-parser` e `req.body` ([[wiki/concepts/middleware]]); busca com `some` e `filter(...)[0]`.
 - [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]] (vídeo 06): `users.push` em memória, POST repetido a cada recarga e checagem de duplicado; desafio 32 (salvar e consultar os carros do projeto final num back-end).
 
+## Semana 33
+
+Numeração pelo desafio lançado no vídeo 06 ("o desafio da semana 33"). A semana troca de assunto: testes. [[wiki/concepts/tdd|TDD]] com [[wiki/entities/mocha|Mocha]] e [[wiki/entities/chai|Chai]] sobre uma função `sum`, do primeiro vermelho à [[wiki/concepts/cobertura-de-codigo|cobertura]] com [[wiki/entities/istanbul|Istanbul]]. Legendas ruins nos nomes técnicos ("Mooca", "Shay", "Istambul", "DVD"/"BBB" para TDD/BDD); passagens ambíguas ficaram literais.
+
+- [[wiki/sources/javascript-ninja-testes-introducao-ao-tdd]] (vídeo 01): introdução ao TDD; Mocha, describe e it.
+- [[wiki/sources/javascript-ninja-escrevendo-os-primeiros-testes]] (vídeo 02): Chai, --save-dev e o primeiro ciclo red-green-refactor.
+- [[wiki/sources/javascript-ninja-red-green-blue]] (vídeo 03): baby steps e testes de erro.
+- [[wiki/sources/javascript-ninja-escrevendo-mais-testes]] (vídeo 04): isNumber, refactor e testes como documentação.
+- [[wiki/sources/javascript-ninja-tdd-style-assert]] (vídeo 05): assert do Node × asserções do Chai.
+- [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]] (vídeo 06): hooks do Mocha, Istanbul e code coverage; desafio 33.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -344,3 +355,9 @@ Numeração pelo desafio lançado no vídeo 06 ("o desafio da semana 32"; a fala
 - [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: JavaScript Ninja, semana 32, vídeo 04: XHR síncrono, abort e POST
 - [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]]: JavaScript Ninja, semana 32, vídeo 05: app.post, body-parser, some e filter
 - [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]]: JavaScript Ninja, semana 32, vídeo 06: cadastro em memória; desafio 32
+- [[wiki/sources/javascript-ninja-testes-introducao-ao-tdd]]: JavaScript Ninja, semana 33, vídeo 01: introdução ao TDD; Mocha, describe e it
+- [[wiki/sources/javascript-ninja-escrevendo-os-primeiros-testes]]: JavaScript Ninja, semana 33, vídeo 02: Chai, --save-dev e o primeiro ciclo red-green-refactor
+- [[wiki/sources/javascript-ninja-red-green-blue]]: JavaScript Ninja, semana 33, vídeo 03: baby steps e testes de erro
+- [[wiki/sources/javascript-ninja-escrevendo-mais-testes]]: JavaScript Ninja, semana 33, vídeo 04: isNumber, refactor e testes como documentação
+- [[wiki/sources/javascript-ninja-tdd-style-assert]]: JavaScript Ninja, semana 33, vídeo 05: assert do Node × asserções do Chai
+- [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]]: JavaScript Ninja, semana 33, vídeo 06: hooks do Mocha, Istanbul e code coverage; desafio 33

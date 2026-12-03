@@ -4,7 +4,7 @@ title: "Módulos no Node.js (CommonJS e ESM)"
 aliases: ["CommonJS", "CJS", "require", "module.exports", "ES Modules", "ESM", "import/export", "módulos do Node"]
 date_created: 2026-11-16
 date_updated: 2026-12-03
-source_count: 8
+source_count: 9
 tags: [nodejs, javascript, modulos, commonjs, esm, require, import, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -66,6 +66,10 @@ Em [[wiki/sources/javascript-ninja-module-pattern]], a modularização ainda é 
 
 Em [[wiki/sources/javascript-ninja-api-rest-com-express]], `require('express')` sem caminho procura `node_modules/express` e inclui o `index.js` de lá (a resolução lê antes o `main`/`exports` do `package.json`); e no Node "não precisa utilizar IIFE", porque cada arquivo tem escopo de módulo.
 
+## No JavaScript Ninja, semana 33 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-escrevendo-os-primeiros-testes]], o teste faz `require('../src/sum.js')` antes de o arquivo exportar algo: vem `{}`, e o primeiro teste falha. O *baby step* é `module.exports = function () {}`.
+
 ## Key sources
 
 - [[wiki/sources/jstack-o-que-sao-modulos]]: três tipos de módulo; require, module.exports e exports; require('os')
@@ -76,3 +80,4 @@ Em [[wiki/sources/javascript-ninja-api-rest-com-express]], `require('express')` 
 - [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: módulo à mão no navegador: arquivo, IIFE, window.DOM
 - [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: return com os métodos públicos no papel do export
 - [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express, app.get e o primeiro erro de CORS
+- [[wiki/sources/javascript-ninja-escrevendo-os-primeiros-testes]]: JavaScript Ninja, semana 33, vídeo 02: Chai, --save-dev, primeiro ciclo red-green-refactor

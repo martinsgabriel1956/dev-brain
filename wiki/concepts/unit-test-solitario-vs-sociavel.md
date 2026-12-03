@@ -3,8 +3,8 @@ type: concept
 title: "Unit Test Solitário vs. Sociável"
 aliases: ["solitary unit test", "sociable unit test", "teste unitário solitário", "teste unitário sociável"]
 date_created: 2026-07-07
-date_updated: 2026-12-02
-source_count: 11
+date_updated: 2026-12-03
+source_count: 12
 tags: [testes, unit-test, tdd, martin-fowler, terminologia]
 skill: tech-mentor-testing
 status: stable
@@ -71,3 +71,4 @@ Continua usando "unit test" para os dois casos, qualificando com **"solitary"** 
 
 - [[wiki/sources/tres-tipos-de-acoplamento-que-impedem-teste-unitario-andre-casciotti]] — Premissa de não fazer I/O vale em ambas as escolas ([[wiki/concepts/teste-unitario-sem-io]]).
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-8-dubles-de-teste]]: mockar o armazém porque depende de banco ou configuração complexa
+- [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]]: JavaScript Ninja, semana 33, vídeo 06: teste unitário como "uma única parte do teu código por vez", sem entrar no debate

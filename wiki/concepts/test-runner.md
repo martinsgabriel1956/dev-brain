@@ -3,8 +3,8 @@ type: concept
 title: "Test Runner"
 aliases: ["executor de testes"]
 date_created: 2026-09-11
-date_updated: 2026-09-22
-source_count: 7
+date_updated: 2026-12-03
+source_count: 9
 tags: [testes, testcase-class, xunit, terminologia]
 skill: tech-mentor-testing
 status: stub
@@ -30,6 +30,10 @@ Componente de [[wiki/concepts/tdd|xUnit]] que consome um [[wiki/concepts/test-su
 
 Conhecido, até esta ingestão, apenas pela descrição de alto nível em [[wiki/sources/testcase-class-xunitpatterns]] e pelo exemplo do Graphical Test Runner do Eclipse acima — sem fonte primária dedicada ("Test Runner.html" no site, ainda não ingerida), a mecânica interna (como o runner descobre testes, reporta resultados, trata falhas de fixture) não está detalhada na wiki.
 
+## Mocha no JavaScript Ninja, semana 33
+
+O exemplo JavaScript da wiki é o [[wiki/entities/mocha|Mocha]]: em [[wiki/sources/javascript-ninja-testes-introducao-ao-tdd]], `mocha` na linha de comando roda a pasta `test`, com `describe` agrupando e `it` definindo cada teste; em [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]], a documentação dele (async com `done`, hooks `before`/`after`/`beforeEach`/`afterEach`). Sem asserções próprias: usa o `assert` do Node ou o [[wiki/entities/chai|Chai]].
+
 ## Key Sources
 
 - [[wiki/sources/testcase-class-xunitpatterns]] — situa o Test Runner como consumidor final do Test Suite Object produzido pela Testcase Class
@@ -39,3 +43,5 @@ Conhecido, até esta ingestão, apenas pela descrição de alto nível em [[wiki
 - [[wiki/sources/test-failure-xunitpatterns]] — verbete de glossário que formaliza um dos resultados possíveis que o Test Runner reporta ao final de uma execução: resultado real diferente do esperado
 - [[wiki/sources/test-success-xunitpatterns]] — verbete par: formaliza o outro resultado possível — todos os resultados reais batem com os esperados
 - [[wiki/sources/test-error-xunitpatterns]] — verbete par: formaliza o terceiro resultado possível — um erro impede a execução de chegar até a asserção, distinto de test failure (asserção rodou e divergiu)
+- [[wiki/sources/javascript-ninja-testes-introducao-ao-tdd]]: JavaScript Ninja, semana 33, vídeo 01: introdução ao TDD; Mocha, describe e it
+- [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]]: JavaScript Ninja, semana 33, vídeo 06: hooks do Mocha, done, Istanbul e os limites da cobertura

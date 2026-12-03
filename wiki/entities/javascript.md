@@ -4,7 +4,7 @@ title: "JavaScript"
 aliases: ["JS", "Javascript"]
 date_created: 2026-11-16
 date_updated: 2026-12-03
-source_count: 126
+source_count: 128
 tags: [linguagem, javascript, ecmascript, frontend, backend, web]
 skill: lang-dynamic
 status: stub
@@ -297,6 +297,10 @@ Modularização da era ES5: [[wiki/concepts/module-pattern|module pattern]] com 
 
 [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]], [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: o resto do [[wiki/concepts/xmlhttprequest|XHR]] (síncrono, `abort`, POST com `setRequestHeader`). [[wiki/sources/javascript-ninja-api-rest-com-express]], [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]], [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]], [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]]: JavaScript no servidor com [[wiki/entities/nodejs|Node]] e [[wiki/entities/express|Express]]; sem IIFE, porque cada arquivo tem escopo de módulo ([[wiki/concepts/modulos-nodejs]]); `some` e `filter` para buscar no array ([[wiki/concepts/metodos-de-array-javascript]]).
 
+## No JavaScript Ninja, semana 33 (Fernando Daciuk)
+
+A semana de testes revisita armadilhas da linguagem pelo `sum`: função sem `return` devolve `undefined`; `'a' + 'b'` concatena em vez de dar erro; `0` falsy derruba `!num1`; `typeof new Number(9)` é `'object'`; `isNaN('9')` é `false` por coerção ([[wiki/sources/javascript-ninja-red-green-blue]], [[wiki/sources/javascript-ninja-escrevendo-mais-testes]]).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, módulo de JavaScript, aula 01: o que é JS e o que é ES6+
@@ -425,3 +429,5 @@ Modularização da era ES5: [[wiki/concepts/module-pattern|module pattern]] com 
 - [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: JavaScript Ninja, semana 32, vídeo 04: XHR síncrono, abort e POST
 - [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]]: JavaScript Ninja, semana 32, vídeo 05: app.post, body-parser, some e filter
 - [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]]: JavaScript Ninja, semana 32, vídeo 06: cadastro em memória; desafio 32
+- [[wiki/sources/javascript-ninja-red-green-blue]]: JavaScript Ninja, semana 33, vídeo 03: baby steps (return 10), testes de erro com return new Error
+- [[wiki/sources/javascript-ninja-escrevendo-mais-testes]]: JavaScript Ninja, semana 33, vídeo 04: isNumber com toString.call, refactor, testes como documentação

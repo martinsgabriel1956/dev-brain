@@ -4,7 +4,7 @@ title: "package.json"
 aliases: ["package.json", "package-lock.json", "npm init", "manifesto do projeto Node"]
 date_created: 2026-11-16
 date_updated: 2026-12-03
-source_count: 5
+source_count: 6
 tags: [nodejs, npm, dependencias, json, tooling]
 skill: lang-dynamic
 status: stub
@@ -43,6 +43,10 @@ Em [[wiki/sources/nlw-2-dia-4-back-end-node-express-nunjucks-proffy]], `npm init
 
 Em [[wiki/sources/javascript-ninja-api-rest-com-express]], o `package.json` começa como `{}` escrito à mão ("para não dar problema na hora de instalar os pacotes") e `npm install --save express` grava a dependência. `npm init -y` cria o arquivo, e `--save` é padrão desde o npm 5.
 
+## No JavaScript Ninja, semana 33 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-escrevendo-os-primeiros-testes]], `npm install --save-dev chai` grava o Chai em `devDependencies`, "dependência somente de desenvolvimento. Você não usa em produção". Ferramenta de teste fica ali, ao contrário do Express da semana 32.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-4-back-end-node-express-nunjucks-ecoleta]]: npm init -y, scripts start, dependencies e devDependencies; node_modules fora do Git
@@ -50,3 +54,4 @@ Em [[wiki/sources/javascript-ninja-api-rest-com-express]], o `package.json` come
 - [[wiki/sources/nlw-2-dia-4-back-end-node-express-nunjucks-proffy]]: NLW #2, dia 4: script dev
 - [[wiki/sources/nlw-2-diego-fernandes-dia-2-api-rest-node-express-knex-proffy]]: NLW #2, Diego, dia 2: scripts start e knex:migrate
 - [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express, app.get e o primeiro erro de CORS
+- [[wiki/sources/javascript-ninja-escrevendo-os-primeiros-testes]]: JavaScript Ninja, semana 33, vídeo 02: Chai, --save-dev, primeiro ciclo red-green-refactor

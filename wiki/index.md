@@ -132,6 +132,12 @@ date_updated: 2026-12-03
 | [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]] | Semana 32, vídeo 04 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 13 min): XHR síncrono (trava a interface), `abort()` no `readyState` 2, POST com `setRequestHeader` e corpo urlencoded. Não há limite de 256 caracteres no GET; urlencoded não dispara preflight |
 | [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]] | Semana 32, vídeo 05 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 19 min): `app.post`, `body-parser` e `req.body` ([[wiki/concepts/middleware\|middleware]]); `some` e `filter(...)[0]`. `extended` escolhe `qs` × `querystring`; embutido desde o Express 4.16 |
 | [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]] | Semana 32, vídeo 06 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 9 min): `users.push` em memória; recarregar reenvia o POST e duplica; checagem antes do `push`; desafio 32; REST como contrato. "Já existe" caberia em 409 |
+| [[wiki/sources/javascript-ninja-testes-introducao-ao-tdd]] | Semana 33, vídeo 01 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 11 min): fecho da API REST (PUT, DELETE); [[wiki/concepts/tdd\|TDD]] como "nenhum código sem teste"; `src`/`test`, [[wiki/entities/mocha\|Mocha]] com `describe` e `it`; o contrato do `sum` antes do primeiro teste |
+| [[wiki/sources/javascript-ninja-escrevendo-os-primeiros-testes]] | Semana 33, vídeo 02 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 12 min): [[wiki/entities/chai\|Chai]] com `--save-dev`; `expect(sum).to.be.a('function')`; primeiro vermelho, `module.exports` como baby step, Red/Green/Refactor ("Blue"). "Formato BDD" é estilo de asserção, não a prática |
+| [[wiki/sources/javascript-ninja-red-green-blue]] | Semana 33, vídeo 03 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 11 min): `return 10` (Fake It) e o teste de 2 e 3 (Triangulation); erros com `return new Error` em vez de `throw`; `!num1` rejeita o zero (conferido) |
+| [[wiki/sources/javascript-ninja-escrevendo-mais-testes]] | Semana 33, vídeo 04 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 13 min): `typeof` × `new Number`; `isNumber` com `toString.call` (aceita NaN e Infinity); `isNaN('9')` é false; refactor sem funcionalidade nova; testes como documentação |
+| [[wiki/sources/javascript-ninja-tdd-style-assert]] | Semana 33, vídeo 05 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 13 min): `assert.equal` (==, legado) × `strictEqual`; `deepEqual`, `throws`; tour do Chai (encadeamento, `not`, `deep`); `deep.property('a.b')` virou `nested.property` no Chai 4 |
+| [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]] | Semana 33, vídeo 06 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 20 min): `done` e hooks do Mocha; [[wiki/concepts/cobertura-de-codigo\|cobertura]] com [[wiki/entities/istanbul\|Istanbul]] (descontinuado → nyc/c8): 36% → 100%; 100% com bug dentro; nyc e c8 discordam nos branches; desafio 33 |
 | [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]] | Papinho Tech com [[wiki/entities/valdemar-neto\|Valdemar Neto]] ([[wiki/entities/tech-leads-club\|Tech Leads Club]]): liderança técnica é prática, não cargo; quem mais quer ser tech lead é o pleno, e sem referências nem tempo livre a [[wiki/concepts/promocao-prematura-a-tech-lead\|promoção prematura]] vira burnout; IE + controle de ego para formar os outros e virar staff ("impacto entre times"); [[wiki/concepts/disagree-and-commit\|disagree and commit]] por convicção; teste e maturidade de entrega antes de arquitetura; over engineering só contra métricas acordadas; decidir por escrito; IA não conserta fluxo nem cultura (meça antes); pós/MBA de 400h não protege; livros XP, Staff Engineer's Path, Projeto Fênix, DDIA |
 | [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]] | Vídeo de divulgação (canal não identificado): ChatGPT por gerações (GPT-3.5 a GPT-5.2), Gemini pelo ecossistema Google, Claude por segurança e texto longo, DeepSeek por raciocínio e eficiência, Llama como modelo base, [[wiki/entities/perplexity\|Perplexity]] como busca com citações, Grok pelo tempo real via X, Midjourney por imagem. Mistura [[wiki/concepts/modelo-vs-produto-de-ia\|modelo e produto]], chama Llama de "código aberto" e trata como exclusivo o que já é comum (multimodal, contexto longo) |
 | [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]] | [[wiki/entities/fabricio-veronez\|Fabrício Veronez]]: introdução ao [[wiki/concepts/opentelemetry\|OpenTelemetry]] — observabilidade em três pilares, instrumentação (expor) vs. telemetria (coletar e enviar), o problema de um SDK e um formato por backend, e a resposta: SDK único + OTLP + [[wiki/concepts/opentelemetry-collector\|Collector]]. Demo em Docker Compose: três apps Python A→B→C com erro e latência simulados → Collector → Prometheus, Loki, Jaeger e Grafana. Sem sampling, correlação nem config do Collector |
@@ -1245,6 +1251,12 @@ date_updated: 2026-12-03
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### JavaScript Ninja, semana 33, vídeos 01 a 06: testes (2026-12-03)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/cobertura-de-codigo]] | Statements, branches, functions e lines; piso, não meta; 100% não pega caso de borda que ninguém testou; o número muda entre nyc e c8; Istanbul → nyc/c8/`node --test` |
 
 ### A Filosofia do Design de Software, cap. 21 (2026-12-03)
 
@@ -4808,6 +4820,14 @@ date_updated: 2026-12-03
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### JavaScript Ninja, semana 33: testes (2026-12-03)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/mocha]] | Test runner JS: `describe`/`it`, hooks, `done`; sem asserções próprias; `_mocha` sumiu no Mocha 12 |
+| [[wiki/entities/chai]] | Asserções `expect`/`should` ("BDD style") e `assert` ("TDD style"); `nested.property` desde o Chai 4; Chai 6 é ESM puro |
+| [[wiki/entities/istanbul]] | Cobertura de código JS; CLI `istanbul cover` descontinuada, sucessor nyc (e c8 no V8) |
 
 ### A Filosofia do Design de Software, cap. 20 (2026-12-03)
 
