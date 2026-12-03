@@ -4,7 +4,7 @@ title: "Carga Cognitiva"
 aliases: []
 date_created: 2026-09-22
 date_updated: 2026-12-03
-source_count: 17
+source_count: 18
 tags: [carga-cognitiva]
 skill: tech-mentor-leadership
 status: stub
@@ -86,6 +86,10 @@ Na 14.4 de [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nome
 
 [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] generaliza a 14.4: consistência cria "alavancagem cognitiva", porque o que se aprende num lugar explica os outros que usam a mesma abordagem. Sem ela, cada situação é aprendida em separado. A 17.3 é o limite: a alavancagem só existe se "algo que se parece com um x realmente é um x"; caso contrário, a suposição tirada do familiar vira erro ([[wiki/concepts/consistencia-no-design-de-software]]).
 
+## O irrelevante exposto aumenta a carga (cap. 21)
+
+A 21.4 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] põe a carga cognitiva no primeiro dos dois erros de [[wiki/concepts/decidir-o-que-importa]]: quando coisas demais são tratadas como importantes, o irrelevante polui o design (argumentos que quase ninguém usa, a distinção entre E/S com e sem buffer no Java). O remédio da 21.2 é fazer o mínimo de coisas importar.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-ganhar-dinheiro-erros-e-principais-pontos]]: reduzir carga cognitiva liga a patterns e a componentes reaproveitáveis
@@ -105,3 +109,4 @@ Na 14.4 de [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nome
 - [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — cap. 9: subdividir cria interfaces e distância entre partes dependentes
 - [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — 14.4: nome consistente como reutilização de conhecimento do leitor
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — cap. 17: consistência como alavancagem cognitiva; o limite da 17.3
+- [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.4: tratar coisas demais como importantes aumenta a carga cognitiva

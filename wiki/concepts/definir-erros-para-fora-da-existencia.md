@@ -3,8 +3,8 @@ type: concept
 title: "Definir Erros Para Fora da Existência"
 aliases: ["define errors out of existence", "elimine os erros por definição", "defina os erros para fora da existência"]
 date_created: 2026-07-29
-date_updated: 2026-12-02
-source_count: 6
+date_updated: 2026-12-03
+source_count: 7
 tags: [complexidade, design, ousterhout, exceptions, error-handling]
 skill: tech-mentor-backend
 status: draft
@@ -71,6 +71,10 @@ Leitura da wiki: a semântica "garantir que não existe" do `unset` corrigido é
 
 A 13.5 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] mostra o comentário de interface de um método que segue este conceito: `Buffer::copy` retorna o número de bytes copiados, que pode ser menor que `length` se o intervalo passar do fim do buffer, e 0 se não houver sobreposição. O caso que seria erro vira resultado documentado.
 
+## Exceção tratada embaixo não importa (cap. 21)
+
+A 21.2 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] cita o mascaramento como forma de minimizar onde algo importa: exceção tratada inteira num nível baixo não importa para o resto do sistema. O limite da 10.9 reaparece na 21.4 como o segundo erro: não reconhecer o que importa e escondê-lo. Ver [[wiki/concepts/decidir-o-que-importa]].
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — Cap. 10 completo (definir para fora da existência, mascarar, agregar, travar)
@@ -79,3 +83,4 @@ A 13.5 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-deve
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — introdução do cap. 8: lançar exceção como empurrar complexidade para cima
 - [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — tradução do cap. 10 em primeira mão: as quatro técnicas, o limite da 10.9 e a correção do custo no RAMCloud
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.5: `Buffer::copy` documenta o intervalo fora do buffer como resultado, não erro
+- [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.2: exceção tratada num nível baixo não importa para o resto; o limite como segundo erro (21.4)

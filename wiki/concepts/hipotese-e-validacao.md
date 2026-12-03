@@ -3,8 +3,8 @@ type: concept
 title: "Hipótese e Validação"
 aliases: ["hypothesis testing", "validar hipóteses", "testar suposições"]
 date_created: 2026-05-01
-date_updated: 2026-10-14
-source_count: 2
+date_updated: 2026-12-03
+source_count: 3
 tags: [debugging, resolucao-de-problemas, pensamento-estruturado, dados]
 skill: tech-mentor-leadership
 status: stable
@@ -38,6 +38,11 @@ Sem validação, você pode passar dias resolvendo o ponto errado. Exemplo: acho
 
 - [[wiki/sources/pensamento-estruturado-resolucao-de-problemas]]
 
+## Hipótese sobre o que importa (Ousterhout, cap. 21)
+
+A 21.1 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] aplica o método a design: quando não está claro o que importa, assuma uma hipótese, construa o sistema em cima e observe. Acertando, procure as pistas que tornaram a hipótese certa; errando, os indícios que poderiam ter evitado a escolha. Ver [[wiki/concepts/decidir-o-que-importa]].
+
 ## Key sources (adição 2026-10-14)
 
 - [[wiki/sources/como-sair-do-ciclo-de-bugs-e-retrabalho-andre-casciotti]] — evidenciar o erro e provar a correção são a versão de bug da hipótese e validação ([[wiki/concepts/evidenciar-o-problema]], [[wiki/concepts/provar-que-corrigiu]])
+- [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.1: hipótese sobre o que importa no design, construir e aprender com o resultado

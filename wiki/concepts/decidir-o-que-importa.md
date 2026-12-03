@@ -1,48 +1,59 @@
 ---
 type: concept
 title: "Decidir O Que Importa"
-aliases: ["decide what matters", "separar o que importa do que não importa"]
+aliases: ["decide what matters", "separar o que importa do que não importa", "decida o que importa", "minimize o que importa"]
 date_created: 2026-07-29
-date_updated: 2026-12-01
-source_count: 3
-tags: [design, ousterhout, abstracao, performance, taste-dev]
+date_updated: 2026-12-03
+source_count: 4
+tags: [design, ousterhout, abstracao, performance, taste-dev, alavancagem, valores-padrao]
 skill: tech-mentor-backend
-status: draft
+status: stable
 ---
 
 # Decidir O Que Importa
 
 ## TL;DR
 
-Capítulo de fechamento de [[wiki/entities/john-ousterhout]] (*A Philosophy of Software Design*, Cap. 21): boa parte do design de software se resume a separar o que importa do que não importa, e então estruturar o sistema em torno do que importa — emprestando prominência, repetição e centralidade às coisas importantes, e escondendo ao máximo as que não são.
+Tese do cap. 21 de [[wiki/entities/john-ousterhout]] (*A Philosophy of Software Design*), o último antes da conclusão: boa parte do design de software se resume a separar o que importa do que não importa, estruturar o sistema em torno do que importa (com destaque, repetição e centralidade), fazer o mínimo de coisas importar e esconder o resto. "Bom gosto" é a capacidade de fazer essa separação ([[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]]).
 
-## Duas formas de errar
+## O livro inteiro é isso
 
-1. **Tratar coisas demais como importantes** — cada detalhe irrelevante exposto aumenta a carga cognitiva de quem usa o módulo. Exemplo reciclado do Cap. 4: a interface de I/O do Java forçando todo desenvolvedor a saber a diferença entre stream bufferizada e não bufferizada, quando a esmagadora maioria sempre quer buffering.
-2. **Não perceber que algo é importante** — leva a informação escondida demais, ou funcionalidade ausente que desenvolvedores precisam recriar toda vez. Esse é o tipo de erro que gera "unknown unknowns" (Cap. 2) — o pior dos três sintomas de complexidade do livro.
+O autor relê os capítulos anteriores por essa régua: a interface de um módulo é o que importa para quem o usa, e a implementação esconde o resto ([[wiki/concepts/modulo-profundo]], [[wiki/concepts/ocultamento-de-informacao]]); o nome de uma variável usa as palavras que carregam mais informação ([[wiki/concepts/naming]]); se o desempenho importa, o módulo se organiza em torno do caminho crítico ([[wiki/concepts/projetar-em-torno-do-caminho-critico]], cap. 20).
 
-## Como encontrar o que importa: alavancagem (leverage)
+## Como encontrar o que importa (21.1)
 
-A heurística central do capítulo: procure pontos de alavancagem, onde resolver um problema resolve vários outros de tabela, ou onde saber uma única informação permite prever o comportamento em muitas situações diferentes. Exemplo reciclado do Cap. 6: uma interface de texto genérica (`insert`/`delete` por intervalo) tem mais alavancagem que métodos especializados (`backspace`, `deleteSelection`) porque resolve mais problemas com a mesma API. Um invariante (algo sempre verdadeiro sobre uma variável ou estrutura) é outro exemplo de ponto de alavancagem: uma vez conhecido, permite prever comportamento em qualquer situação sem checar caso a caso.
+- **Restrição externa ou decisão própria.** Às vezes vem de fora (desempenho); quase sempre é o desenvolvedor quem decide, e mesmo com restrição externa é ele quem descobre o que é relevante para atendê-la.
+- **Pontos de alavancagem.** Onde resolver um problema resolve vários, ou onde uma informação explica muitas outras: a interface de texto genérica da 6.2 contra o método `backspace`; uma invariante. Ver [[wiki/concepts/alavancagem-no-design]].
+- **Várias opções.** Escolher fica mais fácil com alternativas na mesa: para nomear, liste palavras candidatas e fique com as que dizem mais. É [[wiki/concepts/projetar-duas-vezes]].
+- **Hipótese.** Sem clareza (comum em iniciantes), assuma "o mais importante é isso", construa em cima e observe. Acertando ou errando, pergunte por quê e que pistas havia. É [[wiki/concepts/hipotese-e-validacao]] aplicada a design, e é como o bom gosto se treina.
 
-## Como emphasizar o que importa
+## Minimize o que importa (21.2)
 
-Três mecanismos citados: **prominência** (colocar em lugares onde será visto — documentação de interface, nomes, parâmetros de métodos muito usados), **repetição** (a mesma ideia aparecendo várias vezes reforça sua importância), e **centralidade** (a coisa mais importante deve estar no centro do sistema, determinando a estrutura ao redor dela — ex.: a interface de device drivers de um sistema operacional, da qual centenas de drivers dependem).
+Faça o mínimo de coisas importar, e o que importa, em poucos lugares:
 
-## Quando não é óbvio o que importa
+- poucos parâmetros para construir um objeto, ou [[wiki/concepts/sensible-defaults-paved-road|valores padrão]] que reflitam o caso comum;
+- informação oculta num módulo não importa fora dele ([[wiki/concepts/ocultamento-de-informacao]]);
+- exceção tratada inteira num nível baixo não importa para o resto ([[wiki/concepts/definir-erros-para-fora-da-existencia]]);
+- parâmetro de configuração calculado pelo próprio sistema deixa de importar para o administrador ([[wiki/concepts/parametro-de-configuracao]], [[wiki/concepts/puxar-complexidade-para-baixo]]).
 
-O autor recomenda formular uma hipótese explícita ("acho que isso é o que mais importa aqui"), comprometer-se com ela, construir sob essa suposição, e depois avaliar se estava certo — aprendendo com o resultado de qualquer forma. Essa é uma aplicação prática de [[wiki/concepts/projetar-duas-vezes]]: ter múltiplas opções entre as quais escolher torna mais fácil enxergar o que de fato importa mais.
+## Como enfatizar o que importa (21.3)
 
-## "Bom gosto" como capacidade central
+- **Destaque:** onde mais se vê: documentação de interface, nomes, parâmetros de métodos muito usados.
+- **Repetição:** a ideia-chave reaparece. É a ideia que se repete, não o código ([[wiki/concepts/dry]] continua valendo).
+- **Centralidade:** o mais importante fica no núcleo e dá forma ao resto, como a interface de *drivers* de um sistema operacional.
 
-O capítulo fecha definindo **bom gosto** (good taste) como a capacidade de distinguir o que é importante do que não é — e trata isso como habilidade central de um bom designer de software, não talento inato. O mesmo raciocínio, segundo o autor, se aplica fora de software: em escrita técnica (organizar um documento em torno de poucos conceitos-chave) e mesmo como filosofia de vida (gastar energia no que de fato importa).
+A recíproca vale: o que aparece muito ou molda a estrutura é o que o design trata como importante. O que não importa deve ficar escondido, raro e sem efeito na estrutura.
 
-## Relação com outros conceitos
+## Duas formas de errar (21.4)
 
-- [[wiki/concepts/definir-erros-para-fora-da-existencia]] — o limite do princípio (quando não mascarar/esconder um erro) é uma aplicação direta de "decidir o que importa": só esconda informação que realmente não importa para quem está de fora.
-- [[wiki/concepts/ocultamento-de-informacao]] — ocultar informação é, no fundo, decidir que aquela informação não importa para fora do módulo.
-- [[wiki/concepts/projetar-duas-vezes]] — comparar alternativas explicitamente ajuda a revelar o que realmente importa em uma decisão de design.
-- [[wiki/concepts/naming]] — escolher nome de variável é descrito no livro como o mesmo exercício em miniatura: listar palavras candidatas e escolher as que carregam mais informação relevante.
+1. **Tratar coisas demais como importantes.** O irrelevante polui o design e aumenta a [[wiki/concepts/carga-cognitiva]]: argumentos que quase ninguém usa; a E/S do Java (cap. 4) exigindo pedir buffer, quando quase todo mundo quer. Classes rasas costumam nascer daqui ([[wiki/concepts/modulo-profundo]]).
+2. **Não reconhecer o que importa.** Informação essencial escondida ou funcionalidade ausente, que cada um recria; gera *unknown unknowns*, o pior dos sintomas do cap. 2 ([[wiki/concepts/sintomas-de-complexidade-ousterhout]]). O módulo de rede que descartava todo erro (10.9) é o exemplo.
+
+Os dois erros puxam em sentidos opostos e o capítulo não dá régua além do bom gosto. A 10.9 dá uma: esconda só o que quem está de fora não precisa saber para agir.
+
+## Fora do software e "bom gosto" (21.5)
+
+Na redação técnica, abra com poucos conceitos-chave e organize o resto em torno deles ([[wiki/concepts/padrao-de-secoes-de-documentacao-tecnica]]). Na vida, dê a maior parte da energia às poucas coisas que mais valem. **Bom gosto** é discernir o importante do que não é, e é parte essencial de ser bom designer de software ([[wiki/concepts/taste-dev]]).
 
 ## O cap. 10 antecipa o tema
 
@@ -52,8 +63,13 @@ O capítulo fecha definindo **bom gosto** (good taste) como a capacidade de dist
 
 [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] diz o que importa em cada nível: na interface, a facilidade de uso para quem chama; na implementação, simplicidade e desempenho. Comparar alternativas é como se descobre o resto. Ver [[wiki/concepts/projetar-duas-vezes]].
 
+## Correções desta página (2026-12-03)
+
+Com o texto do capítulo ([[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]]): a versão anterior chamava o cap. 21 de "fechamento" (vem ainda a conclusão), não cobria a 21.2, e ligava a hipótese a "projetar duas vezes", quando no texto projetar duas vezes é o parágrafo das várias opções.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — Cap. 21 (fechamento) e Cap. 20 (performance como caso concreto de "decidir o que importa" no caminho crítico)
 - [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — 10.9: o limite de mascarar exceções como aplicação da regra, com remissão ao cap. 21
 - [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] — o que importa muda entre interface e implementação
+- [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — o capítulo inteiro: alavancagem, hipótese, minimizar, destaque/repetição/centralidade, os dois erros, bom gosto

@@ -1,6 +1,6 @@
 ---
 type: index
-date_updated: 2026-12-02
+date_updated: 2026-12-03
 ---
 
 
@@ -47,6 +47,7 @@ date_updated: 2026-12-02
 | [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] | Tradução do usuário do cap. 18 de *A Philosophy of Software Design* ([[wiki/entities/john-ousterhout\|Ousterhout]]): [[wiki/concepts/codigo-obvio\|código óbvio]] contra a obscuridade; o revisor decide o que é óbvio; nomes, consistência, espaço em branco e comentários; orientação a eventos, `Pair`, `List`×`ArrayList` e o `RaftClient`; três maneiras de dar informação ao leitor |
 | [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] | Tradução do usuário do cap. 19 de *A Philosophy of Software Design* ([[wiki/entities/john-ousterhout\|Ousterhout]]): herança de interface × implementação, ágil e TDD como táticos ([[wiki/concepts/incrementos-como-abstracoes\|incrementos devem ser abstrações]]), testes unitários como base da refatoração (o compilador do Tcl), padrões de projeto aplicados demais, [[wiki/concepts/getters-e-setters\|getters e setters]] como métodos rasos |
 | [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] | Tradução do usuário do cap. 20 de *A Philosophy of Software Design* ([[wiki/entities/john-ousterhout\|Ousterhout]]): design limpo e desempenho são compatíveis; [[wiki/concepts/operacoes-caras\|operações caras]] e microbenchmarks, medir antes e depois, [[wiki/concepts/projetar-em-torno-do-caminho-critico\|caminho crítico]] com um único `if`; o `Buffer` do [[wiki/entities/ramcloud\|RAMCloud]] 2× mais rápido e 20% menor |
+| [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] | Tradução do usuário do cap. 21 de *A Philosophy of Software Design* ([[wiki/entities/john-ousterhout\|Ousterhout]]): [[wiki/concepts/decidir-o-que-importa\|separar o que importa]] do que não importa; [[wiki/concepts/alavancagem-no-design\|pontos de alavancagem]], várias opções e hipótese testada; minimizar o que importa (padrões, ocultar, configuração automática); destaque, repetição e centralidade; os dois erros (E/S do Java, *unknown unknowns*); bom gosto |
 | [[wiki/sources/agile-is-dead-long-live-agility-dave-thomas]] | Post de [[wiki/entities/dave-thomas]] (2014), fonte primária do argumento do adjetivo: "Agile" virou substantivo e marca vendida por consultores; os valores seguem válidos; agilidade cabe num [[wiki/concepts/ciclo-basico-da-agilidade\|ciclo de quatro passos]] e no desempate pela opção mais fácil de mudar; trocar "agile" por "agility" |
 | [[wiki/sources/javascript-ninja-arrays-metodo-push-e-loop-for]] | Semana 7, vídeo 03 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 10 min): [[wiki/concepts/metodos-de-array-javascript\|push]] adiciona no fim ("push significa empurrar") e devolve o novo `length`; entra objeto, `null`, array e até uma função `soma` chamada pelo índice (prévia de [[wiki/concepts/funcoes-de-primeira-classe\|função como valor]]); o [[wiki/concepts/estruturas-de-repeticao-javascript\|for]] junta inicialização, condição e expressão final no cabeçalho, com duas variáveis na inicialização. `push` muta e aceita vários itens; array empurrado aninha; `soma()` dá `NaN`; as três partes do for são expressões opcionais |
 | [[wiki/sources/javascript-ninja-a-importancia-de-nomear-funcoes]] | Semana 8, vídeo 01 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 9 min): a partir de agora, [[wiki/concepts/naming\|sempre nomear]] [[wiki/concepts/funcoes-javascript\|funções]], mesmo atribuídas a variável e de preferência com o mesmo nome, porque o [[wiki/concepts/debugging\|debugger]] usa o nome; função é objeto e tem a propriedade `name`; anônima × nomeada × "literal". O `name` vazio da demonstração caiu no ES2015 (inferência pela variável); continua vazio em callback; `function () {}` solto é SyntaxError de declaração |
@@ -1244,6 +1245,12 @@ date_updated: 2026-12-02
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### A Filosofia do Design de Software, cap. 21 (2026-12-03)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/alavancagem-no-design]] | Onde resolver um problema resolve vários, ou um fato explica muitos: a interface de texto genérica e a invariante; critério de Ousterhout para decidir o que importa (cap. 21) |
 
 ### A Filosofia do Design de Software, cap. 20 (2026-12-03)
 

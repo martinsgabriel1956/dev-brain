@@ -3,8 +3,8 @@ type: concept
 title: "Parâmetro de Configuração (Ousterhout)"
 aliases: ["configuration parameter", "parâmetros de configuração", "knob de configuração", "parâmetro de ajuste"]
 date_created: 2026-11-27
-date_updated: 2026-11-27
-source_count: 1
+date_updated: 2026-12-03
+source_count: 2
 tags: [design, ousterhout, configuracao, complexidade, interface]
 skill: tech-mentor-backend
 status: stub
@@ -35,6 +35,11 @@ O alvo do capítulo são botões de ajuste de comportamento. Configuração que 
 - [[wiki/concepts/interface-formal-e-informal]]: cada parâmetro aumenta a interface que o usuário precisa aprender.
 - [[wiki/concepts/modulo-profundo]]: menos parâmetros, interface menor para a mesma função.
 
+## Calcular sozinho deixa de importar (cap. 21)
+
+A 21.2 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] repete a regra do cap. 8 como forma de minimizar o que importa: parâmetro calculado automaticamente pelo comportamento do sistema deixa de importar para os administradores. `[skill: tech-mentor-backend]` O fator 3 do Twelve-Factor (configuração em variáveis de ambiente) trata de *onde* fica a configuração que existe; Ousterhout pergunta se ela precisa existir.
+
 ## Key sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — 8.2: argumentos a favor e contra, intervalo de retentativa medido, pergunta antes de exportar, padrões razoáveis
+- [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.2: parâmetro calculado automaticamente deixa de importar para os administradores

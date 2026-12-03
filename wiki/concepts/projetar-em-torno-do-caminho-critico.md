@@ -4,7 +4,7 @@ title: "Projetar em Torno do Caminho Crítico"
 aliases: ["design around the critical path", "caminho crítico", "critical path", "o ideal", "fast path", "caminho rápido", "um único if para os casos especiais"]
 date_created: 2026-12-03
 date_updated: 2026-12-03
-source_count: 1
+source_count: 2
 tags: [design, ousterhout, desempenho, performance, caminho-critico, casos-especiais, refatoracao]
 skill: tech-mentor-backend
 status: draft
@@ -52,7 +52,12 @@ Código lento costuma ser estruturado para tratar muitas situações, e cada cas
 - Faz sentido em caminhos de nanossegundos a microssegundos. Num backend dominado por rede e banco, o gargalo costuma estar em outro lugar (queries, chamadas em série) `[skill: tech-mentor-backend]`.
 - Estado redundante como `availableAppendBytes` precisa ser mantido em toda operação que mexe no último *chunk*; o livro não mostra esse custo.
 
+## Desempenho como o que importa (cap. 21)
+
+A introdução de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] usa a 20.4 como exemplo de [[wiki/concepts/decidir-o-que-importa]]: se o desempenho importa, o módulo se estrutura em torno das metas de desempenho, com o mínimo de chamadas e verificações no caminho crítico, e ainda limpo. A 21.1 classifica esse caso como restrição externa.
+
 ## Key sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]]: 20.3, o método; 20.4, o `Buffer` do RAMCloud
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]]: claim do cap. 20 com os mesmos números
+- [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — introdução e 21.1: o caminho crítico da 20.4 como exemplo de estruturar em torno do que importa

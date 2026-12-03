@@ -4,7 +4,7 @@ title: "Pré-condição, Pós-condição e Invariante"
 aliases: ["precondition", "postcondition", "invariant", "pré-condições", "pós-condições", "invariantes"]
 date_created: 2026-09-23
 date_updated: 2026-12-03
-source_count: 4
+source_count: 5
 tags: [design-by-contract, pre-condicao, pos-condicao, invariante, asserção]
 skill: tech-mentor-backend
 status: draft
@@ -45,8 +45,13 @@ A 17.1 de [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] c
 
 - [[wiki/sources/design-by-contract-video]]
 
+## Invariante como ponto de alavancagem (Ousterhout, cap. 21)
+
+A 21.1 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] usa a invariante como exemplo de [[wiki/concepts/alavancagem-no-design|ponto de alavancagem]]: conhecida a invariante de uma variável ou estrutura, dá para prever o comportamento dela em muitas situações diferentes.
+
 ## Key Sources (adição 2026-10-09)
 
 - [[wiki/sources/cqrs-quando-faz-sentido-cqs-bernardo-lobato]] — mesmo autor ([[wiki/entities/bertrand-meyer]]) do [[wiki/concepts/cqs]]; invariantes de domínio são o que o write model protege
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.3 e 13.5: invariantes no comentário da variável, pré-condições no da interface
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — 17.1 e 17.2: invariantes reduzem casos especiais; documentadas no código
+- [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.1: invariante como ponto de alavancagem
