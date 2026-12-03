@@ -4,7 +4,7 @@ title: "John Ousterhout"
 aliases: ["ousterhout", "philosophy of software design"]
 date_created: 2026-07-09
 date_updated: 2026-12-03
-source_count: 23
+source_count: 24
 tags: [autor, complexidade, arquitetura, deep-modules, professor]
 skill: tech-mentor-backend
 status: draft
@@ -108,6 +108,10 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 
 [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]]: obscuridade se resolve com código óbvio, lido rápido e com a primeira suposição certa; quem decide é o revisor. Ajudam nomes, consistência, espaço em branco e comentários; atrapalham orientação a eventos, `Pair`, `List` declarado sobre `ArrayList` e o `main` do `RaftClient`, que retorna com threads ainda rodando. Fecha com três maneiras de dar informação ao leitor ([[wiki/concepts/codigo-obvio]]). `[external]` O `RaftClient` vem do Raft, algoritmo de consenso que ele criou com Diego Ongaro ([In Search of an Understandable Consensus Algorithm, USENIX ATC 2014](https://raft.github.io/raft.pdf)).
 
+## Cap. 19: tendências de software (2026-12-03)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]]: seis tendências pela régua da complexidade. Herança de interface é alavanca, herança de implementação acopla pai e filhas ([[wiki/concepts/heranca-vs-composicao]]); ágil e TDD tendem ao tático, porque o incremento deveria ser uma abstração ([[wiki/concepts/incrementos-como-abstracoes]]); testes unitários valem pela refatoração que permitem; padrões de projeto só quando cabem; getters e setters são métodos rasos ([[wiki/concepts/getters-e-setters]]). Relato próprio: a suíte de testes unitários do Tcl deixou passar um único bug no compilador de byte-code depois do alpha. `[external]` O compilador saiu no Tcl 8.0 (1997), de memória.
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -133,3 +137,4 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 - [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — cap. 16: modificar código de forma estratégica e manter comentários atualizados
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — cap. 17: consistência, convenções, script pre-commit, "Em Roma"
 - [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — cap. 18: código óbvio, espaço em branco, eventos, `Pair`, `RaftClient`, três maneiras de dar informação
+- [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — cap. 19: herança, ágil, testes unitários, TDD, padrões de projeto, getters e setters

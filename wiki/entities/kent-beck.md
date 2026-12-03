@@ -3,8 +3,8 @@ type: entity
 title: "Kent Beck"
 aliases: ["kent beck"]
 date_created: 2026-07-09
-date_updated: 2026-12-01
-source_count: 16
+date_updated: 2026-12-03
+source_count: 17
 tags: [autor, tdd, extreme-programming, design-incremental, junit, xunit, yagni]
 skill: tech-mentor-testing
 status: stub
@@ -72,6 +72,10 @@ A citação "invest in the design of the system every day" foi atribuída a Beck
 
 [[wiki/entities/valdemar-neto]] põe o livro de XP ("160 páginas") como primeira leitura para quem quer sair de sênior para sênior+. O motivo: trata software como processo que muda, e o risco é não conseguir se adaptar. Ele parafraseia uma citação do livro sem lembrar o fim ([[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]).
 
+## Criticado indiretamente por Ousterhout (cap. 19)
+
+A 19.4 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] chama o TDD, que Beck sistematizou, de "programação tática pura e simples", e a 19.2 critica o conselho de XP de fazer o mínimo e refatorar depois ([[wiki/concepts/yagni]]). Beck não é citado pelo nome. A crítica não trata a etapa *refactor* do ciclo ([[wiki/concepts/tdd]]).
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -89,3 +93,4 @@ A citação "invest in the design of the system every day" foi atribuída a Beck
 - [[wiki/sources/pluggable-behavior-xunitpatterns]] — autor de *Smalltalk Best Practice Patterns* [SBPP], origem do padrão Pluggable Behavior citado (sem definição) em [[wiki/sources/testcase-object-xunitpatterns]]
 - [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]: XP como primeira leitura do roadmap sênior+
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]] — citado na aula 1 do curso de Otávio Lemos como quem diz que acoplamento e coesão são "as métricas fundamentais da engenharia de software" (formulação não localizada; a ideia vem de Constantine via *Tidy First?*)
+- [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.2 e 19.4: TDD e YAGNI criticados como táticos, sem citar Beck

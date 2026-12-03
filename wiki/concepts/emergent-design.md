@@ -3,8 +3,8 @@ type: concept
 title: "Emergent Design"
 aliases: ["design emergente", "emergent design"]
 date_created: 2026-09-04
-date_updated: 2026-09-04
-source_count: 4
+date_updated: 2026-12-03
+source_count: 5
 tags: [testes, tdd, design, xunit, bduf]
 skill: tech-mentor-testing
 status: stable
@@ -18,9 +18,14 @@ Termo do glossário do xUnitPatterns.com ([[wiki/entities/gerard-meszaros]]), co
 
 Ver a discussão informal já existente em [[wiki/concepts/tdd]] ("As duas escolas") — a escola London/Mockist é descrita como tendo "o design emerge das interfaces que o teste exige", mesma ideia, agora com termo e fonte primária formais.
 
+## Ousterhout contra (cap. 19)
+
+A 19.4 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] é a crítica mais direta da wiki ao design emergente: construir a abstração um teste de cada vez a monta em pedaços que não se encaixam; melhor projetá-la de uma vez quando for necessária ([[wiki/concepts/incrementos-como-abstracoes]]).
+
 ## Key Sources
 
 - [[wiki/sources/emergent-design-xunitpatterns]] — **fonte primária dedicada**: define o termo diretamente e nomeia o oposto formal, [[wiki/concepts/bduf|BDUF]]
 - [[wiki/sources/bduf-xunitpatterns]] — fonte primária do termo-oposto: confirma BDUF diretamente, fechando o par de contraste com fonte dedicada dos dois lados
 - [[wiki/sources/test-driven-development-xunitpatterns]] — cita o termo, cunhado por contraste com test-first development
 - [[wiki/sources/test-first-development-xunitpatterns]] — confirma, pelo lado do termo-irmão test-first, que essa é a característica que TDD acrescenta e test-first não exige
+- [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.4: crítica ao design que emerge um teste de cada vez

@@ -4,7 +4,7 @@ title: "Design Patterns"
 aliases: ["padrões de projeto", "GoF", "Gang of Four patterns"]
 date_created: 2026-05-16
 date_updated: 2026-12-03
-source_count: 13
+source_count: 14
 tags: [design, arquitetura, padroes, programacao]
 skill: tech-mentor-leadership
 status: stable
@@ -74,6 +74,10 @@ Em [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]], padrõe
 
 Os design patterns anunciados desde a semana 19 começam pelo [[wiki/concepts/module-pattern|module pattern]] ([[wiki/sources/javascript-ninja-module-pattern]]) e pelo [[wiki/concepts/revealing-module-pattern|revealing module pattern]] ([[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]), padrões de linguagem do JavaScript ES5 e não do catálogo GoF.
 
+## O risco é aplicar demais (Ousterhout, cap. 19)
+
+A 19.5 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]]: padrões são uma alternativa ao design (aplicar uma solução consolidada em vez de inventar), e quase sempre é bom; quando um padrão cabe, é difícil fazer melhor. O risco é forçar o problema no padrão quando uma solução própria seria mais limpa: "quanto mais padrões, melhor" não se segue. A 19.6 dá o caso de getters e setters em Java ([[wiki/concepts/getters-e-setters]]). Ver [[wiki/concepts/over-engineering]].
+
 ## Key Sources
 
 - [[wiki/sources/akita-como-aprender-programacao]] — quando *não* estudar patterns; origem em Christopher Alexander; relação com GoF e Java; patterns como nomes para o que você já fazia
@@ -89,3 +93,4 @@ Os design patterns anunciados desde a semana 19 começam pelo [[wiki/concepts/mo
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — 17.1 e 17.3: padrão como consistência (MVC); padrão forçado onde não cabe gera complexidade
 - [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: module pattern
 - [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: revealing module pattern
+- [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.5: padrões quando cabem; aplicação excessiva como risco

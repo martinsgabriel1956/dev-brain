@@ -3,8 +3,8 @@ type: concept
 title: "Ocultamento de Informação (Information Hiding)"
 aliases: ["information hiding", "ocultação de informação", "information leakage", "vazamento de informação", "back-door leakage", "vazamento pela porta dos fundos"]
 date_created: 2026-07-29
-date_updated: 2026-12-02
-source_count: 8
+date_updated: 2026-12-03
+source_count: 9
 tags: [arquitetura, complexidade, design, ousterhout, information-hiding, parnas]
 skill: tech-mentor-backend
 status: stable
@@ -90,6 +90,10 @@ A seção acima segue o podcast, que descreve a amplificação de mudanças como
 
 As respostas da 13.9 em [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] aplicam o ocultamento à documentação. O formato das mensagens do `IndexLookup` e a estrutura de índices nos servidores ficam fora (a segunda nem a própria classe precisa saber). As falhas de servidor também, porque o RAMCloud as recupera sozinho; se aparecessem para a aplicação, a interface diria como se manifestam, não como a recuperação funciona. Quando uma decisão não cabe num módulo só, ver [[wiki/concepts/documentacao-intermodular]].
 
+## Dentro da hierarquia de classes e contra getters (cap. 19)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] aplica o princípio em dois lugares. Na 19.1, variáveis de instância lidas e escritas por pai e filhas são vazamento de informação dentro da hierarquia; o remédio é deixar certas variáveis inteiramente sob métodos do pai. Na 19.6, getters e setters expõem a implementação e violam o ocultamento mesmo com a variável `private` ([[wiki/concepts/getters-e-setters]]).
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — Cap. 5, exemplos de servidor HTTP (leitura+parsing, parâmetros, defaults em respostas)
@@ -101,3 +105,4 @@ As respostas da 13.9 em [[wiki/sources/filosofia-do-design-de-software-cap-13-co
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — 8.3: `backspace` na classe de texto como vazamento causado por puxar complexidade para baixo demais
 - [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — 9.1: informação compartilhada como motivo para juntar; ocultamento como critério da 9.9
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.9: o que a documentação de interface esconde; 13.7: decisões que vazam entre módulos
+- [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.1 e 19.6: vazamento na hierarquia de herança; getters e setters como exposição

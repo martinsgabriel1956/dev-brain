@@ -3,8 +3,8 @@ type: concept
 title: "TDD — Test-Driven Development"
 aliases: ["test driven development", "red green refactor", "desenvolvimento guiado por testes"]
 date_created: 2026-04-22
-date_updated: 2026-12-02
-source_count: 41
+date_updated: 2026-12-03
+source_count: 42
 tags: [testes, tdd, design, red-green-refactor, qualidade, dora, emergent-design]
 skill: tech-mentor-testing
 status: stable
@@ -157,6 +157,12 @@ Ambos insistem numa distinção que DHH, na leitura deles, mistura: **design de 
 
 [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] propõe escrever o comentário de interface e a assinatura antes do corpo do método. Parece test-first (especificação antes do código), mas a direção é oposta à do TDD: no cap. 15, a abstração inteira é desenhada e iterada antes da implementação; no TDD, o design emerge um teste de cada vez ([[wiki/concepts/emergent-design]]). No cap. 19, resumido em [[wiki/sources/filosofia-do-design-de-software-livro-completo]], Ousterhout chama o TDD de tático justamente por isso. A comparação é da wiki; o cap. 15 não fala de TDD.
 
+## Ousterhout em primeira mão: TDD é tático; bug fix é a exceção (cap. 19)
+
+A 19.4 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] confirma o resumo citado acima: Ousterhout defende testes unitários mas não TDD, que "concentra a atenção em fazer funcionalidades específicas funcionarem, em vez de encontrar o melhor design" e não tem "um momento óbvio para pensar no design". A descrição dele para no green ("quando todos os testes passam, a classe está concluída") e ignora a etapa *refactor* do ciclo, que é esse momento; ver Contradições na source. A exceção é a correção de bug: escrever antes o teste que falha prova que o teste aciona o bug ([[wiki/concepts/provar-que-corrigiu]]).
+
+**Atribuição.** Na seção "TDD Guia Design de Código, Não Arquitetura", a frase "the units of development should be abstractions, not features... design it all at once" é de Ousterhout (19.2 e 19.4), não de [[wiki/entities/dhh]]; o "TDD is dead" de DHH é uma crítica separada. Ver [[wiki/concepts/incrementos-como-abstracoes]].
+
 ## Key Sources
 
 - [[wiki/sources/tdd]]
@@ -203,3 +209,4 @@ Ambos insistem numa distinção que DHH, na leitura deles, mistura: **design de 
 - [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — comentários de interface antes do código como contraponto ao design emergente do TDD (comparação da wiki)
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-7-programacao-estruturada]]: testes como falsificação: mostram a presença de bugs, não a ausência
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-8-dubles-de-teste]]: dublês e verificação de estado × comportamento
+- [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.4: TDD como tática pura em primeira mão; teste antes na correção de bug

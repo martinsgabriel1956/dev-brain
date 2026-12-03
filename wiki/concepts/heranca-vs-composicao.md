@@ -3,8 +3,8 @@ type: concept
 title: "Herança vs. Composição"
 aliases: ["composição sobre herança", "acoplamento por herança"]
 date_created: 2026-10-05
-date_updated: 2026-12-02
-source_count: 4
+date_updated: 2026-12-03
+source_count: 5
 tags: [heranca, composicao, oop, acoplamento, testes]
 skill: tech-mentor-testing
 status: draft
@@ -28,9 +28,14 @@ Ver [[wiki/concepts/acoplamento-que-impede-teste-unitario]], [[wiki/concepts/go-
 
 Em [[wiki/sources/javascript-ninja-object-create]], herança no estilo do JavaScript: sem classe, `Object.create(pai)` liga um objeto a outro, e mudar o pai muda o que os filhos leem. É o acoplamento da herança em escala de objeto ([[wiki/concepts/prototipos-javascript]]).
 
+## Herança de interface × herança de implementação (Ousterhout, cap. 19)
+
+A 19.1 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] separa as duas. **Herança de interface** (o pai só define assinaturas) é alavanca: a mesma interface serve a vários problemas, e quanto mais implementações, mais profunda ela fica ([[wiki/concepts/modulo-profundo]]). **Herança de implementação** (o pai também implementa) evita duplicação e reduz a amplificação de mudanças, mas as variáveis de instância compartilhadas vazam informação pela hierarquia: quem muda o pai olha as filhas, quem sobrescreve olha o pai. Remédio, em ordem: composição com pequenas classes auxiliares; se não der, variáveis do pai geridas só por métodos do pai, com as filhas lendo ou chamando esses métodos ([[wiki/concepts/ocultamento-de-informacao]] dentro da hierarquia). `[external]` É o problema da classe base frágil; o GoF já recomendava favorecer composição (1994).
+
 ## Key sources
 
 - [[wiki/sources/tres-tipos-de-acoplamento-que-impedem-teste-unitario-andre-casciotti]]
 - [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]] — herança como conceito que perdeu relevância com o amadurecimento da POO
 - [[wiki/sources/javascript-ninja-object-create]]: JavaScript Ninja, semana 12, vídeo 02: herança prototípica com Object.create
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: herança em C por cast (NamedPoint superconjunto de Point), o mesmo truque do C++
+- [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.1: herança de interface como alavanca, herança de implementação como vazamento, composição com classes auxiliares

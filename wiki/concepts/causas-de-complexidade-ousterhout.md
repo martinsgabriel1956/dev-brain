@@ -4,7 +4,7 @@ title: "Causas de Complexidade (Ousterhout): Dependências e Obscuridade"
 aliases: ["dependências e obscuridade", "dependencies and obscurity", "obscuridade", "obscurity", "causas da complexidade"]
 date_created: 2026-11-25
 date_updated: 2026-12-03
-source_count: 8
+source_count: 9
 tags: [complexidade, design, ousterhout, dependencias, obscuridade, acoplamento]
 skill: tech-mentor-backend
 status: draft
@@ -62,6 +62,10 @@ O cap. 2 citava inconsistência como fonte de obscuridade; [[wiki/sources/filoso
 
 [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] abre retomando a 2.3: obscuridade é informação importante que não é óbvia para novos desenvolvedores, e a solução é escrever código óbvio ([[wiki/concepts/codigo-obvio]]). A 18.3 redefine a causa em termos de informação e dá três remédios em ordem: reduzir a informação necessária, aproveitar o que o leitor já sabe, apresentá-la no código. A ordem confirma a frase do cap. 2: documentação é o que sobra depois de simplificar.
 
+## Herança de implementação e amplificação de mudanças (cap. 19)
+
+A 19.1 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] usa a amplificação de mudanças como argumento a favor da herança de implementação (sem ela, o mesmo método seria duplicado em várias subclasses) e as dependências como argumento contra (pai e filhas compartilham variáveis de instância). As duas causas puxam em direções opostas; o remédio preferido é composição ([[wiki/concepts/heranca-vs-composicao]]).
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]]: definição das duas causas, exemplos e o mapeamento causa → sintoma (2.3)
@@ -72,3 +76,4 @@ O cap. 2 citava inconsistência como fonte de obscuridade; [[wiki/sources/filoso
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.5: documentação esclarece dependências e elimina obscuridade
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — cap. 17: o mecanismo pelo qual inconsistência vira obscuridade
 - [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — cap. 18: código óbvio como remédio para a obscuridade; três maneiras de dar informação ao leitor
+- [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.1: herança de implementação reduz amplificação de mudanças e aumenta dependências

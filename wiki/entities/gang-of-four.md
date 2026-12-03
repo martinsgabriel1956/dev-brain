@@ -3,8 +3,8 @@ type: entity
 title: "Gang of Four (GoF)"
 aliases: ["GoF", "gang of four", "Erich Gamma", "Richard Helm", "Ralph Johnson", "John Vlissides"]
 date_created: 2026-05-01
-date_updated: 2026-11-03
-source_count: 9
+date_updated: 2026-12-03
+source_count: 10
 tags: [design-patterns, books, oop, junit, testes, gof, livro, arquitetura]
 skill: tech-mentor-backend
 status: stable
@@ -36,6 +36,10 @@ Todos os 23 padrões permanecem aplicáveis. Os mais frequentes em decisões arq
 - [[adapter-pattern]] — integração com libs/APIs externas
 - [[facade-pattern]] — simplificação de subsistemas
 
+## Citados por Ousterhout (cap. 19)
+
+A 19.5 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] credita ao *Design Patterns* de Gamma, Helm, Johnson e Vlissides a popularização dos padrões e avalia: bons quando cabem, ruins quando forçados. A 19.1 recomenda composição antes de herança de implementação, em linha com o conselho do livro deles.
+
 ## Key Sources
 
 - [[wiki/sources/design-pattern-proxy]]
@@ -47,3 +51,4 @@ Todos os 23 padrões permanecem aplicáveis. Os mais frequentes em decisões arq
 - [[wiki/sources/sete-padroes-de-design-de-software]] — livro de 1994, 23 padrões, base de toda a discussão
 - [[wiki/sources/decorator-xunitpatterns]] — xUnitPatterns.com (Meszaros) cita diretamente a definição original do GOF para o [[wiki/concepts/decorator-pattern|Decorator]], como parte da categoria "External Patterns" do site (padrões gerais emprestados de outros catálogos, não específicos de teste)
 - [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]] — citada pela recomendação de preferir composição a herança; ver [[wiki/concepts/heranca-vs-composicao]]
+- [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.5: popularização dos padrões; risco da aplicação excessiva

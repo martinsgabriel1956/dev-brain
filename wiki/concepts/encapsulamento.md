@@ -4,7 +4,7 @@ title: "Encapsulamento"
 aliases: ["encapsulamento", "encapsulation", "information hiding"]
 date_created: 2026-08-10
 date_updated: 2026-12-03
-source_count: 11
+source_count: 12
 tags: [encapsulamento, separation-of-concerns, arquitetura, modularidade, backend, oop, invariante]
 skill: tech-mentor-backend
 status: draft
@@ -55,6 +55,10 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-
 
 Em [[wiki/sources/javascript-ninja-module-pattern]] e [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]], o encapsulamento chega com nome de padrão: a função `app` guarda variáveis e funções no próprio escopo e devolve um objeto com o que deve ser público ([[wiki/concepts/module-pattern]]). No vídeo 02, o [[wiki/concepts/revealing-module-pattern|revealing module pattern]] "vai revelar somente os métodos que a gente precisa", e quem usa `window.app` não alcança o resto. A privacidade vem de [[wiki/concepts/closure-javascript|closure]], não de palavra-chave.
 
+## Ousterhout, cap. 19: evite getters e setters
+
+A 19.6 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] vai além da nota do cap. 5: se for expor variáveis, getter e setter são melhores que campo público, mas o certo é não expor. São métodos rasos que poluem a interface; o uso excessivo em Java vem de tratar o padrão como bom em si. Página própria: [[wiki/concepts/getters-e-setters]]. Bate com a seção "O objetivo real" acima: o que protege é o método de comando, não o acessor.
+
 ## Key sources
 
 - [[wiki/sources/monolito-modular-transicao-mvp-empresa-madura]] — encapsulamento como isolamento de módulos via contratos
@@ -68,3 +72,4 @@ Em [[wiki/sources/javascript-ninja-module-pattern]] e [[wiki/sources/javascript-
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: encapsulamento perfeito em C (point.h); C++ o piorou; Martin dá zero ponto à OO
 - [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: função app como módulo com estado no próprio escopo
 - [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: revealing module pattern: só getMessage e replaceCEP públicos
+- [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.6: getters e setters como métodos rasos; não expor estado
