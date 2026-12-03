@@ -4,7 +4,7 @@ title: "Causas de Complexidade (Ousterhout): Dependências e Obscuridade"
 aliases: ["dependências e obscuridade", "dependencies and obscurity", "obscuridade", "obscurity", "causas da complexidade"]
 date_created: 2026-11-25
 date_updated: 2026-12-03
-source_count: 9
+source_count: 10
 tags: [complexidade, design, ousterhout, dependencias, obscuridade, acoplamento]
 skill: tech-mentor-backend
 status: draft
@@ -66,6 +66,10 @@ O cap. 2 citava inconsistência como fonte de obscuridade; [[wiki/sources/filoso
 
 A 19.1 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] usa a amplificação de mudanças como argumento a favor da herança de implementação (sem ela, o mesmo método seria duplicado em várias subclasses) e as dependências como argumento contra (pai e filhas compartilham variáveis de instância). As duas causas puxam em direções opostas; o remédio preferido é composição ([[wiki/concepts/heranca-vs-composicao]]).
 
+## As duas causas na conclusão (cap. 22)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] abre recapitulando o livro pelas "causas fundamentais que levam à complexidade, como dependências e obscuridade". É a única vez, fora do cap. 2, que as duas aparecem lado a lado como a base do livro; os sinais de alerta e as técnicas vêm depois, como sintomas e remédios.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]]: definição das duas causas, exemplos e o mapeamento causa → sintoma (2.3)
@@ -77,3 +81,4 @@ A 19.1 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-so
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — cap. 17: o mecanismo pelo qual inconsistência vira obscuridade
 - [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — cap. 18: código óbvio como remédio para a obscuridade; três maneiras de dar informação ao leitor
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.1: herança de implementação reduz amplificação de mudanças e aumenta dependências
+- [[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] — cap. 22: dependências e obscuridade como as causas fundamentais na recapitulação do livro

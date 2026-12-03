@@ -3,8 +3,8 @@ type: concept
 title: "Comentários Como Ferramenta de Design"
 aliases: ["write the comments first", "escrever comentários primeiro", "comments as design tool", "interface comment", "implementation comment"]
 date_created: 2026-07-29
-date_updated: 2026-12-02
-source_count: 10
+date_updated: 2026-12-03
+source_count: 11
 tags: [comentarios, documentacao, design, ousterhout, clean-code, abstracao]
 skill: tech-mentor-backend
 status: draft
@@ -91,6 +91,10 @@ A 3.2 lista "escrever uma boa documentação" entre os investimentos proativos d
 
 [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] confere a lista da seção de manutenção acima e a detalha: (1) o comentário de interface fica no arquivo de código, ao lado do corpo, e não no `.h`; quem usa a abstração lê a documentação gerada (Doxygen, Javadoc) ou a da IDE (16.2); (2) comentários de implementação vão no escopo mais restrito que cobre o código descrito, um por fase, com um resumo da estratégia no topo se ajudar (16.2); (3) quanto mais longe do código, mais abstrato (16.2 e 16.6); (4) cada decisão documentada uma vez, com referências curtas ("Veja o comentário em xyz") nos outros pontos, porque a referência obsoleta se denuncia e a cópia obsoleta não (16.4); (5) não explicar antes de uma chamada o que o método chamado faz (16.4); (6) documentação externa (especificação HTTP, manual do usuário) é referenciada, não copiada (16.4); (7) a revisão do diff antes do commit também pega código de depuração e TODOs (16.5). O `designNotes` volta na 16.4 só como remissão à 13.7.
 
+## Interface × implementação na conclusão (cap. 22)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] lista "separar a documentação de interface da documentação de implementação" entre as três ideias gerais do livro, ao lado de classes profundas e de eliminar erros. O retorno: "a documentação clara que você escreveu há seis meses poupará seu tempo quando você retornar ao código". É o argumento do cap. 12, agora como prova de que o investimento se paga.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — Caps. 12, 13 e 15 (as quatro desculpas, interface vs. implementação, escrever comentários primeiro, discordância com Clean Code)
@@ -103,3 +107,4 @@ A 3.2 lista "escrever uma boa documentação" entre os investimentos proativos d
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — texto do cap. 13: quatro categorias, precisão × intuição, `IndexLookup`, `designNotes` (13.7)
 - [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — texto do cap. 15: processo com iteração, adiar vira nunca, canário na mina de carvão, quadro Difícil de Descrever, custo de ~5% (origem do número)
 - [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — texto do cap. 16: comentário perto do código, no código e não no commit, sem duplicação, diff antes do commit, alto nível
+- [[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] — cap. 22: separar documentação de interface e de implementação como ideia geral; documentação de seis meses atrás como retorno

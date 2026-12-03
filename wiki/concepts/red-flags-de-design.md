@@ -4,7 +4,7 @@ title: "Red Flags de Design"
 aliases: ["design red flags", "sinais de alerta de design", "code smell (ousterhout)"]
 date_created: 2026-07-10
 date_updated: 2026-12-03
-source_count: 16
+source_count: 17
 tags: [design, code-review, ousterhout, complexidade, qualidade]
 skill: tech-mentor-backend
 status: draft
@@ -114,6 +114,10 @@ Todo red flag e todo princípio de design tem exceções — levar qualquer idei
 
 [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] não traz quadro novo. A 20.4 aplica o sinal de camadas adjacentes com a mesma abstração (cap. 7) ao código original do `Buffer::alloc` do RAMCloud: três métodos de assinatura idêntica, um deles quase repasse. É o único sinal de alerta nomeado no capítulo, e ali ele aparece como problema de desempenho e de design ao mesmo tempo.
 
+## Cap. 22: os sinais de alerta na conclusão (2026-12-03)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] cita três exemplos de sinais de alerta: vazamento de informações (Information Leakage, cap. 5), nomes genéricos demais (Vague Name, cap. 14) e "condições de erro desnecessárias". A terceira não tem quadro no catálogo acima: o cap. 10 a trata como técnica ([[wiki/concepts/definir-erros-para-fora-da-existencia]]). Na conclusão, "sinal de alerta" está em sentido largo.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-introducao]]
@@ -132,3 +136,4 @@ Todo red flag e todo princípio de design tem exceções — levar qualquer idei
 - [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — texto do quadro Difícil de Descrever (15.3)
 - [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — texto do quadro Código Não Óbvio (18.2)
 - [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] — cap. 20: assinaturas idênticas em três camadas do `Buffer` (sem quadro novo)
+- [[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] — cap. 22: vazamento, condições de erro desnecessárias e nomes genéricos; a segunda sem quadro no catálogo

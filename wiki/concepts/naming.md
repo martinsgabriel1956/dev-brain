@@ -4,7 +4,7 @@ title: "Naming"
 aliases: ["nomeação", "naming things", "nomear variáveis", "nomes ruins"]
 date_created: 2026-04-26
 date_updated: 2026-12-03
-source_count: 20
+source_count: 21
 tags: [naming, clean-code, craftsmanship, legibilidade, carreira]
 skill: tech-mentor-leadership
 status: draft
@@ -111,6 +111,10 @@ A 18.1 de [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-
 
 [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] relê a escolha de nomes como [[wiki/concepts/decidir-o-que-importa]] em miniatura: as poucas palavras que transmitem mais informação são os aspectos da variável que mais importam. Método da 21.1: listar mentalmente palavras relacionadas e escolher as que dizem mais ([[wiki/concepts/projetar-duas-vezes]]). A 21.3 põe nomes entre os lugares de destaque, onde o importante deve aparecer.
 
+## Nomes genéricos na conclusão (cap. 22)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] lista "nomes genéricos demais" entre os três sinais de alerta que resume do livro, ao lado do vazamento de informação e das condições de erro desnecessárias. É o quadro Nome Vago do cap. 14 ([[wiki/concepts/red-flags-de-design]]).
+
 ## Key Sources
 
 - [[wiki/sources/two-hard-things-martin-fowler]] — origem (incerta) e curadoria da citação de Phil Karlton sobre naming como um dos dois problemas difíceis
@@ -133,3 +137,4 @@ A 18.1 de [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — 17.1 e 17.3: nomes como primeiro nível de consistência; mesmo nome para coisas diferentes; camel × snake case por "Em Roma"
 - [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — 18.1 e 18.2: nomes como técnica de código óbvio; `getKey()`/`getValue()` do `Pair`
 - [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.1 e 21.3: listar palavras candidatas e ficar com as que dizem mais; nomes como lugar de destaque
+- [[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] — cap. 22: nomes genéricos demais como um dos três sinais de alerta da recapitulação

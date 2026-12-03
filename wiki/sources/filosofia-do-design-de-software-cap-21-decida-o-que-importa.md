@@ -123,3 +123,7 @@ Tradução do usuário do capítulo 21 de *A Philosophy of Software Design*, de 
 > "Tente fazer com que o mínimo de coisas importe: isso resultará em sistemas mais simples."
 
 > "A expressão 'bom gosto' descreve a capacidade de discernir o que é importante daquilo que não é."
+
+## Próximo capítulo
+
+[[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]]: a conclusão. Não volta a "decidir o que importa" pelo nome, mas o terceiro parágrafo dá ao bom gosto da 21.5 um lado estético: "um design limpo, simples e óbvio é algo belo" ([[wiki/concepts/taste-dev]]).

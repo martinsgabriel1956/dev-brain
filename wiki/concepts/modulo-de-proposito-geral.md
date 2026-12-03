@@ -4,7 +4,7 @@ title: "Módulo de Propósito Geral (Um Tanto de Uso Geral)"
 aliases: ["somewhat general-purpose", "um tanto de uso geral", "general-purpose module", "módulo de uso geral", "generalidade moderada", "empurrar especialização para cima", "push specialization up", "push specialization down"]
 date_created: 2026-11-26
 date_updated: 2026-12-03
-source_count: 7
+source_count: 8
 tags: [design, ousterhout, general-purpose, especializacao, api-design, modulo-profundo]
 skill: tech-mentor-backend
 status: draft
@@ -77,6 +77,10 @@ A separação vale dentro de cada mecanismo. A classe de texto é geral para tex
 
 A 21.1 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] retoma a interface de texto da 6.2 como [[wiki/concepts/alavancagem-no-design|ponto de alavancagem]]: inserir e excluir intervalos resolve vários problemas, o `backspace` resolve um. Para a classe de texto, não importa de onde veio a chamada, só que um trecho precisa sair: o geral é o que importa.
 
+## Genérico na recapitulação (cap. 22)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] junta as duas ideias em "classes profundas e genéricas", na primeira posição das ideias gerais do livro. O retorno apontado é o reuso: módulos bem definidos no início são reutilizados "várias e várias vezes".
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]]: texto do cap. 6 em primeira mão: definição, editor, três perguntas, para cima e para baixo, `History`
@@ -86,3 +90,4 @@ A 21.1 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-imp
 - [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — 9.4: regra de separar o geral do específico; quadro Mistura de Específico com Geral; `Position`
 - [[wiki/sources/filosofia-do-design-de-software-cap-11-projete-duas-vezes]] — a classe de texto comparada em três interfaces; uso geral como um dos fatores de comparação
 - [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.1: a interface de texto da 6.2 como ponto de alavancagem
+- [[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] — cap. 22: "classes profundas e genéricas"; reuso como retorno do investimento

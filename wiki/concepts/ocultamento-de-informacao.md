@@ -4,7 +4,7 @@ title: "Ocultamento de Informação (Information Hiding)"
 aliases: ["information hiding", "ocultação de informação", "information leakage", "vazamento de informação", "back-door leakage", "vazamento pela porta dos fundos"]
 date_created: 2026-07-29
 date_updated: 2026-12-03
-source_count: 10
+source_count: 11
 tags: [arquitetura, complexidade, design, ousterhout, information-hiding, parnas]
 skill: tech-mentor-backend
 status: stable
@@ -98,6 +98,10 @@ As respostas da 13.9 em [[wiki/sources/filosofia-do-design-de-software-cap-13-co
 
 A 21.2 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] usa o ocultamento como exemplo de minimizar onde algo importa: informação escondida num módulo não importa para o código de fora. A 21.4 dá o limite: esconder o que importa é o segundo erro, e gera *unknown unknowns*. Ver [[wiki/concepts/decidir-o-que-importa]].
 
+## Vazamento como sinal de alerta na conclusão (cap. 22)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] põe o vazamento de informações como o primeiro exemplo de sinal de alerta do livro. A conclusão não cita o ocultamento entre as "ideias gerais"; ele entra implícito em "classes profundas" ([[wiki/concepts/modulo-profundo]]).
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — Cap. 5, exemplos de servidor HTTP (leitura+parsing, parâmetros, defaults em respostas)
@@ -111,3 +115,4 @@ A 21.2 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-imp
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.9: o que a documentação de interface esconde; 13.7: decisões que vazam entre módulos
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.1 e 19.6: vazamento na hierarquia de herança; getters e setters como exposição
 - [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.2 e 21.4: informação oculta não importa fora do módulo; esconder o que importa é erro
+- [[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] — cap. 22: vazamento de informações como primeiro exemplo de sinal de alerta
