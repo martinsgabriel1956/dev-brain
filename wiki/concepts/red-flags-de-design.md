@@ -3,8 +3,8 @@ type: concept
 title: "Red Flags de Design"
 aliases: ["design red flags", "sinais de alerta de design", "code smell (ousterhout)"]
 date_created: 2026-07-10
-date_updated: 2026-12-02
-source_count: 14
+date_updated: 2026-12-03
+source_count: 15
 tags: [design, code-review, ousterhout, complexidade, qualidade]
 skill: tech-mentor-backend
 status: draft
@@ -106,6 +106,10 @@ Todo red flag e todo princípio de design tem exceções — levar qualquer idei
 
 [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] traz o quadro **Difícil de Descrever** (15.3): o comentário de um método ou variável deve ser simples e completo; se é difícil escrevê-lo assim, o design daquilo que se descreve pode ter problema. Confirma a linha da tabela acima (cap. 15). A tradução usa "Sinal de Alerta", com o título em `###` dentro da citação. É o par, para comentários, do **Dificuldade em Escolher o Nome** do cap. 14; a ressalva do próprio capítulo é que o sinal só funciona se o comentário for completo e claro.
 
+## Cap. 18: Código Não Óbvio (2026-12-03)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] traz o quadro **Código Não Óbvio** (18.2): se significado e comportamento não se entendem numa leitura rápida, falta ao leitor informação importante. A tradução usa "Sinal de Alerta", com emojis 🚩 no título. Confirma a última linha da tabela acima (cap. 18). O resumo do livro completo não tem claim do cap. 18; esta linha era o único rastro dele na wiki. A introdução do capítulo repete o argumento desta página: é mais fácil ver o não óbvio no código dos outros, então quem decide é o review.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-introducao]]
@@ -122,3 +126,4 @@ Todo red flag e todo princípio de design tem exceções — levar qualquer idei
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — texto dos quadros Comentário Repete o Código e Documentação de Implementação Contamina a Interface
 - [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — texto do cap. 14: Vague Name e Hard to Pick Name
 - [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — texto do quadro Difícil de Descrever (15.3)
+- [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — texto do quadro Código Não Óbvio (18.2)

@@ -3,8 +3,8 @@ type: concept
 title: "Comentários: O Quê, Não o Como"
 aliases: ["comments explain what not how", "comentar propósito", "comentários clean code"]
 date_created: 2026-04-29
-date_updated: 2026-12-02
-source_count: 7
+date_updated: 2026-12-03
+source_count: 8
 tags: [comentarios, clean-code, refactoring, legibilidade, craftsmanship, coding-agents]
 skill: tech-mentor-leadership
 status: stub
@@ -51,6 +51,10 @@ Em [[wiki/sources/javascript-ninja-estrutura-lexica]], os dois formatos: `//` at
 
 A 13.6 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] se chama "o que e por que, não como". Concorda com esta página no conteúdo do comentário de implementação: dizer o que o bloco faz e por que existe (um *workaround* de bug, citando o ID no rastreador). Diverge na consequência: em vez de "se o como precisa de comentário, refatore", diz que, sabendo o quê, o como fica fácil de entender, e pede um comentário antes de cada bloco principal de um método longo ("Fase 1: ...") sem mandar quebrá-lo. Leitura da wiki: a tensão registrada no cap. 12 diminui; sobra a divergência sobre dividir métodos longos ([[wiki/concepts/comprimento-de-funcao]]).
 
+## Comentário como terceira opção (cap. 18)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] dá aos comentários dois papéis. Na 18.1, compensam o código não óbvio que não dá para evitar, escritos a partir do que vai confundir o leitor. Na 18.2, dizem **quando** um handler de eventos é invocado e avisam, no fim do `main`, que a aplicação segue em outras threads. A 18.3 os põe em terceiro lugar, depois de reduzir a informação necessária e de seguir convenções. É o ponto em que Ousterhout chega mais perto desta página: código óbvio precisa de menos comentários ([[wiki/concepts/codigo-obvio]]).
+
 ## Key Sources
 
 - [[wiki/sources/estilo-de-codigo-convencoes]]
@@ -60,3 +64,4 @@ A 13.6 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-deve
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — cap. 12 de Ousterhout: concorda no "por quê", diverge da troca de comentário por método extraído
 - [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: comentar o que o bloco faz + nomes autoexplicativos
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.6: "o que e por que, não como" para comentários de implementação; sem a regra de refatorar
+- [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — 18.1–18.3: comentários compensam o não óbvio inevitável; terceira opção depois de simplificar e seguir convenções

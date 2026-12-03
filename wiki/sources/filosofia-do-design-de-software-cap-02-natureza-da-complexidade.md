@@ -3,7 +3,7 @@ type: source
 title: "A Filosofia do Design de Software — Cap. 2: A Natureza da Complexidade"
 aliases: ["philosophy of software design cap 2", "ousterhout capítulo 2", "a natureza da complexidade", "nature of complexity"]
 date_created: 2026-11-25
-date_updated: 2026-11-25
+date_updated: 2026-12-03
 source_file: /home/gabriel-martins/Documentos/dev-brain/raw/filosofia-do-design-de-software-cap-02-natureza-da-complexidade.md
 source_url: ""
 author: "John Ousterhout (tradução do usuário)"
@@ -115,6 +115,10 @@ Tradução do usuário do capítulo 2 de *A Philosophy of Software Design*, de [
 - [[wiki/concepts/tech-debt-como-ferramenta]]
 - [[wiki/concepts/zonas-de-desconhecimento]]
 - [[wiki/concepts/modulo-profundo]]
+
+## Retomado no cap. 18
+
+[[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] abre citando a obscuridade da 2.3 e dá o remédio: código óbvio, em que a primeira suposição do leitor está certa. A 18.3 trata obscuridade como falta de informação e lista três maneiras de supri-la ([[wiki/concepts/codigo-obvio]]).
 
 ## Open Questions
 

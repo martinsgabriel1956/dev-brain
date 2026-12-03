@@ -3,8 +3,8 @@ type: concept
 title: "Data Clumps"
 aliases: ["grupos de dados", "data clump", "parâmetros que deveriam ser um tipo"]
 date_created: 2026-08-18
-date_updated: 2026-08-18
-source_count: 1
+date_updated: 2026-12-03
+source_count: 2
 tags: [data-clumps, code-smells, coesao, tipagem, clean-code]
 skill: tech-mentor-backend
 status: stub
@@ -39,6 +39,11 @@ def criar_usuario(usuario: Usuario): ...
 
 [[wiki/concepts/code-smells]] · [[wiki/concepts/coesao]] · [[wiki/concepts/primitive-obsession]] (mesma lógica de dar um tipo nomeado a um conceito, aplicada a um valor único em vez de um agrupamento)
 
+## O `Pair` não resolve (Ousterhout, cap. 18)
+
+A 18.2 de [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] trata de um caso vizinho: devolver vários valores num contêiner genérico (`Pair<Integer, Boolean>`, `std::pair`). Os valores ficam agrupados, mas sob nomes genéricos (`getKey()`, `getValue()`). O remédio é o mesmo desta página, um tipo nomeado, com nomes significativos e documentação na declaração. A justificativa: projetar para leitura, não para escrita ([[wiki/concepts/codigo-obvio]]).
+
 ## Key Sources
 
 - [[wiki/sources/9-code-smells-como-identificar-codigo-ruim]]
+- [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — 18.2: contêiner genérico agrupa sem nomear; definir classe específica

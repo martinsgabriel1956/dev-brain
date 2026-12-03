@@ -3,7 +3,7 @@ type: source
 title: "A Filosofia do Design de Software — Cap. 13: Comentários Devem Descrever Coisas que Não São Óbvias no Código"
 aliases: ["philosophy of software design cap 13", "ousterhout capítulo 13", "comments should describe things that aren't obvious from the code", "comentários não óbvios", "como escrever bons comentários"]
 date_created: 2026-12-02
-date_updated: 2026-12-02
+date_updated: 2026-12-03
 source_file: /home/gabriel-martins/Documentos/dev-brain/raw/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio.md
 source_url: ""
 author: "John Ousterhout (tradução do usuário)"
@@ -165,3 +165,7 @@ Tradução do usuário do capítulo 13 de *A Philosophy of Software Design*, de 
 ## Nota: o cap. 16 retoma o `designNotes` (2026-12-02)
 
 [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] resolve a pendência da nuance "`designNotes` é do cap. 13": a 16.4 retoma o arquivo remetendo à 13.7, sem repetir os zumbis. Sobre a pergunta aberta do ID de rastreador: a 16.4 manda referenciar documentação externa em vez de copiá-la, então citar o rastreador é coerente com o cap. 16; o risco de o link morrer continua, e o argumento de que a referência obsoleta se denuncia vale para referências internas, não para URLs externas (leitura da wiki).
+
+## Nota: o cap. 18 retoma o revisor como juiz (2026-12-03)
+
+A introdução de [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] repete a 13.8: quem decide o que é óbvio é o leitor, e o review é a melhor forma de medir. A 18.1 resume este capítulo numa frase (comentários compensam o código não óbvio inevitável, escritos do ponto de vista do leitor), e a 18.3 põe os comentários como a terceira maneira de dar informação ao leitor, depois de reduzir a informação necessária e de seguir convenções.

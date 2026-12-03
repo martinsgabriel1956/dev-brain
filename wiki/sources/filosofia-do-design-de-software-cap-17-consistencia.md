@@ -116,6 +116,10 @@ Tradução do usuário do capítulo 17 de *A Philosophy of Software Design*, de 
 - [[wiki/concepts/consistencia-visual]]
 - [[wiki/concepts/refatoracao]]
 
+## Próximo capítulo
+
+[[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]]: o cap. 18 trata de código óbvio e cita a consistência como uma das duas técnicas mais importantes para chegar lá (18.1). A 18.3 a reformula como "aproveitar as informações que os leitores já adquiriram": seguir convenções e corresponder a expectativas. O `RaftClient`, cujo `main` retorna sem a aplicação terminar, é o exemplo de violar uma expectativa.
+
 ## Open Questions
 
 - A 17.2 manda perguntar se a nova convenção vale atualizar todos os usos antigos. Com codemods e refatoração automática (inclusive por agentes de código), o custo da migração cai muito. Isso muda a regra, ou o risco de quem não sabe reintroduzir a convenção antiga continua dominando?

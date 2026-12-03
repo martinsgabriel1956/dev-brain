@@ -3,8 +3,8 @@ type: concept
 title: "Thread"
 aliases: ["thread", "linha de execução", "worker thread", "multithreading"]
 date_created: 2026-04-22
-date_updated: 2026-12-02
-source_count: 8
+date_updated: 2026-12-03
+source_count: 9
 tags: [sistema-operacional, concorrência, thread, cs-fundamentals]
 skill: cs-fundamentals
 status: stable
@@ -78,6 +78,10 @@ Em [[wiki/sources/frontpush-otimizacao-de-animacoes-pipeline-renderizacao-transf
 
 Em [[wiki/sources/javascript-ninja-sync-vs-async]], num processador de quatro cores, "num desses cores" roda o JavaScript; por ser uma thread, um comando demorado bloqueia a página. A imagem do núcleo fixo é didática (o SO move a thread entre núcleos, e o navegador tem outras threads: rede, compositor, GPU). A aula também põe o event loop numa "segunda thread"; ele roda na thread principal da página, e paralelismo de JavaScript só com Web Workers.
 
+## Threads que sobrevivem ao `main` (Ousterhout, cap. 18)
+
+A 18.2 de [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] usa threads como exemplo de código que viola expectativas: o `main` de uma aplicação Java termina com `new RaftClient(...)`, cujo construtor cria threads que continuam depois que a thread principal acaba. `[external]` A JVM só encerra quando todas as threads não-*daemon* terminam. O livro pede documentar no construtor e no fim do `main` ([[wiki/concepts/codigo-obvio]]).
+
 ## Key Sources
 
 - [[wiki/sources/sistema-operacional-por-baixo-dos-panos]]
@@ -88,3 +92,4 @@ Em [[wiki/sources/javascript-ninja-sync-vs-async]], num processador de quatro co
 - [[wiki/sources/frontpush-otimizacao-de-animacoes-pipeline-renderizacao-transform-opacity-compositor]]: FrontPUSH, otimização aula 07: compositor não é interrompido pela principal
 - [[wiki/sources/javascript-ninja-sync-vs-async]]: JavaScript Ninja, semana 21, vídeo 01: JS numa thread só; o event loop não é uma segunda thread
 - [[wiki/sources/javascript-ninja-debug-parte-4]]: JavaScript Ninja, semana 23, vídeo 04: loop síncrono bloqueia a thread principal (o tempo era do console.log)
+- [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — 18.2: construtor do `RaftClient` cria threads que mantêm a aplicação viva depois do `main`

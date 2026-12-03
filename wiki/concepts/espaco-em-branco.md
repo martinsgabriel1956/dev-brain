@@ -3,8 +3,8 @@ type: concept
 title: "Espaço em Branco"
 aliases: ["whitespace", "espaço negativo", "negative space", "respiro", "micro espaço", "macro espaço", "micro e macro espaço"]
 date_created: 2026-11-13
-date_updated: 2026-11-16
-source_count: 13
+date_updated: 2026-12-03
+source_count: 14
 tags: [ui, ui-design, layout, espaco-em-branco, simplicidade, hierarquia-visual, espacamento, grid-de-8-pontos]
 skill: ux-ui-mentor
 status: draft
@@ -70,6 +70,10 @@ O [[wiki/entities/new-york-times]] limita a coluna com um container, para o text
 
 Em [[wiki/sources/alinhamento-e-espacamento-de-texto]], o vão entre parágrafos tem o tamanho do line-height, "o clássico enter"; maior que isso começa a separar o conteúdo, assim como uma linha divisória. Sem vão nenhum, o texto fica "pesado, cansativo". Ver [[wiki/concepts/espacamento-entre-paragrafos]].
 
+## Espaço em branco em código (cap. 18)
+
+A 18.1 de [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] aplica o mesmo princípio ao código: o vazio mostra a estrutura. Três usos: a descrição de cada `@param` indentada sob o nome, para ver quantos parâmetros há e onde cada um termina; linhas em branco entre os blocos de um método, com um comentário no topo de cada bloco; espaços dentro de uma instrução (`for (int pass = 1; pass >= 0 && !empty; pass--)`). Paralelo da wiki: é a proximidade da UI agrupando e separando, agora em texto de programa ([[wiki/concepts/codigo-obvio]]).
+
 ## Key Sources
 
 - [[wiki/sources/principios-do-design-eixo-simetria-consistencia-simplicidade]] — espaço em branco como ferramenta de simplicidade
@@ -85,3 +89,4 @@ Em [[wiki/sources/alinhamento-e-espacamento-de-texto]], o vão entre parágrafos
 - [[wiki/sources/alinhamento-e-espacamento-de-texto]] — vão de parágrafo = line-height; espaço grande separa o texto
 - [[wiki/sources/frontpush-justify-content-align-items-box-sizing]]: `space-around` deixa "um espacinho" nas pontas; `space-between` cola os itens nos cantos
 - [[wiki/sources/frontpush-align-content-linhas-flex-wrap]]: `space-around`/`space-between` de novo, agora entre linhas (`align-content`)
+- [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — 18.1: espaço em branco em código (documentação de parâmetros, blocos de método, dentro da instrução)

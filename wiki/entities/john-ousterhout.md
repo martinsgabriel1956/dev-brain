@@ -4,7 +4,7 @@ title: "John Ousterhout"
 aliases: ["ousterhout", "philosophy of software design"]
 date_created: 2026-07-09
 date_updated: 2026-12-03
-source_count: 22
+source_count: 23
 tags: [autor, complexidade, arquitetura, deep-modules, professor]
 skill: tech-mentor-backend
 status: draft
@@ -104,6 +104,10 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 
 [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]]: consistência como alavancagem cognitiva e menos erros; cinco níveis (nomes, estilo, interfaces, padrões, invariantes); documentar, impor (o script pre-commit contra *carriage returns* num projeto seu), "Em Roma, faça como os romanos" e não mudar convenções por "ideia melhor"; o limite de forçar coisas diferentes na mesma abordagem ([[wiki/concepts/consistencia-no-design-de-software]]).
 
+## Cap. 18: o código deve ser óbvio (2026-12-03)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]]: obscuridade se resolve com código óbvio, lido rápido e com a primeira suposição certa; quem decide é o revisor. Ajudam nomes, consistência, espaço em branco e comentários; atrapalham orientação a eventos, `Pair`, `List` declarado sobre `ArrayList` e o `main` do `RaftClient`, que retorna com threads ainda rodando. Fecha com três maneiras de dar informação ao leitor ([[wiki/concepts/codigo-obvio]]). `[external]` O `RaftClient` vem do Raft, algoritmo de consenso que ele criou com Diego Ongaro ([In Search of an Understandable Consensus Algorithm, USENIX ATC 2014](https://raft.github.io/raft.pdf)).
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -128,3 +132,4 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 - [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — texto do cap. 15, comentários primeiro como ferramenta de design, quadro Difícil de Descrever, custo de ~5%
 - [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — cap. 16: modificar código de forma estratégica e manter comentários atualizados
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — cap. 17: consistência, convenções, script pre-commit, "Em Roma"
+- [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — cap. 18: código óbvio, espaço em branco, eventos, `Pair`, `RaftClient`, três maneiras de dar informação

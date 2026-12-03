@@ -4,7 +4,7 @@ title: "Naming"
 aliases: ["nomeação", "naming things", "nomear variáveis", "nomes ruins"]
 date_created: 2026-04-26
 date_updated: 2026-12-03
-source_count: 18
+source_count: 19
 tags: [naming, clean-code, craftsmanship, legibilidade, carreira]
 skill: tech-mentor-leadership
 status: draft
@@ -103,6 +103,10 @@ Em [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]], `hasAttribu
 
 A 17.1 de [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] abre a lista de níveis de consistência pelos nomes e remete à 14.4. A 17.3 retoma o bug do `block` pelo outro lado: usar o mesmo nome para coisas de fato diferentes é consistência demais, não de menos. O resto do capítulo generaliza a regra dos nomes para estilo, interfaces, padrões e invariantes ([[wiki/concepts/consistencia-no-design-de-software]]). A dúvida de *camel case* × *snake case* (`firstServerName` × `first_server_name`) se resolve por "Em Roma, faça como os romanos": siga o que o arquivo já usa.
 
+## Primeira técnica de código óbvio (cap. 18)
+
+A 18.1 de [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] põe bons nomes como a primeira das duas técnicas mais importantes para código óbvio: nome vago obriga o leitor a ler todo o código para deduzir o significado. A 18.2 dá o contraexemplo do `Pair`: `result.getKey()` e `result.getValue()` são nomes que o contêiner genérico impõe e que não dizem nada; a 18.3 resume que o leitor não sabe que `getKey()` é o termo atual ([[wiki/concepts/codigo-obvio]]).
+
 ## Key Sources
 
 - [[wiki/sources/two-hard-things-martin-fowler]] — origem (incerta) e curadoria da citação de Phil Karlton sobre naming como um dos dois problemas difíceis
@@ -123,3 +127,4 @@ A 17.1 de [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] a
 - [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]]: JavaScript Ninja, semana 26, vídeo 03: prefixos is/has para booleanos
 - [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — texto do cap. 14: imagem, precisão, consistência, palavras extras, Go; corrige "impossível de compilar"
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — 17.1 e 17.3: nomes como primeiro nível de consistência; mesmo nome para coisas diferentes; camel × snake case por "Em Roma"
+- [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — 18.1 e 18.2: nomes como técnica de código óbvio; `getKey()`/`getValue()` do `Pair`

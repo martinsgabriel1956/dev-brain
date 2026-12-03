@@ -3,8 +3,8 @@ type: concept
 title: "Dependency Inversion Principle (DIP)"
 aliases: ["DIP", "dependency inversion", "inversão de dependência"]
 date_created: 2026-08-06
-date_updated: 2026-12-02
-source_count: 5
+date_updated: 2026-12-03
+source_count: 6
 tags: [solid, oop, architecture, dependency-injection, expression-problem, recompilacao]
 skill: tech-mentor-backend
 status: stub
@@ -54,6 +54,10 @@ Martin nomeia o segundo padrão de Dependency Inversion: as dependências de arq
 
 Sem polimorfismo, a dependência de código-fonte segue o fluxo de controle: `main` → alto nível → médio → baixo, via `include`/`import`. Com uma interface entre dois módulos, o controle segue igual, mas no código-fonte os dois dependem da interface. Isso dá ao arquiteto controle total das dependências: regras de negócio não dependem de UI nem de banco, que viram [[wiki/concepts/arquitetura-de-plugins|plugins]] implantáveis à parte ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]).
 
+## Tensão: declarar pelo tipo concreto (Ousterhout, cap. 18)
+
+A 18.2 de [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] pede alinhar declaração e alocação: `private List<Message> x = new ArrayList<Message>()` engana quem vê só a declaração, porque `ArrayList` tem desempenho e segurança de threads próprios. Vai contra o hábito de declarar pela abstração que esta página e `[external]` *Effective Java* (Item 64) recomendam. Conciliação da wiki: o exemplo é um campo privado, onde ninguém de fora troca a implementação; nas fronteiras (parâmetros, retornos, interfaces públicas), a abstração continua valendo ([[wiki/concepts/codigo-obvio]]).
+
 ## Key Sources
 
 - [[wiki/sources/principios-solid-ilustrados]]
@@ -61,3 +65,4 @@ Sem polimorfismo, a dependência de código-fonte segue o fluxo de controle: `ma
 - [[wiki/sources/classes-vs-estruturas-de-dados-uncle-bob]] — mesmo princípio via ângulo de direção de dependência de código-fonte e recompilação em cascata
 - [[wiki/sources/clean-architecture-frontend-vue-diagrama-camadas-login]] — interface de fronteira (`Validation`, `HttpPostClient`) criada no lado do consumidor, não da implementação, num exemplo de tela Vue.js
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: polimorfismo inverte a dependência de código-fonte contra o fluxo de controle; UI e banco dependem das regras
+- [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — 18.2: alinhar declaração e alocação em campo privado; tensão com declarar pela interface
