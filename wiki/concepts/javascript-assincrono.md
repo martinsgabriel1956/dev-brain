@@ -3,8 +3,8 @@ type: concept
 title: "JavaScript assíncrono"
 aliases: ["JS assíncrono", "assincronia em JavaScript", "síncrono vs assíncrono", "código não bloqueante"]
 date_created: 2026-11-16
-date_updated: 2026-12-02
-source_count: 9
+date_updated: 2026-12-03
+source_count: 10
 tags: [javascript, assincrono, sincrono, event-loop, callback, promise, async-await, nao-bloqueante, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -62,6 +62,10 @@ Em [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]], 20 voltas de um 
 
 Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], o "A" do Ajax: assíncrono é não deixar "uma operação que demanda muito consumo de recurso bloquear" e "manter a tela principal liberada para o usuário", como eventos e `setTimeout`. A aula fala em "tela secundária"; o JavaScript da página tem uma thread só, e quem espera a rede é o navegador ([[wiki/concepts/xmlhttprequest]]).
 
+## No JavaScript Ninja, semana 32 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]], o XHR com `false` no terceiro parâmetro do `open` é síncrono: a linha seguinte já tem a resposta, mas "a interface do usuário vai ficar travada", como o `for` gigante da semana 21; assíncrono lido na linha seguinte dá status 0. O Chrome marca o síncrono na thread principal como obsoleto.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-javascript-assincrono-sincrono-vs-assincrono]]: FrontPUSH, JavaScript aula 12: síncrono × assíncrono e as ferramentas que vêm
@@ -73,3 +77,4 @@ Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], o "A" do Ajax: assíncr
 - [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]]: JavaScript Ninja, semana 21, vídeo 03: timers não travam a página entre as voltas
 - [[wiki/sources/javascript-ninja-debug-parte-4]]: JavaScript Ninja, semana 23, vídeo 04: for síncrono trava a página; console.time mede
 - [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network
+- [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: JavaScript Ninja, semana 32, vídeo 04: XHR síncrono, abort e POST com setRequestHeader

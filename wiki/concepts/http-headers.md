@@ -3,8 +3,8 @@ type: concept
 title: "Headers HTTP"
 aliases: ["http headers", "cabeçalhos http", "authorization header", "content-type"]
 date_created: 2026-09-30
-date_updated: 2026-12-02
-source_count: 7
+date_updated: 2026-12-03
+source_count: 9
 tags: [http, headers, api, metadados]
 skill: tech-mentor-networking
 status: stub
@@ -49,6 +49,10 @@ Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], o console m
 
 Em [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]], o `readyState` 2 é "os headers foram recebidos [...] a primeira coisa que é recebida". Na aba Net: `Content-Type: text/html` na raiz, `application/javascript` e `Content-Length: 316` no `main.js`, data, última modificação e servidor. `[external]` Pelo código, `getResponseHeader()`/`getAllResponseHeaders()` a partir do estado 2; `text/javascript` é o tipo recomendado desde a RFC 9239.
 
+## No JavaScript Ninja, semana 32 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]], `setRequestHeader('Content-Type', 'application/x-www-form-urlencoded')` diz ao servidor como ler o corpo do POST; só vale entre `open` e `send`. Em [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]], a falta do `Access-Control-Allow-Origin` na resposta é o que o navegador acusa no erro de CORS.
+
 ## Key sources
 - [[wiki/sources/requisicao-http-anatomia-metodos-headers-body-status-code-middleware]] — headers como frases da conversa
 - [[wiki/sources/jstack-http-e-apis-rest]]: case-insensitive, Authorization Bearer, X-Org-ID (prefixo X- desaconselhado pela RFC 6648)
@@ -57,3 +61,5 @@ Em [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-
 - [[wiki/sources/frontpush-api-e-protocolo-http-metodos-get-post-put-delete]]: FrontPUSH, JavaScript aula 13: HEAD e cabeçalhos como metadados
 - [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]]: FrontPUSH, JavaScript aula 16: cache-control em response.headers
 - [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]: JavaScript Ninja, semana 28, vídeo 02: onreadystatechange, readyState 0 a 4 e status
+- [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]]: JavaScript Ninja, semana 32, vídeo 03: cors(), req.params e res.status(404).json
+- [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: JavaScript Ninja, semana 32, vídeo 04: XHR síncrono, abort e POST com setRequestHeader

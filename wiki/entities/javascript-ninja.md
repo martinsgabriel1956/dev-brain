@@ -4,7 +4,7 @@ title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
 date_updated: 2026-12-03
-source_count: 97
+source_count: 103
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -227,6 +227,17 @@ Numeração pelo desafio lançado no vídeo 06 ("o desafio da semana 31, então,
 - [[wiki/sources/javascript-ninja-objeto-date-propriedades-e-metodos]] (vídeo 05, gravado em 8/11/2015): [[wiki/concepts/objeto-date-javascript|Date]]: `Date.now`, conversões, `end - start` num `for`, getters (mês base zero). A aula diz 1980; a época é 1970.
 - [[wiki/sources/javascript-ninja-objeto-math]] (vídeo 06): [[wiki/concepts/objeto-math-javascript|Math]]: `PI`, `abs`, `ceil`/`floor`/`round`, `sqrt`/`cbrt`, `max.apply`, `random`; desafio 31; "mais umas duas ou três aulas" (módulos e testes).
 
+## Semana 32
+
+Numeração pelo desafio lançado no vídeo 06 ("o desafio da semana 32"; a fala também diz "Semana de 22" duas vezes). A semana sai do navegador: o curso monta o back-end com [[wiki/entities/nodejs|Node]] e [[wiki/entities/express|Express]] para o Ajax ter com quem falar. Legendas muito ruins; passagens ambíguas ficaram literais.
+
+- [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]] (vídeo 01): revisão do [[wiki/concepts/xmlhttprequest|XHR]]; [[wiki/concepts/api-rest|API REST]] como URLs + verbos HTTP; Node, REPL e nodemon.
+- [[wiki/sources/javascript-ninja-api-rest-com-express]] (vídeo 02): `npm install --save express`, `app.get`, `app.listen`; o primeiro erro, chamado de [[wiki/concepts/cors|CORS]], era falta de `http://` na URL.
+- [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]] (vídeo 03): `app.use(cors())`, `/user/:username` com `req.params`, `res.json` e `res.status(404)`; aviso de que isso não vai para produção.
+- [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]] (vídeo 04): XHR síncrono (terceiro parâmetro do `open`), `abort()` no `readyState` 2, POST com `setRequestHeader` e corpo em [[wiki/concepts/query-string|query string]]; o "limite de 256 caracteres" do GET não existe.
+- [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]] (vídeo 05): `app.post`, `body-parser` e `req.body` ([[wiki/concepts/middleware]]); busca com `some` e `filter(...)[0]`.
+- [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]] (vídeo 06): `users.push` em memória, POST repetido a cada recarga e checagem de duplicado; desafio 32 (salvar e consultar os carros do projeto final num back-end).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -327,3 +338,9 @@ Numeração pelo desafio lançado no vídeo 06 ("o desafio da semana 31, então,
 - [[wiki/sources/javascript-ninja-insertadjacenthtml]]: JavaScript Ninja, semana 31, vídeo 03: insertAdjacentHTML e outerHTML
 - [[wiki/sources/javascript-ninja-objeto-date-propriedades-e-metodos]]: JavaScript Ninja, semana 31, vídeo 05: objeto Date
 - [[wiki/sources/javascript-ninja-objeto-math]]: JavaScript Ninja, semana 31, vídeo 06: objeto Math; desafio 31
+- [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]]: JavaScript Ninja, semana 32, vídeo 01: revisão do XHR e introdução a API REST
+- [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express e app.get
+- [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]]: JavaScript Ninja, semana 32, vídeo 03: cors(), req.params e status 404
+- [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: JavaScript Ninja, semana 32, vídeo 04: XHR síncrono, abort e POST
+- [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]]: JavaScript Ninja, semana 32, vídeo 05: app.post, body-parser, some e filter
+- [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]]: JavaScript Ninja, semana 32, vídeo 06: cadastro em memória; desafio 32

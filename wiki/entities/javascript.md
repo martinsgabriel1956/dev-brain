@@ -4,7 +4,7 @@ title: "JavaScript"
 aliases: ["JS", "Javascript"]
 date_created: 2026-11-16
 date_updated: 2026-12-03
-source_count: 120
+source_count: 126
 tags: [linguagem, javascript, ecmascript, frontend, backend, web]
 skill: lang-dynamic
 status: stub
@@ -293,6 +293,10 @@ Modularização da era ES5: [[wiki/concepts/module-pattern|module pattern]] com 
 
 [[wiki/sources/javascript-ninja-innerhtml]], [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]], [[wiki/sources/javascript-ninja-insertadjacenthtml]]: HTML como string no DOM ([[wiki/concepts/innerhtml]], [[wiki/concepts/insertadjacenthtml]]) e XSS. [[wiki/sources/javascript-ninja-objeto-date-propriedades-e-metodos]] e [[wiki/sources/javascript-ninja-objeto-math]]: objetos nativos [[wiki/concepts/objeto-date-javascript|Date]] e [[wiki/concepts/objeto-math-javascript|Math]].
 
+## No JavaScript Ninja, semana 32 (Fernando Daciuk)
+
+[[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]], [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: o resto do [[wiki/concepts/xmlhttprequest|XHR]] (síncrono, `abort`, POST com `setRequestHeader`). [[wiki/sources/javascript-ninja-api-rest-com-express]], [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]], [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]], [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]]: JavaScript no servidor com [[wiki/entities/nodejs|Node]] e [[wiki/entities/express|Express]]; sem IIFE, porque cada arquivo tem escopo de módulo ([[wiki/concepts/modulos-nodejs]]); `some` e `filter` para buscar no array ([[wiki/concepts/metodos-de-array-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, módulo de JavaScript, aula 01: o que é JS e o que é ES6+
@@ -415,3 +419,9 @@ Modularização da era ES5: [[wiki/concepts/module-pattern|module pattern]] com 
 - [[wiki/sources/javascript-ninja-insertadjacenthtml]]: JavaScript Ninja, semana 31, vídeo 03: insertAdjacentHTML
 - [[wiki/sources/javascript-ninja-objeto-date-propriedades-e-metodos]]: JavaScript Ninja, semana 31, vídeo 05: objeto Date
 - [[wiki/sources/javascript-ninja-objeto-math]]: JavaScript Ninja, semana 31, vídeo 06: objeto Math
+- [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]]: JavaScript Ninja, semana 32, vídeo 01: revisão do XHR e introdução a API REST
+- [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express e app.get
+- [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]]: JavaScript Ninja, semana 32, vídeo 03: cors(), req.params e status 404
+- [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: JavaScript Ninja, semana 32, vídeo 04: XHR síncrono, abort e POST
+- [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]]: JavaScript Ninja, semana 32, vídeo 05: app.post, body-parser, some e filter
+- [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]]: JavaScript Ninja, semana 32, vídeo 06: cadastro em memória; desafio 32

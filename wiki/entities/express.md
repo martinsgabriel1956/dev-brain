@@ -3,8 +3,8 @@ type: entity
 title: "Express"
 aliases: ["Express.js", "express", "ExpressJS"]
 date_created: 2026-11-16
-date_updated: 2026-11-30
-source_count: 11
+date_updated: 2026-12-03
+source_count: 15
 tags: [nodejs, backend, framework, http, javascript]
 skill: lang-dynamic
 status: stub
@@ -64,6 +64,10 @@ Em [[wiki/sources/jstack-criando-a-primeira-rota-da-api]], o 404 imita "aquele f
 
 No MVP de [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], o Express serve `POST /api/shorten` e `GET /:shortUrl` com `cors` e `express.json`. O autor nota que num Lambda com o framework Serverless o Express seria dispensável e que usá-lo é só conveniência local. `res.redirect` responde 302 por padrão `[external, não verificado nesta sessão]`.
 
+## No JavaScript Ninja, semana 32 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-api-rest-com-express]], `npm install --save express`, `var app = express()`, `app.get('/', (req, res) => res.send(...))` e `app.listen(3000)`; `require('express')` acha o pacote em `node_modules`; rota inexistente dá 404. Em [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]], `app.use(cors())`, rota dinâmica `/user/:username` com `req.params`, `res.json` e `res.status(404).json(...)`. Em [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]], `app.post` e `req.body` com `body-parser` (`urlencoded({ extended: false })`); tudo em `app.use` roda antes das rotas. Em [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]], `users.push` em memória com checagem de duplicado. Desde o Express 4.16, `express.urlencoded()`/`express.json()` dispensam o body-parser; o Express 5 muda `extended` para `false` e deixa `req.body` `undefined` sem parser (skill lang-dynamic, `nodejs-platform-2026.md`).
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-4-back-end-node-express-nunjucks-ecoleta]]: servidor, rotas GET, `express.static` e integração com Nunjucks (Express 4, 2020)
@@ -77,3 +81,7 @@ No MVP de [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]
 - [[wiki/sources/jstack-criando-o-servidor-http]]: Express como framework sobre o http; curso começa sem ele
 - [[wiki/sources/jstack-criando-a-primeira-rota-da-api]]: formato "Cannot GET /" imitado
 - [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: API do encurtador com cors/express.json; dispensável no Lambda
+- [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express, app.get e o primeiro erro de CORS
+- [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]]: JavaScript Ninja, semana 32, vídeo 03: cors(), req.params e res.status(404).json
+- [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]]: JavaScript Ninja, semana 32, vídeo 05: app.post, body-parser e some/filter
+- [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]]: JavaScript Ninja, semana 32, vídeo 06: users.push em memória, cadastro duplicado e desafio 32

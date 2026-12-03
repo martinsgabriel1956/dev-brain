@@ -3,8 +3,8 @@ type: concept
 title: "Métodos de array em JavaScript (forEach, map, filter, reduce...)"
 aliases: ["forEach", "map", "filter", "reduce", "find", "some", "every", "métodos de array", "array methods", "pop", "push"]
 date_created: 2026-11-16
-date_updated: 2026-12-02
-source_count: 23
+date_updated: 2026-12-03
+source_count: 24
 tags: [javascript, array, foreach, map, filter, reduce, callback, imutabilidade]
 skill: lang-dynamic
 status: stub
@@ -126,6 +126,10 @@ Em [[wiki/sources/javascript-ninja-debug-parte-1]] e [[wiki/sources/javascript-n
 
 Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], `slice(início, fim)` "não me traz o último índice"; sem o segundo argumento vai até o final; `slice()` ou `slice(0)` copia o array. `map` retornando o próprio item também copia, mas pede uma função.
 
+## No JavaScript Ninja, semana 32 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]], a API checa se o usuário existe com `users.some(...)` (booleano) e depois o devolve com `users.filter(...)[0]`, que é o `find` do ES2015. Um teste errado (`users.username` em vez de `user.username`) dá `false` até o `console.log` no servidor mostrar o engano.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-arrays-e-iteracoes-foreach-map-javascript]]: FrontPUSH, JavaScript aula 07: forEach, map e a diferença entre os dois
@@ -151,3 +155,4 @@ Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], `
 - [[wiki/sources/javascript-ninja-debug-parte-1]]: JavaScript Ninja, semana 23, vídeo 01: sum com reduce emprestado como exemplo de debug
 - [[wiki/sources/javascript-ninja-debug-parte-2]]: JavaScript Ninja, semana 23, vídeo 02: reduce sem valor inicial acompanhado no depurador
 - [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: slice e map para copiar array
+- [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]]: JavaScript Ninja, semana 32, vídeo 05: app.post, body-parser e some/filter

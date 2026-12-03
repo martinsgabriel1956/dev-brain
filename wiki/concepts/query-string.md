@@ -3,8 +3,8 @@ type: concept
 title: "Query string"
 aliases: ["query string", "query strings", "parâmetros de URL", "req.query", "URLSearchParams"]
 date_created: 2026-11-16
-date_updated: 2026-12-01
-source_count: 14
+date_updated: 2026-12-03
+source_count: 16
 tags: [http, url, formulario, backend, web]
 skill: lang-dynamic
 status: stub
@@ -66,6 +66,10 @@ Em [[wiki/sources/javascript-ninja-regex-repetidores]], a query de uma página d
 
 Em [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]], o form com `method="get"` manda os campos na URL, "um formato chamado query string": interrogação, `username=valor`, "e comercial para o próximo parâmetro", `pass=valor`. `[external]` Verificado no navegador: `new URLSearchParams(new FormData(form))` dá `username=Fernando+Daciuk&pass=minha+senha` (espaço vira `+`). Senha na query string fica no histórico e nos logs.
 
+## No JavaScript Ninja, semana 32 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]], o corpo do POST vai "no formato de query string" (`chave=valor&chave2=valor2`, o `&` como separador), com `Content-Type: application/x-www-form-urlencoded`; falta o encoding dos valores (`encodeURIComponent` ou `URLSearchParams`). Em [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]], o `body-parser` transforma esse texto em `req.body`; os valores chegam como string (`age: '32'`).
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-5-banco-de-dados-sqlite-cadastro-pesquisa-ecoleta]]: req.query no Express; GET x POST no formulário do Ecoleta
@@ -82,3 +86,5 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]], o form
 - [[wiki/sources/frontpush-spa-metodos-tradicional-vs-spa-json-api-multiplos-clientes]]: FrontPUSH, React aula 04: `?codigo=` na URL da KaBuM chamado de "método GET"
 - [[wiki/sources/javascript-ninja-regex-repetidores]]: JavaScript Ninja, semana 18, vídeo 03: chave e valor por regex; URLSearchParams
 - [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]]: JavaScript Ninja, semana 20, vídeo 04: form GET gera ?username=...&pass=...
+- [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: JavaScript Ninja, semana 32, vídeo 04: XHR síncrono, abort e POST com setRequestHeader
+- [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]]: JavaScript Ninja, semana 32, vídeo 05: app.post, body-parser e some/filter

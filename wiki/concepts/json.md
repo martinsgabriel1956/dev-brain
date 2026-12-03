@@ -3,8 +3,8 @@ type: concept
 title: "JSON (JavaScript Object Notation)"
 aliases: ["JSON", "JavaScript Object Notation", "res.json()", "JSON.stringify", "JSON.parse"]
 date_created: 2026-11-16
-date_updated: 2026-12-02
-source_count: 23
+date_updated: 2026-12-03
+source_count: 25
 tags: [json, javascript, api, formato-de-dados]
 skill: tech-mentor-frontend
 status: stub
@@ -82,6 +82,10 @@ Em [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]], 
 
 Em [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]], `ajax.responseText.message` dá `undefined` porque a resposta é string; `JSON.parse(ajax.responseText)` resolve. "Eu preciso utilizar aspas, aspas duplas aqui. Por padrão, esse é o formato do JSON." Em [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]], `JSON.parse` num XML lança `SyntaxError` ("Unexpected token '<'" no Node 22), e um `try/catch` devolve o texto cru quando não é JSON ([[wiki/concepts/try-catch-javascript]]).
 
+## No JavaScript Ninja, semana 32 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]], `res.json(users[username])` no Express e `res.status(404).json({ error })`. Em [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]], a aula diz que a API REST "sempre vai retornar um JSON": convenção, não exigência do REST.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-2-media-queries-formulario-javascript-ecoleta]]: JSON x objeto JavaScript, resposta do IBGE
@@ -107,3 +111,5 @@ Em [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-keys-isprototypeof-json]]: JavaScript Ninja, semana 12, vídeo 03: stringify e parse; o que o JSON perde
 - [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]: JavaScript Ninja, semana 28, vídeo 03: isRequestOk, responseText com JSON.parse e responseXML
 - [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw e try/catch
+- [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]]: JavaScript Ninja, semana 32, vídeo 03: cors(), req.params e res.status(404).json
+- [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]]: JavaScript Ninja, semana 32, vídeo 05: app.post, body-parser e some/filter

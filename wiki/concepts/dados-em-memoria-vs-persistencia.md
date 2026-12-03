@@ -3,8 +3,8 @@ type: concept
 title: "Dados em memória x persistência"
 aliases: ["estado em memória", "persistir dados", "persistência", "dados somem ao reiniciar", "in-memory state", "stateless"]
 date_created: 2026-11-16
-date_updated: 2026-11-30
-source_count: 4
+date_updated: 2026-12-03
+source_count: 5
 tags: [backend, persistencia, memoria, banco-de-dados, stateless, twelve-factor, nodejs]
 skill: tech-mentor-backend
 status: stub
@@ -34,9 +34,14 @@ Em [[wiki/sources/jstack-criando-a-primeira-rota-da-api]], os usuários ficam em
 
 Exemplo de [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: um encurtador em hashmap na memória "ficou uma porcaria", porque desligar e ligar o servidor apaga todas as URLs dos usuários. Persistir é requisito mínimo, não otimização.
 
+## No JavaScript Ninja, semana 32 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]], `users.push` num array do servidor: "porque o servidor está em pé, ele vai manter em memória esse valor"; reiniciar "pode limpar a memória". Mesmo limite do array da NLW #2 e do JStack.
+
 ## Key sources
 
 - [[wiki/sources/nlw-2-dia-4-back-end-node-express-nunjucks-proffy]]: cadastro em array some a cada restart do nodemon
 - [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]]: NLW #2, dia 5: o array vira SQLite
 - [[wiki/sources/jstack-criando-a-primeira-rota-da-api]]: mocks/users.js em memória
 - [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: encurtador em memória perde URLs no restart
+- [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]]: JavaScript Ninja, semana 32, vídeo 06: users.push em memória, cadastro duplicado e desafio 32

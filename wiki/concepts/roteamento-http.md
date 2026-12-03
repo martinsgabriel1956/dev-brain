@@ -3,8 +3,8 @@ type: concept
 title: "Roteamento HTTP (servidor)"
 aliases: ["roteamento", "router", "rotas da API", "server-side routing", "route matching"]
 date_created: 2026-11-16
-date_updated: 2026-11-16
-source_count: 2
+date_updated: 2026-12-03
+source_count: 5
 tags: [http, api, roteamento, backend, nodejs, express, tech-mentor-backend]
 skill: tech-mentor-backend
 status: stub
@@ -36,7 +36,14 @@ Em [[wiki/sources/jstack-criando-a-primeira-rota-da-api]], [[wiki/entities/mateu
 
 Em [[wiki/sources/jstack-controller-de-usuarios-e-sistema-de-rotas]], o passo 2: `src/routes.js` exporta `[{ endpoint, method, handler }]`, e o `index.js` faz `routes.find(r => r.endpoint === request.url && r.method === request.method)` e chama `route.handler(request, response)`, com 404 se não achar. Rota nova é mais um objeto no array. Ainda faltam parâmetros de caminho (`/users/:id`), pathname sem query e 405.
 
+## No JavaScript Ninja, semana 32 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-api-rest-com-express]], `app.get('/')` e `app.get('/users')`; rota inexistente dá 404. Em [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]], uma rota por usuário vira `/user/:username`. Em [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]], a mesma URL com `app.post` é outra rota: "só [a] diferença [...] que o verbo está mudando".
+
 ## Key sources
 
 - [[wiki/sources/jstack-criando-a-primeira-rota-da-api]]: if por método + URL, 404 de fallback, 405 citado
 - [[wiki/sources/jstack-controller-de-usuarios-e-sistema-de-rotas]]: tabela de rotas com find e handler
+- [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express, app.get e o primeiro erro de CORS
+- [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]]: JavaScript Ninja, semana 32, vídeo 03: cors(), req.params e res.status(404).json
+- [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]]: JavaScript Ninja, semana 32, vídeo 05: app.post, body-parser e some/filter

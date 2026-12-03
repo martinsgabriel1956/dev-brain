@@ -3,8 +3,8 @@ type: concept
 title: "Setup de Live Reload, Debug e Testes Integrados"
 aliases: ["live reload node", "node --watch --inspect", "launch.json debug testes", "ambiente de desenvolvimento produtivo"]
 date_created: 2026-07-21
-date_updated: 2026-11-17
-source_count: 11
+date_updated: 2026-12-03
+source_count: 13
 tags: [testes, debugging, node-js, produtividade, vscode, ferramental]
 skill: tech-mentor-testing
 status: draft
@@ -95,6 +95,10 @@ Em [[wiki/sources/frontpush-instalacao-sass-live-sass-compiler-scout-app]], [[wi
 
 Em [[wiki/sources/jstack-criando-o-servidor-http]], alterar o código com o servidor rodando não muda nada até Ctrl+C e rodar de novo; o nodemon automatiza isso, mas fica de fora para mostrar "o node raiz". O `node --watch` (estável desde Node 22.0/20.13) faz o mesmo sem pacote `[skill: lang-dynamic]`.
 
+## No JavaScript Ninja, semana 32 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]] e [[wiki/sources/javascript-ninja-api-rest-com-express]], o `nodemon` (instalado com `-g`) derruba e sobe o servidor a cada alteração; `rs` no terminal reinicia à mão. Sem ele, é Ctrl+C e `node index.js` de novo. Hoje, `node --watch` resolve sem pacote.
+
 ## Key Sources
 
 - [[wiki/sources/3-pilares-testes-automatizados-produtividade]]
@@ -108,3 +112,5 @@ Em [[wiki/sources/jstack-criando-o-servidor-http]], alterar o código com o serv
 - [[wiki/sources/jstack-criando-o-servidor-http]]: reinício manual, nodemon e node --watch
 - [[wiki/sources/frontpush-conceitos-gerais-react-interface-dinamica-spa-virtual-dom-jsx]]: FrontPUSH, React aula 03: a página "carregue automaticamente quando percebe [...] mudança", atribuído a Babel e Webpack
 - [[wiki/sources/frontpush-jsx-webpack-babel-react-createelement-create-react-app]]: FrontPUSH, React aula 06: Live Reload como função do Webpack (dev server); Fast Refresh no CRA 4+
+- [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]]: JavaScript Ninja, semana 32, vídeo 01: revisão do XHR e introdução a API REST
+- [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express, app.get e o primeiro erro de CORS
