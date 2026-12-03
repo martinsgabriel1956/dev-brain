@@ -3,8 +3,8 @@ type: concept
 title: "DOM — Document Object Model"
 aliases: ["Document Object Model"]
 date_created: 2026-07-28
-date_updated: 2026-12-02
-source_count: 33
+date_updated: 2026-12-03
+source_count: 34
 tags: [browser, dom, html-parsing, rendering-pipeline, frontend-frameworks]
 skill: tech-mentor-frontend
 status: draft
@@ -104,6 +104,10 @@ A semana inteira é a API do DOM. Em [[wiki/sources/javascript-ninja-dom-o-que-e
 
 Em [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]], o DOM só existe até onde o parser leu: no `head`, `document.body` é `null`. O [[wiki/concepts/domcontentloaded-e-load|DOMContentLoaded]] avisa quando a árvore inteira está lá, sem esperar imagens.
 
+## No JavaScript Ninja, semana 30, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]], o CSS pelo DOM de três jeitos: `element.style.propriedade` (inline, "não é uma boa prática"), `setAttribute('style', ...)` e `classList`, o recomendado ([[wiki/concepts/classlist-javascript]]).
+
 ## Key sources
 - [[wiki/sources/pipeline-de-renderizacao-do-browser-url-ate-pixel]]
 - [[wiki/sources/10-conceitos-internos-frameworks-frontend]]
@@ -138,3 +142,4 @@ Em [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]], o DOM só 
 - [[wiki/sources/javascript-ninja-dom-metodos-parte-2]]: JavaScript Ninja, semana 26, vídeo 05: removeChild, replaceChild, createTextNode, createElement
 - [[wiki/sources/javascript-ninja-dom-atributos]]: JavaScript Ninja, semana 26, vídeo 06: className, getAttribute, setAttribute, parseFloat/parseInt
 - [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]]: JavaScript Ninja, semana 27, vídeo 01: document.body null no head; DOMContentLoaded
+- [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: JavaScript Ninja, semana 30, vídeo 01: style, setAttribute e classList

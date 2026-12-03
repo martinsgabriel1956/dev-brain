@@ -4,7 +4,7 @@ title: "Fernando Daciuk"
 aliases: ["Daciuk", "da2k"]
 date_created: 2026-11-24
 date_updated: 2026-12-03
-source_count: 91
+source_count: 92
 tags: [pessoa, instrutor, javascript, educacao]
 skill: lang-dynamic
 status: stub
@@ -224,6 +224,10 @@ Quatro vídeos de Ajax com XHR, do "não é aquele negócio de limpar" ao `try/c
 
 Dois vídeos de [[wiki/concepts/module-pattern|module pattern]] ([[wiki/sources/javascript-ninja-module-pattern]], [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]): separa a lib `DOM` em arquivo, exporta por `window`, monta a função `app` e apresenta o [[wiki/concepts/revealing-module-pattern|revealing module pattern]] e [[wiki/concepts/closure-javascript|closure]], adiada desde a semana 9. Chama de module pattern também o arquivo separado com `window.DOM`, que é o namespace global que acompanha o padrão. Admite que o curso vai passar das 30 aulas e anuncia testes.
 
+## Semana 30
+
+[[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: closure como pré-requisito do module pattern e manipulação de CSS com `style`, `setAttribute` e `classList`.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis com `var` e os tipos de dados
@@ -317,3 +321,4 @@ Dois vídeos de [[wiki/concepts/module-pattern|module pattern]] ([[wiki/sources/
 - [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw e try/catch
 - [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: module pattern
 - [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: revealing module pattern e closure
+- [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: JavaScript Ninja, semana 30, vídeo 01: closure e manipulação de CSS

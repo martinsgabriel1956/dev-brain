@@ -4,7 +4,7 @@ title: "Escopo em JavaScript (global, de função e de bloco)"
 aliases: ["escopo", "scope", "escopo de função", "escopo de bloco", "escopo global", "escopo léxico", "lexical scope", "function scope", "block scope"]
 date_created: 2026-11-24
 date_updated: 2026-12-03
-source_count: 19
+source_count: 20
 tags: [javascript, escopo, funcoes, var, let, const, closure]
 skill: lang-dynamic
 status: stub
@@ -88,6 +88,10 @@ O depurador mostra o escopo: parado num [[wiki/concepts/breakpoint-de-depuracao|
 
 Em [[wiki/sources/javascript-ninja-module-pattern]], o escopo de função separa arquivos: nem a lib `DOM` enxerga o `desafio-28.js`, nem o contrário, porque cada um está numa IIFE; a ponte é uma propriedade de `window`. Dentro do `app`, a variável declarada no `init` não existe nos métodos vizinhos e sobe para o escopo de `app`. Em [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]], o mesmo escopo, preservado depois que `app` termina, é chamado de [[wiki/concepts/closure-javascript|closure]].
 
+## No JavaScript Ninja, semana 30 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]], "o JavaScript tem escopo léxico [...] cada função tem um escopo próprio". O `scope` local de `checkScope` sombreia o de fora ("está sobrescrevendo ali fora"; `[external]` nada é sobrescrito, o de fora segue `'global scope'`), e "o de dentro é sempre o mais próximo".
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-funcoes]]: var dentro da função não existe fora; o de fora é acessível de dentro
@@ -109,3 +113,4 @@ Em [[wiki/sources/javascript-ninja-module-pattern]], o escopo de função separa
 - [[wiki/sources/javascript-ninja-debug-parte-2]]: JavaScript Ninja, semana 23, vídeo 02: console da pausa enxerga as locais; fora dela, não
 - [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: IIFE por arquivo; variável do init não existe nos outros métodos
 - [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: escopo de app preservado por closure
+- [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: JavaScript Ninja, semana 30, vídeo 01: sombreamento; o de dentro é o mais próximo

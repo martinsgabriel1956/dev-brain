@@ -3,8 +3,8 @@ type: concept
 title: "Variáveis CSS (custom properties)"
 aliases: ["custom properties", "variáveis no CSS", "var()", ":root", "CSS variables"]
 date_created: 2026-11-16
-date_updated: 2026-11-16
-source_count: 10
+date_updated: 2026-12-03
+source_count: 11
 tags: [frontend, css, variaveis-css, design-tokens, cores]
 skill: tech-mentor-frontend
 status: stub
@@ -55,6 +55,10 @@ As cores do layout vêm prontas como custom properties no `global.css`, "caso vo
 
 No RN não há custom properties; constantes de JS funcionariam, mas Diego prefere Styled Components com tema em projetos maiores. Ver [[wiki/sources/nlw-2-diego-fernandes-dia-4-mobile-react-native-expo-navegacao-proffy]].
 
+## Setar pelo JavaScript
+
+Em [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]], o JavaScript Ninja seta estilos por `element.style.backgroundColor` (camelCase). `[external]` Variáveis CSS não têm nome camelCase: só `element.style.setProperty('--cor', 'red')` funciona.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-1-programacao-web-html-css-ecoleta]]: `--title-color` e `--primary-color` em `:root`
@@ -67,3 +71,4 @@ No RN não há custom properties; constantes de JS funcionariam, mas Diego prefe
 - [[wiki/sources/frontpush-if-else-sass]]: tema de compilação (Sass) × tema em tempo de execução
 - [[wiki/sources/nlw-2-diego-fernandes-dia-1-react-typescript-mobile-first-proffy]]: NLW #2, Diego, dia 1: cores em variáveis para trocar o tema
 - [[wiki/sources/nlw-2-diego-fernandes-dia-4-mobile-react-native-expo-navegacao-proffy]]: NLW #2, Diego, dia 4: sem variáveis de CSS no RN
+- [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: JavaScript Ninja, semana 30, vídeo 01: style em camelCase; variável só por setProperty
