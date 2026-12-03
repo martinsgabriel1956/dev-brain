@@ -3,8 +3,8 @@ type: concept
 title: "Code Review"
 aliases: ["revisão de código", "pull request review", "PR review"]
 date_created: 2026-07-03
-date_updated: 2026-12-02
-source_count: 29
+date_updated: 2026-12-03
+source_count: 30
 tags: [code-review, qualidade, carreira, júnior, mentoria, grill-me, babysitting-de-agentes, quality-gate, under-engineering]
 skill: tech-mentor-leadership
 status: draft
@@ -155,6 +155,10 @@ A 13.8 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-deve
 
 A 16.5 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] propõe uma revisão antes da revisão: alguns minutos, antes de cada commit, para ler todas as mudanças e conferir se cada uma está refletida na documentação. A mesma leitura pega código de depuração esquecido e TODOs não resolvidos. Fecha o que a 12.3 deixou para o revisor (comentários obsoletos) com um passo do próprio autor.
 
+## Review como imposição de convenções (Ousterhout, cap. 17)
+
+A 17.2 de [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] põe o code review ao lado do verificador automático: impõe convenções e educa novatos, e quanto mais detalhista o revisor, mais rápido a equipe aprende. A skill puxa para o outro lado na formatação ("zero PR comments sobre formatação", com ESLint + Prettier no pre-commit) `[skill: tech-mentor-backend]`. Conciliação da wiki: o que a ferramenta verifica sai do review; o review fica com as convenções que ela não pega ([[wiki/concepts/consistencia-no-design-de-software]]).
+
 ## Key Sources
 
 
@@ -190,3 +194,4 @@ A 16.5 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codi
 - [[wiki/sources/anthropic-code-review-por-agentes-sete-camadas]] descreve o pipeline em sete camadas da Anthropic para ~30 mil mudanças/dia: a pergunta passa de "alguém leu?" para "o que pode dar errado e qual checagem pega melhor?", com revisor agente de contexto limpo, consenso multiagente e humanos dimensionados por classificador. Ver [[wiki/concepts/revisao-em-camadas-queijo-suico]], [[wiki/concepts/consenso-multiagente-em-code-review]], [[wiki/concepts/classificador-de-risco-de-revisao-humana]] e [[wiki/concepts/review-md]]; limites em [[wiki/concepts/limites-empiricos-de-revisao-por-ia]].
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.3: revisão de código para pegar comentários obsoletos
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.8: o revisor decide o que é óbvio
+- [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — 17.2: review impõe convenções e ensina novatos; revisor detalhista

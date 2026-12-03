@@ -3,8 +3,8 @@ type: concept
 title: "Programação Tática vs. Estratégica"
 aliases: ["programação tática", "programação estratégica", "tactical programming", "strategic programming", "tactical vs strategic programming", "mentalidade de investimento"]
 date_created: 2026-11-25
-date_updated: 2026-12-02
-source_count: 8
+date_updated: 2026-12-03
+source_count: 9
 tags: [design, ousterhout, tech-debt, programacao-tatica, programacao-estrategica, cultura-de-engenharia]
 skill: tech-mentor-backend
 status: draft
@@ -73,6 +73,10 @@ A 14.7 de [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes
 
 A 16.1 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] aplica a distinção à manutenção: "qual a menor alteração possível que resolve?" é a pergunta tática, e cada alteração mínima deixa casos especiais e dependências. A versão estratégica: ao terminar, o sistema tem a estrutura que teria se tivesse sido projetado com a mudança em mente. O autor admite exceções de prazo (três meses contra duas horas) e de impacto em outras equipes, mas pede a pergunta "é o melhor que posso fazer, dadas as restrições?" e uma fração do esforço da organização reservada para limpeza.
 
+## Consistência como investimento (cap. 17)
+
+A 17.4 de [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] fecha: consistência é "outro exemplo da mentalidade de investimento". O custo é definir convenções, escrever verificadores, procurar precedentes e educar nas revisões; o retorno é código mais óbvio e menos bugs. A 17.2 traz uma restrição que a 16.1 não tinha: "ideia melhor" não justifica trocar uma convenção; só informação nova e disposição para atualizar todos os usos antigos ([[wiki/concepts/consistencia-no-design-de-software]]).
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: texto do cap. 3, primeira mão
@@ -83,3 +87,4 @@ A 16.1 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codi
 - [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — 14.1 e 14.7: nomes como investimento; o custo do nome "razoavelmente próximo"
 - [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — 15.1 e 15.4: adiar comentários como hábito tático; comentar como prazer de quem programa estrategicamente
 - [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — 16.1: "menor alteração possível" como pergunta tática; exceções de prazo
+- [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — 17.4: consistência como investimento; 17.2: não trocar convenção por "ideia melhor"

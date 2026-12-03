@@ -3,8 +3,8 @@ type: concept
 title: "Refatoração"
 aliases: ["refactoring", "refatorar"]
 date_created: 2026-07-15
-date_updated: 2026-12-02
-source_count: 20
+date_updated: 2026-12-03
+source_count: 21
 tags: [refactoring, clean-code, craftsmanship, design-de-software, tech-debt]
 skill: tech-mentor-backend
 status: draft
@@ -139,6 +139,10 @@ O `designNotes` citado acima entre as regras do cap. 16 está no texto da 13.7 d
 
 [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] traz o texto do cap. 16. Confere a régua acima (a estrutura que o sistema teria se tivesse sido projetado com a mudança em mente) e acrescenta três coisas que o resumo não tinha: (1) a frase "se você não está melhorando o design, provavelmente o está piorando" (16.1), que não admite mudança neutra; (2) as exceções que o autor aceita, refatoração de três meses contra solução rápida de duas horas sob prazo, ou mudança que cria incompatibilidade para muitas equipes, com a ressalva de procurar uma alternativa de dias e pedir tempo para voltar depois; (3) a recomendação de que toda organização reserve uma pequena fração do esforço total para limpeza, sem dizer quanto. O `designNotes` aparece na 16.4 só como remissão à 13.7; os zumbis do RAMCloud não estão no cap. 16. A N.T. lembra que a "solução rápida e malfeita" é a gambiarra.
 
+## Trocar uma convenção é refatoração do projeto inteiro (cap. 17, 2026-12-03)
+
+A 17.2 de [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] limita a refatoração por gosto: "ideia melhor" não justifica introduzir uma segunda convenção. Trocar uma convenção exige informação nova e significativa e a atualização de todos os usos antigos, sem deixar rastro da velha; mesmo assim, quem não souber pode reintroduzi-la. Na leitura da wiki, não contradiz a 16.1 ("se não melhora, piora"): melhorar o design de um trecho não autoriza mudar a convenção só nele ([[wiki/concepts/consistencia-no-design-de-software]]).
+
 ## Key Sources
 
 - [[wiki/sources/arquitetura-de-sacrificio]] — substituir *módulos individuais* (com boas fronteiras) é a alternativa incremental ao descarte total do sistema
@@ -164,3 +168,4 @@ O `designNotes` citado acima entre as regras do cap. 16 está no texto da 13.7 d
 
 - [[wiki/sources/como-trabalhar-com-projeto-caotico-sem-surtar-andre-casciotti]] — refatorar sustenta a melhoria contínua: entregar "mais ou menos" agora com segurança de melhorar depois ([[wiki/concepts/melhor-possivel-com-o-tempo-disponivel]])
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.7: origem do `designNotes`
+- [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — 17.2: trocar convenção só com informação nova e atualização de todos os usos

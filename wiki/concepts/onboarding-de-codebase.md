@@ -3,8 +3,8 @@ type: concept
 title: "Onboarding de Codebase"
 aliases: ["aprender nova codebase", "entrar em projeto existente", "ramp-up técnico"]
 date_created: 2026-06-20
-date_updated: 2026-06-20
-source_count: 1
+date_updated: 2026-12-03
+source_count: 2
 tags: [onboarding, aprendizado, codebase, carreira]
 skill: tech-mentor-leadership
 status: stable
@@ -35,6 +35,11 @@ Cada exposição ao mesmo conceito no código aprofunda a compreensão. Ver a do
 
 Quando você usa o app e consegue visualizar mentalmente qual código está rodando por baixo, o onboarding está completo no nível prático. O entendimento arquitetural mais profundo continua se acumulando por meses.
 
+## Em Roma, faça como os romanos (Ousterhout, cap. 17)
+
+A 17.2 de [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] vê o problema do lado do projeto: novatos não conhecem as regras, violam convenções e criam outras conflitantes. As respostas: um documento de convenções que o novato lê ao entrar, um verificador automático que o treina, e a regra "Em Roma, faça como os romanos": olhar como o arquivo está estruturado antes de escrever e procurar no projeto uma decisão semelhante antes de tomar uma nova ([[wiki/concepts/consistencia-no-design-de-software]]).
+
 ## Key sources
 
 - [[wiki/sources/como-aprender-novas-codebases]]
+- [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — 17.2: novatos e convenções; "Em Roma, faça como os romanos"

@@ -3,8 +3,8 @@ type: concept
 title: "Sensores vs Guias (User Harness)"
 aliases: ["sensores harness", "guias harness", "sensors guides ai", "feedback loop ia"]
 date_created: 2026-06-02
-date_updated: 2026-10-06
-source_count: 3
+date_updated: 2026-12-03
+source_count: 4
 tags: [harness, sensores, guias, feedback-loop, context-engineering, autocorrecao]
 skill: tech-mentor-ai
 status: stable
@@ -65,8 +65,13 @@ Em projetos com 1 milhão de linhas de código, não é possível fazer `node he
 
 [[wiki/entities/birgitta-bockeler]] ([[wiki/entities/thoughtworks]]) é citada como origem da divisão guias=feed-forward / sensores=feedback. Sensores listados: testes, linters, type checkers, testes de integração, logs, métricas/observabilidade. Guias: `AGENTS.md`, `CLAUDE.md`, skills. Ver [[wiki/concepts/trava-deterministica-no-harness]].
 
+## Documentar e impor convenções (Ousterhout, cap. 17)
+
+A 17.2 de [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] tem a mesma divisão, aplicada a pessoas e não a agentes: "Documente" é o guia (convenções numa wiki ou no código) e "Imponha" é o sensor (verificador que barra o commit, mais o code review). O argumento do autor é o da escassez de sensores: mesmo com boa documentação, ninguém lembra de todas as convenções. Ver [[wiki/concepts/consistencia-no-design-de-software]].
+
 ## Key Sources
 
 - [[wiki/sources/formacao-ia-devs-aula-01-context-harness-engineering]]
 - [[wiki/sources/formacao-ia-devs-aula-02-mcp-parte2]]
 - [[wiki/sources/harness-engineering-dicionario-do-programador-guias-sensores]] — origem (Böckeler), sensores = feedback com hooks de correção
+- [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — 17.2: documentar (guia) e impor (sensor) convenções de código

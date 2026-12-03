@@ -3,7 +3,7 @@ type: source
 title: "A Filosofia do Design de Software — Cap. 16: Modificando Código Existente"
 aliases: ["philosophy of software design cap 16", "ousterhout capítulo 16", "modifying existing code", "modificando código existente", "stay strategic", "mantenha-se estratégico", "maintaining comments", "mantendo os comentários"]
 date_created: 2026-12-02
-date_updated: 2026-12-02
+date_updated: 2026-12-03
 source_file: /home/gabriel-martins/Documentos/dev-brain/raw/filosofia-do-design-de-software-cap-16-modificando-codigo-existente.md
 source_url: ""
 author: "John Ousterhout (tradução do usuário)"
@@ -127,6 +127,10 @@ Tradução do usuário do capítulo 16 de *A Philosophy of Software Design*, de 
 - [[wiki/concepts/code-review]]
 - [[wiki/concepts/javadoc-api-reference]]
 - [[wiki/concepts/living-documentation]]
+
+## Próximo capítulo
+
+[[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]]: o cap. 17 trata de consistência. Põe um freio na 16.1: melhorar o design não inclui "melhorar" convenções existentes, que só se trocam com informação nova e atualização de todos os usos. E repete a ideia da 16.5 numa escala maior: o script pre-commit que barra *carriage returns* é uma revisão antes do commit feita por máquina.
 
 ## Open Questions
 

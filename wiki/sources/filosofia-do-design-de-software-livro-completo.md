@@ -3,7 +3,7 @@ type: source
 title: "A Philosophy of Software Design — Livro Completo"
 aliases: ["philosophy of software design completo", "ousterhout livro completo", "a philosophy of software design full book"]
 date_created: 2026-07-29
-date_updated: 2026-12-02
+date_updated: 2026-12-03
 source_file: /home/nemomartins/Documentos/new/dev-study/raw/a-philosophy-of-software-design.md
 source_url: ""
 author: "John Ousterhout"
@@ -156,3 +156,7 @@ O capítulo 1 e a seção 1.1 também existem como tradução do usuário, compa
 ## Nota: texto do cap. 16 (2026-12-02)
 
 O resumo do cap. 16 confere com [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] quanto à régua estratégica e às regras de manutenção (perto do código, fora do `.h`, no código e não no commit, sem duplicação, diff antes do commit). Duas correções: o `designNotes` aparece na 16.4 só como remissão à 13.7, e os zumbis do RAMCloud não estão no cap. 16 (são da 13.7). O resumo omite a 16.6 (comentários de alto nível são mais fáceis de manter), as exceções de prazo da 16.1 e a referência a documentação externa da 16.4.
+
+## Nota: texto do cap. 17 (2026-12-03)
+
+O resumo do cap. 17 confere com [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]]: alavancagem cognitiva, documentar as convenções, o script pre-commit contra *carriage return* (terminadores Unix × Windows), "Em Roma, faça como os romanos" e não mudar convenção por "ideia melhor". Faltam no resumo os cinco níveis da 17.1 (nomes, estilo, interfaces, padrões de projeto, invariantes), o code review como forma de impor convenções e a 17.3: consistência demais (mesmo nome ou mesmo padrão para coisas diferentes) também gera complexidade. Ver [[wiki/concepts/consistencia-no-design-de-software]].

@@ -3,8 +3,8 @@ type: concept
 title: "Carga Cognitiva"
 aliases: []
 date_created: 2026-09-22
-date_updated: 2026-12-02
-source_count: 16
+date_updated: 2026-12-03
+source_count: 17
 tags: [carga-cognitiva]
 skill: tech-mentor-leadership
 status: stub
@@ -82,6 +82,10 @@ O primeiro ganho do [[wiki/concepts/ocultamento-de-informacao]] é a interface m
 
 Na 14.4 de [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]], nomenclatura consistente reduz a carga cognitiva como reutilizar uma classe comum: depois de ver `fileBlock` num contexto, o leitor supõe na hora o que ele é em outro. A suposição só é segura se o nome nunca for usado para outra coisa; o bug do `block` no Sprite é o custo de quebrar isso.
 
+## Alavancagem cognitiva (cap. 17)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] generaliza a 14.4: consistência cria "alavancagem cognitiva", porque o que se aprende num lugar explica os outros que usam a mesma abordagem. Sem ela, cada situação é aprendida em separado. A 17.3 é o limite: a alavancagem só existe se "algo que se parece com um x realmente é um x"; caso contrário, a suposição tirada do familiar vira erro ([[wiki/concepts/consistencia-no-design-de-software]]).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-ganhar-dinheiro-erros-e-principais-pontos]]: reduzir carga cognitiva liga a patterns e a componentes reaproveitáveis
@@ -100,3 +104,4 @@ Na 14.4 de [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nome
 - [[wiki/sources/filosofia-do-design-de-software-cap-08-puxe-a-complexidade-para-baixo]] — cap. 8: complexidade empurrada para cima multiplica a carga por usuário
 - [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — cap. 9: subdividir cria interfaces e distância entre partes dependentes
 - [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — 14.4: nome consistente como reutilização de conhecimento do leitor
+- [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — cap. 17: consistência como alavancagem cognitiva; o limite da 17.3
