@@ -4,7 +4,7 @@ title: "Complexidade Incremental"
 aliases: ["complexity is incremental", "a complexidade é incremental", "tolerância zero à complexidade", "zero tolerance"]
 date_created: 2026-11-25
 date_updated: 2026-12-03
-source_count: 6
+source_count: 7
 tags: [complexidade, design, ousterhout, tech-debt, entropia]
 skill: tech-mentor-backend
 status: draft
@@ -49,6 +49,10 @@ A 16.1 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codi
 
 A 20.1 de [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] descreve a mesma dinâmica para desempenho: ignorar desempenho espalha ineficiências pequenas, e o sistema fica 5–10× mais lento numa "morte por mil cortes" que não se conserta com uma correção só. O capítulo também lembra que a complexidade é incremental ao avaliar otimizações: uma complexidade pequena e escondida pode valer, mas elas se somam. Ver [[wiki/concepts/operacoes-caras]].
 
+## Pagar à vista, não gerir a dívida (cap. 22)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] admite que as sugestões do livro custam trabalho extra no começo. `[skill: tech-mentor-backend]` O quadrante de dívida técnica trata o atalho como dívida a pagar depois (*Debt Sprint*, Strangler Fig); a tolerância zero desta página paga à vista, a cada mudança. As duas leituras concordam em rejeitar o grande projeto de refatoração com *feature freeze*.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]]: seções 2.4 e 2.5
@@ -57,3 +61,4 @@ A 20.1 de [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-
 - [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — 15.1: adiar comentários como acúmulo incremental
 - [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — 16.1: cada alteração mínima acrescenta um pouco de complexidade
 - [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] — 20.1: "morte por mil cortes" e otimizações pequenas que se somam
+- [[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] — cap. 22: custo inicial admitido; tolerância zero contra o modelo de dívida gerida

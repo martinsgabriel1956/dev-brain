@@ -4,7 +4,7 @@ title: "Módulo Profundo (Deep Module)"
 aliases: ["deep module", "shallow module", "módulo raso", "caixa cinza"]
 date_created: 2026-07-09
 date_updated: 2026-12-03
-source_count: 21
+source_count: 22
 tags: [arquitetura, complexidade, design, ousterhout, interface, encapsulamento]
 skill: tech-mentor-backend
 status: draft
@@ -134,6 +134,10 @@ A 20.1 de [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-
 
 A 21.4 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] dá a causa: classes rasas costumam nascer de tratar coisas demais como importantes, expondo na interface o que quase ninguém precisa (a E/S do Java exigindo pedir buffer). Profundidade, nesse sentido, é ter decidido o que importa para quem chama ([[wiki/concepts/decidir-o-que-importa]]).
 
+## Classes profundas na recapitulação (cap. 22)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] põe "buscar classes profundas e genéricas" em primeiro na lista de ideias gerais do livro. O terceiro parágrafo dá o critério estético: o prazer é achar uma solução "ao mesmo tempo simples e poderosa", que é a definição de módulo profundo (interface simples, funcionalidade poderosa). O quarto: módulos definidos com cuidado no início poupam tempo cada vez que são reutilizados.
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -157,3 +161,4 @@ A 21.4 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-imp
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.1 e 19.6: interface com várias implementações é mais profunda; getters e setters são rasos
 - [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] — 20.1 e 20.4: classes profundas fazem mais por chamada; o `Buffer` com três métodos rasos virou um
 - [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.4: classes rasas como resultado de tratar coisas demais como importantes
+- [[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] — cap. 22: classes profundas como primeira ideia geral; simples e poderosa; reuso como retorno

@@ -176,3 +176,7 @@ O claim do cap. 20 deste resumo confere com [[wiki/sources/filosofia-do-design-d
 ## Nota: texto do cap. 21 (2026-12-03)
 
 O claim do cap. 21 deste resumo confere com [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]]: a E/S do Java como exemplo de tratar demais como importante, a escrita técnica e o bom gosto. "Capítulo de fechamento antes da conclusão" está certo. O texto acrescenta o que o resumo não tinha: a hipótese como método quando não está claro o que importa (21.1), a seção inteira de minimizar o que importa (21.2: poucos parâmetros, padrões, ocultar, tratar a exceção embaixo, calcular a configuração), a recíproca da ênfase (21.3) e o segundo erro, não reconhecer o que importa (21.4). Ver [[wiki/concepts/decidir-o-que-importa]] e [[wiki/concepts/alavancagem-no-design]].
+
+## Nota: texto do cap. 22 (2026-12-03)
+
+Este resumo não tinha claim da conclusão. [[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] recapitula o livro (complexidade, dependências e obscuridade, sinais de alerta, classes profundas e genéricas, eliminar erros, interface × implementação, mentalidade de investimento), admite o custo inicial e defende o design pelo prazer e pelo retorno. Com ele, as traduções do usuário cobrem o livro inteiro, da introdução ao cap. 22.

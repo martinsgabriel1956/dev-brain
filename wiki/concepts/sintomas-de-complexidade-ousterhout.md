@@ -4,7 +4,7 @@ title: "Sintomas de Complexidade (Ousterhout)"
 aliases: ["change amplification", "amplificação de mudanças", "cognitive load burden", "unknown unknowns", "incógnitas desconhecidas", "sintomas de complexidade de software", "sistema óbvio"]
 date_created: 2026-09-08
 date_updated: 2026-12-03
-source_count: 7
+source_count: 8
 tags: [complexidade, design, ousterhout, arquitetura, deteccao]
 skill: tech-mentor-backend
 status: draft
@@ -63,6 +63,10 @@ A 12.5 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-c
 
 [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] liga cada erro de [[wiki/concepts/decidir-o-que-importa]] a um sintoma: tratar coisas demais como importantes aumenta a carga cognitiva; não reconhecer que algo importa esconde informação essencial e gera incógnitas desconhecidas.
 
+## Complexidade também deixa lento (cap. 22)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] soma um efeito aos três sintomas: a complexidade torna os sistemas difíceis de construir e manter "além de, muitas vezes, torná-los lentos". É a tese do cap. 20 ([[wiki/concepts/projetar-em-torno-do-caminho-critico]]). O quinto parágrafo descreve o custo dos sintomas na rotina: projetistas ruins passam a maior parte do tempo caçando bugs em código complicado e frágil (opinião, sem número).
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]]: texto do cap. 2.2, com a Figura 2.1, a comparação entre os sintomas e o objetivo de sistema óbvio
@@ -72,3 +76,4 @@ A 12.5 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-c
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.5: documentação reduz carga cognitiva e incógnitas desconhecidas
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]] — taxonomia vizinha de Martin (rigidez, fragilidade, imobilidade, viscosidade); ver [[wiki/concepts/sintomas-de-design-podre]]
 - [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.4: não reconhecer o que importa gera unknown unknowns; tratar demais como importante gera carga cognitiva
+- [[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] — cap. 22: complexidade deixa sistemas lentos; caçar bugs em código frágil como custo dos sintomas

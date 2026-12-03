@@ -3,8 +3,8 @@ type: concept
 title: "Tornado Tático"
 aliases: ["tactical tornado", "tornado tatico"]
 date_created: 2026-11-25
-date_updated: 2026-11-25
-source_count: 2
+date_updated: 2026-12-03
+source_count: 3
 tags: [design, ousterhout, programacao-tatica, cultura-de-engenharia, tech-debt]
 skill: tech-mentor-backend
 status: stub
@@ -28,7 +28,12 @@ O custo do tornado não aparece na métrica de quem o avalia, e aparece na de qu
 
 [[wiki/concepts/tech-debt-como-ferramenta]] registra, pelo podcast sobre o livro, o hábito de abrir um ticket e deixar um link no código quando se aceita uma solução tática sob pressão. É o oposto do tornado: entrega rápido, mas deixa a dívida visível e com dono.
 
+## O preço visto de fora (cap. 22)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] descreve o resultado sem usar o termo: "projetistas ruins passam a maior parte do tempo caçando bugs em códigos complicados e frágeis". É o código que um tornado tático deixa para os outros.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: seção 3.1
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]]: menção no resumo do cap. 3
+- [[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] — cap. 22: caçar bugs em código complicado e frágil

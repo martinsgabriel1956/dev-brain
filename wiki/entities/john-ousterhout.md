@@ -4,7 +4,7 @@ title: "John Ousterhout"
 aliases: ["ousterhout", "philosophy of software design"]
 date_created: 2026-07-09
 date_updated: 2026-12-03
-source_count: 26
+source_count: 27
 tags: [autor, complexidade, arquitetura, deep-modules, professor]
 skill: tech-mentor-backend
 status: draft
@@ -120,6 +120,10 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 
 [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]]: o autor relê o livro como a arte de separar o que importa do que não importa ([[wiki/concepts/decidir-o-que-importa]]). Achar o que importa por [[wiki/concepts/alavancagem-no-design|pontos de alavancagem]], várias opções ou uma hipótese testada; fazer o mínimo de coisas importar; enfatizar por destaque, repetição e centralidade; evitar os dois erros (tratar demais como importante, não reconhecer o que importa). Fecha definindo bom gosto como esse discernimento ([[wiki/concepts/taste-dev]]).
 
+## Cap. 22: conclusão (2026-12-03)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]]: o autor resume o livro numa palavra, complexidade, e recapitula as quatro camadas: causas ([[wiki/concepts/causas-de-complexidade-ousterhout]]), sinais de alerta ([[wiki/concepts/red-flags-de-design]]), ideias gerais (classes profundas e genéricas, eliminar erros, separar documentação de interface e de implementação) e a mentalidade de investimento ([[wiki/concepts/programacao-tatica-vs-estrategica]]). Admite o custo inicial e vende o design pelo prazer: "um design limpo, simples e óbvio é algo belo". Com habilidade, bom design "não leva muito mais tempo" que o *quick-and-dirty*. Fecha a série de traduções do usuário (caps. 1 a 22).
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -148,3 +152,4 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — cap. 19: herança, ágil, testes unitários, TDD, padrões de projeto, getters e setters
 - [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] — cap. 20: operações caras, medir antes e depois, caminho crítico, `Buffer` do RAMCloud
 - [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — cap. 21: alavancagem, hipótese, minimizar o que importa, destaque/repetição/centralidade, os dois erros, bom gosto
+- [[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] — cap. 22: conclusão; complexidade como tema único, recapitulação, custo inicial, design como prazer e investimento

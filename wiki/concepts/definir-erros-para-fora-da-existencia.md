@@ -4,7 +4,7 @@ title: "Definir Erros Para Fora da Existência"
 aliases: ["define errors out of existence", "elimine os erros por definição", "defina os erros para fora da existência"]
 date_created: 2026-07-29
 date_updated: 2026-12-03
-source_count: 7
+source_count: 8
 tags: [complexidade, design, ousterhout, exceptions, error-handling]
 skill: tech-mentor-backend
 status: draft
@@ -75,6 +75,10 @@ A 13.5 de [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-deve
 
 A 21.2 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] cita o mascaramento como forma de minimizar onde algo importa: exceção tratada inteira num nível baixo não importa para o resto do sistema. O limite da 10.9 reaparece na 21.4 como o segundo erro: não reconhecer o que importa e escondê-lo. Ver [[wiki/concepts/decidir-o-que-importa]].
 
+## Quarta tradução do termo (cap. 22)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] cita a técnica como "eliminar erros conceituais (defining errors out of existence)", quarta versão em português na wiki. A tradução lê mal: o erro eliminado não é conceitual, é uma condição que deixa de ser erro porque a semântica da operação muda. A página mantém o nome atual. A conclusão também chama "condições de erro desnecessárias" de sinal de alerta, sem quadro correspondente no livro ([[wiki/concepts/red-flags-de-design]]).
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — Cap. 10 completo (definir para fora da existência, mascarar, agregar, travar)
@@ -84,3 +88,4 @@ A 21.2 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-imp
 - [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — tradução do cap. 10 em primeira mão: as quatro técnicas, o limite da 10.9 e a correção do custo no RAMCloud
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.5: `Buffer::copy` documenta o intervalo fora do buffer como resultado, não erro
 - [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.2: exceção tratada num nível baixo não importa para o resto; o limite como segundo erro (21.4)
+- [[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] — cap. 22: "eliminar erros conceituais", quarta tradução; condições de erro desnecessárias como sinal de alerta

@@ -3,8 +3,8 @@ type: concept
 title: "Redução de Complexidade como Trabalho do Engenheiro"
 aliases: ["reduzir complexidade", "simplificar", "complexidade é o inimigo"]
 date_created: 2026-09-29
-date_updated: 2026-11-26
-source_count: 4
+date_updated: 2026-12-03
+source_count: 5
 tags: [complexidade, engenharia-de-software, simplicidade, design]
 skill: tech-mentor-testing
 status: stub
@@ -37,9 +37,14 @@ O cap. 2 dá a base para a segunda abordagem: a complexidade total é a de cada 
 
 [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] dá o exemplo da primeira abordagem do cap. 1 (eliminar): a seleção do editor sempre existe, e "nenhuma seleção" vira seleção vazia, sem nenhuma verificação especial (6.8). Ver [[wiki/concepts/eliminar-casos-especiais]].
 
+## Complexidade como tema único do livro (cap. 22)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] começa: "Este livro trata de apenas uma coisa: complexidade." Para [[wiki/entities/john-ousterhout]], lidar com ela é "o desafio mais importante no design de software". A conclusão reforça a tese desta página e lhe dá um argumento a mais: além de produtividade, reduzir complexidade torna a programação mais agradável, porque sobra mais tempo para projetar e menos para caçar bugs.
+
 ## Key Sources
 
 - [[wiki/sources/como-ser-otimo-programador-sem-usar-o-cerebro]]
 - [[wiki/sources/filosofia-do-design-de-software-cap-01-traducao-revisada]] — as duas abordagens gerais de Ousterhout: eliminar e encapsular
 - [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]] — fórmula da complexidade ponderada pelo tempo; isolar ≈ eliminar
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] — 6.8: seleção vazia como exemplo de eliminar casos especiais
+- [[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] — cap. 22: complexidade como o desafio mais importante do design; simplicidade torna o trabalho mais agradável
