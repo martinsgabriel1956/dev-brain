@@ -4,7 +4,7 @@ title: "Fernando Daciuk"
 aliases: ["Daciuk", "da2k"]
 date_created: 2026-11-24
 date_updated: 2026-12-03
-source_count: 92
+source_count: 97
 tags: [pessoa, instrutor, javascript, educacao]
 skill: lang-dynamic
 status: stub
@@ -228,6 +228,10 @@ Dois vídeos de [[wiki/concepts/module-pattern|module pattern]] ([[wiki/sources/
 
 [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: closure como pré-requisito do module pattern e manipulação de CSS com `style`, `setAttribute` e `classList`.
 
+## Semana 31
+
+[[wiki/sources/javascript-ninja-innerhtml]], [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]], [[wiki/sources/javascript-ninja-insertadjacenthtml]], [[wiki/sources/javascript-ninja-objeto-date-propriedades-e-metodos]], [[wiki/sources/javascript-ninja-objeto-math]]: abre o projeto final com correção individual ("pense sempre [...] nos outros devs"); HTML como string e XSS; os objetos `Date` e `Math`. Grava em 8/11/2015.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis com `var` e os tipos de dados
@@ -322,3 +326,8 @@ Dois vídeos de [[wiki/concepts/module-pattern|module pattern]] ([[wiki/sources/
 - [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: module pattern
 - [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: revealing module pattern e closure
 - [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: JavaScript Ninja, semana 30, vídeo 01: closure e manipulação de CSS
+- [[wiki/sources/javascript-ninja-innerhtml]]: JavaScript Ninja, semana 31, vídeo 01: innerHTML; projeto final
+- [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]]: JavaScript Ninja, semana 31, vídeo 02: innerHTML e segurança
+- [[wiki/sources/javascript-ninja-insertadjacenthtml]]: JavaScript Ninja, semana 31, vídeo 03: insertAdjacentHTML
+- [[wiki/sources/javascript-ninja-objeto-date-propriedades-e-metodos]]: JavaScript Ninja, semana 31, vídeo 05: objeto Date
+- [[wiki/sources/javascript-ninja-objeto-math]]: JavaScript Ninja, semana 31, vídeo 06: objeto Math

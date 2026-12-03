@@ -4,7 +4,7 @@ title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
 date_updated: 2026-12-03
-source_count: 92
+source_count: 97
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -217,6 +217,16 @@ Numeração pelo desafio lançado no fim do vídeo 01 ("o desafio da semana de 3
 
 - [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]] (vídeo 01): [[wiki/concepts/closure-javascript|closure]] como "escopo fechado"; `checkScope`; contador privado com IIFE; `element.style` em camelCase; `setAttribute('style')`; [[wiki/concepts/classlist-javascript|classList]] com `toggle` no clique. Design patterns e testes anunciados.
 
+## Semana 31
+
+Numeração pelo desafio lançado no vídeo 06 ("o desafio da semana 31, então, está lançado"); o vídeo 01 abre com "de número 31". Começa o projeto final (loja de carros) com correção individual. O vídeo 04 ("O objeto Date") veio com uma única legenda, sem a fala, e ficou de fora.
+
+- [[wiki/sources/javascript-ninja-innerhtml]] (vídeo 01): projeto final; [[wiki/concepts/innerhtml|innerHTML]] como getter e setter; `textContent` literal; `+=` para manter o conteúdo (recria os nós).
+- [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]] (vídeo 02): `textarea` → `innerHTML`; `<img onerror>` executa, `<script>` não; tratar no back-end; [[wiki/concepts/xss|XSS]].
+- [[wiki/sources/javascript-ninja-insertadjacenthtml]] (vídeo 03): [[wiki/concepts/insertadjacenthtml|insertAdjacentHTML]] nas quatro posições; elemento vira `[object HTMLFormElement]`; `console.dir` e `outerHTML`.
+- [[wiki/sources/javascript-ninja-objeto-date-propriedades-e-metodos]] (vídeo 05, gravado em 8/11/2015): [[wiki/concepts/objeto-date-javascript|Date]]: `Date.now`, conversões, `end - start` num `for`, getters (mês base zero). A aula diz 1980; a época é 1970.
+- [[wiki/sources/javascript-ninja-objeto-math]] (vídeo 06): [[wiki/concepts/objeto-math-javascript|Math]]: `PI`, `abs`, `ceil`/`floor`/`round`, `sqrt`/`cbrt`, `max.apply`, `random`; desafio 31; "mais umas duas ou três aulas" (módulos e testes).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -312,3 +322,8 @@ Numeração pelo desafio lançado no fim do vídeo 01 ("o desafio da semana de 3
 - [[wiki/sources/javascript-ninja-module-pattern]]: semana 29, vídeo 01: module pattern (lib DOM em arquivo, window.DOM, função app)
 - [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: semana 29, vídeo 02: revealing module pattern e closure; desafio 29
 - [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: semana 30, vídeo 01: closure e manipulação de CSS
+- [[wiki/sources/javascript-ninja-innerhtml]]: JavaScript Ninja, semana 31, vídeo 01: innerHTML como getter e setter
+- [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]]: JavaScript Ninja, semana 31, vídeo 02: innerHTML e XSS
+- [[wiki/sources/javascript-ninja-insertadjacenthtml]]: JavaScript Ninja, semana 31, vídeo 03: insertAdjacentHTML e outerHTML
+- [[wiki/sources/javascript-ninja-objeto-date-propriedades-e-metodos]]: JavaScript Ninja, semana 31, vídeo 05: objeto Date
+- [[wiki/sources/javascript-ninja-objeto-math]]: JavaScript Ninja, semana 31, vídeo 06: objeto Math; desafio 31

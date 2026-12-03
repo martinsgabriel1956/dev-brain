@@ -4,7 +4,7 @@ title: "DOM — Document Object Model"
 aliases: ["Document Object Model"]
 date_created: 2026-07-28
 date_updated: 2026-12-03
-source_count: 34
+source_count: 36
 tags: [browser, dom, html-parsing, rendering-pipeline, frontend-frameworks]
 skill: tech-mentor-frontend
 status: draft
@@ -108,6 +108,10 @@ Em [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]], o DOM só 
 
 Em [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]], o CSS pelo DOM de três jeitos: `element.style.propriedade` (inline, "não é uma boa prática"), `setAttribute('style', ...)` e `classList`, o recomendado ([[wiki/concepts/classlist-javascript]]).
 
+## No JavaScript Ninja, semana 31 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-innerhtml]], HTML como string: [[wiki/concepts/innerhtml|innerHTML]] (getter e setter) × `textContent`; em [[wiki/sources/javascript-ninja-insertadjacenthtml]], [[wiki/concepts/insertadjacenthtml|insertAdjacentHTML]] nas quatro posições, `console.dir` e `outerHTML`.
+
 ## Key sources
 - [[wiki/sources/pipeline-de-renderizacao-do-browser-url-ate-pixel]]
 - [[wiki/sources/10-conceitos-internos-frameworks-frontend]]
@@ -143,3 +147,5 @@ Em [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]], o CSS pelo DO
 - [[wiki/sources/javascript-ninja-dom-atributos]]: JavaScript Ninja, semana 26, vídeo 06: className, getAttribute, setAttribute, parseFloat/parseInt
 - [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]]: JavaScript Ninja, semana 27, vídeo 01: document.body null no head; DOMContentLoaded
 - [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: JavaScript Ninja, semana 30, vídeo 01: style, setAttribute e classList
+- [[wiki/sources/javascript-ninja-innerhtml]]: JavaScript Ninja, semana 31, vídeo 01: innerHTML como getter e setter; textContent
+- [[wiki/sources/javascript-ninja-insertadjacenthtml]]: JavaScript Ninja, semana 31, vídeo 03: insertAdjacentHTML; console.dir; outerHTML

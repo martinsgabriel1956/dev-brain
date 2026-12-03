@@ -3,8 +3,8 @@ type: concept
 title: "Eventos de formulário e de teclado (input, change, keydown, keyup)"
 aliases: ["evento input", "evento change", "keydown", "keyup", "keypress", "eventos de teclado", "eventos de formulário"]
 date_created: 2026-12-02
-date_updated: 2026-12-02
-source_count: 1
+date_updated: 2026-12-03
+source_count: 2
 tags: [javascript, dom, eventos, formulario, teclado, input, change, keydown, keyup]
 skill: lang-dynamic
 status: stub
@@ -37,6 +37,11 @@ Em [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: `input` ("com HT
 
 Ver também [[wiki/concepts/atributos-data-html]].
 
+## No JavaScript Ninja, semana 31, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]], o `submit` com o padrão cancelado pega o `value` do `textarea` e joga no `innerHTML`, a montagem da demo de [[wiki/concepts/xss|XSS]].
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: JavaScript Ninja, semana 25, vídeo 03: input, keyup, keydown e change no select
+- [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]]: JavaScript Ninja, semana 31, vídeo 02: submit com preventDefault e textarea.value

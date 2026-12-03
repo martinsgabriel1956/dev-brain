@@ -3,8 +3,8 @@ type: concept
 title: "XSS (Cross-Site Scripting)"
 aliases: ["xss", "cross-site scripting", "injeção javascript", "script injection"]
 date_created: 2026-06-10
-date_updated: 2026-12-02
-source_count: 15
+date_updated: 2026-12-03
+source_count: 17
 tags: [security, xss, owasp, appsec, input-sanitization, attack-surface, dvwa, csp]
 skill: tech-mentor-security
 status: draft
@@ -97,6 +97,10 @@ Em [[wiki/sources/frontpush-dom-parte-2-criar-elementos-createelement-appendchil
 
 Em [[wiki/sources/javascript-ninja-dom-metodos-parte-2]], texto entra por `document.createTextNode`, que não interpreta HTML; é a forma segura, como `textContent` ([[wiki/concepts/criacao-de-elementos-dom]]).
 
+## No JavaScript Ninja, semana 31 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]], o `value` de um `textarea` vai direto para o [[wiki/concepts/innerhtml|innerHTML]] e `<img src="x" onerror="...">` executa código (um `alert`, depois `document.body.innerHTML = ''`); o `<script>` inserido não roda, mas o atributo de evento sim. O caso armazenado (script salvo no banco) aparece na fala; a regra é tratar no front e no back-end. Em [[wiki/sources/javascript-ninja-insertadjacenthtml]], o [[wiki/concepts/insertadjacenthtml|insertAdjacentHTML]] tem "exatamente os mesmos problemas". Verificado no Chrome 156, que também tem `Element.setHTML` (Sanitizer API).
+
 ## Key Sources
 
 - [[wiki/sources/omxterm-terminal-web-pty-websocket-ssh-deploy-docker-traefik-otavio-miranda]] — XSS na lista de estudo; HttpOnly como mitigação
@@ -114,3 +118,5 @@ Em [[wiki/sources/javascript-ninja-dom-metodos-parte-2]], texto entra por `docum
 - [[wiki/sources/jstack-criando-a-primeira-rota-da-api]]: 404 em text/html refletindo request.url
 - [[wiki/sources/frontpush-dom-parte-2-criar-elementos-createelement-appendchild]]: FrontPUSH, JavaScript aula 09: createTextNode em vez de innerHTML
 - [[wiki/sources/javascript-ninja-dom-metodos-parte-2]]: JavaScript Ninja, semana 26, vídeo 05: createTextNode como texto literal
+- [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]]: JavaScript Ninja, semana 31, vídeo 02: img onerror via innerHTML; script não executa; tratar no back-end
+- [[wiki/sources/javascript-ninja-insertadjacenthtml]]: JavaScript Ninja, semana 31, vídeo 03: insertAdjacentHTML com os mesmos riscos

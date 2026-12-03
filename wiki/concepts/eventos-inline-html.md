@@ -3,8 +3,8 @@ type: concept
 title: "Eventos inline (atributo onclick, propriedade on-evento e javascript: no href)"
 aliases: ["onclick", "evento inline", "eventos inline", "script inline", "inline event handler", "event handler property", "element.onclick", "atributo onclick"]
 date_created: 2026-12-02
-date_updated: 2026-12-02
-source_count: 2
+date_updated: 2026-12-03
+source_count: 3
 tags: [javascript, html, dom, eventos, onclick, inline, csp, separacao-de-responsabilidades]
 skill: lang-dynamic
 status: stub
@@ -42,7 +42,12 @@ Em [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]], `href="javascript
 
 Em [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]], `link.onclick = fn` é o jeito "antigo": com dois, só o segundo dispara, porque "eu estou sobrescrevendo o evento". O `addEventListener` não atribui, "executa um método" e enfileira.
 
+## No JavaScript Ninja, semana 31, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]], o atributo inline vira vetor de ataque: `<img src="x" onerror="...">` posto pelo `innerHTML` executa, enquanto `<script>` não ([[wiki/concepts/xss]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]]: JavaScript Ninja, semana 25, vídeo 01: javascript: no href e onclick inline
 - [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: JavaScript Ninja, semana 25, vídeo 03: a propriedade onclick sobrescreve
+- [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]]: JavaScript Ninja, semana 31, vídeo 02: onerror inline como vetor de XSS

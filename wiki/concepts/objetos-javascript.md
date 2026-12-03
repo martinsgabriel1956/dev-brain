@@ -3,8 +3,8 @@ type: concept
 title: "Objetos em JavaScript (literal, this e protótipo)"
 aliases: ["objeto", "object literal", "objeto literal", "this", "protótipo", "prototype chain", "cadeia de protótipos", "method shorthand", "autoboxing"]
 date_created: 2026-11-16
-date_updated: 2026-12-01
-source_count: 37
+date_updated: 2026-12-03
+source_count: 39
 tags: [javascript, objetos, this, prototipo, metodos, es6]
 skill: lang-dynamic
 status: stub
@@ -177,6 +177,10 @@ Em [[wiki/sources/javascript-ninja-regex-parte-1]], a regex é chamada de "tipo 
 
 Em [[wiki/sources/javascript-ninja-objeto-regexp]], o construtor de regex "é um tipo de dado em JavaScript", "um objeto", com métodos (`test`, `exec`) e propriedades (`lastIndex`). Criar "no formato literal" vale tanto para `{}` quanto para `/.../`.
 
+## No JavaScript Ninja, semana 31 (Fernando Daciuk)
+
+Dois objetos nativos: [[wiki/concepts/objeto-date-javascript|Date]], construtor com métodos estáticos (`Date.now`) e de instância (`getFullYear`...), em [[wiki/sources/javascript-ninja-objeto-date-propriedades-e-metodos]]; e [[wiki/concepts/objeto-math-javascript|Math]], objeto simples, não construtor, em [[wiki/sources/javascript-ninja-objeto-math]].
+
 ## Key sources
 
 - [[wiki/sources/frontpush-objetos-javascript-atributos-metodos-this]]: FrontPUSH, JavaScript aula 05: literal, ponto, this, method shorthand, mutação, "filho de outro objeto"
@@ -216,3 +220,5 @@ Em [[wiki/sources/javascript-ninja-objeto-regexp]], o construtor de regex "é um
 - [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: JavaScript Ninja, semana 16, vídeo 03: delete de propriedade; propriedades duplicadas no literal
 - [[wiki/sources/javascript-ninja-regex-parte-1]]: JavaScript Ninja, semana 17, vídeo 01: regex como objeto RegExp
 - [[wiki/sources/javascript-ninja-objeto-regexp]]: JavaScript Ninja, semana 19, vídeo 03: regex como objeto com métodos e lastIndex
+- [[wiki/sources/javascript-ninja-objeto-date-propriedades-e-metodos]]: JavaScript Ninja, semana 31, vídeo 05: Date: estático × instância
+- [[wiki/sources/javascript-ninja-objeto-math]]: JavaScript Ninja, semana 31, vídeo 06: Math como objeto, não construtor
