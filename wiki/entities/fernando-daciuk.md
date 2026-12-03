@@ -3,8 +3,8 @@ type: entity
 title: "Fernando Daciuk"
 aliases: ["Daciuk", "da2k"]
 date_created: 2026-11-24
-date_updated: 2026-12-02
-source_count: 89
+date_updated: 2026-12-03
+source_count: 91
 tags: [pessoa, instrutor, javascript, educacao]
 skill: lang-dynamic
 status: stub
@@ -220,6 +220,10 @@ Dicas de eventos ("a posição dos scripts no HTML importa", `DOMContentLoaded` 
 
 Quatro vídeos de Ajax com XHR, do "não é aquele negócio de limpar" ao `try/catch` ([[wiki/sources/javascript-ninja-introducao-ao-ajax]] a [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]). Chama GET e POST de "protocolo", o `readyState` 4 de "concluído com sucesso" e o `try` de "como se fosse um if"; nos três casos a própria demo ou o vídeo seguinte corrige. Anuncia as duas últimas aulas do curso: modularização, design patterns e testes.
 
+## Semana 29
+
+Dois vídeos de [[wiki/concepts/module-pattern|module pattern]] ([[wiki/sources/javascript-ninja-module-pattern]], [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]): separa a lib `DOM` em arquivo, exporta por `window`, monta a função `app` e apresenta o [[wiki/concepts/revealing-module-pattern|revealing module pattern]] e [[wiki/concepts/closure-javascript|closure]], adiada desde a semana 9. Chama de module pattern também o arquivo separado com `window.DOM`, que é o namespace global que acompanha o padrão. Admite que o curso vai passar das 30 aulas e anuncia testes.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis com `var` e os tipos de dados
@@ -311,3 +315,5 @@ Quatro vídeos de Ajax com XHR, do "não é aquele negócio de limpar" ao `try/c
 - [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]: JavaScript Ninja, semana 28, vídeo 02: onreadystatechange, readyState 0 a 4 e status
 - [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]: JavaScript Ninja, semana 28, vídeo 03: isRequestOk, responseText com JSON.parse e responseXML
 - [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw e try/catch
+- [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: module pattern
+- [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: revealing module pattern e closure

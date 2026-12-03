@@ -3,8 +3,8 @@ type: concept
 title: "Closure (JavaScript)"
 aliases: ["closure", "closures", "clausura", "fechamento", "função que lembra o escopo"]
 date_created: 2026-11-25
-date_updated: 2026-11-26
-source_count: 3
+date_updated: 2026-12-03
+source_count: 5
 tags: [javascript, funcoes, closure, escopo, programacao-funcional]
 skill: lang-dynamic
 status: stub
@@ -44,8 +44,14 @@ Em [[wiki/sources/javascript-ninja-escopo-de-funcoes]], `sum` lê `number1` e `n
 
 Em [[wiki/sources/javascript-ninja-iife]], a IIFE isola variáveis num escopo local. `[external]` Quando ela devolve funções que usam essas variáveis, elas são closures: é o *module pattern* da era ES5 citado acima ([[wiki/concepts/iife]]).
 
+## No JavaScript Ninja, semana 29, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]], o nome finalmente aparece: "sempre que você tem uma função JavaScript, ela cria um contexto [...] E tudo o que ele chamar de fora, essa função, ela consegue guardar pra si. Esse conceito se chama closure." A demo: `app.replaceCEP`, chamado do console, lê o `$inputCEP` que só existe dentro de `app`, "ainda que eu não tenha acesso direto a ele". `[external]` Ela lê o valor atual do campo, não uma cópia: a closure guarda a variável. É a peça que faz o [[wiki/concepts/revealing-module-pattern|revealing module pattern]] funcionar. O vídeo 01 ([[wiki/sources/javascript-ninja-module-pattern]]) já tinha tropeçado no mesmo mecanismo pelo avesso: variáveis declaradas dentro de `init` não existiam nos outros métodos.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-programacao-funcional-parte-2]]: JavaScript Ninja, semana 8, vídeo 03: adder/add2, o 2 lembrado pela função interna
 - [[wiki/sources/javascript-ninja-escopo-de-funcoes]]: JavaScript Ninja, semana 9, vídeo 01: função interna lê as variáveis da externa; nome adiado
 - [[wiki/sources/javascript-ninja-iife]]: JavaScript Ninja, semana 9, vídeo 03: IIFE, a base do module pattern
+- [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: variáveis do init invisíveis aos outros métodos; sobem para o escopo de app
+- [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: closure nomeada: replaceCEP lê o $inputCEP privado de fora

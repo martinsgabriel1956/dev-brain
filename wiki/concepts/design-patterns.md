@@ -4,7 +4,7 @@ title: "Design Patterns"
 aliases: ["padrões de projeto", "GoF", "Gang of Four patterns"]
 date_created: 2026-05-16
 date_updated: 2026-12-03
-source_count: 11
+source_count: 13
 tags: [design, arquitetura, padroes, programacao]
 skill: tech-mentor-leadership
 status: stable
@@ -70,6 +70,10 @@ Em [[wiki/sources/javascript-ninja-objeto-regexp]], o fecho do bloco de regex an
 
 Em [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]], padrões de projeto (o exemplo é model-view-controller) são um dos níveis de consistência: usar um padrão existente acelera, aumenta a chance de funcionar e deixa o código óbvio para quem conhece o padrão. A 17.3 põe o limite: aplicar um padrão a uma tarefa que não se encaixa nele gera complexidade e confusão. O autor remete à 19.5 para a crítica completa ao uso por hábito ([[wiki/sources/filosofia-do-design-de-software-livro-completo]]). A tradução usa "padrões de projeto" e mantém MVC em inglês.
 
+## No JavaScript Ninja, semana 29 (Fernando Daciuk)
+
+Os design patterns anunciados desde a semana 19 começam pelo [[wiki/concepts/module-pattern|module pattern]] ([[wiki/sources/javascript-ninja-module-pattern]]) e pelo [[wiki/concepts/revealing-module-pattern|revealing module pattern]] ([[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]), padrões de linguagem do JavaScript ES5 e não do catálogo GoF.
+
 ## Key Sources
 
 - [[wiki/sources/akita-como-aprender-programacao]] — quando *não* estudar patterns; origem em Christopher Alexander; relação com GoF e Java; patterns como nomes para o que você já fazia
@@ -83,3 +87,5 @@ Em [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]], padrõe
 - [[wiki/sources/ui-patterns-com-biblioteca-de-padroes]] — padrões de interface como linguagem comum entre designers, paralelo aos patterns de software
 - [[wiki/sources/javascript-ninja-objeto-regexp]]: JavaScript Ninja, semana 19, vídeo 03: design patterns em JS anunciados
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — 17.1 e 17.3: padrão como consistência (MVC); padrão forçado onde não cabe gera complexidade
+- [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: module pattern
+- [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: revealing module pattern

@@ -3,8 +3,8 @@ type: concept
 title: "IIFE (Immediately-Invoked Function Expression)"
 aliases: ["IIFE", "IIFEs", "função autoexecutável", "função auto executável", "função autoinvocada", "expressão de função invocada imediatamente", "self-invoking function"]
 date_created: 2026-11-26
-date_updated: 2026-12-02
-source_count: 7
+date_updated: 2026-12-03
+source_count: 8
 tags: [javascript, funcoes, iife, escopo, function-expression, module-pattern]
 skill: lang-dynamic
 status: stub
@@ -53,6 +53,10 @@ Em [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]], o script de eve
 
 Em [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]], "quem está usando várias vezes o document pode adicionar aqui no nosso IIFE, que passa aqui como doc, para que a gente utilize ele de forma local".
 
+## No JavaScript Ninja, semana 29, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-module-pattern]], a IIFE vira o envoltório de cada arquivo: a lib `DOM` vai para um `DOM.js` com IIFE e `'use strict'`, e o isolamento aparece como erro, `DOM is not defined`, porque "nenhum código de fora consegue acessar". A saída é exportar só o necessário (`window.DOM = DOM`) e receber `window.DOM` como parâmetro da IIFE do consumidor, o padrão da semana 20 agora entre arquivos. `[external]` Uma IIFE que retorna um objeto é a forma clássica do [[wiki/concepts/module-pattern|module pattern]]; a aula usa uma função `app` declarada e chamada depois.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-iife]]: JavaScript Ninja, semana 9, vídeo 03: declaração × expressão; parênteses; escopo local; desafios dentro de IIFE
@@ -62,3 +66,4 @@ Em [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]], "quem est�
 - [[wiki/sources/javascript-ninja-sync-vs-async]]: JavaScript Ninja, semana 21, vídeo 01: a demo começa com a IIFE e o use strict de sempre
 - [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: JavaScript Ninja, semana 25, vídeo 02: IIFE e use strict no início do script
 - [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]]: JavaScript Ninja, semana 27, vídeo 01: document passado ao IIFE como doc
+- [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: IIFE por arquivo; window.DOM exportado e recebido como parâmetro
