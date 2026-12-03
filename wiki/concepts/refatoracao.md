@@ -4,7 +4,7 @@ title: "Refatoração"
 aliases: ["refactoring", "refatorar"]
 date_created: 2026-07-15
 date_updated: 2026-12-03
-source_count: 21
+source_count: 22
 tags: [refactoring, clean-code, craftsmanship, design-de-software, tech-debt]
 skill: tech-mentor-backend
 status: draft
@@ -143,6 +143,10 @@ O `designNotes` citado acima entre as regras do cap. 16 está no texto da 13.7 d
 
 A 17.2 de [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] limita a refatoração por gosto: "ideia melhor" não justifica introduzir uma segunda convenção. Trocar uma convenção exige informação nova e significativa e a atualização de todos os usos antigos, sem deixar rastro da velha; mesmo assim, quem não souber pode reintroduzi-la. Na leitura da wiki, não contradiz a 16.1 ("se não melhora, piora"): melhorar o design de um trecho não autoriza mudar a convenção só nele ([[wiki/concepts/consistencia-no-design-de-software]]).
 
+## Testes unitários como condição da refatoração (cap. 19, 2026-12-03)
+
+A 19.3 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]]: sem suíte de testes, grandes mudanças estruturais são perigosas, os desenvolvedores evitam refatorar, minimizam cada mudança e a complexidade se acumula; com boa suíte, refatoram com confiança. O caso do Tcl: trocar o interpretador por um compilador de byte-code mexeu em quase todo o motor, e só um bug passou dos testes depois do alpha. Converge com "Refatorar é o que torna seguro começar simples" acima.
+
 ## Key Sources
 
 - [[wiki/sources/arquitetura-de-sacrificio]] — substituir *módulos individuais* (com boas fronteiras) é a alternativa incremental ao descarte total do sistema
@@ -169,3 +173,4 @@ A 17.2 de [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] l
 - [[wiki/sources/como-trabalhar-com-projeto-caotico-sem-surtar-andre-casciotti]] — refatorar sustenta a melhoria contínua: entregar "mais ou menos" agora com segurança de melhorar depois ([[wiki/concepts/melhor-possivel-com-o-tempo-disponivel]])
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.7: origem do `designNotes`
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — 17.2: trocar convenção só com informação nova e atualização de todos os usos
+- [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.3: testes unitários tornam a refatoração segura; compilador de byte-code do Tcl

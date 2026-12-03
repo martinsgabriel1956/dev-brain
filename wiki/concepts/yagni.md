@@ -3,8 +3,8 @@ type: concept
 title: "YAGNI — You Ain't Gonna Need It"
 aliases: ["yagni", "you ain't gonna need it", "não vou precisar disso"]
 date_created: 2026-04-23
-date_updated: 2026-11-26
-source_count: 15
+date_updated: 2026-12-03
+source_count: 16
 tags: [arquitetura, principios, pragmatismo, over-engineering, xp]
 skill: tech-mentor-backend
 status: stable
@@ -90,6 +90,10 @@ Aplicação a dados: [[wiki/concepts/comecar-simples-adicionar-peca-quando-doer]
 
 [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] descreve o argumento do YAGNI sem usar o nome: construir só o que se sabe que precisa, especializar para o uso atual e refatorar quando surgir outro (6.1). [[wiki/entities/john-ousterhout]] diz que pensava assim e mudou de ideia revisando projetos de alunos. A regra dele separa duas coisas. A **funcionalidade** segue as necessidades de hoje, o que é YAGNI. A **interface** já nasce um tanto geral, mesmo com um único uso, porque sai mais simples e com menos código, e é melhor "mesmo que você não reutilize a classe". Isso se choca com a regra "extrair só depois do segundo caso de uso" da seção "Quando Aplicar" se ela for lida como regra sobre o formato da interface. Se for lida como regra sobre funcionalidade especulativa, as duas convivem. Ver [[wiki/concepts/modulo-de-proposito-geral]].
 
+## Cap. 19: o YAGNI como risco tático do ágil
+
+A 19.2 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] cita o argumento do YAGNI sem o nome ("implemente um mecanismo mínimo de uso específico e refatore para algo mais genérico mais tarde") e diz que, embora faça sentido até certo ponto, ele vai contra a abordagem de investimento. A régua dele: adiar a abstração até uma funcionalidade exigi-la é aceitável; quando exigir, projetá-la limpa e um tanto geral ([[wiki/concepts/incrementos-como-abstracoes]]). Mesma tensão da seção anterior, agora no contexto de processo.
+
 ## Key Sources
 
 
@@ -108,3 +112,4 @@ Aplicação a dados: [[wiki/concepts/comecar-simples-adicionar-peca-quando-doer]
 - [[wiki/sources/como-evitar-overengineering-kiss-yagni-decisoes-embasadas-abordagem-evolutiva]] — requisito documentado como critério; custo de feature por suposição
 - [[wiki/sources/agile-is-dead-long-live-agility-dave-thomas]] — desempate pela facilidade de mudança, compatível com YAGNI
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] — Ousterhout: funcionalidade de hoje, interface um tanto geral desde o primeiro uso
+- [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.2: YAGNI citado sem o nome como risco tático do ágil

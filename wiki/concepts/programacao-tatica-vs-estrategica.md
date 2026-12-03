@@ -4,7 +4,7 @@ title: "Programação Tática vs. Estratégica"
 aliases: ["programação tática", "programação estratégica", "tactical programming", "strategic programming", "tactical vs strategic programming", "mentalidade de investimento"]
 date_created: 2026-11-25
 date_updated: 2026-12-03
-source_count: 9
+source_count: 10
 tags: [design, ousterhout, tech-debt, programacao-tatica, programacao-estrategica, cultura-de-engenharia]
 skill: tech-mentor-backend
 status: draft
@@ -77,6 +77,10 @@ A 16.1 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codi
 
 A 17.4 de [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] fecha: consistência é "outro exemplo da mentalidade de investimento". O custo é definir convenções, escrever verificadores, procurar precedentes e educar nas revisões; o retorno é código mais óbvio e menos bugs. A 17.2 traz uma restrição que a 16.1 não tinha: "ideia melhor" não justifica trocar uma convenção; só informação nova e disposição para atualizar todos os usos antigos ([[wiki/concepts/consistencia-no-design-de-software]]).
 
+## Ágil e TDD como tática (cap. 19)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] usa a distinção para avaliar processos. O ágil tende ao tático porque foca em funcionalidades e adia o design (19.2); o TDD é "programação tática pura e simples", porque a cada passo é tentador inserir a próxima funcionalidade de qualquer jeito para o teste passar (19.4). A saída estratégica: quando uma abstração for necessária, projetá-la de uma vez ([[wiki/concepts/incrementos-como-abstracoes]]). A 19.3 mostra o outro lado: testes unitários sustentam o investimento, porque sem eles ninguém refatora.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: texto do cap. 3, primeira mão
@@ -88,3 +92,4 @@ A 17.4 de [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] f
 - [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — 15.1 e 15.4: adiar comentários como hábito tático; comentar como prazer de quem programa estrategicamente
 - [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — 16.1: "menor alteração possível" como pergunta tática; exceções de prazo
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — 17.4: consistência como investimento; 17.2: não trocar convenção por "ideia melhor"
+- [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.2 e 19.4: ágil e TDD como programação tática

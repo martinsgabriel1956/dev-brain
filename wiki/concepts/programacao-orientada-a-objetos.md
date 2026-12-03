@@ -3,8 +3,8 @@ type: concept
 title: "Programação Orientada a Objetos"
 aliases: ["POO", "OOP", "object-oriented programming", "orientação a objetos"]
 date_created: 2026-11-03
-date_updated: 2026-12-02
-source_count: 13
+date_updated: 2026-12-03
+source_count: 14
 tags: [poo, oop, paradigma, historia-do-software, encapsulamento, polimorfismo, heranca]
 skill: tech-mentor-backend
 status: draft
@@ -77,6 +77,10 @@ Em [[wiki/sources/javascript-ninja-object-create]], a herança vira "objeto pai"
 
 Em *Clean Architecture* (cap. 5), recontado em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]], nenhuma das definições usuais se sustenta como exclusiva: "dados mais funções" é mecanismo, "modelar o mundo real" é vago, e encapsulamento e herança já existiam em C. O que a OO trouxe foi o [[wiki/concepts/polimorfismo]] seguro, que permite inverter qualquer dependência de código-fonte por uma interface ([[wiki/concepts/dependency-inversion-principle]]) e transformar UI e banco em [[wiki/concepts/arquitetura-de-plugins|plugins]]. Isso responde, de outro ângulo, à tese de que a OO perdeu o papel de organizar o sistema: para Martin, esse papel é justamente o arquitetural.
 
+## Ousterhout: os mecanismos não garantem o design (cap. 19)
+
+A 19.1 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] reconhece classes, herança e membros privados como ideias importantes, que ajudam se usadas com cuidado: `private` impede dependências externas, herança de interface reaproveita conhecimento. Mas herança de implementação acopla a hierarquia ([[wiki/concepts/heranca-vs-composicao]]), e classes rasas, de interface complexa ou com estado acessível de fora continuam complexas com ou sem POO.
+
 ## Key sources
 
 - [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]] — história do paradigma e tese de que ele mudou de lugar na arquitetura
@@ -92,3 +96,4 @@ Em *Clean Architecture* (cap. 5), recontado em [[wiki/sources/arquitetura-limpa-
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-5-breve-historia-da-computacao]]: Simula (Dahl e Nygaard) e Smalltalk (Alan Kay) na linha do tempo
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]: disciplina sobre o desvio de controle indireto
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: três definições testadas e descartadas; o que sobra é polimorfismo seguro e inversão de dependência
+- [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.1: POO ajuda mas não garante bom design; herança de implementação com cautela

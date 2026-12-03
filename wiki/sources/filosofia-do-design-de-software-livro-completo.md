@@ -164,3 +164,7 @@ O resumo do cap. 17 confere com [[wiki/sources/filosofia-do-design-de-software-c
 ## Nota: texto do cap. 18 (2026-12-03)
 
 Este resumo não tem claim do cap. 18; salta do 17 para o 19. O único rastro dele na wiki era a linha *Nonobvious Code* do apêndice, em [[wiki/concepts/red-flags-de-design]]. O texto está em [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]]: código óbvio como remédio para a obscuridade, o review como régua, nomes, consistência, espaço em branco e comentários (18.1); orientação a eventos, contêineres genéricos (`Pair`), tipo declarado ≠ tipo alocado e o `RaftClient` que viola expectativas (18.2); e as três maneiras de dar informação ao leitor (18.3). A classe `Buffer` do exemplo de espaço em branco (`allocAux`) é a mesma do estudo de caso de desempenho do cap. 20. Ver [[wiki/concepts/codigo-obvio]].
+
+## Nota: texto do cap. 19 (2026-12-03)
+
+O claim do cap. 19 deste resumo confere com [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]]. O texto acrescenta o que o resumo não tinha: a herança de interface como alavanca e medida de profundidade, as classes auxiliares e a separação de estado como remédios para a herança de implementação (19.1), o caso do compilador de byte-code do Tcl (19.3) e a exceção do teste antes na correção de bug (19.4). "Bidirecionais" é palavra do resumo, não da 19.1. Ver [[wiki/concepts/incrementos-como-abstracoes]] e [[wiki/concepts/getters-e-setters]].

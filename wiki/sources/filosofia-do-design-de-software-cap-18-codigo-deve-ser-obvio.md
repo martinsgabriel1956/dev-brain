@@ -117,3 +117,7 @@ Tradução do usuário do capítulo 18 de *A Philosophy of Software Design*, de 
 > "o software deve ser projetado para facilidade de leitura, não para facilidade de escrita"
 
 > "Um código óbvio precisa de menos comentários do que um código não óbvio."
+
+## Próximo capítulo
+
+[[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]]: o cap. 19 aplica a régua da complexidade a tendências (POO e herança, ágil, testes unitários, TDD, padrões de projeto, getters e setters). A 19.1 retoma as classes rasas e o estado interno exposto como fontes de complexidade que a POO não impede.

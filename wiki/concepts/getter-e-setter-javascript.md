@@ -3,8 +3,8 @@ type: concept
 title: "Getter e setter (JavaScript)"
 aliases: ["getter", "setter", "get e set", "propriedade de acesso", "accessor property", "Object.defineProperty get set"]
 date_created: 2026-12-01
-date_updated: 2026-12-02
-source_count: 2
+date_updated: 2026-12-03
+source_count: 3
 tags: [javascript, objetos, getter, setter, propriedades, encapsulamento, es5, dom]
 skill: lang-dynamic
 status: stub
@@ -40,7 +40,12 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]], [[wiki
 
 Em [[wiki/sources/javascript-ninja-dom-atributos]], os atributos refletidos "são getters e setters": `main.className` lê, `main.className = 'ross'` troca a classe. "Quando você usa a atribuição, o sinal de igual, ele vira um setter." Ver [[wiki/concepts/atributos-vs-propriedades-dom]].
 
+## O padrão de design e a crítica de Ousterhout
+
+Os métodos `getFoo`/`setFoo` do Java e a crítica da 19.6 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] (métodos rasos, exposição de implementação) estão em [[wiki/concepts/getters-e-setters]]. A sintaxe `get`/`set` do JavaScript enfraquece o argumento a favor do padrão: um campo público vira acessor sem mudar quem lê.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]]: JavaScript Ninja, semana 20, vídeo 04: value do input como getter e setter; prefixos get e set
 - [[wiki/sources/javascript-ninja-dom-atributos]]: JavaScript Ninja, semana 26, vídeo 06: className como getter e setter
+- [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.6: ligação com o padrão getFoo/setFoo e sua crítica

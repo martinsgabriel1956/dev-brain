@@ -3,8 +3,8 @@ type: concept
 title: "Pirâmide de Testes"
 aliases: ["test pyramid", "ice cream cone", "testing trophy", "estratégia de testes"]
 date_created: 2026-04-22
-date_updated: 2026-12-02
-source_count: 19
+date_updated: 2026-12-03
+source_count: 20
 tags: [testes, pirâmide, estratégia, unitário, integração, e2e, projetos-novos]
 skill: tech-mentor-testing
 status: stable
@@ -157,6 +157,10 @@ Fonte primária: [[wiki/sources/test-first-development-xunitpatterns]] (verbete 
 
 [[wiki/entities/matheus-leandro-ferreira]] recomenda ao iniciante começar com teste manual e evoluir para automatizado, "principalmente os testes unitários". Mas a demo dele é um teste de API com `@SpringBootTest` e [[wiki/entities/rest-assured]], que sobe a aplicação, faz HTTP real e grava no H2. Pela pirâmide, isso é integração ou API, não unitário. A confusão de nomenclatura é comum em material para iniciante.
 
+## Unitário × sistema segundo Ousterhout (cap. 19)
+
+A 19.3 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] divide em dois tipos: unitários (pequenos, de um trecho de método, isolados, rodados com cobertura, escritos pelo desenvolvedor) e de sistema ou integração (aplicação inteira em condições de produção, mais escritos por QA). Para ele os unitários valem mais: dão mais cobertura e por isso acham mais bugs, e sustentam a refatoração. A afirmação é sem dado e não considera os bugs de integração que o *testing trophy* acima prioriza.
+
 ## Key Sources
 
 - [[wiki/sources/piramide-de-testes]]
@@ -178,3 +182,4 @@ Fonte primária: [[wiki/sources/test-first-development-xunitpatterns]] (verbete 
 - [[wiki/sources/test-fixture-xunitpatterns]] — fonte primária isolada de "test fixture"/"test context": tudo que precisa estar em vigor para o teste rodar, independentemente da camada da pirâmide; configurá-lo é a primeira fase do Four-Phase Test
 - [[wiki/sources/test-context-xunitpatterns]] — fonte primária isolada do próprio termo test context, com exemplo de código do Four-Phase Test e o dado de que o RSpec usa esse nome literalmente
 - [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: demo REST Assured classificada como integração/API
+- [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.3: unitários × sistema; unitários dão mais cobertura e sustentam a refatoração
