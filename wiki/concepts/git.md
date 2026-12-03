@@ -3,8 +3,8 @@ type: concept
 title: "Git"
 aliases: ["git", "git init", ".git", "controle de versão"]
 date_created: 2026-08-11
-date_updated: 2026-12-02
-source_count: 11
+date_updated: 2026-12-03
+source_count: 12
 tags: [git, controle-de-versao, cli, tech-mentor-leadership]
 skill: tech-mentor-infra
 status: stub
@@ -54,6 +54,10 @@ Em [[wiki/sources/javascript-ninja-metodos-de-objeto-continuacao]], o git aparec
 
 A 16.3 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] diz que o log de commits "raramente" é o lugar onde o desenvolvedor procura informação, e manda pôr no código o que importar no futuro. A 16.4 conta com o histórico de versão para outra coisa: descobrir o que aconteceu com um comentário central quando uma referência a ele quebra. A 16.5 pede revisar o diff antes de cada commit.
 
+## Terminadores de linha e hook pre-commit (Ousterhout, cap. 17)
+
+A 17.2 de [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] conta um projeto em que editores Unix e Windows trocavam os terminadores de linha de arquivos inteiros, e o diff mostrava tudo alterado. A solução foi um script executado antes de cada commit que barrava arquivos com *carriage returns* e, rodado à mão, os consertava. Hoje o Git resolve na configuração: `.gitattributes` com `* text=auto eol=lf` normaliza na entrada, e `core.autocrlf` faz a conversão por máquina `[external]` ([git-scm.com/docs/gitattributes](https://git-scm.com/docs/gitattributes)). Ver também [[wiki/concepts/editorconfig]].
+
 ## Key Sources
 
 - [[wiki/sources/comandos-basicos-linux-todo-dev-precisa-conhecer-galego]]
@@ -67,3 +71,4 @@ A 16.3 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codi
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-continuacao]]: JavaScript Ninja, semana 3, vídeo 03: remotes, branch por desafio, commit e push
 - [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: Git como erro de iniciante; mínimo commit/push/pull/branch
 - [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — 16.3–16.5: log não é documentação; histórico para rastrear comentário movido; diff antes do commit
+- [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — 17.2: script pre-commit contra carriage returns; diff poluído por terminadores de linha

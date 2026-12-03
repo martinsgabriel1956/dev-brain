@@ -3,8 +3,8 @@ type: concept
 title: "Pré-condição, Pós-condição e Invariante"
 aliases: ["precondition", "postcondition", "invariant", "pré-condições", "pós-condições", "invariantes"]
 date_created: 2026-09-23
-date_updated: 2026-12-02
-source_count: 3
+date_updated: 2026-12-03
+source_count: 4
 tags: [design-by-contract, pre-condicao, pos-condicao, invariante, asserção]
 skill: tech-mentor-backend
 status: draft
@@ -37,6 +37,10 @@ Os três componentes de um contrato em [[wiki/concepts/design-by-contract]]. [[w
 
 [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] põe os dois no comentário. Pré-condições no comentário de interface do método (13.5), com o conselho de minimizá-las; exemplos: um método que precisa ser chamado antes, a lista ordenada da busca binária. Invariantes no comentário da variável (13.3): "esta lista sempre contém pelo menos uma entrada". Aqui são documentação para quem lê, não asserções verificadas como em [[wiki/concepts/design-by-contract]].
 
+## Invariantes como consistência (Ousterhout, cap. 17)
+
+A 17.1 de [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] conta invariantes entre os níveis de consistência: uma propriedade sempre verdadeira (ex.: toda linha de um armazenamento de texto termina com quebra de linha) reduz os casos especiais que o código precisa tratar e facilita raciocinar sobre o sistema. A 17.2 manda documentá-las "num local apropriado no código", o que bate com a 13.3 (invariante no comentário da variável).
+
 ## Key Sources
 
 - [[wiki/sources/design-by-contract-video]]
@@ -45,3 +49,4 @@ Os três componentes de um contrato em [[wiki/concepts/design-by-contract]]. [[w
 
 - [[wiki/sources/cqrs-quando-faz-sentido-cqs-bernardo-lobato]] — mesmo autor ([[wiki/entities/bertrand-meyer]]) do [[wiki/concepts/cqs]]; invariantes de domínio são o que o write model protege
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.3 e 13.5: invariantes no comentário da variável, pré-condições no da interface
+- [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — 17.1 e 17.2: invariantes reduzem casos especiais; documentadas no código

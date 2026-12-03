@@ -3,8 +3,8 @@ type: concept
 title: "Consistência Visual"
 aliases: ["consistência", "consistência em UI", "consistency", "identidade visual", "família de ícones"]
 date_created: 2026-11-13
-date_updated: 2026-11-16
-source_count: 37
+date_updated: 2026-12-03
+source_count: 38
 tags: [ui, ui-design, consistencia, icones, cor, identidade-visual, design-system]
 skill: ux-ui-mentor
 status: stub
@@ -154,6 +154,10 @@ Em [[wiki/sources/classes-e-ids-no-css]], o CSS externo mantém "a organização
 
 Em [[wiki/sources/frontpush-variaveis-sass]]: "uma das coisas mais fundamentais no design é ter consistência [...] a mesma cor é aplicada ao longo do meu projeto". O contraexemplo é mexer na matiz por esquecimento (roxo em 277 e 286 no HSB). Fugir da paleta "é meio que um pecado no design". A defesa no código são as [[wiki/concepts/variaveis-sass|variáveis]].
 
+## O mesmo princípio no código (Ousterhout, cap. 17)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] defende a consistência em design de software com os mesmos argumentos desta página: aprender uma vez e reaproveitar, e menos erro por suposição. A 17.3 é a nuance "consistência não é harmonia" do lado do código: coisas diferentes devem ser feitas de modo diferente. Ver [[wiki/concepts/consistencia-no-design-de-software]].
+
 ## Key Sources
 
 - [[wiki/sources/principios-do-design-eixo-simetria-consistencia-simplicidade]] — ícones, paleta e identidade visual
@@ -193,3 +197,4 @@ Em [[wiki/sources/frontpush-variaveis-sass]]: "uma das coisas mais fundamentais 
 - [[wiki/sources/alinhamento-e-espacamento-de-texto]] — mesmo vão de parágrafo em todo o site
 - [[wiki/sources/classes-e-ids-no-css]] — a classe aplica o mesmo estilo a todos os botões
 - [[wiki/sources/frontpush-variaveis-sass]]: variáveis como garantia de consistência
+- [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — cap. 17: consistência em design de software; o limite da 17.3

@@ -3,7 +3,7 @@ type: source
 title: "A Filosofia do Design de Software — Cap. 14: Escolhendo Nomes"
 aliases: ["philosophy of software design cap 14", "ousterhout capítulo 14", "choosing names", "escolhendo nomes", "bug do block sprite", "nomes precisos e consistentes"]
 date_created: 2026-12-02
-date_updated: 2026-12-02
+date_updated: 2026-12-03
 source_file: /home/gabriel-martins/Documentos/dev-brain/raw/filosofia-do-design-de-software-cap-14-escolhendo-nomes.md
 source_url: ""
 author: "John Ousterhout (tradução do usuário)"
@@ -138,6 +138,10 @@ Tradução do usuário do capítulo 14 de *A Philosophy of Software Design*, de 
 ## Próximo capítulo
 
 [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]]: o cap. 15 volta aos comentários. Seu quadro **Difícil de Descrever** é o par, para comentários, do **Dificuldade em Escolher o Nome** da 14.3.
+
+## Retomado no cap. 17
+
+[[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] abre a lista de níveis de consistência (17.1) pelos nomes, remetendo à 14.4, e generaliza a regra para estilo, interfaces, padrões e invariantes. A 17.3 usa o caso do `block` como exemplo de consistência demais: o mesmo nome para coisas de fato diferentes ([[wiki/concepts/consistencia-no-design-de-software]]).
 
 ## Open Questions
 

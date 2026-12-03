@@ -3,8 +3,8 @@ type: concept
 title: "Causas de Complexidade (Ousterhout): Dependências e Obscuridade"
 aliases: ["dependências e obscuridade", "dependencies and obscurity", "obscuridade", "obscurity", "causas da complexidade"]
 date_created: 2026-11-25
-date_updated: 2026-12-01
-source_count: 6
+date_updated: 2026-12-03
+source_count: 7
 tags: [complexidade, design, ousterhout, dependencias, obscuridade, acoplamento]
 skill: tech-mentor-backend
 status: draft
@@ -54,6 +54,10 @@ No cap. 5, duas classes que conhecem o mesmo formato de arquivo dependem uma da 
 
 A 12.5 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]]) diz que boa documentação "pode esclarecer as dependências e preencher as lacunas para eliminar a obscuridade". Leitura da wiki: o comentário não remove a dependência, só a torna visível; nos dois casos o que ele ataca é a obscuridade.
 
+## Inconsistência como obscuridade (cap. 17)
+
+O cap. 2 citava inconsistência como fonte de obscuridade; [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] mostra o mecanismo: duas situações parecem iguais e são diferentes, e o desenvolvedor age com base numa suposição errada tirada do padrão familiar. Num sistema consistente, essas suposições são seguras ([[wiki/concepts/consistencia-no-design-de-software]]).
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]]: definição das duas causas, exemplos e o mapeamento causa → sintoma (2.3)
@@ -62,3 +66,4 @@ A 12.5 ([[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-c
 - [[wiki/sources/filosofia-do-design-de-software-cap-05-ocultacao-de-informacao-e-vazamento]]: vazamento pela porta dos fundos como dependência não óbvia (5.2)
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] — esconder o necessário gera obscuridade; API especializada gera dependência
 - [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] — 12.5: documentação esclarece dependências e elimina obscuridade
+- [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — cap. 17: o mecanismo pelo qual inconsistência vira obscuridade
