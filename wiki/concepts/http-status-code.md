@@ -3,8 +3,8 @@ type: concept
 title: "Status Code HTTP"
 aliases: ["status code", "códigos de status http", "401 vs 403", "200 404 500"]
 date_created: 2026-09-30
-date_updated: 2026-12-02
-source_count: 15
+date_updated: 2026-12-03
+source_count: 18
 tags: [http, api, status-code, erros]
 skill: tech-mentor-networking
 status: stub
@@ -64,6 +64,10 @@ Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], o Axios "j�
 
 Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], a aba Network mostra "Status Code: 200 OK", e a aula lista 200, 404, 500 e "403 Forbidden, ou Now, não autorizado" (403 não é o "não autorizado"; esse é o 401). Em [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]], um arquivo inexistente chega ao `readyState` 4 com `ajax.status` 404: o 4 não diz se deu certo. Em [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]], `isRequestOk()` exige `status === 200`; o resto da família 2xx ficaria de fora.
 
+## No JavaScript Ninja, semana 32 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]], o erro "usuário não cadastrado" chega com 200 até a aula pôr `res.status(404)` antes do `json`; aí o `ajax.status` do front lê 404. Em [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]], POST sem rota no Express dá `Cannot POST` com 404 (o 405 seria o código certo para "URL existe, verbo não"). Em [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]], "já cadastrado" volta com 200 e texto; o convencional seria 409, e 201 para o cadastro criado.
+
 ## Key sources
 - [[wiki/sources/requisicao-http-anatomia-metodos-headers-body-status-code-middleware]] — lista comentada de status e mudança de pergunta
 - [[wiki/sources/rate-limit-arquitetura-onde-aplicar-estado-compartilhado-bernardo-lobato]] — 429 e RFC 6585
@@ -80,3 +84,6 @@ Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], a aba Network mostra "S
 - [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network
 - [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]: JavaScript Ninja, semana 28, vídeo 02: onreadystatechange, readyState 0 a 4 e status
 - [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]: JavaScript Ninja, semana 28, vídeo 03: isRequestOk, responseText com JSON.parse e responseXML
+- [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]]: JavaScript Ninja, semana 32, vídeo 03: cors(), req.params e res.status(404).json
+- [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]]: JavaScript Ninja, semana 32, vídeo 05: app.post, body-parser e some/filter
+- [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]]: JavaScript Ninja, semana 32, vídeo 06: users.push em memória, cadastro duplicado e desafio 32

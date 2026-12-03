@@ -3,8 +3,8 @@ type: concept
 title: "Same-Origin Policy"
 aliases: ["same-origin policy", "sop", "política de mesma origem", "cross-origin read", "cross-origin write"]
 date_created: 2026-11-03
-date_updated: 2026-12-02
-source_count: 4
+date_updated: 2026-12-03
+source_count: 6
 tags: [same-origin-policy, navegador, seguranca, origem, cross-origin]
 skill: tech-mentor-security
 status: draft
@@ -44,9 +44,15 @@ Em [[wiki/sources/nlw-1-diego-fernandes-dia-2-back-end-express-knex-sqlite-ecole
 
 Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], o Ajax serve para requisições "de preferência na mesma URI [...] no mesmo domínio que você está", ou "em outro servidor que permita". A permissão é o [[wiki/concepts/cors|CORS]] do servidor de destino.
 
+## No JavaScript Ninja, semana 32 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-api-rest-com-express]] e [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]], a mesma máquina com portas diferentes (front `:9000`, API `:3000`) já é outra origem; "problema de CORS é um problema de origem". Bloqueado, o servidor ainda recebe e processa a requisição (conferido); o navegador só nega a resposta ao script.
+
 ## Key sources
 
 - [[wiki/sources/csrf-cross-site-request-forgery]] — os três cenários e por que CSRF não quebra a política
 - [[wiki/sources/browser-security]] — a política como base da segurança do navegador (scheme + host + port)
 - [[wiki/sources/nlw-1-diego-fernandes-dia-2-back-end-express-knex-sqlite-ecoleta]]: porta diferente = origem diferente
 - [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network
+- [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express, app.get e o primeiro erro de CORS
+- [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]]: JavaScript Ninja, semana 32, vídeo 03: cors(), req.params e res.status(404).json

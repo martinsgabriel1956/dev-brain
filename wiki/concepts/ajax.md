@@ -3,8 +3,8 @@ type: concept
 title: "AJAX"
 aliases: ['Asynchronous JavaScript and XML']
 date_created: 2026-10-14
-date_updated: 2026-12-02
-source_count: 7
+date_updated: 2026-12-03
+source_count: 9
 tags: [ajax, javascript, web, historia]
 skill: tech-mentor-frontend
 status: draft
@@ -22,6 +22,10 @@ Em [[wiki/sources/frontpush-ajax-xmlhttprequest-open-send-readystate]], [[wiki/e
 
 Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], [[wiki/entities/fernando-daciuk|Fernando Daciuk]] abre a semana com o nome por extenso, "Asynchronous JavaScript and XML", e avisa que o XML ficou só no nome: a resposta "pode ser qualquer coisa" (texto, HTML, JSON). Serve para trazer dados "sem que você precise recarregar toda a tela", de preferência do mesmo domínio ou de outro servidor "que permita" ([[wiki/concepts/cors]]). Os vídeos seguintes cobrem o ciclo do [[wiki/concepts/xmlhttprequest|XHR]] ([[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]), a leitura da resposta ([[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]) e o `try/catch` para quando ela não é JSON ([[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]).
 
+## No JavaScript Ninja, semana 32 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]], [[wiki/entities/fernando-daciuk|Fernando Daciuk]] revisa o Ajax e o leva ao servidor: "normalmente nós vamos trabalhar com JSON", e a outra ponta é uma [[wiki/concepts/api-rest|API REST]] em [[wiki/entities/express|Express]]. Em [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]], Ajax síncrono existe (terceiro parâmetro `false`), mas "a gente não deve utilizar nunca no browser": trava a thread principal ([[wiki/concepts/javascript-assincrono]]).
+
 ## Key sources
 
 - [[wiki/sources/historia-do-front-end-akita-ep4]]
@@ -31,3 +35,5 @@ Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], [[wiki/entities/fernand
 - [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]: JavaScript Ninja, semana 28, vídeo 02: onreadystatechange, readyState 0 a 4 e status
 - [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]: JavaScript Ninja, semana 28, vídeo 03: isRequestOk, responseText com JSON.parse e responseXML
 - [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw e try/catch
+- [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]]: JavaScript Ninja, semana 32, vídeo 01: revisão do XHR e introdução a API REST
+- [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: JavaScript Ninja, semana 32, vídeo 04: XHR síncrono, abort e POST com setRequestHeader

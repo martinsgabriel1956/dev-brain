@@ -3,8 +3,8 @@ type: concept
 title: "Gerenciador de Pacotes (CPAN, Bundler, npm, Bower)"
 aliases: ['package manager', 'npm']
 date_created: 2026-10-14
-date_updated: 2026-11-16
-source_count: 9
+date_updated: 2026-12-03
+source_count: 10
 tags: [dependencias, npm, build, historia]
 skill: tech-mentor-frontend
 status: draft
@@ -40,6 +40,10 @@ Em [[wiki/sources/jstack-o-que-sao-modulos]], os pacotes do npm são o terceiro 
 
 Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], "você pode instalar aqui via npm, yarn", mas a instalação fica para quando houver framework; até lá, CDN.
 
+## No JavaScript Ninja, semana 32 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-api-rest-com-express]], npm na era 2015: `npm install nodemon -g` (no Linux, com `sudo`) e `npm install --save express`; os pacotes vão para `node_modules`. Hoje, `--save` é padrão e `-g` com `sudo` é desaconselhado (`npx` ou devDependency) `[external]`.
+
 ## Key sources
 
 - [[wiki/sources/historia-do-front-end-akita-ep4]]
@@ -51,3 +55,4 @@ Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], "você pode
 - [[wiki/sources/nlw-2-diego-fernandes-dia-1-react-typescript-mobile-first-proffy]]: NLW #2, Diego, dia 1: yarn create, npx, yarn.lock e dependências transitivas
 - [[wiki/sources/jstack-o-que-sao-modulos]]: npm como terceiro tipo de módulo
 - [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]]: FrontPUSH, JavaScript aula 16: npm/yarn adiados, CDN no lugar
+- [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express, app.get e o primeiro erro de CORS

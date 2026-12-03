@@ -3,8 +3,8 @@ type: entity
 title: "Node.js"
 aliases: ["Node", "node"]
 date_created: 2026-11-12
-date_updated: 2026-11-30
-source_count: 23
+date_updated: 2026-12-03
+source_count: 25
 tags: [nodejs, javascript, runtime, v8, backend, tooling]
 skill: tech-mentor-frontend
 status: stub
@@ -89,6 +89,10 @@ Em [[wiki/sources/javascript-ninja-a-importancia-de-nomear-funcoes]], o console 
 
 Em [[wiki/sources/javascript-ninja-o-objeto-this]], o objeto global "no browser [...] se chama window" e "no Node, ele se chama global, é um objeto diferente", porque o Node "não foi feito para rodar no browser". `[external]` A aula chama o Node de "framework"; é um runtime. Desde o ES2020, `globalThis` funciona nos dois.
 
+## No JavaScript Ninja, semana 32 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]], Node para o servidor do curso: `node index.js` roda um arquivo, `node` abre o REPL, e o `nodemon` (opcional) reinicia a cada alteração. Em [[wiki/sources/javascript-ninja-api-rest-com-express]], "o Node não tem problema de criar variáveis globais, então a gente não precisa utilizar IIFE": no CommonJS cada arquivo tem escopo de módulo; sem `var` em modo não estrito ainda vaza para o global. `node --watch` (18.11+) faz o papel do nodemon.
+
 ## Key sources
 
 - [[wiki/sources/configurando-ambiente-vue-node-npm-vue-cli]]
@@ -114,3 +118,5 @@ Em [[wiki/sources/javascript-ninja-o-objeto-this]], o objeto global "no browser 
 - [[wiki/sources/networking-com-criacao-de-conteudo-galego]] — Node como exemplo de projeto open source que gera oportunidades
 - [[wiki/sources/javascript-ninja-a-importancia-de-nomear-funcoes]]: JavaScript Ninja, semana 8, vídeo 01: console e debugger usam o nome da função
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: global no Node × window no browser
+- [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]]: JavaScript Ninja, semana 32, vídeo 01: revisão do XHR e introdução a API REST
+- [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express, app.get e o primeiro erro de CORS

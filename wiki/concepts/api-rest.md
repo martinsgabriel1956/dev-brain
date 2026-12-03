@@ -3,8 +3,8 @@ type: concept
 title: "API REST (RESTful)"
 aliases: ["REST", "RESTful", "API RESTful", "REST API"]
 date_created: 2026-11-16
-date_updated: 2026-11-17
-source_count: 8
+date_updated: 2026-12-03
+source_count: 12
 tags: [api, rest, http, json, backend, arquitetura]
 skill: lang-dynamic
 status: stub
@@ -48,6 +48,10 @@ Em [[wiki/sources/frontpush-json-parse-stringify-comunicacao-front-back]], a tro
 
 Em [[wiki/sources/frontpush-api-e-protocolo-http-metodos-get-post-put-delete]], a API é o meio da requisição front → back, acessada "via URL" e devolvendo JSON, com os métodos ligados ao CRUD (POST cria, PUT atualiza). A aula diz que a API "reflete o banco de dados"; `[skill: tech-mentor-backend]` o recurso REST não precisa espelhar tabela. Ver [[wiki/concepts/api]].
 
+## No JavaScript Ninja, semana 32 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]], a API REST "responde através de URLs e através de verbos HTTP": a mesma URL com GET e com POST pode responder diferente; o exemplo é o CEP que devolve o endereço. Em [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]], `/user/:username` devolve o usuário em JSON, e 404 quando não existe. Em [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]], "uma das premissas [...] do REST [...] ele sempre vai retornar um JSON", o que é convenção, não regra do estilo. Em [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]], a vantagem: se o back-end mantiver rotas e JSON, trocar PHP por Python não muda o front ([[wiki/concepts/contrato-de-api]]).
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-diego-fernandes-dia-1-ecoleta-api-rest-typescript-react-native]]: MVC com template engine x API REST com JSON; um back-end para web e mobile
@@ -58,3 +62,7 @@ Em [[wiki/sources/frontpush-api-e-protocolo-http-metodos-get-post-put-delete]], 
 - [[wiki/sources/frontpush-json-parse-stringify-comunicacao-front-back]]: FrontPUSH, JavaScript aula 11: API + JSON entre front e back
 - [[wiki/sources/frontpush-api-e-protocolo-http-metodos-get-post-put-delete]]: FrontPUSH, JavaScript aula 13: API via URL, métodos e CRUD
 - [[wiki/sources/frontpush-spa-metodos-tradicional-vs-spa-json-api-multiplos-clientes]]: FrontPUSH, React aula 04: endereço por recurso (produtos, usuários) e CRUD em JSON, sem dizer REST
+- [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]]: JavaScript Ninja, semana 32, vídeo 01: revisão do XHR e introdução a API REST
+- [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]]: JavaScript Ninja, semana 32, vídeo 03: cors(), req.params e res.status(404).json
+- [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]]: JavaScript Ninja, semana 32, vídeo 05: app.post, body-parser e some/filter
+- [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]]: JavaScript Ninja, semana 32, vídeo 06: users.push em memória, cadastro duplicado e desafio 32

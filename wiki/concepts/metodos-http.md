@@ -3,8 +3,8 @@ type: concept
 title: "Métodos HTTP"
 aliases: ["http methods", "get post put delete", "verbos http"]
 date_created: 2026-09-30
-date_updated: 2026-12-02
-source_count: 16
+date_updated: 2026-12-03
+source_count: 20
 tags: [http, api, rest, idempotencia]
 skill: tech-mentor-networking
 status: stub
@@ -76,6 +76,10 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]], o form
 
 Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], o segundo argumento do `open` do XHR é o "protocolo": GET, POST, PUT, DELETE valem "contanto que o teu navegador [...] e o servidor [...] suporte[m]", e GET e POST funcionam em qualquer lugar. São métodos, não protocolos; o vídeo 02 se corrige ("ou melhor, o método HTTP").
 
+## No JavaScript Ninja, semana 32 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]], o método é chamado de "verbo" "para não confundir com o método de objeto do JavaScript". Em [[wiki/sources/javascript-ninja-api-rest-com-express]], toda URL digitada no navegador é um GET. Em [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]], o POST manda os dados no corpo (`send`), e a aula justifica com um limite de "256 caracteres" no GET que não existe no HTTP (a RFC 9110 recomenda aceitar ao menos 8.000 octetos); o motivo real para não pôr senha na URL é ela ficar em histórico, logs e `Referer`. Em [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]], recarregar a página reenvia o POST e cadastra Roberto de novo: POST não é idempotente; a aula resolve checando no servidor ([[wiki/concepts/post-redirect-get]]).
+
 ## Key sources
 - [[wiki/sources/requisicao-http-anatomia-metodos-headers-body-status-code-middleware]] — GET/PUT/DELETE idempotentes, POST não
 - [[wiki/sources/csrf-cross-site-request-forgery]] — POST de troca de e-mail explorado por CSRF
@@ -93,3 +97,7 @@ Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], o segundo argumento do 
 - [[wiki/sources/frontpush-spa-metodos-tradicional-vs-spa-json-api-multiplos-clientes]]: FrontPUSH, React aula 04: GET confundido com a query string
 - [[wiki/sources/javascript-ninja-js-no-browser-formularios-e-eventos]]: JavaScript Ninja, semana 20, vídeo 04: form com method GET (e senha na URL)
 - [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network
+- [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]]: JavaScript Ninja, semana 32, vídeo 01: revisão do XHR e introdução a API REST
+- [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express, app.get e o primeiro erro de CORS
+- [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: JavaScript Ninja, semana 32, vídeo 04: XHR síncrono, abort e POST com setRequestHeader
+- [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]]: JavaScript Ninja, semana 32, vídeo 06: users.push em memória, cadastro duplicado e desafio 32

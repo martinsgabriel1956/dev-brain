@@ -3,8 +3,8 @@ type: concept
 title: "CORS"
 aliases: ["cross-origin resource sharing", "erro de cors"]
 date_created: 2026-09-30
-date_updated: 2026-11-30
-source_count: 6
+date_updated: 2026-12-03
+source_count: 9
 tags: [cors, navegador, seguranca, http, origem]
 skill: tech-mentor-networking
 status: stub
@@ -34,6 +34,10 @@ Em [[wiki/sources/frontpush-modules-js-import-export-default]], o ESM no navegad
 
 Em [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]], `origin: '*'` no `@elysiajs/cors` não destrava o login com sessão. `[external]` O navegador recusa `*` em requisição com credenciais ([MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS/Errors/CORSNotSupportingCredentials)). Depois de resolvido o CORS, ainda falta o `trustedOrigins` do Better Auth, que é outra camada ([[wiki/concepts/csrf]]).
 
+## No JavaScript Ninja, semana 32 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-api-rest-com-express]], o front em `localhost:9000` chama a API em `:3000` e a aula diz "esse problema se chama CORS". Em [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]], `npm install --save cors` e `app.use(cors())` antes das rotas liberam "qualquer outra [...] origem"; e o primeiro erro era outro: faltava o `http://`, e sem esquema o Chrome diz "Cross origin requests are only supported for protocol schemes". Conferido no navegador embutido (front em `127.0.0.1:9301`, API Node em `:3301`): sem `Access-Control-Allow-Origin`, o GET **chega ao servidor** e o XHR termina com status 0; e um POST `application/x-www-form-urlencoded` (requisição simples, sem preflight `OPTIONS`) foi **gravado** pela API mesmo bloqueado, o que mostra que o CORS restringe a leitura, não a escrita. Em [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]], o `Content-Type` do POST é justamente um dos três tipos simples; a skill lang-dynamic (`nodejs-fastify-advanced.md`) põe o método POST entre os que disparam preflight, o que só vale com outro `Content-Type` ou cabeçalho customizado.
+
 ## Key sources
 - [[wiki/sources/requisicao-http-anatomia-metodos-headers-body-status-code-middleware]] — CORS como política do navegador e correção no servidor
 - [[wiki/sources/nlw-1-diego-fernandes-dia-2-back-end-express-knex-sqlite-ecoleta]]: cors() no Express; não é controle de acesso
@@ -41,3 +45,6 @@ Em [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]], `origin:
 - [[wiki/sources/frontpush-api-e-protocolo-http-metodos-get-post-put-delete]]: FrontPUSH, JavaScript aula 13: CORS mal definido ("requisição dentro de requisição")
 - [[wiki/sources/frontpush-modules-js-import-export-default]]: FrontPUSH, JavaScript aula 17: módulos exigem servidor por causa do CORS
 - [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: `*` + credentials; CORS × `trustedOrigins`
+- [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express, app.get e o primeiro erro de CORS
+- [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]]: JavaScript Ninja, semana 32, vídeo 03: cors(), req.params e res.status(404).json
+- [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: JavaScript Ninja, semana 32, vídeo 04: XHR síncrono, abort e POST com setRequestHeader

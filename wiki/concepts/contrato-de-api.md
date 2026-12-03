@@ -3,8 +3,8 @@ type: concept
 title: "Contrato de API"
 aliases: ["API contract", "contrato de interface", "interface contract"]
 date_created: 2026-07-09
-date_updated: 2026-11-17
-source_count: 10
+date_updated: 2026-12-03
+source_count: 11
 tags: [api, contrato, backend, arquitetura, desacoplamento]
 skill: tech-mentor-backend
 status: stub
@@ -45,6 +45,10 @@ O sentido de "API" como contrato entre dois sistemas via rede é o estágio mais
 
 Em [[wiki/sources/frontpush-api-e-protocolo-http-metodos-get-post-put-delete]], a API é acessada "por meio de regrinhas, por meio de documentos que têm uma padronização": a URL tem que estar "bem de acordo com a documentação daquela API". Isso é o contrato. A aula diz que ela "reflete o banco de dados"; o contrato deveria esconder o schema ([[wiki/concepts/api]]).
 
+## No JavaScript Ninja, semana 32 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]], "independente da linguagem de back-end [...] você consegue manter o mesmo front-end", desde que o back-end mantenha "esse modelo de sempre responder uma rota e sempre devolver um JSON". É o contrato (rotas, verbos, formato, status) que permite a troca.
+
 ## Key sources
 
 - [[wiki/sources/10-conceitos-fundamentais-backend]]
@@ -57,3 +61,4 @@ Em [[wiki/sources/frontpush-api-e-protocolo-http-metodos-get-post-put-delete]], 
 - [[wiki/sources/monolito-modular-transicao-mvp-empresa-madura]] — "contrato" como interface in-process entre módulos de um [[wiki/concepts/monolito-modular]] (analogia getters/setters), não HTTP — mesma ideia de expor input/output e esconder internals
 - [[wiki/sources/frontpush-api-e-protocolo-http-metodos-get-post-put-delete]]: FrontPUSH, JavaScript aula 13: documentação como regra de acesso
 - [[wiki/sources/frontpush-spa-metodos-tradicional-vs-spa-json-api-multiplos-clientes]]: FrontPUSH, React aula 04: o back-end "vai fornecer meio que uma documentação" dos endpoints
+- [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]]: JavaScript Ninja, semana 32, vídeo 06: users.push em memória, cadastro duplicado e desafio 32

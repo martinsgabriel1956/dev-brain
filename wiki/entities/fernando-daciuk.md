@@ -4,7 +4,7 @@ title: "Fernando Daciuk"
 aliases: ["Daciuk", "da2k"]
 date_created: 2026-11-24
 date_updated: 2026-12-03
-source_count: 97
+source_count: 103
 tags: [pessoa, instrutor, javascript, educacao]
 skill: lang-dynamic
 status: stub
@@ -232,6 +232,10 @@ Dois vídeos de [[wiki/concepts/module-pattern|module pattern]] ([[wiki/sources/
 
 [[wiki/sources/javascript-ninja-innerhtml]], [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]], [[wiki/sources/javascript-ninja-insertadjacenthtml]], [[wiki/sources/javascript-ninja-objeto-date-propriedades-e-metodos]], [[wiki/sources/javascript-ninja-objeto-math]]: abre o projeto final com correção individual ("pense sempre [...] nos outros devs"); HTML como string e XSS; os objetos `Date` e `Math`. Grava em 8/11/2015.
 
+## Semana 32
+
+[[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]], [[wiki/sources/javascript-ninja-api-rest-com-express]], [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]], [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]], [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]], [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]]: leva o Ajax ao servidor com Node e Express (rotas, `cors`, `req.params`, `body-parser`, cadastro em memória) e fecha os recursos do XHR (síncrono, `abort`, POST). Vende o REST pelo contrato: "independente da linguagem de back-end [...] você consegue manter o mesmo front-end".
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis com `var` e os tipos de dados
@@ -331,3 +335,9 @@ Dois vídeos de [[wiki/concepts/module-pattern|module pattern]] ([[wiki/sources/
 - [[wiki/sources/javascript-ninja-insertadjacenthtml]]: JavaScript Ninja, semana 31, vídeo 03: insertAdjacentHTML
 - [[wiki/sources/javascript-ninja-objeto-date-propriedades-e-metodos]]: JavaScript Ninja, semana 31, vídeo 05: objeto Date
 - [[wiki/sources/javascript-ninja-objeto-math]]: JavaScript Ninja, semana 31, vídeo 06: objeto Math
+- [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]]: JavaScript Ninja, semana 32, vídeo 01: revisão do XHR e introdução a API REST
+- [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express e app.get
+- [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]]: JavaScript Ninja, semana 32, vídeo 03: cors(), req.params e status 404
+- [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: JavaScript Ninja, semana 32, vídeo 04: XHR síncrono, abort e POST
+- [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]]: JavaScript Ninja, semana 32, vídeo 05: app.post, body-parser, some e filter
+- [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]]: JavaScript Ninja, semana 32, vídeo 06: cadastro em memória; desafio 32
