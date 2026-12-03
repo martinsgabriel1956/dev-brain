@@ -3,8 +3,8 @@ type: concept
 title: "Critérios de Bom Teste"
 aliases: ["determinístico conciso relevante", "o que faz um teste bom", "qualidade de testes"]
 date_created: 2026-07-10
-date_updated: 2026-09-04
-source_count: 6
+date_updated: 2026-12-03
+source_count: 8
 tags: [testes, qualidade, flaky, relevância, craftsmanship]
 skill: tech-mentor-testing
 status: stable
@@ -52,6 +52,10 @@ Na prática, relevância tende a importar mais que concisão — um teste leveme
 - [[testar-proprio-codigo]] — relevância implica testar além do happy path
 - [[gaming-de-testes-por-ia]] — um teste não-determinístico ou irrelevante é terreno fértil para a IA "resolver" o problema enfraquecendo o teste em vez do código
 
+## No JavaScript Ninja, semana 33 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]]: testes "limpos", "pequenos", que testem "uma única parte do teu código por vez" ("isso se chama testes unitários") e que verifiquem algo de verdade. Em [[wiki/sources/javascript-ninja-red-green-blue]], "quanto mais testes [...] melhor ela vai estar documentada"; a ingestão ressalva que teste duplicado custa sem documentar nada novo.
+
 ## Key Sources
 
 - [[wiki/sources/teste-unitario-integracao-e2e-opiniao]]
@@ -60,3 +64,5 @@ Na prática, relevância tende a importar mais que concisão — um teste leveme
 - [[wiki/sources/test-case-xunitpatterns]] — fonte primária isolada de "test case": sinônimo de test, mas também nomeia a Testcase Class (Test Suite Factory que agrupa Test Methods)
 - [[wiki/sources/test-fixture-xunitpatterns]] — fonte primária isolada de "test fixture"/"test context": em JUnit, mantido separado da Testcase Class que o produz
 - [[wiki/sources/test-context-xunitpatterns]] — fonte primária isolada de "test context": observa que a forma escolhida para construir o fixture (inline, factory, builder) tem "ramificações de longo alcance" sobre a escrita e manutenção dos testes — sem detalhar quais técnicas são preferíveis
+- [[wiki/sources/javascript-ninja-red-green-blue]]: JavaScript Ninja, semana 33, vídeo 03: baby steps (return 10), testes de erro com return new Error
+- [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]]: JavaScript Ninja, semana 33, vídeo 06: hooks do Mocha, done, Istanbul e os limites da cobertura

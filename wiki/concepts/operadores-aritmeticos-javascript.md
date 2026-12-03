@@ -3,8 +3,8 @@ type: concept
 title: "Operadores aritméticos em JavaScript"
 aliases: ["operadores aritméticos", "operador de resto", "módulo %", "operadores JavaScript", "coerção com +"]
 date_created: 2026-11-16
-date_updated: 2026-11-30
-source_count: 12
+date_updated: 2026-12-03
+source_count: 14
 tags: [javascript, operadores, aritmetica, coercao, number]
 skill: lang-dynamic
 status: stub
@@ -82,3 +82,5 @@ Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], a aula diz que
 - [[wiki/sources/javascript-ninja-saltos]]: JavaScript Ninja, semana 11, vídeo 02: i % 2 com continue para os ímpares
 - [[wiki/sources/javascript-ninja-arrays-foreach-every-some]]: JavaScript Ninja, semana 13, vídeo 03: % 2 === 0 dentro do some
 - [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: reduce × reduceRight com - e **
+- [[wiki/sources/javascript-ninja-red-green-blue]]: JavaScript Ninja, semana 33, vídeo 03: `sum('a', 'b')` concatena em `'ab'`, motivo do teste de tipo
+- [[wiki/sources/javascript-ninja-escrevendo-mais-testes]]: JavaScript Ninja, semana 33, vídeo 04: `isNaN('9')` é `false` por coerção; por isso `isNumber`

@@ -3,8 +3,8 @@ type: concept
 title: "Truthy e falsy em JavaScript"
 aliases: ["truthy", "falsy", "valores falsos", "ToBoolean", "coerção para booleano", "!!"]
 date_created: 2026-11-16
-date_updated: 2026-12-01
-source_count: 14
+date_updated: 2026-12-03
+source_count: 15
 tags: [javascript, booleano, coercao, condicionais, tipos]
 skill: lang-dynamic
 status: draft
@@ -89,6 +89,10 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], o r
 
 Em [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]], o nome do `prompt` "é um valor truthy" e cai no `if`; o Cancelar (`null`) cai no `else`. `[external]` O `confirm` não depende disso: devolve `true`/`false` de verdade.
 
+## O zero que vira erro (JavaScript Ninja, semana 33)
+
+Em [[wiki/sources/javascript-ninja-red-green-blue]], "se algum dos dois não for passado" vira `if (!num1 || !num2)`. Como `0` é falsy, `sum(0, 5)` devolve o erro (conferido na reconstrução; o código vem da legenda). Para "não passado": `=== undefined`.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-estruturas-condicionais-booleanos-comparadores-javascript]]: FrontPUSH, JavaScript aula 03: string vazia, 0, undefined e NaN como falsos
@@ -105,3 +109,4 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]], o nome do `pro
 - [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: indexOf > -1, porque 0 é falsy
 - [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]]: JavaScript Ninja, semana 20, vídeo 01: prompt devolve null ou "", ambos falsy
 - [[wiki/sources/javascript-ninja-js-no-browser-confirm-e-dom]]: JavaScript Ninja, semana 20, vídeo 02: resposta do prompt testada como truthy
+- [[wiki/sources/javascript-ninja-red-green-blue]]: JavaScript Ninja, semana 33, vídeo 03: baby steps (return 10), testes de erro com return new Error

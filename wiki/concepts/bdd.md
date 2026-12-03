@@ -3,8 +3,8 @@ type: concept
 title: "BDD — Behavior-Driven Development"
 aliases: ["behavior driven development", "gherkin", "cucumber", "specs executáveis"]
 date_created: 2026-04-22
-date_updated: 2026-09-29
-source_count: 6
+date_updated: 2026-12-03
+source_count: 8
 tags: [testes, bdd, gherkin, cucumber, especificação, living-docs]
 skill: tech-mentor-testing
 status: stable
@@ -91,6 +91,10 @@ Vale notar: BDD é frequentemente citado como boa prática por pessoas que admit
 
 [[wiki/sources/como-ser-otimo-programador-sem-usar-o-cerebro]] defende BDD como forma de usar o cérebro o mínimo possível com código de qualidade: pensar bem nas especificações exatas (incluindo [[wiki/concepts/edge-case|casos extremos]]), codificá-las primeiro e só então fazê-las passar. **Tensão de terminologia:** o "BDD" da fonte é mais próximo de *specify-first* que do ritual Gherkin com PO/QA descrito acima; a fonte também alerta que times podem rejeitar BDD/tickets "as a user, I want…" como dogmáticos ([[wiki/concepts/dogmatismo-em-metodologias]]).
 
+## "Formato BDD" no JavaScript Ninja, semana 33 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-escrevendo-os-primeiros-testes]] e [[wiki/sources/javascript-ninja-tdd-style-assert]], BDD "é basicamente o TDD [...] escrito de uma forma bonitinha", "uma evolução do TDD": `expect(sum(20, 30)).to.equal(50)` no lugar de `assert.equal(sum(20, 30), 50)`. É a nomenclatura do [[wiki/entities/chai|Chai]] ("BDD styles" para `expect`/`should`, "TDD assert style" para `assert`) e da interface `describe`/`it` do [[wiki/entities/mocha|Mocha]]: estilo de asserção, não a prática desta página. A origem histórica dá meia razão à aula: o BDD de Dan North começou trocando *test* por *should* `[external]`; o que o separou do TDD foi a especificação em linguagem de negócio, escrita com quem não é dev, que a aula não mostra.
+
 ## Key Sources
 
 - [[wiki/sources/bdd]]
@@ -99,3 +103,5 @@ Vale notar: BDD é frequentemente citado como boa prática por pessoas que admit
 - [[wiki/sources/3-pilares-testes-automatizados-produtividade]] — Given/When/Then usado como anotação pessoal de planejamento, fora do contexto formal de BDD
 - [[wiki/sources/uncle-bob-direito-de-nao-ler-codigo-agentes-ia]] — Gherkin como o item que pega "construir a coisa errada", e sua função de spec imutável equivalente ao Spec-Driven Development
 - [[wiki/sources/como-ser-otimo-programador-sem-usar-o-cerebro]] — BDD como especificar-antes, sem detalhar Gherkin
+- [[wiki/sources/javascript-ninja-escrevendo-os-primeiros-testes]]: JavaScript Ninja, semana 33, vídeo 02: Chai, --save-dev, primeiro ciclo red-green-refactor
+- [[wiki/sources/javascript-ninja-tdd-style-assert]]: JavaScript Ninja, semana 33, vídeo 05: assert.equal × strictEqual; "formato TDD" × "formato BDD"

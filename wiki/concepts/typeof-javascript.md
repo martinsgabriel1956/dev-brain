@@ -3,8 +3,8 @@ type: concept
 title: "Operador typeof em JavaScript"
 aliases: ["typeof", "operador typeof", "typeof null", "typeof operator", "checagem de tipo em tempo de execução", "type guard typeof"]
 date_created: 2026-11-27
-date_updated: 2026-12-02
-source_count: 7
+date_updated: 2026-12-03
+source_count: 8
 tags: [javascript, typeof, operador-unario, tipos-primitivos, validacao-de-argumentos]
 skill: lang-dynamic
 status: stub
@@ -76,6 +76,10 @@ Em [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]], 
 
 Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], o `typeof` é "somente para tipos primitivos [...] number, string, boolean"; array e objeto caem em `object`, e a aula usa [[wiki/concepts/object-prototype-tostring-javascript|Object.prototype.toString.call]]. `[external]` O `typeof` também separa `function`, `undefined`, `symbol` e `bigint`; e `Array.isArray` é o teste de array.
 
+## No JavaScript Ninja, semana 33, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-escrevendo-mais-testes]], o `sum` primeiro valida com `typeof num1 !== 'number'` e depois troca por `Object.prototype.toString.call`, porque `typeof new Number(9)` dá `'object'` ([[wiki/concepts/wrapper-objects-javascript]]). Precisão: no uso normal, `typeof x === 'number'` basta; nenhum dos dois rejeita `NaN` (`Number.isFinite` rejeita).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: tabela do typeof; typeof null; guarda em subtract
@@ -85,3 +89,4 @@ Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], o
 - [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]]: JavaScript Ninja, semana 22, vídeo 02: null como objeto por bug
 - [[wiki/sources/javascript-ninja-debug-parte-3]]: JavaScript Ninja, semana 23, vídeo 03: typeof no console da pausa para conferir que os valores são números
 - [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: typeof só para primitivos; toString.call para objetos
+- [[wiki/sources/javascript-ninja-escrevendo-mais-testes]]: JavaScript Ninja, semana 33, vídeo 04: isNumber com toString.call, refactor, testes como documentação

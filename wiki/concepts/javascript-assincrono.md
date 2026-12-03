@@ -4,7 +4,7 @@ title: "JavaScript assíncrono"
 aliases: ["JS assíncrono", "assincronia em JavaScript", "síncrono vs assíncrono", "código não bloqueante"]
 date_created: 2026-11-16
 date_updated: 2026-12-03
-source_count: 10
+source_count: 11
 tags: [javascript, assincrono, sincrono, event-loop, callback, promise, async-await, nao-bloqueante, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -78,3 +78,4 @@ Em [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]], o XHR com `fals
 - [[wiki/sources/javascript-ninja-debug-parte-4]]: JavaScript Ninja, semana 23, vídeo 04: for síncrono trava a página; console.time mede
 - [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network
 - [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: JavaScript Ninja, semana 32, vídeo 04: XHR síncrono, abort e POST com setRequestHeader
+- [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]]: JavaScript Ninja, semana 33, vídeo 06: teste assíncrono no Mocha com o callback `done`

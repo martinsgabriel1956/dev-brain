@@ -4,7 +4,7 @@ title: "Node.js"
 aliases: ["Node", "node"]
 date_created: 2026-11-12
 date_updated: 2026-12-03
-source_count: 25
+source_count: 26
 tags: [nodejs, javascript, runtime, v8, backend, tooling]
 skill: tech-mentor-frontend
 status: stub
@@ -93,6 +93,10 @@ Em [[wiki/sources/javascript-ninja-o-objeto-this]], o objeto global "no browser 
 
 Em [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]], Node para o servidor do curso: `node index.js` roda um arquivo, `node` abre o REPL, e o `nodemon` (opcional) reinicia a cada alteração. Em [[wiki/sources/javascript-ninja-api-rest-com-express]], "o Node não tem problema de criar variáveis globais, então a gente não precisa utilizar IIFE": no CommonJS cada arquivo tem escopo de módulo; sem `var` em modo não estrito ainda vaza para o global. `node --watch` (18.11+) faz o papel do nodemon.
 
+## No JavaScript Ninja, semana 33 (Fernando Daciuk)
+
+Os testes da semana rodam no Node, na linha de comando, com o [[wiki/entities/mocha|Mocha]]. Em [[wiki/sources/javascript-ninja-tdd-style-assert]], o módulo `assert` embutido (`equal`, `strictEqual`, `deepEqual`, `throws`), na doc das versões 4.4.x LTS e 5.x. Hoje o Node também tem runner próprio (`node:test`, com cobertura) e `node:assert/strict`.
+
 ## Key sources
 
 - [[wiki/sources/configurando-ambiente-vue-node-npm-vue-cli]]
@@ -120,3 +124,4 @@ Em [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]], Node 
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: global no Node × window no browser
 - [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]]: JavaScript Ninja, semana 32, vídeo 01: revisão do XHR e introdução a API REST
 - [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express, app.get e o primeiro erro de CORS
+- [[wiki/sources/javascript-ninja-tdd-style-assert]]: JavaScript Ninja, semana 33, vídeo 05: assert.equal × strictEqual; "formato TDD" × "formato BDD"

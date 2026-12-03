@@ -4,7 +4,7 @@ title: "TDD — Test-Driven Development"
 aliases: ["test driven development", "red green refactor", "desenvolvimento guiado por testes"]
 date_created: 2026-04-22
 date_updated: 2026-12-03
-source_count: 42
+source_count: 46
 tags: [testes, tdd, design, red-green-refactor, qualidade, dora, emergent-design]
 skill: tech-mentor-testing
 status: stable
@@ -203,6 +203,10 @@ A 19.4 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-so
 - [[wiki/sources/design-by-contract-video]] — DbC como técnica complementar de corretude, ao lado de testes ([[wiki/concepts/design-by-contract]])
 - [[wiki/sources/como-ser-otimo-programador-sem-usar-o-cerebro]] — crítica opinativa ao TDD em nível de método; classe como unidade
 
+## No JavaScript Ninja, semana 33 (Fernando Daciuk)
+
+O curso apresenta o TDD com o [[wiki/entities/mocha|Mocha]] e o [[wiki/entities/chai|Chai]] sobre uma função `sum`. Em [[wiki/sources/javascript-ninja-testes-introducao-ao-tdd]], a regra estrita: "nenhum tipo de código sem ele ter um teste por trás", e o módulo definido antes do primeiro teste. Em [[wiki/sources/javascript-ninja-escrevendo-os-primeiros-testes]], o primeiro ciclo: teste vermelho, `module.exports = function () {}` como *baby step*, e o refactor ("podemos chamar de Blue") sem funcionalidade nova. Em [[wiki/sources/javascript-ninja-red-green-blue]], `return 10` passa o teste de 1 e 9, e o teste de 2 e 3 força `num1 + num2`: são o *Fake It* e a *Triangulation* de [[wiki/entities/kent-beck|Kent Beck]] `[external]`, sem esses nomes. Em [[wiki/sources/javascript-ninja-escrevendo-mais-testes]], "o teste, ele deve refletir exatamente aquilo que o módulo faz". Duas ressalvas da ingestão: os erros são devolvidos (`return new Error`) em vez de lançados, e o "formato TDD" do vídeo 05 é o estilo `assert` do Chai, não a prática.
+
 ## Key sources (adição 2026-10-14)
 
 - [[wiki/sources/como-sair-do-ciclo-de-bugs-e-retrabalho-andre-casciotti]] — teste unitário como prova de correção e detector de mudança de entrada/saída em bugs, sem exigir cobertura total ([[wiki/concepts/provar-que-corrigiu]], [[wiki/concepts/analise-de-impacto-da-correcao]])
@@ -210,3 +214,7 @@ A 19.4 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-so
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-7-programacao-estruturada]]: testes como falsificação: mostram a presença de bugs, não a ausência
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-8-dubles-de-teste]]: dublês e verificação de estado × comportamento
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.4: TDD como tática pura em primeira mão; teste antes na correção de bug
+- [[wiki/sources/javascript-ninja-testes-introducao-ao-tdd]]: JavaScript Ninja, semana 33, vídeo 01: introdução ao TDD; Mocha, describe e it
+- [[wiki/sources/javascript-ninja-escrevendo-os-primeiros-testes]]: JavaScript Ninja, semana 33, vídeo 02: Chai, --save-dev, primeiro ciclo red-green-refactor
+- [[wiki/sources/javascript-ninja-red-green-blue]]: JavaScript Ninja, semana 33, vídeo 03: baby steps (return 10), testes de erro com return new Error
+- [[wiki/sources/javascript-ninja-escrevendo-mais-testes]]: JavaScript Ninja, semana 33, vídeo 04: isNumber com toString.call, refactor, testes como documentação

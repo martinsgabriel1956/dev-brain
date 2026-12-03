@@ -4,7 +4,7 @@ title: "Kent Beck"
 aliases: ["kent beck"]
 date_created: 2026-07-09
 date_updated: 2026-12-03
-source_count: 17
+source_count: 18
 tags: [autor, tdd, extreme-programming, design-incremental, junit, xunit, yagni]
 skill: tech-mentor-testing
 status: stub
@@ -76,6 +76,10 @@ A citação "invest in the design of the system every day" foi atribuída a Beck
 
 A 19.4 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] chama o TDD, que Beck sistematizou, de "programação tática pura e simples", e a 19.2 critica o conselho de XP de fazer o mínimo e refatorar depois ([[wiki/concepts/yagni]]). Beck não é citado pelo nome. A crítica não trata a etapa *refactor* do ciclo ([[wiki/concepts/tdd]]).
 
+## Fake It e Triangulation sem os nomes (JavaScript Ninja, semana 33)
+
+Em [[wiki/sources/javascript-ninja-escrevendo-os-primeiros-testes]] e [[wiki/sources/javascript-ninja-red-green-blue]], o *baby step* do curso (devolver `10` fixo, depois generalizar com um segundo exemplo) é o par *Fake It ('Til You Make It)* e *Triangulation* do *TDD by Example* `[external]`; a aula não cita Beck.
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -94,3 +98,4 @@ A 19.4 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-so
 - [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]: XP como primeira leitura do roadmap sênior+
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]] — citado na aula 1 do curso de Otávio Lemos como quem diz que acoplamento e coesão são "as métricas fundamentais da engenharia de software" (formulação não localizada; a ideia vem de Constantine via *Tidy First?*)
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.2 e 19.4: TDD e YAGNI criticados como táticos, sem citar Beck
+- [[wiki/sources/javascript-ninja-escrevendo-os-primeiros-testes]]: JavaScript Ninja, semana 33, vídeo 02: Chai, --save-dev, primeiro ciclo red-green-refactor

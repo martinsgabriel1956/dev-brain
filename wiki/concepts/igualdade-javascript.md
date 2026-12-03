@@ -3,8 +3,8 @@ type: concept
 title: "Igualdade em JavaScript (== x ===)"
 aliases: ["==", "===", "igualdade estrita", "igualdade abstrata", "comparação em JavaScript"]
 date_created: 2026-11-16
-date_updated: 2026-11-30
-source_count: 20
+date_updated: 2026-12-03
+source_count: 21
 tags: [javascript, tipos, coercao, lang-dynamic]
 skill: tech-mentor-frontend
 status: stub
@@ -98,6 +98,10 @@ Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]], `inde
 
 Em [[wiki/sources/javascript-ninja-o-objeto-this]], `new Object()` comparado com outro `new Object()` dá `false`, e `===` serve para mostrar que o `this` de `myFunction()` é o próprio `window` e o de `myObject.init()` é o próprio `myObject`: igualdade de objeto é identidade.
 
+## assert.equal × strictEqual (JavaScript Ninja, semana 33)
+
+Em [[wiki/sources/javascript-ninja-tdd-style-assert]], `assert.equal(sum(20, 30), '50')` passa porque usa `==`; `assert.strictEqual` usa `===` e falha. O Node marca `equal` como modo legado e recomenda `node:assert/strict` `[external]`.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-3-itens-de-coleta-modal-pagina-de-resultados-ecoleta]]: `==` e `!=` em findIndex/filter; "tanto faz" (impreciso)
@@ -120,3 +124,4 @@ Em [[wiki/sources/javascript-ninja-o-objeto-this]], `new Object()` comparado com
 - [[wiki/sources/javascript-ninja-object-create]]: JavaScript Ninja, semana 12, vídeo 02: objeto e o que herda dele não são iguais
 - [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: indexOf usa ===; NaN e includes
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: dois objetos novos nunca são iguais; myFunction() === window
+- [[wiki/sources/javascript-ninja-tdd-style-assert]]: JavaScript Ninja, semana 33, vídeo 05: assert.equal × strictEqual; "formato TDD" × "formato BDD"

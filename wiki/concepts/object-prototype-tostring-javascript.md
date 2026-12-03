@@ -4,7 +4,7 @@ title: "Object.prototype.toString.call: o tipo real de um valor"
 aliases: ["Object.prototype.toString.call", "toString.call", "[object Array]", "[object Arguments]", "Symbol.toStringTag", "isArray", "isFunction", "isObject", "checagem de tipo exata"]
 date_created: 2026-12-02
 date_updated: 2026-12-03
-source_count: 2
+source_count: 3
 tags: [javascript, tipos, typeof, object-prototype-tostring, call, type-checking, symbol-tostringtag, es5]
 skill: lang-dynamic
 status: stub
@@ -48,7 +48,12 @@ Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], �
 
 Em [[wiki/sources/javascript-ninja-innerhtml]], `Object.prototype.toString.call(div)` mostra que a div é um elemento HTML (`[object HTMLDivElement]`, verificado no Chrome 156) e que o retorno do `innerHTML` é string.
 
+## No JavaScript Ninja, semana 33, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-escrevendo-mais-testes]], `isNumber(arg)` é `Object.prototype.toString.call(arg) === '[object Number]'`, que aceita primitivo e `new Number`. Também aceita `NaN` e `Infinity` (conferido). O `to.be.an('error')` do [[wiki/entities/chai|Chai]] usa a mesma ideia para checar `[object Error]`.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: toString.call para o tipo real; funções is*
 - [[wiki/sources/javascript-ninja-innerhtml]]: JavaScript Ninja, semana 31, vídeo 01: tipo real de uma div e do innerHTML
+- [[wiki/sources/javascript-ninja-escrevendo-mais-testes]]: JavaScript Ninja, semana 33, vídeo 04: isNumber com toString.call, refactor, testes como documentação

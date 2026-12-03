@@ -3,8 +3,8 @@ type: concept
 title: "Wrapper Objects em JavaScript (autoboxing)"
 aliases: ["wrapper objects", "wrapper object", "objeto envoltório", "objetos wrapper", "autoboxing javascript", "new String", "new Number", "new Boolean", "primitive wrapper"]
 date_created: 2026-11-27
-date_updated: 2026-12-01
-source_count: 5
+date_updated: 2026-12-03
+source_count: 6
 tags: [javascript, wrapper-objects, autoboxing, tipos-primitivos, construtores, conversao-de-tipos]
 skill: lang-dynamic
 status: stub
@@ -74,6 +74,10 @@ Em [[wiki/sources/javascript-ninja-objeto-string]], o wrapper reaparece para exp
 
 Em [[wiki/sources/javascript-ninja-objeto-regexp]], o paralelo do construtor de regex é `new String('Fernando')`: "quando você cria com um construtor, você automaticamente cria um novo objeto", com o valor primitivo dentro. `[external]` Diferente de `String`, a regex não tem versão primitiva: literal e construtor dão o mesmo tipo de objeto.
 
+## No JavaScript Ninja, semana 33, vídeo 04 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-escrevendo-mais-testes]], o `new Number` volta como motivo para validar tipo com `toString.call`: "ele já não é mais um número puro, ele é um objeto", mas "vai poder ser utilizado como um número" (`sum(new Number(1), new Number(9))` dá 10, conferido). A ingestão registra que proteger esse caso é pouco útil: ninguém cria número com `new Number` em código real.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-wrapper-objects]]: JavaScript Ninja, semana 10, vídeo 01: wrapper como envoltório; new × sem new; valueOf
@@ -81,3 +85,4 @@ Em [[wiki/sources/javascript-ninja-objeto-regexp]], o paralelo do construtor de 
 - [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: new Object; construtores embutidos herdam de Object.prototype
 - [[wiki/sources/javascript-ninja-objeto-string]]: JavaScript Ninja, semana 16, vídeo 04: new String explica length e métodos no literal
 - [[wiki/sources/javascript-ninja-objeto-regexp]]: JavaScript Ninja, semana 19, vídeo 03: new String como paralelo do new RegExp
+- [[wiki/sources/javascript-ninja-escrevendo-mais-testes]]: JavaScript Ninja, semana 33, vídeo 04: isNumber com toString.call, refactor, testes como documentação

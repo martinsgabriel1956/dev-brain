@@ -4,7 +4,7 @@ title: "Refatoração"
 aliases: ["refactoring", "refatorar"]
 date_created: 2026-07-15
 date_updated: 2026-12-03
-source_count: 22
+source_count: 24
 tags: [refactoring, clean-code, craftsmanship, design-de-software, tech-debt]
 skill: tech-mentor-backend
 status: draft
@@ -168,9 +168,15 @@ A 19.3 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-so
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: 3.2, investimento reativo: consertar o problema de design em vez de remendar
 - [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — texto do cap. 16: estrutura "como se projetado com a mudança", "se não melhora, piora", exceções de prazo, fração do esforço para limpeza
 
+## No JavaScript Ninja, semana 33 (Fernando Daciuk)
+
+Como terceira fase do ciclo de [[wiki/concepts/tdd|TDD]]: em [[wiki/sources/javascript-ninja-escrevendo-os-primeiros-testes]], refatorar é reescrever "de forma a remover a duplicação, ou melhorar o teu código, mas [...] não escreve a funcionalidade nova", e "os testes têm que continuar passando". Em [[wiki/sources/javascript-ninja-escrevendo-mais-testes]], o refactor do `sum` extrai `isEmpty` e `isNumber` do `if`: "agora é o momento de você escrever código limpo".
+
 ## Key sources (adição 2026-10-07)
 
 - [[wiki/sources/como-trabalhar-com-projeto-caotico-sem-surtar-andre-casciotti]] — refatorar sustenta a melhoria contínua: entregar "mais ou menos" agora com segurança de melhorar depois ([[wiki/concepts/melhor-possivel-com-o-tempo-disponivel]])
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.7: origem do `designNotes`
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — 17.2: trocar convenção só com informação nova e atualização de todos os usos
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.3: testes unitários tornam a refatoração segura; compilador de byte-code do Tcl
+- [[wiki/sources/javascript-ninja-escrevendo-os-primeiros-testes]]: JavaScript Ninja, semana 33, vídeo 02: Chai, --save-dev, primeiro ciclo red-green-refactor
+- [[wiki/sources/javascript-ninja-escrevendo-mais-testes]]: JavaScript Ninja, semana 33, vídeo 04: isNumber com toString.call, refactor, testes como documentação
