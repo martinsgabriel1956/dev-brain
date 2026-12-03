@@ -3,8 +3,8 @@ type: concept
 title: "Gerenciamento de Memória (Linguagens de Programação)"
 aliases: ["memory management", "garbage collector", "GC", "ownership", "manual memory management"]
 date_created: 2026-07-09
-date_updated: 2026-12-01
-source_count: 9
+date_updated: 2026-12-03
+source_count: 10
 tags: [cs-fundamentals, lang-systems, linguagens-de-programacao, memoria, garbage-collector, rust, runtime, raii, cpp, baixo-nivel]
 skill: cs-fundamentals
 status: draft
@@ -57,6 +57,10 @@ Em [[wiki/sources/javascript-ninja-escopo-de-variaveis-e-funcoes]], o garbage co
 
 Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], "ele não deleta objetos". `[external]` `delete` só remove uma propriedade; o objeto é liberado pelo coletor quando nenhuma referência sobra, e `delete obj` numa variável nem chega a remover a referência ([[wiki/concepts/operador-delete-javascript]]).
 
+## Alocação dinâmica como operação cara (Ousterhout, cap. 20)
+
+A 20.1 de [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] põe a alocação dinâmica (`malloc`, `new`) na lista de [[wiki/concepts/operacoes-caras]]: alocação, liberação e coleta de lixo têm sobrecarga significativa. O exemplo: em C ou C++, guardar as structs dentro do array exige uma alocação grande, enquanto um array de ponteiros exige uma por struct. A classe `Buffer` do [[wiki/entities/ramcloud]] existe para cortar cópias e alocações dinâmicas, com uma pequena alocação embutida para *chunks* internos.
+
 ## Key sources
 
 - [[wiki/sources/como-criar-uma-linguagem-de-programacao]]
@@ -68,3 +72,4 @@ Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], "ele n
 - [[wiki/sources/cpu-profiling-nodejs-inspector-autocannon-erick-wendel]]: o CPU profile do V8 mostra quando o garbage collector rodou; cópia profunda por requisição como fonte de alocação
 - [[wiki/sources/javascript-ninja-escopo-de-variaveis-e-funcoes]]: JavaScript Ninja, semana 4, vídeo 03: GC como vantagem do escopo local
 - [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: JavaScript Ninja, semana 16, vídeo 03: delete não libera objetos
+- [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] — 20.1: alocação dinâmica na lista de operações caras; array de structs × de ponteiros

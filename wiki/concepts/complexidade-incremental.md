@@ -3,8 +3,8 @@ type: concept
 title: "Complexidade Incremental"
 aliases: ["complexity is incremental", "a complexidade é incremental", "tolerância zero à complexidade", "zero tolerance"]
 date_created: 2026-11-25
-date_updated: 2026-12-02
-source_count: 5
+date_updated: 2026-12-03
+source_count: 6
 tags: [complexidade, design, ousterhout, tech-debt, entropia]
 skill: tech-mentor-backend
 status: draft
@@ -45,6 +45,10 @@ A 15.1 de [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comen
 
 A 16.1 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] descreve a mesma dinâmica na manutenção: cada "menor alteração possível" introduz casos especiais, dependências ou outras formas de complexidade, o design fica "um pouco pior" e "os problemas se acumulam a cada passo na evolução do sistema". A introdução do capítulo explica por que isso pesa: o design de um sistema maduro vem mais dessas mudanças do que da concepção inicial.
 
+## Desempenho, um corte por vez (cap. 20)
+
+A 20.1 de [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] descreve a mesma dinâmica para desempenho: ignorar desempenho espalha ineficiências pequenas, e o sistema fica 5–10× mais lento numa "morte por mil cortes" que não se conserta com uma correção só. O capítulo também lembra que a complexidade é incremental ao avaliar otimizações: uma complexidade pequena e escondida pode valer, mas elas se somam. Ver [[wiki/concepts/operacoes-caras]].
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]]: seções 2.4 e 2.5
@@ -52,3 +56,4 @@ A 16.1 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codi
 - [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — introdução: a escolha de nomes como caso de complexidade incremental
 - [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — 15.1: adiar comentários como acúmulo incremental
 - [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — 16.1: cada alteração mínima acrescenta um pouco de complexidade
+- [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] — 20.1: "morte por mil cortes" e otimizações pequenas que se somam

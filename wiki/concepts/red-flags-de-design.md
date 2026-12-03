@@ -4,7 +4,7 @@ title: "Red Flags de Design"
 aliases: ["design red flags", "sinais de alerta de design", "code smell (ousterhout)"]
 date_created: 2026-07-10
 date_updated: 2026-12-03
-source_count: 15
+source_count: 16
 tags: [design, code-review, ousterhout, complexidade, qualidade]
 skill: tech-mentor-backend
 status: draft
@@ -110,6 +110,10 @@ Todo red flag e todo princípio de design tem exceções — levar qualquer idei
 
 [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] traz o quadro **Código Não Óbvio** (18.2): se significado e comportamento não se entendem numa leitura rápida, falta ao leitor informação importante. A tradução usa "Sinal de Alerta", com emojis 🚩 no título. Confirma a última linha da tabela acima (cap. 18). O resumo do livro completo não tem claim do cap. 18; esta linha era o único rastro dele na wiki. A introdução do capítulo repete o argumento desta página: é mais fácil ver o não óbvio no código dos outros, então quem decide é o review.
 
+## Cap. 20: o sinal de alerta no `Buffer` (2026-12-03)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] não traz quadro novo. A 20.4 aplica o sinal de camadas adjacentes com a mesma abstração (cap. 7) ao código original do `Buffer::alloc` do RAMCloud: três métodos de assinatura idêntica, um deles quase repasse. É o único sinal de alerta nomeado no capítulo, e ali ele aparece como problema de desempenho e de design ao mesmo tempo.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-introducao]]
@@ -127,3 +131,4 @@ Todo red flag e todo princípio de design tem exceções — levar qualquer idei
 - [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — texto do cap. 14: Vague Name e Hard to Pick Name
 - [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — texto do quadro Difícil de Descrever (15.3)
 - [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — texto do quadro Código Não Óbvio (18.2)
+- [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] — cap. 20: assinaturas idênticas em três camadas do `Buffer` (sem quadro novo)

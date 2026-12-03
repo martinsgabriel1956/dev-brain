@@ -4,7 +4,7 @@ title: "Módulo Profundo (Deep Module)"
 aliases: ["deep module", "shallow module", "módulo raso", "caixa cinza"]
 date_created: 2026-07-09
 date_updated: 2026-12-03
-source_count: 19
+source_count: 20
 tags: [arquitetura, complexidade, design, ousterhout, interface, encapsulamento]
 skill: tech-mentor-backend
 status: draft
@@ -126,6 +126,10 @@ A 15.3 de [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comen
 
 A 19.1 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] dá outra medida de profundidade: quanto mais implementações uma interface tem, mais profunda ela é, porque precisa capturar o essencial e deixar de fora o que difere. A 19.6 dá o contraexemplo: getters e setters são métodos rasos, de uma linha, que aumentam a interface sem dar funcionalidade ([[wiki/concepts/getters-e-setters]]).
 
+## Classes profundas são mais rápidas (cap. 20)
+
+A 20.1 de [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] dá um argumento de desempenho: classes profundas fazem mais trabalho por chamada; classes rasas criam mais travessias de camada, e cada uma custa. No `Buffer` do RAMCloud, três métodos rasos de assinatura idêntica viraram um, com 2× de ganho. O critério de complexidade da 20.1 é o da profundidade: complexidade a mais para ganhar velocidade só compensa se ficar escondida atrás da interface. **Nuance da wiki:** *inlining* de compilador e JIT apaga boa parte do custo de chamada; o argumento pesa em caminhos de nanossegundos, o de design vale sempre.
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -147,3 +151,4 @@ A 19.1 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-so
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.5: interface que precisa descrever implementação indica módulo raso
 - [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] — 15.3: comentário de interface como medida de profundidade; canário na mina de carvão
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.1 e 19.6: interface com várias implementações é mais profunda; getters e setters são rasos
+- [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] — 20.1 e 20.4: classes profundas fazem mais por chamada; o `Buffer` com três métodos rasos virou um

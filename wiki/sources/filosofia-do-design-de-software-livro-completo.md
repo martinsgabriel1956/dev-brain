@@ -168,3 +168,7 @@ Este resumo não tem claim do cap. 18; salta do 17 para o 19. O único rastro de
 ## Nota: texto do cap. 19 (2026-12-03)
 
 O claim do cap. 19 deste resumo confere com [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]]. O texto acrescenta o que o resumo não tinha: a herança de interface como alavanca e medida de profundidade, as classes auxiliares e a separação de estado como remédios para a herança de implementação (19.1), o caso do compilador de byte-code do Tcl (19.3) e a exceção do teste antes na correção de bug (19.4). "Bidirecionais" é palavra do resumo, não da 19.1. Ver [[wiki/concepts/incrementos-como-abstracoes]] e [[wiki/concepts/getters-e-setters]].
+
+## Nota: texto do cap. 20 (2026-12-03)
+
+O claim do cap. 20 deste resumo confere com [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]]: 6 condições e 3 métodos no caminho original, 1 teste com `availableAppendBytes`, 8,8 → 4,75 ns e 1.886 → 1.476 linhas. O texto acrescenta o que o resumo não tinha: a lista de operações caras e os microbenchmarks do RAMCloud (20.1), o *kernel bypass* como complexidade aceita com evidência, a regra de reverter mudanças sem ganho mensurável a menos que simplifiquem (20.2), o `totalLength` mantido de propósito e o segundo número (24 → 12 ns para criar, anexar e destruir um `Buffer`). Ver [[wiki/concepts/projetar-em-torno-do-caminho-critico]], [[wiki/concepts/operacoes-caras]], [[wiki/concepts/microbenchmark]] e [[wiki/entities/ramcloud]].

@@ -4,7 +4,7 @@ title: "Eliminar Casos Especiais"
 aliases: ["eliminate special cases", "elimine casos especiais", "casos especiais", "special cases", "caso normal trata o contorno"]
 date_created: 2026-11-26
 date_updated: 2026-12-03
-source_count: 4
+source_count: 5
 tags: [design, ousterhout, casos-especiais, simplicidade, especializacao]
 skill: tech-mentor-backend
 status: draft
@@ -43,9 +43,14 @@ A conclusão do cap. 10 ([[wiki/sources/filosofia-do-design-de-software-cap-10-d
 
 A 18.3 de [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] põe a eliminação de casos especiais, junto com a abstração, na primeira das três maneiras de dar ao leitor a informação de que ele precisa: reduzir a quantidade de informação necessária. É a melhor das três, antes de seguir convenções e de escrever nomes e comentários ([[wiki/concepts/codigo-obvio]]).
 
+## Fora do caminho crítico (cap. 20, texto)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] confirma o que o resumo do livro dizia. A 20.1: sem casos especiais no design, nenhum código precisa verificá-los, e o sistema roda mais rápido. A 20.3: no reprojeto por desempenho, um único `if` no início detecta todos os casos especiais; o caso normal segue sem mais testes e os especiais desviam para fora do caminho crítico. No `Buffer` do RAMCloud, a variável `availableAppendBytes` junta três casos especiais (sem espaço, último *chunk* externo, nenhum *chunk*) num teste só, e o caminho caiu de 6 condições para 1. Ver [[wiki/concepts/projetar-em-torno-do-caminho-critico]].
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]]: 6.8, a seleção vazia, em primeira mão
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]]: casos especiais no cap. 10 e fora do caminho crítico no cap. 20
 - [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — 10.10: casos especiais de qualquer tipo; o `substring` sem exceção como a seleção vazia aplicada a índices
 - [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — 18.3: eliminar casos especiais reduz a informação que o leitor precisa
+- [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] — 20.1 e 20.3: casos especiais custam desempenho; um único `if` no início do caminho crítico

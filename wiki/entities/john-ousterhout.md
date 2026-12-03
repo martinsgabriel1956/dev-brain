@@ -4,7 +4,7 @@ title: "John Ousterhout"
 aliases: ["ousterhout", "philosophy of software design"]
 date_created: 2026-07-09
 date_updated: 2026-12-03
-source_count: 24
+source_count: 25
 tags: [autor, complexidade, arquitetura, deep-modules, professor]
 skill: tech-mentor-backend
 status: draft
@@ -112,6 +112,10 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 
 [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]]: seis tendências pela régua da complexidade. Herança de interface é alavanca, herança de implementação acopla pai e filhas ([[wiki/concepts/heranca-vs-composicao]]); ágil e TDD tendem ao tático, porque o incremento deveria ser uma abstração ([[wiki/concepts/incrementos-como-abstracoes]]); testes unitários valem pela refatoração que permitem; padrões de projeto só quando cabem; getters e setters são métodos rasos ([[wiki/concepts/getters-e-setters]]). Relato próprio: a suíte de testes unitários do Tcl deixou passar um único bug no compilador de byte-code depois do alpha. `[external]` O compilador saiu no Tcl 8.0 (1997), de memória.
 
+## Cap. 20: projetando para desempenho (2026-12-03)
+
+[[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]]: design limpo e desempenho são compatíveis. O autor recusa otimizar tudo e ignorar desempenho ([[wiki/concepts/operacoes-caras]], [[wiki/concepts/microbenchmark]]), pede medição antes e depois e, sem correção fundamental, [[wiki/concepts/projetar-em-torno-do-caminho-critico|projeta em torno do caminho crítico]]. Os exemplos são do [[wiki/entities/ramcloud]]: o *kernel bypass* e a classe `Buffer`, 2× mais rápida e 20% menor depois do reprojeto.
+
 ## Key Sources
 
 - [[wiki/sources/fundamentos-de-software-importam-mais-que-nunca-na-era-da-ia]]
@@ -138,3 +142,4 @@ Na seção 1.1 (na versão completa em [[wiki/sources/filosofia-do-design-de-sof
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — cap. 17: consistência, convenções, script pre-commit, "Em Roma"
 - [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — cap. 18: código óbvio, espaço em branco, eventos, `Pair`, `RaftClient`, três maneiras de dar informação
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — cap. 19: herança, ágil, testes unitários, TDD, padrões de projeto, getters e setters
+- [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] — cap. 20: operações caras, medir antes e depois, caminho crítico, `Buffer` do RAMCloud
