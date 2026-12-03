@@ -4,7 +4,7 @@ title: "Poluição do escopo global (JavaScript)"
 aliases: ["poluição do escopo global", "global namespace pollution", "variável global implícita", "implicit global", "global leak", "globais acidentais"]
 date_created: 2026-11-24
 date_updated: 2026-12-03
-source_count: 13
+source_count: 14
 tags: [javascript, escopo, escopo-global, var, modo-estrito, memoria, boas-praticas]
 skill: lang-dynamic
 status: stub
@@ -80,6 +80,10 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], tud
 
 Em [[wiki/sources/javascript-ninja-module-pattern]], a promessa da semana 15 se cumpre: para dois arquivos conversarem, "eu preciso colocar tudo no escopo global [...]? Não. O ideal é que mantenha o escopo local [...] exportar [...] somente aquilo que a gente precisa". Um nome só, `window.DOM`, sai da IIFE da lib; no vídeo 02, `window.app` ([[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]). `[external]` É o namespace único da era ES5; ainda depende da ordem dos `<script>` e pode colidir, o que os módulos ES resolvem ([[wiki/concepts/module-pattern]]).
 
+## No JavaScript Ninja, semana 30, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]], um `counter` solto é alterado por outra função (vai a 50) e o `increment` segue dali: "eu não sei se vai ter uma ou outra função de alguma outra biblioteca [...] que pode talvez afetar essa variável global [...] por isso é ruim". O remédio é o contador dentro de uma IIFE.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-escopo-de-variaveis-e-funcoes]]: JavaScript Ninja, semana 4, vídeo 03: global como erro de design; variável sem var; conflito de nomes e memória
@@ -95,3 +99,4 @@ Em [[wiki/sources/javascript-ninja-module-pattern]], a promessa da semana 15 se 
 - [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]]: JavaScript Ninja, semana 20, vídeo 01: global entra na IIFE por parâmetro; globais sem o prefixo window
 - [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: exportar só window.DOM em vez de tudo no global
 - [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: window.app = app(): um global com só os métodos revelados
+- [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: JavaScript Ninja, semana 30, vídeo 01: counter global mexido por outra função

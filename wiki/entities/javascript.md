@@ -4,7 +4,7 @@ title: "JavaScript"
 aliases: ["JS", "Javascript"]
 date_created: 2026-11-16
 date_updated: 2026-12-03
-source_count: 114
+source_count: 115
 tags: [linguagem, javascript, ecmascript, frontend, backend, web]
 skill: lang-dynamic
 status: stub
@@ -285,6 +285,10 @@ Semana de [[wiki/concepts/ajax|Ajax]]: [[wiki/concepts/xmlhttprequest|XMLHttpReq
 
 Modularização da era ES5: [[wiki/concepts/module-pattern|module pattern]] com IIFE e `window` ([[wiki/sources/javascript-ninja-module-pattern]]) e [[wiki/concepts/revealing-module-pattern|revealing module pattern]] com [[wiki/concepts/closure-javascript|closure]] ([[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]).
 
+## No JavaScript Ninja, semana 30 (Fernando Daciuk)
+
+[[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: escopo léxico e closure (contador privado com IIFE); CSS pelo DOM com `style` e `classList`.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, módulo de JavaScript, aula 01: o que é JS e o que é ES6+
@@ -401,3 +405,4 @@ Modularização da era ES5: [[wiki/concepts/module-pattern|module pattern]] com 
 - [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw e try/catch
 - [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: module pattern
 - [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: revealing module pattern e closure
+- [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: JavaScript Ninja, semana 30, vídeo 01: closure e manipulação de CSS

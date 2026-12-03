@@ -3,8 +3,8 @@ type: concept
 title: "Atributos × propriedades no DOM (getAttribute, setAttribute, className)"
 aliases: ["getAttribute", "setAttribute", "hasAttribute", "hasAttributes", "removeAttribute", "className", "atributo HTML", "propriedade DOM", "attribute vs property", "reflexão de atributos", "defaultValue"]
 date_created: 2026-12-02
-date_updated: 2026-12-02
-source_count: 2
+date_updated: 2026-12-03
+source_count: 3
 tags: [javascript, dom, atributos, getattribute, setattribute, classname, getter, setter, es5]
 skill: lang-dynamic
 status: stub
@@ -47,7 +47,12 @@ O que sai de `getAttribute` (e de `dataset`) é string: `'1' + '2'` concatena. C
 
 Em [[wiki/sources/javascript-ninja-dom-atributos]]: atributos padrão como propriedades, `className` "porque a palavra-chave class é [...] reservado", getters e setters, `getAttribute('data-js')` "retorna sempre string", soma com `parseFloat` e `parseInt(_, 10)`, e `setAttribute` criando `data-js2`. Em [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]], `hasAttribute('class')` e `hasAttributes()`, com o prefixo `has` como convenção de nome de booleano.
 
+## No JavaScript Ninja, semana 30 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]], `div.setAttribute('style', 'width: 100px; ...')` é a alternativa a `div.style.width`: "vai aceitar essa string aqui como estilo". `[external]` O atributo `style` e a propriedade `style` são a mesma coisa vista de dois lados: setar o atributo substitui todas as declarações inline; a propriedade mexe numa só.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-dom-atributos]]: JavaScript Ninja, semana 26, vídeo 06: className, getAttribute, setAttribute, conversão de string
 - [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]]: JavaScript Ninja, semana 26, vídeo 03: hasAttribute e hasAttributes
+- [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: JavaScript Ninja, semana 30, vídeo 01: setAttribute('style') × element.style

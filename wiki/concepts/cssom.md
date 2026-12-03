@@ -3,8 +3,8 @@ type: concept
 title: "CSSOM — CSS Object Model"
 aliases: ["CSS Object Model"]
 date_created: 2026-07-28
-date_updated: 2026-11-16
-source_count: 3
+date_updated: 2026-12-03
+source_count: 4
 tags: [browser, cssom, css, rendering-pipeline, render-blocking]
 skill: tech-mentor-frontend
 status: draft
@@ -23,7 +23,12 @@ Cada regra do CSSOM começa por um [[wiki/concepts/seletores-css|seletor]]; a au
 
 Em [[wiki/sources/frontpush-dom-parte-1-arvore-de-elementos-queryselector]], o painel Elements mostra a árvore e os estilos juntos, e a aula conclui que o DOM inclui "as propriedades CSS". É o CSSOM, combinado com o DOM na render tree.
 
+## element.style (JavaScript Ninja, semana 30)
+
+Em [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]], `element.style` é a declaração inline exposta ao JavaScript: `div.style.width = '100px'`, nomes com hífen em camelCase (`backgroundColor`). Atribuir o `style` inteiro deu erro na época. `[external]` Hoje `style` tem `[PutForwards=cssText]` e aceita uma string. A aula chama de má prática, exceto `display: none`.
+
 ## Key sources
 - [[wiki/sources/pipeline-de-renderizacao-do-browser-url-ate-pixel]]
 - [[wiki/sources/seletores-e-pseudo-elements-css]] — tipos de seletor das regras CSS
 - [[wiki/sources/frontpush-dom-parte-1-arvore-de-elementos-queryselector]]: FrontPUSH, JavaScript aula 08: estilos atribuídos ao DOM
+- [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: JavaScript Ninja, semana 30, vídeo 01: element.style, camelCase, estilo inline

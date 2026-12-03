@@ -4,7 +4,7 @@ title: "Module pattern (JavaScript)"
 aliases: ["module pattern", "padrão módulo", "padrão de módulo", "module pattern JavaScript"]
 date_created: 2026-12-03
 date_updated: 2026-12-03
-source_count: 2
+source_count: 3
 tags: [javascript, module-pattern, design-patterns, iife, closure, escopo, encapsulamento, es5]
 skill: lang-dynamic
 status: stub
@@ -41,7 +41,12 @@ Em [[wiki/sources/javascript-ninja-module-pattern]], o caminho tem dois passos. 
 
 Em [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]], `app` passa a devolver `getMessage` e `replaceCEP`, e `window.app = app()` exporta direto o objeto. A aula dá nome ao mecanismo: `replaceCEP` chamado de fora lê o `$inputCEP` privado por closure ([[wiki/concepts/revealing-module-pattern]]).
 
+## No JavaScript Ninja, semana 30, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]], a aula para o module pattern para explicar closure, "para que a gente possa voltar a falar sobre o module pattern em breve". O contador privado com IIFE é o padrão em miniatura, com uma função no lugar do objeto.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: lib DOM em arquivo próprio, window.DOM, função app com init
 - [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: revealing module pattern, window.app = app(), closure
+- [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: JavaScript Ninja, semana 30, vídeo 01: closure como pré-requisito

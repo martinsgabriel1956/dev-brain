@@ -3,8 +3,8 @@ type: concept
 title: "classList (JavaScript)"
 aliases: ["classList", "classList.toggle", "classList.add", "classList.remove"]
 date_created: 2026-11-16
-date_updated: 2026-12-02
-source_count: 4
+date_updated: 2026-12-03
+source_count: 5
 tags: [javascript, dom, css, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -30,9 +30,14 @@ Em [[wiki/sources/frontpush-dom-parte-3-eventos-addeventlistener-target-keydown]
 
 Em [[wiki/sources/javascript-ninja-dom-atributos]], a troca de classe é por `className = 'ross'`, que apaga a classe `main`. `[external]` `classList.add`/`remove`/`toggle` mexem numa classe só; `main.classList` é um `DOMTokenList` (verificado).
 
+## No JavaScript Ninja, semana 30 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]], `classList` é a saída para não estilizar pelo `style`: as regras ficam em `.container`, `.blue` e `.red`, e o script usa `contains` ("vai retornar true"/"false"), `add`, `remove` e `toggle` no clique ("se a classe blue já existir no elemento, ele remove. Se não existir, ele coloca"). "Funciona como um array" (`[external]` é um `DOMTokenList`).
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-3-itens-de-coleta-modal-pagina-de-resultados-ecoleta]]: `toggle("selected")` nos itens; `add`/`remove("hide")` no modal
 - [[wiki/sources/frontpush-dom-parte-1-arvore-de-elementos-queryselector]]: FrontPUSH, JavaScript aula 08: DOMTokenList "like array"
 - [[wiki/sources/frontpush-dom-parte-3-eventos-addeventlistener-target-keydown]]: FrontPUSH, JavaScript aula 10: toggle no clique e no teclado
 - [[wiki/sources/javascript-ninja-dom-atributos]]: JavaScript Ninja, semana 26, vídeo 06: className substitui todas as classes
+- [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: JavaScript Ninja, semana 30, vídeo 01: contains, add, remove e toggle no clique
