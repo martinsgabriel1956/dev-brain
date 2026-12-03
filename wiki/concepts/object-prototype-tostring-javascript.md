@@ -3,8 +3,8 @@ type: concept
 title: "Object.prototype.toString.call: o tipo real de um valor"
 aliases: ["Object.prototype.toString.call", "toString.call", "[object Array]", "[object Arguments]", "Symbol.toStringTag", "isArray", "isFunction", "isObject", "checagem de tipo exata"]
 date_created: 2026-12-02
-date_updated: 2026-12-02
-source_count: 1
+date_updated: 2026-12-03
+source_count: 2
 tags: [javascript, tipos, typeof, object-prototype-tostring, call, type-checking, symbol-tostringtag, es5]
 skill: lang-dynamic
 status: stub
@@ -44,6 +44,11 @@ is('Array', [1, 2]); // true
 
 Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], é "a maneira mais segura de você pegar um tipo de objeto [em] JavaScript": `typeof` "somente para tipos primitivos", e para o resto `Object.prototype.toString.call`, que mostra `[object Array]`, `[object Function]` e `[object Arguments]`. A aula monta `isArray`, `isFunction`, `isObject` e `isNumber` com essa comparação. Era o padrão de bibliotecas da época, como o Underscore; o `Symbol.toStringTag` tirou a garantia, e `Array.isArray` cobre o caso mais usado.
 
+## No JavaScript Ninja, semana 31, vídeo 01 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-innerhtml]], `Object.prototype.toString.call(div)` mostra que a div é um elemento HTML (`[object HTMLDivElement]`, verificado no Chrome 156) e que o retorno do `innerHTML` é string.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: toString.call para o tipo real; funções is*
+- [[wiki/sources/javascript-ninja-innerhtml]]: JavaScript Ninja, semana 31, vídeo 01: tipo real de uma div e do innerHTML

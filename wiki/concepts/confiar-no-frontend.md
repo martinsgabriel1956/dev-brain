@@ -3,8 +3,8 @@ type: concept
 title: "Confiar no Frontend (Client-Side Trust Anti-Pattern)"
 aliases: ["confiar no frontend", "nunca confie no cliente", "client-side validation bypass", "trust boundary violation"]
 date_created: 2026-07-04
-date_updated: 2026-11-16
-source_count: 7
+date_updated: 2026-12-03
+source_count: 8
 tags: [appsec, trust-boundary, business-logic, client-side-security, owasp]
 skill: tech-mentor-security
 status: stable
@@ -57,6 +57,10 @@ Em [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]], o cadastro sai de 
 
 Credenciais do banco, SMTP e chave de hash ficam no back-end porque "tudo que está no frontend, o usuário tem acesso". A API do Proffy, porém, aceita qualquer `user_id` em `/connections` e não valida o cadastro. Ver [[wiki/sources/nlw-2-diego-fernandes-dia-2-api-rest-node-express-knex-proffy]].
 
+## No JavaScript Ninja, semana 31, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]]: "ainda que você trate, não somente no front-end [...] trate no back-end também"; "você nunca deve confiar no que o usuário vai entrar no seu site".
+
 ## Key Sources
 
 - [[wiki/sources/vulnerabilidades-comuns-seguranca-apps]]
@@ -66,3 +70,4 @@ Credenciais do banco, SMTP e chave de hash ficam no back-end porque "tudo que es
 - [[wiki/sources/nlw-2-dia-4-back-end-node-express-nunjucks-proffy]]: NLW #2, dia 4: o preço do sapato; cadastro sem validação
 - [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]]: NLW #2, dia 5: req.body direto na SQL
 - [[wiki/sources/nlw-2-diego-fernandes-dia-2-api-rest-node-express-knex-proffy]]: NLW #2, Diego, dia 2: o que fica no back-end
+- [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]]: JavaScript Ninja, semana 31, vídeo 02: tratar no back-end também

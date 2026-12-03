@@ -3,8 +3,8 @@ type: concept
 title: "Validação de Entrada"
 aliases: ["input validation", "validação de dados", "nunca confie no client"]
 date_created: 2026-07-09
-date_updated: 2026-12-02
-source_count: 19
+date_updated: 2026-12-03
+source_count: 20
 tags: [validacao, seguranca, backend, regra-de-negocio, arquitetura-em-camadas, celebrate, joi, schema-validation]
 skill: tech-mentor-backend
 status: stub
@@ -99,6 +99,10 @@ Em [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]], `match` serve 
 
 [[wiki/entities/matheus-leandro-ferreira]] põe ignorar tratamento de erros e exceções entre os erros do iniciante. O exemplo: o usuário digita letra onde era número e o sistema trava. A receita é validar tudo que o usuário informa, nunca confiar na entrada e pensar ao contrário ("o que pode dar errado?"), de entrada inválida a arquivo faltando no build.
 
+## No JavaScript Ninja, semana 31, vídeo 02 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]], "toda a entrada do usuário deve ser validado" e tratada também no back-end antes de ir para o [[wiki/concepts/innerhtml|innerHTML]]. Para HTML, o que resolve é não interpretar (`textContent`) ou sanitizar com allowlist; procurar "script" e "evento" é blocklist ([[wiki/concepts/xss]]).
+
 ## Key sources
 
 - [[wiki/sources/10-conceitos-fundamentais-backend]]
@@ -120,3 +124,4 @@ Em [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]], `match` serve 
 - [[wiki/sources/javascript-ninja-regex-repetidores]]: JavaScript Ninja, semana 18, vídeo 03: e-mail por regex
 - [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]]: JavaScript Ninja, semana 19, vídeo 02: match para checar entrada; split(/\D/) no CPF
 - [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: validar toda entrada; pensamento inverso
+- [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]]: JavaScript Ninja, semana 31, vídeo 02: tratar a entrada antes do innerHTML, no front e no back

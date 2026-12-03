@@ -4,7 +4,7 @@ title: "JavaScript"
 aliases: ["JS", "Javascript"]
 date_created: 2026-11-16
 date_updated: 2026-12-03
-source_count: 115
+source_count: 120
 tags: [linguagem, javascript, ecmascript, frontend, backend, web]
 skill: lang-dynamic
 status: stub
@@ -289,6 +289,10 @@ Modularização da era ES5: [[wiki/concepts/module-pattern|module pattern]] com 
 
 [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: escopo léxico e closure (contador privado com IIFE); CSS pelo DOM com `style` e `classList`.
 
+## No JavaScript Ninja, semana 31 (Fernando Daciuk)
+
+[[wiki/sources/javascript-ninja-innerhtml]], [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]], [[wiki/sources/javascript-ninja-insertadjacenthtml]]: HTML como string no DOM ([[wiki/concepts/innerhtml]], [[wiki/concepts/insertadjacenthtml]]) e XSS. [[wiki/sources/javascript-ninja-objeto-date-propriedades-e-metodos]] e [[wiki/sources/javascript-ninja-objeto-math]]: objetos nativos [[wiki/concepts/objeto-date-javascript|Date]] e [[wiki/concepts/objeto-math-javascript|Math]].
+
 ## Key sources
 
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, módulo de JavaScript, aula 01: o que é JS e o que é ES6+
@@ -406,3 +410,8 @@ Modularização da era ES5: [[wiki/concepts/module-pattern|module pattern]] com 
 - [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: module pattern
 - [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: revealing module pattern e closure
 - [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: JavaScript Ninja, semana 30, vídeo 01: closure e manipulação de CSS
+- [[wiki/sources/javascript-ninja-innerhtml]]: JavaScript Ninja, semana 31, vídeo 01: innerHTML
+- [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]]: JavaScript Ninja, semana 31, vídeo 02: innerHTML e XSS
+- [[wiki/sources/javascript-ninja-insertadjacenthtml]]: JavaScript Ninja, semana 31, vídeo 03: insertAdjacentHTML
+- [[wiki/sources/javascript-ninja-objeto-date-propriedades-e-metodos]]: JavaScript Ninja, semana 31, vídeo 05: objeto Date
+- [[wiki/sources/javascript-ninja-objeto-math]]: JavaScript Ninja, semana 31, vídeo 06: objeto Math

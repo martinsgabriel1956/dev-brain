@@ -3,8 +3,8 @@ type: concept
 title: "call e apply (JavaScript)"
 aliases: ["call", "apply", "Function.prototype.call", "Function.prototype.apply", "fn.call", "fn.apply", "thisArg", "métodos emprestados", "method borrowing"]
 date_created: 2026-12-02
-date_updated: 2026-12-02
-source_count: 5
+date_updated: 2026-12-03
+source_count: 6
 tags: [javascript, funcoes, call, apply, this, array-like]
 skill: lang-dynamic
 status: stub
@@ -45,6 +45,10 @@ Em [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]], 
 
 Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], dois usos de método emprestado: `Array.prototype.slice.call(divs)` e `Object.prototype.toString.call(x)`, "usar o call para passar quem é o this" ([[wiki/concepts/object-prototype-tostring-javascript]]).
 
+## No JavaScript Ninja, semana 31, vídeo 06 (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objeto-math]], o uso clássico do `apply`: `Math.max.apply(Math, numbers)`, porque o `apply` "aceita o array como segundo parâmetro". Desde o ES2015, `Math.max(...numbers)` ([[wiki/concepts/objeto-math-javascript]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]]: JavaScript Ninja, semana 22, vídeo 01: call invoca e define o this
@@ -52,3 +56,4 @@ Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], d
 - [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: JavaScript Ninja, semana 22, vídeo 04: métodos de Array.prototype emprestados com call/apply
 - [[wiki/sources/javascript-ninja-debug-parte-1]]: JavaScript Ninja, semana 23, vídeo 01: Array.prototype.reduce.call(arguments) como exemplo de debug
 - [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: slice.call e toString.call
+- [[wiki/sources/javascript-ninja-objeto-math]]: JavaScript Ninja, semana 31, vídeo 06: Math.max.apply com array
