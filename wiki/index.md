@@ -145,6 +145,14 @@ date_updated: 2026-12-03
 | [[wiki/sources/javascript-ninja-sourcemaps-e-uso-correto-do-ternario]] | Aula bônus, vídeo 04 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 16 min): [[wiki/concepts/source-map\|source map]] com `--source-map`, JSON lido pelo DevTools; `--screw-ie8`; ternário "não é `if`": atribuir, retornar ou passar como argumento. ECMA-426; `sourceMappingURL`; hidden source maps |
 | [[wiki/sources/javascript-ninja-diferencas-entre-console-log-e-return]] | Aula bônus, vídeo 05 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 9 min): função que só faz `console.log` devolve `undefined`; "funções devem sempre retornar valores"; console só para debugar. Logger estruturado no servidor; `no-console` |
 | [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]] | Aula bônus, vídeo 06 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 24 min): objetos por referência; [[wiki/concepts/garbage-collection-javascript\|garbage collector]] e memory leak pelo `window`; [[wiki/concepts/insercao-automatica-de-ponto-e-virgula\|ASI]]; JSCS, JSHint, ESLint, [[wiki/entities/standard-js\|Standard]]; espaço em branco; quatro livros; próximos passos; encerra o curso. Sete primitivos; armadilha do `return`; JSCS acabou |
+| [[wiki/sources/react-the-complete-guide-01-introducao]] | Módulo 01, aula 01 de [[wiki/entities/react-the-complete-guide\|React: The Complete Guide]] ([[wiki/entities/maximilian-schwarzmuller\|Maximilian Schwarzmüller]], versão React 16, traduzida do inglês): abertura; React no navegador "sem recarregar"; Redux, React Router e o projeto Burger Builder |
+| [[wiki/sources/react-the-complete-guide-02-o-que-e-react]] | Aula 02 + cartão de componentes (PDF): "biblioteca JavaScript para construir interfaces de usuário"; [[wiki/concepts/componentizacao\|componentes]] como "elementos HTML personalizados". Precisões: React também roda no servidor; componente não existe no DOM |
+| [[wiki/sources/react-the-complete-guide-03-apps-web-reais-com-react]] | Aula 03: reactjs.org e Udemy divididos em componentes reutilizados (List Item igual, conteúdo diferente) |
+| [[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-react]] | Aula 04, 15 min no [[wiki/entities/codepen\|CodePen]]: React + ReactDOM + [[wiki/entities/babel\|Babel]]; `Person` como função com P maiúsculo; JSX, `className`; [[wiki/concepts/props-react\|props]]; um `ReactDOM.render` só. Precisões: `ReactDOM.render` removido no React 19; não há "custom element tratado como bloco" |
+| [[wiki/sources/react-the-complete-guide-05-por-que-usar-react]] | Aula 05: estado da UI difícil com `querySelector`/jQuery ([[wiki/concepts/ui-declarativa\|argumento declarativo]]), comunidade, ecossistema. Precisão: "bem escrito, portanto rápido" não se sustenta |
+| [[wiki/sources/react-the-complete-guide-06-alternativas-ao-react]] | Aula 06: Angular e Vue (Backbone, Ember); jQuery não é alternativa porque o React "declara o que você vê" |
+| [[wiki/sources/react-the-complete-guide-07-spa-vs-mpa]] | Aula 07: [[wiki/concepts/single-page-application\|SPA]] (um HTML, um render, componente raiz) × [[wiki/concepts/multi-page-application\|MPA]] (widgets que não se conhecem, vários renders). Hoje: híbrido com SSR e islands |
+| [[wiki/sources/react-the-complete-guide-08-visao-geral-do-curso]] | Aula 08: roteiro (ES6 opcional, básico, debugging, estilo, ciclo de vida, HTTP, roteamento, formulários, Redux, auth, testes, deploy, bônus Next.js e Webpack) |
 | [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]] | Papinho Tech com [[wiki/entities/valdemar-neto\|Valdemar Neto]] ([[wiki/entities/tech-leads-club\|Tech Leads Club]]): liderança técnica é prática, não cargo; quem mais quer ser tech lead é o pleno, e sem referências nem tempo livre a [[wiki/concepts/promocao-prematura-a-tech-lead\|promoção prematura]] vira burnout; IE + controle de ego para formar os outros e virar staff ("impacto entre times"); [[wiki/concepts/disagree-and-commit\|disagree and commit]] por convicção; teste e maturidade de entrega antes de arquitetura; over engineering só contra métricas acordadas; decidir por escrito; IA não conserta fluxo nem cultura (meça antes); pós/MBA de 400h não protege; livros XP, Staff Engineer's Path, Projeto Fênix, DDIA |
 | [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]] | Vídeo de divulgação (canal não identificado): ChatGPT por gerações (GPT-3.5 a GPT-5.2), Gemini pelo ecossistema Google, Claude por segurança e texto longo, DeepSeek por raciocínio e eficiência, Llama como modelo base, [[wiki/entities/perplexity\|Perplexity]] como busca com citações, Grok pelo tempo real via X, Midjourney por imagem. Mistura [[wiki/concepts/modelo-vs-produto-de-ia\|modelo e produto]], chama Llama de "código aberto" e trata como exclusivo o que já é comum (multimodal, contexto longo) |
 | [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]] | [[wiki/entities/fabricio-veronez\|Fabrício Veronez]]: introdução ao [[wiki/concepts/opentelemetry\|OpenTelemetry]] — observabilidade em três pilares, instrumentação (expor) vs. telemetria (coletar e enviar), o problema de um SDK e um formato por backend, e a resposta: SDK único + OTLP + [[wiki/concepts/opentelemetry-collector\|Collector]]. Demo em Docker Compose: três apps Python A→B→C com erro e latência simulados → Collector → Prometheus, Loki, Jaeger e Grafana. Sem sampling, correlação nem config do Collector |
@@ -1263,6 +1271,12 @@ date_updated: 2026-12-03
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### React: The Complete Guide, módulo 01 (2026-12-04)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/multi-page-application]] | Uma página HTML por rota; React como widgets isolados; hoje islands architecture e frameworks híbridos |
 
 ### JavaScript Ninja, aula bônus, vídeos 01 a 06 (2026-12-04)
 
@@ -4861,6 +4875,14 @@ date_updated: 2026-12-03
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### React: The Complete Guide, módulo 01 (2026-12-04)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/maximilian-schwarzmuller]] | Instrutor de React, Angular e Vue na Udemy (Academind) |
+| [[wiki/entities/react-the-complete-guide]] | Curso de React 16 com o Burger Builder; roteiro e lista de aulas ingeridas |
+| [[wiki/entities/babel]] | Compilador de JS e JSX; padrão do React até Vite/SWC/Oxc |
 
 ### JavaScript Ninja, aula bônus (2026-12-04)
 

@@ -3,8 +3,8 @@ type: concept
 title: "Renderização SSR vs. CSR"
 aliases: ["server-side rendering", "client-side rendering", "SSR", "CSR", "SSR vs CSR"]
 date_created: 2026-09-14
-date_updated: 2026-11-30
-source_count: 13
+date_updated: 2026-12-04
+source_count: 15
 tags: [frontend, ssr, csr, nodejs, event-loop, performance, nextjs]
 skill: lang-dynamic
 status: stable
@@ -87,3 +87,12 @@ De novo a `div#root` vazia: o React "vai rodar sempre a partir do lado do client
 - [[wiki/sources/frontpush-spa-componentes-estrutura-app-js-componentizacao]]: FrontPUSH, React aula 05: produto 10 × produto 12: "computacionalmente [...] bem mais barato" mandar só a informação
 - [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: auth em CSR (cookie via browser) × SSR (repassar headers com `next/headers`)
 - [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]]: Suspense obrigatório para dado não cacheado (PPR)
+
+## No React: The Complete Guide (Maximilian Schwarzmüller)
+
+[[wiki/entities/maximilian-schwarzmuller|Maximilian Schwarzmüller]] (2017) define o React pelo cliente: apps React "não rodam no servidor, eles rodam no navegador" ([[wiki/sources/react-the-complete-guide-02-o-que-e-react]]), e a SPA como o modelo mais popular ([[wiki/sources/react-the-complete-guide-07-spa-vs-mpa]]). Desatualizado: SSR e Server Components são parte do React hoje.
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-02-o-que-e-react]]
+- [[wiki/sources/react-the-complete-guide-07-spa-vs-mpa]]

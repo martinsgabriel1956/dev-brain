@@ -3,8 +3,8 @@ type: entity
 title: "Next.js"
 aliases: ["Next", "Next.js", "NextJS", "next"]
 date_created: 2026-11-30
-date_updated: 2026-11-30
-source_count: 3
+date_updated: 2026-12-04
+source_count: 4
 tags: [react, framework, metaframework, vercel, ssr, rsc, app-router, cache]
 skill: tech-mentor-frontend
 status: stub
@@ -25,3 +25,11 @@ Metaframework de [[wiki/entities/react]] mantido pela [[wiki/entities/vercel]]. 
 - [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: App Router do Next 13, client component para `useChat`.
 - [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: SSR repassando headers com `next/headers`.
 - [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]]: Cache Components, `use cache`, `updateTag`, `use cache: private`.
+
+## No React: The Complete Guide (Maximilian Schwarzmüller)
+
+No roteiro de [[wiki/entities/maximilian-schwarzmuller|Maximilian Schwarzmüller]] (2017), módulo bônus: NextJS é "basicamente uma biblioteca construída sobre o React" que torna apps renderizados no servidor "moleza" ([[wiki/sources/react-the-complete-guide-08-visao-geral-do-curso]]). Hoje é framework e faz muito mais que SSR.
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-08-visao-geral-do-curso]]

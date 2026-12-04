@@ -3,8 +3,8 @@ type: concept
 title: "Props (React)"
 aliases: ["props", "propriedades", "propriedades de componente"]
 date_created: 2026-11-16
-date_updated: 2026-11-17
-source_count: 7
+date_updated: 2026-12-04
+source_count: 8
 tags: [react, componentes, typescript]
 skill: tech-mentor-frontend
 status: stub
@@ -48,3 +48,11 @@ Em [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-eco
 - [[wiki/sources/nlw-2-diego-fernandes-dia-4-mobile-react-native-expo-navegacao-proffy]]: NLW #2, Diego, dia 4: title e tabBarIcon
 - [[wiki/sources/nlw-2-diego-fernandes-dia-5-listagem-filtros-api-favoritos-mobile-proffy]]: NLW #2, Diego, dia 5: ReactNode como prop e booleano
 - [[wiki/sources/frontpush-spa-componentes-estrutura-app-js-componentizacao]]: FrontPUSH, React aula 05: botão que recebe destino e cor "como se ele fosse uma função"
+
+## No React: The Complete Guide (Maximilian Schwarzmüller)
+
+[[wiki/entities/maximilian-schwarzmuller|Maximilian Schwarzmüller]] ([[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-react]]): o React "automaticamente me dá um argumento" na função, e "props simplesmente contém todos os atributos que eu adiciono ao meu próprio componente". `<Person name="Max" age="28" />` e `{props.name}`; o mesmo componente com Manu, 29, mostra a reutilização. `age="28"` chega como string.
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-react]]

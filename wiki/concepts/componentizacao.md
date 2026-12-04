@@ -3,8 +3,8 @@ type: concept
 title: "Componentização"
 aliases: ["componentes", "component-based UI", "componente React"]
 date_created: 2026-11-16
-date_updated: 2026-11-17
-source_count: 11
+date_updated: 2026-12-04
+source_count: 14
 tags: [frontend, react, componentes, reuso, organizacao]
 skill: tech-mentor-frontend
 status: stub
@@ -55,3 +55,13 @@ Em [[wiki/sources/frontpush-import-e-partials-sass]], separar cores, tipografia,
 - [[wiki/sources/frontpush-conceitos-gerais-react-interface-dinamica-spa-virtual-dom-jsx]]: FrontPUSH, React aula 03: "seccionar a minha página" em componentes
 - [[wiki/sources/frontpush-spa-componentes-estrutura-app-js-componentizacao]]: FrontPUSH, React aula 05: App.js > header, sidebar, content, footer; organização, encapsulamento, aninhamento, reuso; performance é da reconciliação, não da divisão
 - [[wiki/sources/frontpush-jsx-webpack-babel-react-createelement-create-react-app]]: FrontPUSH, React aula 06: componentes "tripartidos" (HTML, CSS, JS) renderizados pelo JavaScript
+
+## No React: The Complete Guide (Maximilian Schwarzmüller)
+
+Para [[wiki/entities/maximilian-schwarzmuller|Maximilian Schwarzmüller]], "dá para dividir qualquer página web em componentes", que "podem ser pensados como elementos HTML personalizados"; o cartão do módulo mostra `<div>`, `<nav>`, `<ul>`, `<li>` virando Side-Drawer, List e List-Item ([[wiki/sources/react-the-complete-guide-02-o-que-e-react]]). Exemplos reais no reactjs.org e na Udemy ([[wiki/sources/react-the-complete-guide-03-apps-web-reais-com-react]]); o `Person` reutilizado com props na prática ([[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-react]]). Ressalva: componente React não existe no DOM, ao contrário de um Web Component.
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-02-o-que-e-react]]
+- [[wiki/sources/react-the-complete-guide-03-apps-web-reais-com-react]]
+- [[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-react]]

@@ -3,8 +3,8 @@ type: entity
 title: "React"
 aliases: ["ReactJS", "React.js"]
 date_created: 2026-04-22
-date_updated: 2026-11-30
-source_count: 32
+date_updated: 2026-12-04
+source_count: 40
 tags: [react, frontend, biblioteca, facebook, meta]
 skill: tech-mentor-frontend
 status: stable
@@ -128,3 +128,18 @@ Em [[wiki/sources/frontpush-hostgator-parte-3-upload-public-html-filezilla-domin
 - [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: `use client` para o useChat
 - [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: cliente do Better Auth em app Vite
 - [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]]: diretivas; Suspense boundary com Cache Components
+
+## No React: The Complete Guide (Maximilian Schwarzmüller)
+
+No curso de [[wiki/entities/maximilian-schwarzmuller|Maximilian Schwarzmüller]] ([[wiki/entities/react-the-complete-guide]], versão React 16): biblioteca JS "para construir interfaces de usuário" ([[wiki/sources/react-the-complete-guide-02-o-que-e-react]]); três motivos para usar, estado da UI, comunidade e ecossistema ([[wiki/sources/react-the-complete-guide-05-por-que-usar-react]]); primeiro app no CodePen com React + ReactDOM + [[wiki/entities/babel|Babel]], `Person` como função, props e um `ReactDOM.render` só ([[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-react]]). Datado: `ReactDOM.render` saiu no React 19 (`createRoot`), e o ciclo de vida de classes deu lugar a Hooks.
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-01-introducao]]
+- [[wiki/sources/react-the-complete-guide-02-o-que-e-react]]
+- [[wiki/sources/react-the-complete-guide-03-apps-web-reais-com-react]]
+- [[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-react]]
+- [[wiki/sources/react-the-complete-guide-05-por-que-usar-react]]
+- [[wiki/sources/react-the-complete-guide-06-alternativas-ao-react]]
+- [[wiki/sources/react-the-complete-guide-07-spa-vs-mpa]]
+- [[wiki/sources/react-the-complete-guide-08-visao-geral-do-curso]]

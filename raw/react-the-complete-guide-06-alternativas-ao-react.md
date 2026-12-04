@@ -1,0 +1,5 @@
+# Alternativas ao React
+
+Agora, não existe só o React; também existem alternativas. O React, claro, é o que vamos cobrir neste curso. Também existem o Angular e o Vue.js, assim como outros, como Backbone e Ember, mas Angular e Vue são as alternativas mais populares. Eu só posso recomendar mergulhar nesses dois para realmente escolher o seu favorito. Também tenho cursos sobre eles, se você tiver interesse. Os três são ótimos para criar aplicações web altamente escaláveis, com boa aparência e boa sensação para o usuário.
+
+Não tanto uma alternativa é o jQuery; onde ele você talvez ache que é, mas o jQuery trata realmente só de percorrer o DOM e selecionar elementos no DOM. Agora, como você viu no nosso exemplo, o React trata de só declarar o que você vê e focar na lógica, em vez de focar no "como". Portanto, React, Angular e Vue permitem criar aplicações mais poderosas, porque você pode focar na lógica e no seu modelo de negócio e não tanto no lado técnico de realmente alcançar um elemento que você quer mudar.

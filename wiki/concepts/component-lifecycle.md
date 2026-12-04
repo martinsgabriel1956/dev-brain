@@ -3,8 +3,8 @@ type: concept
 title: "Component Lifecycle (Ciclo de Vida de Componente)"
 aliases: ["ciclo de vida do componente", "mount update unmount", "lifecycle hooks"]
 date_created: 2026-08-03
-date_updated: 2026-08-03
-source_count: 1
+date_updated: 2026-12-04
+source_count: 2
 tags: [frontend, lifecycle, react, vue, angular, cleanup, memory-leak]
 skill: tech-mentor-frontend
 status: stable
@@ -31,3 +31,11 @@ O caso canônico é um componente que abre uma conexão externa ao montar (ex. W
 ## Key Sources
 
 - [[wiki/sources/10-conceitos-internos-frameworks-frontend]]
+
+## No React: The Complete Guide (Maximilian Schwarzmüller)
+
+No roteiro de [[wiki/entities/maximilian-schwarzmuller|Maximilian Schwarzmüller]] (2017), o módulo "componentes a fundo" ensina "qual ciclo de vida eles seguem" e "se o React deve verificar atualizações" (`shouldComponentUpdate`), na era dos componentes de classe ([[wiki/sources/react-the-complete-guide-08-visao-geral-do-curso]]). Com Hooks, isso virou `useEffect` e `React.memo`.
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-08-visao-geral-do-curso]]
