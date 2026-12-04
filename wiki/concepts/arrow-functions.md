@@ -4,7 +4,7 @@ title: "Arrow functions em JavaScript"
 aliases: ["arrow function", "função de seta", "=>", "fat arrow", "retorno implícito", "this léxico"]
 date_created: 2026-11-16
 date_updated: 2026-12-04
-source_count: 17
+source_count: 19
 tags: [javascript, funcoes, arrow-function, es6, this, react, vue]
 skill: lang-dynamic
 status: stub
@@ -106,3 +106,12 @@ Em [[wiki/sources/react-the-complete-guide-modulo-02-03-arrow-functions]]: sinta
 - [[wiki/sources/react-the-complete-guide-modulo-02-03-arrow-functions]]
 - [[wiki/sources/react-the-complete-guide-modulo-02-06-propriedades-e-metodos-de-classe]]
 - [[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+Componente funcional como `const person = () => {...}` ([[wiki/sources/react-the-complete-guide-modulo-03-08-criando-um-componente-funcional]]); `onClick={() => this.switchNameHandler('Maximilian!!')}`, em que o retorno implícito explica por que a chamada não roda no render ([[wiki/sources/react-the-complete-guide-modulo-03-18-passando-referencias-de-metodos]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-08-criando-um-componente-funcional]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-18-passando-referencias-de-metodos]]

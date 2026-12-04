@@ -4,7 +4,7 @@ title: "Linter"
 aliases: ["linters", "lint", "linting", "análise estática de estilo", "code style checker", "JSCS", "JSHint", "JSLint"]
 date_created: 2026-12-04
 date_updated: 2026-12-04
-source_count: 1
+source_count: 2
 tags: [javascript, linter, eslint, estilo-de-codigo, qualidade-de-codigo, tooling]
 skill: lang-dynamic
 status: stub
@@ -27,3 +27,11 @@ Em [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]], 
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]]: JavaScript Ninja, aula bônus, vídeo 06: JSCS, JSHint, ESLint, Standard e semistandard
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+Linting como recurso "não estritamente necessário, mas legal" de um fluxo de build: "uma ferramenta que te avisa se você está escrevendo código subótimo" ([[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]]). O aviso de mutação direta do state na aula 15 provavelmente vem do ESLint do CRA.
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]]

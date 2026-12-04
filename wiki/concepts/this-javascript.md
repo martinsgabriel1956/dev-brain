@@ -4,7 +4,7 @@ title: "this (JavaScript)"
 aliases: ["this", "palavra-chave this", "contexto de execução", "binding de this", "this binding", "valor de this"]
 date_created: 2026-11-30
 date_updated: 2026-12-04
-source_count: 11
+source_count: 13
 tags: [javascript, this, funcoes, metodos, objetos, modo-estrito]
 skill: lang-dynamic
 status: stub
@@ -77,3 +77,12 @@ Em [[wiki/sources/react-the-complete-guide-modulo-02-03-arrow-functions]], `this
 
 - [[wiki/sources/react-the-complete-guide-modulo-02-03-arrow-functions]]
 - [[wiki/sources/react-the-complete-guide-modulo-02-06-propriedades-e-metodos-de-classe]]
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+`onClick={this.switchNameHandler}` só funciona porque o handler é campo-arrow; com método comum, o `this` se perde quando o React chama a função solta ([[wiki/sources/react-the-complete-guide-modulo-03-14-tratando-eventos]]). `bind(this, 'Max!')` fixa o `this` e pré-preenche argumentos ([[wiki/sources/react-the-complete-guide-modulo-03-18-passando-referencias-de-metodos]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-14-tratando-eventos]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-18-passando-referencias-de-metodos]]

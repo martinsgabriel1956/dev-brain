@@ -4,7 +4,7 @@ title: "Transpilador (Sass, Less, CoffeeScript, Babel)"
 aliases: ['transpiler', 'pré-processador']
 date_created: 2026-10-14
 date_updated: 2026-12-04
-source_count: 11
+source_count: 13
 tags: [transpilador, build, javascript, css, historia]
 skill: tech-mentor-frontend
 status: draft
@@ -56,3 +56,12 @@ Na aula 06 ([[wiki/sources/react-the-complete-guide-modulo-02-06-propriedades-e-
 
 - [[wiki/sources/react-the-complete-guide-modulo-02-06-propriedades-e-metodos-de-classe]]
 - [[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+Compilar ES6+ e JSX para rodar em mais navegadores é uma das razões do fluxo de build ([[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]]); o alvo do JSX é `React.createElement` ([[wiki/sources/react-the-complete-guide-modulo-03-06-entendendo-jsx]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-06-entendendo-jsx]]

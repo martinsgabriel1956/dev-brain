@@ -4,7 +4,7 @@ title: "Chrome DevTools"
 aliases: ["DevTools", "Inspecionar", "console do Chrome", "editor de cubic-bezier do Chrome"]
 date_created: 2026-11-20
 date_updated: 2026-12-04
-source_count: 13
+source_count: 14
 tags: [ferramenta, chrome, devtools, css, debug, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -62,3 +62,11 @@ Em [[wiki/sources/rocketseat-acessibilidade-03-funcionalidades-da-web-acessivel]
 - [[wiki/sources/javascript-ninja-uglifyjs-parte-2]]: JavaScript Ninja, aula bônus, vídeo 03: pretty print de código minificado
 - [[wiki/sources/javascript-ninja-sourcemaps-e-uso-correto-do-ternario]]: JavaScript Ninja, aula bônus, vídeo 04: source map detectado
 - [[wiki/sources/rocketseat-acessibilidade-03-funcionalidades-da-web-acessivel]]: Rocketseat, acessibilidade aula 03: contraste no seletor de cor, atributos ARIA
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+Inspecionar o DOM revela que `createElement('div', null, 'h1', '...')` gera dois nós de texto, não um `h1`; mais tarde, as tags `<style>` injetadas pelo webpack ([[wiki/sources/react-the-complete-guide-modulo-03-06-entendendo-jsx]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-06-entendendo-jsx]]

@@ -3,8 +3,8 @@ type: concept
 title: "Código Espaguete"
 aliases: ["code espaguete", "codigo espaguete", "spaghetti code", "codigo sopa"]
 date_created: 2026-08-10
-date_updated: 2026-12-02
-source_count: 5
+date_updated: 2026-12-04
+source_count: 6
 tags: [code-espaguete, acoplamento, legado, arquitetura, backend, anti-patterns, fluxo-de-controle]
 skill: tech-mentor-backend
 status: draft
@@ -40,3 +40,11 @@ A 3.4 de *A Philosophy of Software Design* usa o código espaguete contra a idei
 - [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]] — contexto histórico: a crítica ao `goto` dentro da [[wiki/concepts/programacao-procedural|programação estruturada]]
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: 3.4, código espaguete como estado quase irreversível
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-7-programacao-estruturada]]: o goto visto pela provabilidade, não só pela legibilidade; programa "macarrônico"
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+Em frontend: "se todo componente no seu app gerencia seu próprio state, você rapidamente acaba com código espaguete, em que todo mundo está fazendo tudo" ([[wiki/sources/react-the-complete-guide-modulo-03-17-componentes-stateless-vs-stateful]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-17-componentes-stateless-vs-stateful]]

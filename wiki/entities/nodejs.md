@@ -3,8 +3,8 @@ type: entity
 title: "Node.js"
 aliases: ["Node", "node"]
 date_created: 2026-11-12
-date_updated: 2026-12-03
-source_count: 26
+date_updated: 2026-12-04
+source_count: 27
 tags: [nodejs, javascript, runtime, v8, backend, tooling]
 skill: tech-mentor-frontend
 status: stub
@@ -125,3 +125,11 @@ Os testes da semana rodam no Node, na linha de comando, com o [[wiki/entities/mo
 - [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]]: JavaScript Ninja, semana 32, vídeo 01: revisão do XHR e introdução a API REST
 - [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express, app.get e o primeiro erro de CORS
 - [[wiki/sources/javascript-ninja-tdd-style-assert]]: JavaScript Ninja, semana 33, vídeo 05: assert.equal × strictEqual; "formato TDD" × "formato BDD"
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+Instalado só para ter o [[wiki/entities/npm]] e o servidor de desenvolvimento: "você não precisa saber Node.js" (versões 8.5/6.11 na gravação) ([[wiki/sources/react-the-complete-guide-modulo-03-03-usando-create-react-app]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-03-usando-create-react-app]]

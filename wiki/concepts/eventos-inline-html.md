@@ -3,8 +3,8 @@ type: concept
 title: "Eventos inline (atributo onclick, propriedade on-evento e javascript: no href)"
 aliases: ["onclick", "evento inline", "eventos inline", "script inline", "inline event handler", "event handler property", "element.onclick", "atributo onclick"]
 date_created: 2026-12-02
-date_updated: 2026-12-03
-source_count: 3
+date_updated: 2026-12-04
+source_count: 4
 tags: [javascript, html, dom, eventos, onclick, inline, csp, separacao-de-responsabilidades]
 skill: lang-dynamic
 status: stub
@@ -51,3 +51,11 @@ Em [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]], o atribut
 - [[wiki/sources/javascript-ninja-scripts-e-eventos-inline]]: JavaScript Ninja, semana 25, vídeo 01: javascript: no href e onclick inline
 - [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: JavaScript Ninja, semana 25, vídeo 03: a propriedade onclick sobrescreve
 - [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]]: JavaScript Ninja, semana 31, vídeo 02: onerror inline como vetor de XSS
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+No HTML é `onclick`; no JSX, `onClick` com C maiúsculo, recebendo uma referência de função, não uma string ([[wiki/sources/react-the-complete-guide-modulo-03-14-tratando-eventos]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-14-tratando-eventos]]

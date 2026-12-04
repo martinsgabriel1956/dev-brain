@@ -4,7 +4,7 @@ title: "useState"
 aliases: ["use state", "estado local React"]
 date_created: 2026-04-22
 date_updated: 2026-12-04
-source_count: 7
+source_count: 9
 tags: [react, hooks, estado, useState]
 skill: tech-mentor-frontend
 status: stable
@@ -85,3 +85,12 @@ A aula 08 do módulo 02 ([[wiki/sources/react-the-complete-guide-modulo-02-08-de
 ### Key sources (adição 2026-12-04)
 
 - [[wiki/sources/react-the-complete-guide-modulo-02-08-desestruturacao]]
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+Na aula 13, state "só em classes" (datado) ([[wiki/sources/react-the-complete-guide-modulo-03-13-entendendo-e-usando-state]]). Na aula 16, Max converte o `App`: `useState` devolve sempre dois elementos; o setter **substitui** em vez de mesclar (o `otherState` some), e a saída elegante é um `useState` por fatia ([[wiki/sources/react-the-complete-guide-modulo-03-16-hook-usestate]]). Comparação com a mescla do [[wiki/concepts/setstate]].
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-13-entendendo-e-usando-state]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-16-hook-usestate]]

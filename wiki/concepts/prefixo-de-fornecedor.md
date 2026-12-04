@@ -3,8 +3,8 @@ type: concept
 title: "Prefixo de fornecedor (vendor prefix)"
 aliases: ["vendor prefix", "prefixos CSS", "-webkit-", "-moz-", "-ms-", "-o-", "Autoprefixer"]
 date_created: 2026-11-16
-date_updated: 2026-11-21
-source_count: 5
+date_updated: 2026-12-04
+source_count: 7
 tags: [css, compatibilidade, navegador, vendor-prefix, autoprefixer, postcss]
 skill: tech-mentor-frontend
 status: stub
@@ -47,3 +47,12 @@ Em [[wiki/sources/frontpush-como-usar-svg-img-background-object-inline]]: o WebK
 - [[wiki/sources/frontpush-mixin-e-content-sass]]: mixin para prefixos (prática antiga)
 - [[wiki/sources/frontpush-propriedade-transform-parte-1-translate-scale-rotate-skew-matrix-perspectiva]]: FrontPUSH, mini curso de CSS Animations, básico CSS aula 01: "o Sass adiciona o WebKit"; prefixo de transform já desnecessário
 - [[wiki/sources/frontpush-como-usar-svg-img-background-object-inline]]: FrontPUSH, mini curso de CSS Animations, propriedades SVG aula 02: prefixo como "mais performático" (impreciso)
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+Autoprefixação como ganho de produtividade do build ([[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]]); visível nas tags `<style>` injetadas pelo webpack ([[wiki/sources/react-the-complete-guide-modulo-03-20-estilizando-com-folhas-de-estilo]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-20-estilizando-com-folhas-de-estilo]]

@@ -3,8 +3,8 @@ type: concept
 title: "Componente controlado (input controlado)"
 aliases: ["controlled component", "input controlado", "formulário controlado", "uncontrolled"]
 date_created: 2026-11-16
-date_updated: 2026-11-16
-source_count: 4
+date_updated: 2026-12-04
+source_count: 6
 tags: [react, formularios, estado]
 skill: tech-mentor-frontend
 status: stub
@@ -39,3 +39,12 @@ No RN, `value` + `onChangeText={text => setX(text)}`, que "vai receber diretamen
 - [[wiki/sources/nlw-1-diego-fernandes-dia-4-mobile-react-native-expo-ecoleta]]: TextInput controlado no RN
 - [[wiki/sources/nlw-2-diego-fernandes-dia-3-formulario-estado-axios-proffy]]: NLW #2, Diego, dia 3: cadastro de aula todo controlado
 - [[wiki/sources/nlw-2-diego-fernandes-dia-5-listagem-filtros-api-favoritos-mobile-proffy]]: NLW #2, Diego, dia 5: onChangeText no RN
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+Max chama de "two-way binding" ([[wiki/concepts/two-way-binding]]): `value={props.name}` + `onChange`. O aviso de `value` sem `onChange` não é "alarme falso", vem dos inputs sem handler ([[wiki/sources/react-the-complete-guide-modulo-03-19-adicionando-two-way-binding]]). Na solução do exercício, `value` e `onChange` juntos, sem aviso ([[wiki/sources/react-the-complete-guide-modulo-03-22-solucao-do-exercicio]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-19-adicionando-two-way-binding]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-22-solucao-do-exercicio]]

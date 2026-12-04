@@ -4,7 +4,7 @@ title: "Maximilian Schwarzmüller"
 aliases: ["Max", "Maximilian", "Academind", "Max Schwarzmüller"]
 date_created: 2026-12-04
 date_updated: 2026-12-04
-source_count: 19
+source_count: 41
 tags: [instrutor, react, frontend, udemy, academind, pessoa]
 skill: tech-mentor-frontend
 status: stub
@@ -37,3 +37,32 @@ Autor de [[wiki/entities/react-the-complete-guide]], cuja versão antiga (React 
 - [[wiki/sources/react-the-complete-guide-modulo-02-09-tipos-primitivos-e-de-referencia]]
 - [[wiki/sources/react-the-complete-guide-modulo-02-10-funcoes-de-array]]
 - [[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+Módulo 03 (sintaxe básica): 22 aulas, de `create-react-app` a state, eventos, two-way binding e estilo; ensina classes como padrão e apresenta `useState` numa aula regravada para o React 16.8, apostando (errado) que Hooks talvez não vingassem ([[wiki/sources/react-the-complete-guide-modulo-03-16-hook-usestate]]). Lista completa em [[wiki/entities/react-the-complete-guide]].
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-01-introducao]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-03-usando-create-react-app]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-04-entendendo-a-estrutura-de-pastas]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-05-entendendo-o-basico-de-componentes]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-06-entendendo-jsx]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-07-restricoes-do-jsx]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-08-criando-um-componente-funcional]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-09-trabalhando-com-componentes]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-10-exibindo-conteudo-dinamico]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-11-trabalhando-com-props]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-12-entendendo-a-propriedade-children]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-13-entendendo-e-usando-state]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-14-tratando-eventos]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-15-manipulando-o-state]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-16-hook-usestate]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-17-componentes-stateless-vs-stateful]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-18-passando-referencias-de-metodos]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-19-adicionando-two-way-binding]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-20-estilizando-com-folhas-de-estilo]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-21-entendendo-estilos-inline]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-22-solucao-do-exercicio]]

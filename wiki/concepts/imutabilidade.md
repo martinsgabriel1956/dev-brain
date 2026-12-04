@@ -4,7 +4,7 @@ title: "Imutabilidade"
 aliases: ["immutability", "dados imutáveis", "readonly"]
 date_created: 2026-04-25
 date_updated: 2026-12-04
-source_count: 25
+source_count: 26
 tags: [imutabilidade, software-design, estado, clean-code, programacao-funcional, datomic, event-sourcing, strings, encoding]
 skill: tech-mentor-backend
 status: stable
@@ -177,3 +177,11 @@ Em [[wiki/sources/react-the-complete-guide-modulo-02-09-tipos-primitivos-e-de-re
 
 - [[wiki/sources/react-the-complete-guide-modulo-02-09-tipos-primitivos-e-de-referencia]]
 - [[wiki/sources/react-the-complete-guide-modulo-02-07-operadores-spread-e-rest]]
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+`this.state.persons[0].name = 'Maximilian'` não atualiza a tela; usa-se `setState` com um array novo ([[wiki/sources/react-the-complete-guide-modulo-03-15-manipulando-o-state]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-15-manipulando-o-state]]

@@ -4,7 +4,7 @@ title: "CodePen"
 aliases: ["codepen.io", "Pen"]
 date_created: 2026-11-16
 date_updated: 2026-12-04
-source_count: 3
+source_count: 4
 tags: [ferramenta, editor-online, javascript, html, css]
 skill: tech-mentor-frontend
 status: stub
@@ -32,3 +32,11 @@ Em [[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-r
 ### Key sources (adição 2026-12-04)
 
 - [[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-react]]
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+"Mais playground do que ambiente de trabalho real"; o dropdown Babel do CodePen já fazia, escondido, a compilação que o build local faz ([[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]]
