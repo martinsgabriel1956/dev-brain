@@ -3,8 +3,8 @@ type: entity
 title: "W3C (World Wide Web Consortium)"
 aliases: ["World Wide Web Consortium"]
 date_created: 2026-08-04
-date_updated: 2026-12-02
-source_count: 14
+date_updated: 2026-12-04
+source_count: 17
 tags: [padronizacao, web, xml, soap, css]
 skill: tech-mentor-backend
 status: stub
@@ -29,9 +29,16 @@ Na aula de box model do [[wiki/entities/frontpush|FrontPUSH]], [[wiki/entities/n
 
 Em [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]], a W3C é "o órgão que padroniza a especificação da API do DOM", e `children` "não faz parte" dela. `[external]` `children` entrou no DOM4; o DOM hoje é o living standard do WHATWG, e pelo acordo de 2019 a W3C publica snapshots dele.
 
+## WAI, a casa da WCAG (Rocketseat, módulo de acessibilidade)
+
+A [[wiki/concepts/wcag]] é feita pela [[wiki/entities/web-accessibility-initiative|WAI]], uma iniciativa do W3C criada em 1997 ([[wiki/sources/rocketseat-acessibilidade-02-guidelines-de-acessibilidade]]). Na aula 03, o próprio site da WAI serve de exemplo, com a logo SVG rotulada só "W3C" ([[wiki/sources/rocketseat-acessibilidade-03-funcionalidades-da-web-acessivel]]).
+
 ## Key Sources
 
 - [[wiki/sources/tecnologias-hype-passado-soap-xml-esb-jquery-cobol]]
+- [[wiki/sources/rocketseat-acessibilidade-01-anexo-documento-acessibilidade]]: Rocketseat, documento do Notion: links da WCAG 2.1 no w3.org
+- [[wiki/sources/rocketseat-acessibilidade-02-guidelines-de-acessibilidade]]: Rocketseat, aula 02: WAI criada pelo W3C
+- [[wiki/sources/rocketseat-acessibilidade-03-funcionalidades-da-web-acessivel]]: Rocketseat, aula 03: site da WAI inspecionado
 
 ## Material de apoio do módulo Básico CSS (FrontPUSH)
 

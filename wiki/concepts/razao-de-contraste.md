@@ -3,8 +3,8 @@ type: concept
 title: "Razão de contraste"
 aliases: ["contrast ratio", "razão de contraste WCAG", "contraste WCAG", "nota de contraste"]
 date_created: 2026-11-15
-date_updated: 2026-11-23
-source_count: 3
+date_updated: 2026-12-04
+source_count: 5
 tags: [ui, acessibilidade, wcag, contraste, cor, tipografia]
 skill: ux-ui-mentor
 status: stub
@@ -44,8 +44,14 @@ Em [[wiki/sources/frontpush-google-pagespeed-core-web-vitals-acessibilidade-meta
 
 Na [[wiki/sources/frontpush-mentoria-ui-design-referencias-patterns-leitura-z-f-contraste|mentoria de UI Design]], o laranja com branco "falhou" no [[wiki/entities/who-can-use|Who Can Use]]. Saída sugerida: escurecer no HSB ([[wiki/concepts/modelo-de-cor-hsb]]); o tom mais escuro ainda falhou, porque a ferramenta "considera o pior caso", "uma tipografia pequena em corpo de texto". Negrito e tamanho maior melhoram. `[external]` É a diferença entre os limites de texto normal (4,5:1) e de texto grande (3:1, a partir de 24px, ou 18,66px em negrito) no WCAG 2.x (alta).
 
+## 7,13 no DevTools (Rocketseat, aula 03)
+
+Em [[wiki/sources/rocketseat-acessibilidade-03-funcionalidades-da-web-acessivel]], o seletor de cor do [[wiki/entities/chrome-devtools]] mostra 7,13 num texto do site da WAI, com checkmark de AA. Pela tabela acima, 7,13 passa também no AAA de texto normal (7:1); a aula só cita o AA. Limite apontado: elemento com várias cores não dá para medir de uma vez. O documento de apoio descreve o 1.4.6 (AAA) como "cores muito escuras em fundos muito claros", a forma informal dos 7:1 ([[wiki/sources/rocketseat-acessibilidade-01-anexo-documento-acessibilidade]]).
+
 ## Key Sources
 
 - [[wiki/sources/tipografia-e-cores-contraste-hierarquia-textual-cor-como-informacao]] — nota de 0 a 21 (na verdade 1 a 21); notas vermelha, laranja e verde; verde do FrontPUSH a 1.65
 - [[wiki/sources/frontpush-google-pagespeed-core-web-vitals-acessibilidade-meta-tags]]: FrontPUSH, otimização aula 05: razões dos cinzas da demonstração
 - [[wiki/sources/frontpush-mentoria-ui-design-referencias-patterns-leitura-z-f-contraste]] — laranja + branco reprova; escurecer e engrossar o texto
+- [[wiki/sources/rocketseat-acessibilidade-03-funcionalidades-da-web-acessivel]]: Rocketseat, aula 03: 7,13 no DevTools, AA (e AAA, não citado)
+- [[wiki/sources/rocketseat-acessibilidade-01-anexo-documento-acessibilidade]]: Rocketseat, documento do Notion: 1.4.3 (AA) e 1.4.6 (AAA)

@@ -3,8 +3,8 @@ type: entity
 title: "Rocketseat"
 aliases: ["Rocket Seat", "Rocket City"]
 date_created: 2026-11-13
-date_updated: 2026-11-30
-source_count: 31
+date_updated: 2026-12-04
+source_count: 35
 tags: [empresa, educacao, programacao, branding]
 skill: ux-ui-mentor
 status: stub
@@ -96,6 +96,10 @@ Na [[wiki/sources/frontpush-dashboards-wireframes-e-fluxos|aula 07 do módulo de
 
 Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], [[wiki/entities/diego-fernandes]] conta que dar nome aos vídeos ao subir aulas era "um dos trabalhos mais repetitivos" da Rocketseat. O uploader interno Jupiter passou a gerar o título acentuado e corrigido a partir do slug do arquivo.
 
+## Módulo de acessibilidade (Joseph Oliveira)
+
+Um curso de React da Rocketseat (nome não aparece nos arquivos) tem um módulo de [[wiki/concepts/acessibilidade]] dado por [[wiki/entities/joseph-oliveira|Joseph Oliveira]], com documento de apoio no Notion. As aulas 01 a 03 cobrem a motivação, a [[wiki/concepts/wcag]] e a inspeção de sites reais. Na aula 03, a logo da Rocketseat vira exemplo: o rótulo é "Rocketseat", não "foguete Rocketseat" ([[wiki/sources/rocketseat-acessibilidade-03-funcionalidades-da-web-acessivel]]).
+
 ## Key Sources
 
 - [[wiki/sources/elementos-de-composicao-ambiencia-background-branding-empty-screens]]
@@ -129,3 +133,7 @@ Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], [[wiki/e
 - [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: Jupiter gera títulos de aula a partir do slug com IA
 - [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: Better Auth no front-end com React (Diego Fernandes)
 - [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]]: Next.js 16 e Cache Components (Diego Fernandes)
+- [[wiki/sources/rocketseat-acessibilidade-01-introducao-a-acessibilidade-na-web]]: módulo de acessibilidade, aula 01
+- [[wiki/sources/rocketseat-acessibilidade-01-anexo-documento-acessibilidade]]: módulo de acessibilidade, documento do Notion
+- [[wiki/sources/rocketseat-acessibilidade-02-guidelines-de-acessibilidade]]: módulo de acessibilidade, aula 02
+- [[wiki/sources/rocketseat-acessibilidade-03-funcionalidades-da-web-acessivel]]: módulo de acessibilidade, aula 03: a logo como exemplo de rótulo

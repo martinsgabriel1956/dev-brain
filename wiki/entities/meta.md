@@ -3,8 +3,8 @@ type: entity
 title: "Meta"
 aliases: ["Facebook", "Meta Platforms"]
 date_created: 2026-07-16
-date_updated: 2026-11-30
-source_count: 18
+date_updated: 2026-12-04
+source_count: 19
 tags: [empresa, demissao, ai-washing, era-agentica, graphql, api-design, ci-cd, deploy]
 skill: tech-mentor-ai
 status: stub
@@ -56,6 +56,10 @@ A 3.4 de *A Philosophy of Software Design* usa o Facebook como exemplo de startu
 
 O vídeo [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]] descreve o Llama como "a tecnologia base por trás de muitas ferramentas de IA", não um chatbot para o consumidor, e diz que vários chatbots online são variações dele. Chama o Llama de "código aberto", o que é impreciso: é [[wiki/concepts/open-weight-model|open-weight]] sob a Llama Community License `[skill: tech-mentor-ai]`.
 
+## Alt automático nas fotos de perfil (Rocketseat, acessibilidade aula 03)
+
+Em [[wiki/sources/rocketseat-acessibilidade-03-funcionalidades-da-web-acessivel]], a foto de perfil de Mark Zuckerberg tem `aria-label` com o nome no link e `alt` gerado por IA na imagem: "pode ser uma imagem de uma pessoa" ([[wiki/concepts/texto-alternativo]]). `[external]` O recurso ("automatic alt text") existe desde abr/2016.
+
 ## Key Sources
 
 - [[wiki/sources/frontpush-conceitos-gerais-react-interface-dinamica-spa-virtual-dom-jsx]]: React aula 03 do FrontPUSH: Facebook como criador do React
@@ -74,6 +78,7 @@ O vídeo [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]] de
 - [[wiki/sources/frontpush-google-pagespeed-core-web-vitals-acessibilidade-meta-tags]]: FrontPUSH, otimização aula 05: Open Graph do Facebook
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: Facebook como exemplo de cultura tática ("move fast and break things")
 - [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]: Llama como modelo base; "código aberto" impreciso
+- [[wiki/sources/rocketseat-acessibilidade-03-funcionalidades-da-web-acessivel]]: Rocketseat, acessibilidade aula 03: `alt` gerado por IA nas fotos do Facebook
 
 ## Facebook como origem do React
 
