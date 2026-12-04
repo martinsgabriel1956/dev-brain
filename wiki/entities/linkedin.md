@@ -4,7 +4,7 @@ title: "LinkedIn"
 aliases: []
 date_created: 2026-08-24
 date_updated: 2026-12-04
-source_count: 15
+source_count: 16
 tags: [plataforma, contratacao, networking, carreira]
 skill: tech-mentor-leadership
 status: stub
@@ -71,3 +71,9 @@ No board de [[wiki/sources/acompanhando-as-applications-galego]], "LinkedIn" é 
 [[wiki/sources/metodo-star-galego]]: as descrições de experiência no LinkedIn, como as do currículo, podem seguir [[wiki/concepts/metodo-star-bullet-points|STAR]] ou [[wiki/concepts/metodo-xyz|XYZ]] para "demonstrar valor agregado".
 
 - [[wiki/sources/metodo-star-galego]]
+
+## Consistente com o currículo (2026-12-04)
+
+[[wiki/sources/checklist-de-curriculo-galego]]: link para o LinkedIn no header, e o perfil "atualizado e consistente com o currículo".
+
+- [[wiki/sources/checklist-de-curriculo-galego]]

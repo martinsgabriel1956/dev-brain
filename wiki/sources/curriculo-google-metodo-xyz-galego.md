@@ -75,3 +75,5 @@ Aula (~21 min) do módulo Currículo e Cover Letter de [[wiki/entities/augusto-g
 Legenda SRT em português, limpa com **text-cleaner** sem tradução; os exemplos em inglês ficaram como foram ditos. O autor se nomeia ("Eu, Augusto") e cita o próprio currículo: CTO na "empresa T" (2025; "CTO" corrigido da legenda "sitiou"), dev sênior nas empresas M (2024) e J (2022), bacharel em Sistemas de Informação na UFSC (2014–2019).
 
 A aula do STAR a que esta remete foi ingerida: [[wiki/sources/metodo-star-galego]].
+
+O checklist do módulo pede currículo "adaptado para a vaga/setor", o que reabre a pergunta da descrição fixa: [[wiki/sources/checklist-de-curriculo-galego]].

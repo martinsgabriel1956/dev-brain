@@ -4,7 +4,7 @@ title: "Método STAR em Bullet Points de Currículo"
 aliases: ["método STAR", "STAR method resume", "bullet points objetivos", "situação tarefa ação resultado"]
 date_created: 2026-09-04
 date_updated: 2026-12-04
-source_count: 5
+source_count: 6
 tags: [carreira, currículo, entrevistas, comunicação]
 skill: tech-mentor-leadership
 status: draft
@@ -61,3 +61,9 @@ Exemplo inventado: Java com 15 min para 10 mil registros (S); reduzir tempo e cu
 No currículo, "um currículo todo cheio de método STAR o tempo todo fica muito verboso"; ele prefere [[wiki/concepts/metodo-xyz|XYZ]], mas aceita usar os dois, mesclar ou intercalar. A receita "só funciona porque ele demonstra valor real": sem ela, o mesmo conteúdo também funciona.
 
 - [[wiki/sources/metodo-star-galego]] — definição das quatro partes, exemplo e quando usar
+
+## Item do checklist (2026-12-04)
+
+[[wiki/sources/checklist-de-curriculo-galego]] aceita XYZ ou STAR nas experiências, desde que sucintas e em bullets. Ver [[wiki/concepts/checklist-de-curriculo]].
+
+- [[wiki/sources/checklist-de-curriculo-galego]]

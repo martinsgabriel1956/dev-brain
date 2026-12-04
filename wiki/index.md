@@ -411,6 +411,7 @@ date_updated: 2026-12-03
 | [[wiki/sources/introducao-curriculo-e-cover-letter-galego]] | [[wiki/entities/augusto-galego|Augusto Galego]] (inferido): abertura do módulo Currículo e Cover Letter — métodos XYZ e STAR, checklist no Notion, múltiplos currículos, aulão de currículo para a gringa (Murilo), cover letter e ATS; aplicar cada aula com o CV aberto ao lado |
 | [[wiki/sources/curriculo-google-metodo-xyz-galego]] | [[wiki/entities/augusto-galego|Augusto Galego]]: o que o Google valoriza no currículo — Big Tech quase não pede cover letter; formatação "até chata", PDF, zero typo; uma página abaixo de 10 anos de experiência; fórmula XYZ (preferida ao STAR) com número em ordem de grandeza; ordem estudante × profissional, datas, cronologia inversa, keywords para o Ctrl F |
 | [[wiki/sources/metodo-star-galego]] | [[wiki/entities/augusto-galego|Augusto Galego]] (inferido): Situação, Tarefa, Ação, Resultado para currículo, LinkedIn e entrevista; exemplo Java 15 → 2 min com X-Ray, I/O assíncrono e índices; STAR em todo bullet é verboso, prefere XYZ; "só funciona porque demonstra valor real" |
+| [[wiki/sources/checklist-de-curriculo-galego]] | [[wiki/entities/augusto-galego|Augusto Galego]] (inferido): checklist de 52 itens com template no Notion — formatação (PDF com Ctrl F, ATS, uma página, sem tabelas, customização por vaga, peer review), header (summary com cargo, LinkedIn consistente, endereço só cidade/timezone) e corpo (XYZ/STAR, tecnologia por atividade, dependências de stack, conquistas quantificadas) |
 | [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]] | [[wiki/entities/augusto-galego|Augusto Galego]] (inferido, módulo Mapeando Vagas): [[wiki/concepts/mapeamento-de-requisitos-de-vagas|tabela de requisitos]] com categoria, prioridade, contagem e proficiência; vagas de [[wiki/entities/nubank]], Brex e [[wiki/entities/itau]]; 10 a 15 vagas viram currículo, estudo e projeto |
 | [[wiki/sources/networking-com-criacao-de-conteudo-galego]] | [[wiki/entities/augusto-galego|Augusto Galego]] (inferido): [[wiki/concepts/criacao-de-conteudo-tecnico|criar conteúdo]] não é pré-requisito; motivos são aprender e interagir; ganho inicial é [[wiki/concepts/networking-de-carreira|network]] e visibilidade; post na íntegra, link nos comentários |
 | [[wiki/sources/acompanhando-as-applications-galego]] | [[wiki/entities/augusto-galego|Augusto Galego]] (inferido, módulo Mapeando Vagas): aplicar em volume × núcleo de 20 a 30 empresas; [[wiki/concepts/acompanhamento-de-candidaturas|board]] com LinkedIn, e-mail, Applied, entrevistas; 2 ou 3 contatos por empresa; follow-up após duas semanas |
@@ -1255,6 +1256,12 @@ date_updated: 2026-12-03
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Checklist de currículo (2026-12-04)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/checklist-de-curriculo]] | Revisão final do CV em itens: formatação, header e corpo, cada grupo ligado à página que explica o porquê; tensões customização × descrição fixa e stack × uma página |
 
 ### Introdução ao módulo Currículo e Cover Letter (2026-12-04)
 

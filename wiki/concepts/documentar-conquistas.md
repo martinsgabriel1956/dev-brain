@@ -4,7 +4,7 @@ title: "Documentar Conquistas"
 aliases: ["keep notes about wins", "registro de vitórias", "bullet journal dev"]
 date_created: 2026-04-22
 date_updated: 2026-12-04
-source_count: 7
+source_count: 8
 tags: [carreira, habitos, produtividade, performance, liderança]
 skill: tech-mentor-leadership
 status: stub
@@ -60,3 +60,9 @@ Em [[wiki/sources/curriculo-google-metodo-xyz-galego]], Galego admite não lembr
 [[wiki/sources/metodo-star-galego]] pede situações reais "que você pode puxar e encaixar" no STAR, com números de antes e depois (15 → 2 min). Sem registro, a Situação e o Resultado ficam vagos.
 
 - [[wiki/sources/metodo-star-galego]]
+
+## Quantificar, inclusive na educação (2026-12-04)
+
+[[wiki/sources/checklist-de-curriculo-galego]] pede conquistas quantificadas, com um exemplo acadêmico: "Graduado como melhor da turma de 50 pessoas com nota 9,85 de 10".
+
+- [[wiki/sources/checklist-de-curriculo-galego]]

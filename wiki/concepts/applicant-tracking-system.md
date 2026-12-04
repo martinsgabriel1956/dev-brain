@@ -4,7 +4,7 @@ title: "Applicant Tracking System (ATS)"
 aliases: ["ats","application tracking system"]
 date_created: 2026-10-07
 date_updated: 2026-12-04
-source_count: 3
+source_count: 4
 tags: [carreira, contratacao, busca-de-vagas, ats]
 skill: tech-mentor-leadership
 status: stub
@@ -31,3 +31,9 @@ Em [[wiki/sources/buscadores-e-outsourcing-galego]], o [[wiki/entities/lever]] �
 [[wiki/sources/introducao-curriculo-e-cover-letter-galego]] lista o ATS ("Applicant Tracking System") entre as aulas do módulo Currículo e Cover Letter e diz que "todo mundo precisa assistir". Do lado do candidato, ver [[wiki/concepts/otimizacao-ats-curriculo]].
 
 - [[wiki/sources/introducao-curriculo-e-cover-letter-galego]]
+
+## Testar o CV num simulador (2026-12-04)
+
+[[wiki/sources/checklist-de-curriculo-galego]] manda conferir se o currículo "passa numa ferramenta de ATS"; "tem ferramentas que você vai checar se passa ou não". Nenhuma é nomeada. `[external]` Simuladores dão uma ideia da extração de texto, mas não reproduzem a configuração do ATS de cada empresa.
+
+- [[wiki/sources/checklist-de-curriculo-galego]]

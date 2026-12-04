@@ -3,8 +3,8 @@ type: concept
 title: "Mapeamento de requisitos de vagas"
 aliases: ["mapear requisitos", "gap analysis de currículo", "lacunas do currículo"]
 date_created: 2026-11-16
-date_updated: 2026-11-25
-source_count: 4
+date_updated: 2026-12-04
+source_count: 5
 tags: [carreira, busca-de-vagas, curriculo, plano-de-estudo]
 skill: tech-mentor-leadership
 status: draft
@@ -54,3 +54,9 @@ A aula irmã [[wiki/sources/acompanhando-as-applications-galego]] usa o mesmo ti
 - [[wiki/sources/introducao-mapeando-vagas]]
 - [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]]: método da tabela (categoria, prioridade, contagem, proficiência, notas) com vagas de Nubank, Brex e Itaú
 - [[wiki/sources/acompanhando-as-applications-galego]] — aula irmã sobre o board de candidaturas
+
+## Customização por vaga (2026-12-04)
+
+[[wiki/sources/checklist-de-curriculo-galego]] inclui "o currículo está adaptado para a vaga/setor desejado?". O mapa de requisitos é o insumo dessa adaptação: diz o que pôr em evidência. Ver [[wiki/concepts/checklist-de-curriculo]].
+
+- [[wiki/sources/checklist-de-curriculo-galego]]

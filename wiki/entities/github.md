@@ -4,7 +4,7 @@ title: "GitHub"
 aliases: ["github.com"]
 date_created: 2026-09-23
 date_updated: 2026-12-04
-source_count: 22
+source_count: 23
 tags: [plataforma, git, incidente, sistemas-distribuidos, security]
 skill: tech-mentor-system-design
 status: stub
@@ -84,3 +84,9 @@ Em [[wiki/sources/javascript-ninja-metodos-de-objeto-continuacao]], o curso vive
 [[wiki/sources/curriculo-google-metodo-xyz-galego]]: entre os contatos do currículo, "muito importante ter o seu link do GitHub ali".
 
 - [[wiki/sources/curriculo-google-metodo-xyz-galego]]
+
+## Projetos relevantes e recentes (2026-12-04)
+
+[[wiki/sources/checklist-de-curriculo-galego]]: link para o GitHub no header, com "projetos relevantes e recentes".
+
+- [[wiki/sources/checklist-de-curriculo-galego]]

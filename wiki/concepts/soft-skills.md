@@ -4,7 +4,7 @@ title: "Soft Skills"
 aliases: ["habilidades humanas", "habilidades interpessoais", "people skills"]
 date_created: 2026-05-19
 date_updated: 2026-12-04
-source_count: 10
+source_count: 11
 tags: [soft-skills, carreira, liderança, comunicação, colaboração]
 skill: tech-mentor-leadership
 status: stable
@@ -68,3 +68,9 @@ Na aula de wireframes de [[wiki/entities/nasser|Násser]] ([[wiki/sources/wirefr
 [[wiki/sources/metodo-star-galego]]: a história STAR pode mostrar uma situação em que você usou "sua capacidade técnica ou das suas soft skills pra melhorar"; o resultado também pode ser aprendizado, não só número.
 
 - [[wiki/sources/metodo-star-galego]]
+
+## No currículo, sem exagero (2026-12-04)
+
+[[wiki/sources/checklist-de-curriculo-galego]] manda tirar "detalhes desnecessários, como soft skills exageradas" e frases como "profissional dedicado, proativo". Não contradiz a aula do STAR: lá a soft skill aparece demonstrada numa história, não declarada numa lista.
+
+- [[wiki/sources/checklist-de-curriculo-galego]]

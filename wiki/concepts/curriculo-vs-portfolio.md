@@ -4,7 +4,7 @@ title: "Currículo vs Portfólio"
 aliases: ["currículo vs portfólio", "promise vs proof", "promessa vs prova"]
 date_created: 2026-04-23
 date_updated: 2026-12-04
-source_count: 19
+source_count: 20
 tags: [carreira, contratação, portfólio, evidência]
 skill: tech-mentor-leadership
 status: stable
@@ -125,3 +125,9 @@ Em [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]], o projeto pesso
 [[wiki/sources/curriculo-google-metodo-xyz-galego]] põe o GitHub entre os contatos obrigatórios do topo do currículo ("muito importante ter o seu link do GitHub ali"): é o caminho da promessa para a prova.
 
 - [[wiki/sources/curriculo-google-metodo-xyz-galego]]
+
+## GitHub com projetos recentes (2026-12-04)
+
+[[wiki/sources/checklist-de-curriculo-galego]] não pede só o link: o GitHub ou portfólio deve conter "projetos relevantes e recentes", e há item para link de "portfólio, site ou projeto pessoal". Link para perfil vazio é promessa sem prova.
+
+- [[wiki/sources/checklist-de-curriculo-galego]]

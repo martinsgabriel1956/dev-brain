@@ -4,7 +4,7 @@ title: "Estrutura de currículo"
 aliases: ["estrutura de CV", "CV preto no branco", "barra de habilidade no currículo", "porcentagem de habilidade"]
 date_created: 2026-11-23
 date_updated: 2026-12-04
-source_count: 3
+source_count: 4
 tags: [carreira, curriculo, cv, primeira-vaga, t-shaped]
 skill: tech-mentor-leadership
 status: stub
@@ -59,3 +59,9 @@ O módulo de currículo de [[wiki/entities/augusto-galego]] promete um checklist
 O modelo de [[wiki/entities/nasser|Násser]] acima põe a mesma ordem para profissional (experiência, depois cursos e educação).
 
 - [[wiki/sources/curriculo-google-metodo-xyz-galego]] — formatação, uma página, ordem das seções, datas e educação
+
+## Checklist para conferir (2026-12-04)
+
+O checklist prometido saiu: [[wiki/sources/checklist-de-curriculo-galego]], consolidado em [[wiki/concepts/checklist-de-curriculo]]. Acrescenta ao modelo acima: datas no mesmo formato, negrito só para o importante, nome do arquivo com seu nome, links clicáveis, línguas faladas, localização em cada experiência, e remover experiência irrelevante para o nível atual. No vídeo, o limite é "apenas uma página, no máximo duas".
+
+- [[wiki/sources/checklist-de-curriculo-galego]] — checklist de 52 itens (formatação, header, corpo)

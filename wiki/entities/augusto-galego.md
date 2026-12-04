@@ -4,7 +4,7 @@ title: "Augusto Galego"
 aliases: ["Augusto Galego", "augustogalego.com"]
 date_created: 2026-07-20
 date_updated: 2026-12-04
-source_count: 32
+source_count: 33
 tags: [pessoa, programador, youtuber, brasil, devops, system-design, carreira, agentes-ia, code-review]
 skill: tech-mentor-infra
 status: stub
@@ -157,3 +157,9 @@ O curso de carreira inclui uma aula bônus dada por [[wiki/entities/lucas-carril
 [[wiki/sources/metodo-star-galego]] (autoria inferida): Situação, Tarefa, Ação, Resultado, com exemplo inventado de otimização em Java; prefere [[wiki/concepts/metodo-xyz|XYZ]] no currículo.
 
 - [[wiki/sources/metodo-star-galego]] — aula do método STAR (autoria inferida)
+
+## Módulo "Currículo e Cover Letter": checklist de currículo
+
+[[wiki/sources/checklist-de-curriculo-galego]] (autoria inferida): checklist de 52 itens com template no Notion, consolidado em [[wiki/concepts/checklist-de-curriculo]].
+
+- [[wiki/sources/checklist-de-curriculo-galego]] — checklist de currículo (autoria inferida)
