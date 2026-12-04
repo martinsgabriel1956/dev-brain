@@ -3,8 +3,8 @@ type: entity
 title: "Fernando Daciuk"
 aliases: ["Daciuk", "da2k"]
 date_created: 2026-11-24
-date_updated: 2026-12-03
-source_count: 109
+date_updated: 2026-12-04
+source_count: 115
 tags: [pessoa, instrutor, javascript, educacao]
 skill: lang-dynamic
 status: stub
@@ -240,6 +240,10 @@ Dois vídeos de [[wiki/concepts/module-pattern|module pattern]] ([[wiki/sources/
 
 [[wiki/sources/javascript-ninja-testes-introducao-ao-tdd]], [[wiki/sources/javascript-ninja-escrevendo-os-primeiros-testes]], [[wiki/sources/javascript-ninja-red-green-blue]], [[wiki/sources/javascript-ninja-escrevendo-mais-testes]], [[wiki/sources/javascript-ninja-tdd-style-assert]], [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]]: introduz testes pelo TDD ("você não vai escrever nenhum tipo de código sem ele ter um teste por trás dele"), com Mocha, Chai e Istanbul; avisa que 100% de cobertura "não vai garantir que o teu código tenha funcionando". Chama de "formato TDD" e "formato BDD" os estilos de asserção `assert` e `expect`.
 
+## Na aula bônus do JavaScript Ninja
+
+Encerra o curso com seis vídeos ([[wiki/sources/javascript-ninja-aula-bonus-introducao-e-metodos-depreciados]] a [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]]): performance com [[wiki/entities/uglifyjs|UglifyJS]] e [[wiki/concepts/source-map|source maps]], dúvidas recorrentes dos alunos, e conselhos de saída. Mostra que usava o [[wiki/entities/standard-js|Standard JS]] "ultimamente" e que cobrou ponto e vírgula o curso inteiro por didática, não por necessidade; recomenda *Clean Code*, *O Guia Definitivo*, *JavaScript de Alto Desempenho* e *Segredos do Ninja JavaScript*; e indica Angular, Backbone, React e programação funcional como próximos passos. A legenda o chama de "Fernando da Silva" e "Gelson Fernandes da Silva".
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis com `var` e os tipos de dados
@@ -351,3 +355,9 @@ Dois vídeos de [[wiki/concepts/module-pattern|module pattern]] ([[wiki/sources/
 - [[wiki/sources/javascript-ninja-escrevendo-mais-testes]]: JavaScript Ninja, semana 33, vídeo 04: isNumber, refactor e testes como documentação
 - [[wiki/sources/javascript-ninja-tdd-style-assert]]: JavaScript Ninja, semana 33, vídeo 05: assert do Node × asserções do Chai
 - [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]]: JavaScript Ninja, semana 33, vídeo 06: hooks do Mocha, Istanbul e code coverage; desafio 33
+- [[wiki/sources/javascript-ninja-aula-bonus-introducao-e-metodos-depreciados]]: JavaScript Ninja, aula bônus, vídeo 01: abre a aula bônus
+- [[wiki/sources/javascript-ninja-uglifyjs-parte-1]]: JavaScript Ninja, aula bônus, vídeo 02: UglifyJS
+- [[wiki/sources/javascript-ninja-uglifyjs-parte-2]]: JavaScript Ninja, aula bônus, vídeo 03: mangle
+- [[wiki/sources/javascript-ninja-sourcemaps-e-uso-correto-do-ternario]]: JavaScript Ninja, aula bônus, vídeo 04: source maps e ternário
+- [[wiki/sources/javascript-ninja-diferencas-entre-console-log-e-return]]: JavaScript Ninja, aula bônus, vídeo 05: console.log × return
+- [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]]: JavaScript Ninja, aula bônus, vídeo 06: objetos, GC, ASI, linters, livros; despedida

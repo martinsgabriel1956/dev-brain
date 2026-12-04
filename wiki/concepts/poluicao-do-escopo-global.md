@@ -3,8 +3,8 @@ type: concept
 title: "Poluição do escopo global (JavaScript)"
 aliases: ["poluição do escopo global", "global namespace pollution", "variável global implícita", "implicit global", "global leak", "globais acidentais"]
 date_created: 2026-11-24
-date_updated: 2026-12-03
-source_count: 14
+date_updated: 2026-12-04
+source_count: 16
 tags: [javascript, escopo, escopo-global, var, modo-estrito, memoria, boas-praticas]
 skill: lang-dynamic
 status: stub
@@ -84,6 +84,10 @@ Em [[wiki/sources/javascript-ninja-module-pattern]], a promessa da semana 15 se 
 
 Em [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]], um `counter` solto é alterado por outra função (vai a 50) e o `increment` segue dali: "eu não sei se vai ter uma ou outra função de alguma outra biblioteca [...] que pode talvez afetar essa variável global [...] por isso é ruim". O remédio é o contador dentro de uma IIFE.
 
+## No JavaScript Ninja, aula bônus (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-uglifyjs-parte-2]], um custo novo do global: o minificador não renomeia `window` nem nada que possa vir de fora; passado à IIFE como parâmetro, encolhe. Em [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]], o argumento final do curso: objeto pendurado no `window` nunca é coletado, e acumular isso é memory leak, "a verdadeira ideia por trás de você nunca utilizar variáveis globais" ([[wiki/concepts/garbage-collection-javascript]]). Precisão: global ocupa memória a página toda, mas leak é o que cresce sem querer; a colisão de nomes continua sendo o motivo principal.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-escopo-de-variaveis-e-funcoes]]: JavaScript Ninja, semana 4, vídeo 03: global como erro de design; variável sem var; conflito de nomes e memória
@@ -100,3 +104,5 @@ Em [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]], um `counter` 
 - [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: exportar só window.DOM em vez de tudo no global
 - [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: window.app = app(): um global com só os métodos revelados
 - [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: JavaScript Ninja, semana 30, vídeo 01: counter global mexido por outra função
+- [[wiki/sources/javascript-ninja-uglifyjs-parte-2]]: JavaScript Ninja, aula bônus, vídeo 03: globais não são renomeadas pelo mangle
+- [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]]: JavaScript Ninja, aula bônus, vídeo 06: objeto no window nunca é coletado; memory leak

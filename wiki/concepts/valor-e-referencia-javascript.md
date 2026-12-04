@@ -3,8 +3,8 @@ type: concept
 title: "Valor e referência em JavaScript"
 aliases: ["passagem por referência", "manipulado por referência", "call by sharing", "cópia de objeto", "referência de objeto", "cópia rasa", "shallow copy", "deep copy", "structuredClone"]
 date_created: 2026-11-27
-date_updated: 2026-12-02
-source_count: 10
+date_updated: 2026-12-04
+source_count: 11
 tags: [javascript, objetos, referencia, mutabilidade, copia, igualdade]
 skill: lang-dynamic
 status: stub
@@ -73,6 +73,10 @@ Em [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]], `removeEventList
 
 Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], `arr2 = arr` "não faz uma cópia real", e `arr === arr2` dá true. A cópia sai com `arr.map(item => item)` ou `arr.slice()`. `[external]` As duas são rasas: arrays dentro do array continuam compartilhados (verificado; `structuredClone` copia fundo).
 
+## No JavaScript Ninja, aula bônus (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]], a revisão para quem ficou em dúvida: `var b = a` faz das duas variáveis "ponteiros desse objeto"; `b.prop2 = 2` aparece em `a`, e `a === b` é `true`. Dois literais com as mesmas propriedades são objetos diferentes (`false`). A aula liga isso ao [[wiki/concepts/garbage-collection-javascript|garbage collector]]: o objeto fica na memória enquanto houver referência para ele.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-criacao-de-objetos]]: JavaScript Ninja, semana 12, vídeo 01: objetos manipulados por referência; obj === obj2 falso, objCopy === obj verdadeiro
@@ -85,3 +89,4 @@ Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], `
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: new Object() === new Object() é false
 - [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: JavaScript Ninja, semana 25, vídeo 03: removeEventListener exige a mesma referência de função
 - [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: arr2 = arr é referência; map e slice copiam (raso)
+- [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]]: JavaScript Ninja, aula bônus, vídeo 06: duas variáveis, um objeto; literais iguais são objetos diferentes

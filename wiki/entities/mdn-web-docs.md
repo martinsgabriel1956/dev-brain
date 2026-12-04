@@ -3,8 +3,8 @@ type: entity
 title: "MDN Web Docs"
 aliases: ["MDN", "Mozilla Developer Network", "MDN da Firefox", "developer.mozilla.org"]
 date_created: 2026-11-16
-date_updated: 2026-12-02
-source_count: 25
+date_updated: 2026-12-04
+source_count: 26
 tags: [documentacao, web, html, css, javascript, referencia, mozilla]
 skill: tech-mentor-frontend
 status: stub
@@ -29,6 +29,10 @@ A aula usa o Can I Use para suporte; `[external]` a seção "Browser compatibili
 ## No JavaScript Ninja, semana 28 (Fernando Daciuk)
 
 Em [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]], a MDN é onde procurar "os tipos de erro" e "vários tipos de exceções" do JavaScript (`Error`, `SyntaxError`, `TypeError`...).
+
+## No JavaScript Ninja, aula bônus
+
+Em [[wiki/sources/javascript-ninja-aula-bonus-introducao-e-metodos-depreciados]], [[wiki/entities/fernando-daciuk|Fernando Daciuk]] indica a página da MDN de recursos depreciados e obsoletos do JavaScript para consultar "de vez em quando", com o exemplo das propriedades estáticas de `RegExp`.
 
 ## Key sources
 
@@ -57,3 +61,4 @@ Em [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-
 - [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: JavaScript Ninja, semana 25, vídeo 02: addEventListener e useCapture na MDN
 - [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-1]]: JavaScript Ninja, semana 26, vídeo 02: compatibilidade na MDN (precisão)
 - [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw e try/catch
+- [[wiki/sources/javascript-ninja-aula-bonus-introducao-e-metodos-depreciados]]: JavaScript Ninja, aula bônus, vídeo 01: página de recursos depreciados e obsoletos

@@ -3,8 +3,8 @@ type: concept
 title: "Pitfalls de Linguagem"
 aliases: ["language pitfalls", "armadilhas de linguagem", "gotchas", "bad parts"]
 date_created: 2026-04-22
-date_updated: 2026-12-01
-source_count: 29
+date_updated: 2026-12-04
+source_count: 30
 tags: [javascript, typescript, linguagem, qualidade, anti-pattern]
 skill: tech-mentor-leadership
 status: stable
@@ -155,6 +155,10 @@ Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], o valor inicia
 
 Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: `typeof []` é `'object'`; `indexOf` devolve 0 (falsy) quando acha no primeiro índice; `indexOf(NaN)` nunca acha. `[external]` Use `Array.isArray`, `> -1` ou `includes` (verificado).
 
+## No JavaScript Ninja, aula bônus (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]], o ponto e vírgula deixa de ser "sempre": com a ASI, basta não começar linha com `(` ou `[` ([[wiki/concepts/insercao-automatica-de-ponto-e-virgula]]). A aula não cita a armadilha do `return` com o valor na linha de baixo, que devolve `undefined` (conferido).
+
 ## Key Sources
 
 - [[wiki/sources/principio-da-inversao-programador]]
@@ -182,6 +186,7 @@ Em [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: `type
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: ordem da cadeia; map(parseInt); map sem return
 - [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: JavaScript Ninja, semana 14, vídeo 01: reduce sem valor inicial
 - [[wiki/sources/javascript-ninja-arrays-indexof-lastindexof-e-isarray]]: JavaScript Ninja, semana 14, vídeo 02: typeof [], indexOf 0 e NaN
+- [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]]: JavaScript Ninja, aula bônus, vídeo 06: ponto e vírgula opcional com ASI; linhas com ( e [
 
 ## No JavaScript Ninja, semana 16, vídeo 01 (Fernando Daciuk)
 

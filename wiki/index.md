@@ -139,6 +139,12 @@ date_updated: 2026-12-03
 | [[wiki/sources/javascript-ninja-escrevendo-mais-testes]] | Semana 33, vídeo 04 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 13 min): `typeof` × `new Number`; `isNumber` com `toString.call` (aceita NaN e Infinity); `isNaN('9')` é false; refactor sem funcionalidade nova; testes como documentação |
 | [[wiki/sources/javascript-ninja-tdd-style-assert]] | Semana 33, vídeo 05 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 13 min): `assert.equal` (==, legado) × `strictEqual`; `deepEqual`, `throws`; tour do Chai (encadeamento, `not`, `deep`); `deep.property('a.b')` virou `nested.property` no Chai 4 |
 | [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]] | Semana 33, vídeo 06 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 20 min): `done` e hooks do Mocha; [[wiki/concepts/cobertura-de-codigo\|cobertura]] com [[wiki/entities/istanbul\|Istanbul]] (descontinuado → nyc/c8): 36% → 100%; 100% com bug dentro; nyc e c8 discordam nos branches; desafio 33 |
+| [[wiki/sources/javascript-ninja-aula-bonus-introducao-e-metodos-depreciados]] | Aula bônus, vídeo 01 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 9 min): depois da aula 33, a última com desafio; recursos depreciados na [[wiki/entities/mdn-web-docs\|MDN]] (`RegExp.$1` sim, `replace` com `$1` não); `use strict` como ponte ES3 → ES5; ES6 não torna o ES5 obsoleto; anuncia uglify. TC39 decide; depreciado raramente some |
+| [[wiki/sources/javascript-ninja-uglifyjs-parte-1]] | Aula bônus, vídeo 02 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 13 min): [[wiki/entities/uglifyjs\|UglifyJS]] 2.6.2 global com `sudo`; `.editorconfig`; espaços (99 → 71 bytes) e compress, `(function(){})()` → `!function(){}()` (70). UglifyJS 3 trata a entrada como módulo e vira arrow; quem minifica hoje é o bundler |
+| [[wiki/sources/javascript-ninja-uglifyjs-parte-2]] | Aula bônus, vídeo 03 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 15 min): mangle (65, 64 bytes); `window` direto não é renomeado, passado à IIFE é; variável não usada some; código minificado é ruim de debugar, pretty print não devolve nomes. `--warn` reativa o aviso |
+| [[wiki/sources/javascript-ninja-sourcemaps-e-uso-correto-do-ternario]] | Aula bônus, vídeo 04 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 16 min): [[wiki/concepts/source-map\|source map]] com `--source-map`, JSON lido pelo DevTools; `--screw-ie8`; ternário "não é `if`": atribuir, retornar ou passar como argumento. ECMA-426; `sourceMappingURL`; hidden source maps |
+| [[wiki/sources/javascript-ninja-diferencas-entre-console-log-e-return]] | Aula bônus, vídeo 05 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 9 min): função que só faz `console.log` devolve `undefined`; "funções devem sempre retornar valores"; console só para debugar. Logger estruturado no servidor; `no-console` |
+| [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]] | Aula bônus, vídeo 06 do [[wiki/entities/javascript-ninja\|JavaScript Ninja]] ([[wiki/entities/fernando-daciuk\|Fernando Daciuk]], 24 min): objetos por referência; [[wiki/concepts/garbage-collection-javascript\|garbage collector]] e memory leak pelo `window`; [[wiki/concepts/insercao-automatica-de-ponto-e-virgula\|ASI]]; JSCS, JSHint, ESLint, [[wiki/entities/standard-js\|Standard]]; espaço em branco; quatro livros; próximos passos; encerra o curso. Sete primitivos; armadilha do `return`; JSCS acabou |
 | [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]] | Papinho Tech com [[wiki/entities/valdemar-neto\|Valdemar Neto]] ([[wiki/entities/tech-leads-club\|Tech Leads Club]]): liderança técnica é prática, não cargo; quem mais quer ser tech lead é o pleno, e sem referências nem tempo livre a [[wiki/concepts/promocao-prematura-a-tech-lead\|promoção prematura]] vira burnout; IE + controle de ego para formar os outros e virar staff ("impacto entre times"); [[wiki/concepts/disagree-and-commit\|disagree and commit]] por convicção; teste e maturidade de entrega antes de arquitetura; over engineering só contra métricas acordadas; decidir por escrito; IA não conserta fluxo nem cultura (meça antes); pós/MBA de 400h não protege; livros XP, Staff Engineer's Path, Projeto Fênix, DDIA |
 | [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]] | Vídeo de divulgação (canal não identificado): ChatGPT por gerações (GPT-3.5 a GPT-5.2), Gemini pelo ecossistema Google, Claude por segurança e texto longo, DeepSeek por raciocínio e eficiência, Llama como modelo base, [[wiki/entities/perplexity\|Perplexity]] como busca com citações, Grok pelo tempo real via X, Midjourney por imagem. Mistura [[wiki/concepts/modelo-vs-produto-de-ia\|modelo e produto]], chama Llama de "código aberto" e trata como exclusivo o que já é comum (multimodal, contexto longo) |
 | [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]] | [[wiki/entities/fabricio-veronez\|Fabrício Veronez]]: introdução ao [[wiki/concepts/opentelemetry\|OpenTelemetry]] — observabilidade em três pilares, instrumentação (expor) vs. telemetria (coletar e enviar), o problema de um SDK e um formato por backend, e a resposta: SDK único + OTLP + [[wiki/concepts/opentelemetry-collector\|Collector]]. Demo em Docker Compose: três apps Python A→B→C com erro e latência simulados → Collector → Prometheus, Loki, Jaeger e Grafana. Sem sampling, correlação nem config do Collector |
@@ -1257,6 +1263,16 @@ date_updated: 2026-12-03
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### JavaScript Ninja, aula bônus, vídeos 01 a 06 (2026-12-04)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/minificacao-de-codigo]] | Espaços, compress e mangle em degraus; globais não encolhem; custo no debug; hoje é etapa do bundler |
+| [[wiki/concepts/source-map]] | JSON que liga o código gerado ao fonte; `sourceMappingURL`, `mappings` em Base64 VLQ; ECMA-426; hidden source maps |
+| [[wiki/concepts/garbage-collection-javascript]] | Coleta por alcançabilidade; memory leak é referência esquecida; objeto no `window` vive a página toda |
+| [[wiki/concepts/insercao-automatica-de-ponto-e-virgula]] | ASI: `;` opcional, exceto linha começando com `(`, `[`, crase, `+`, `-`, `/`; `return` com quebra de linha |
+| [[wiki/concepts/linter]] | Regras de estilo e erros prováveis; JSCS virou ESLint; Prettier + ESLint, ou Biome |
 
 ### Formato de um bom currículo (2026-12-04)
 
@@ -4845,6 +4861,14 @@ date_updated: 2026-12-03
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### JavaScript Ninja, aula bônus (2026-12-04)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/uglifyjs]] | Minificador (`uglify-js` 3.19.3); mudanças da v2 da aula para a v3 conferidas |
+| [[wiki/entities/eslint]] | Linter padrão de JS/TS; absorveu o JSCS |
+| [[wiki/entities/standard-js]] | Estilo pronto sem `;`; semistandard com `;` |
 
 ### JavaScript Ninja, semana 33: testes (2026-12-03)
 

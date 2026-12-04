@@ -3,8 +3,8 @@ type: concept
 title: "Efeito Colateral"
 aliases: ["side effect", "efeitos colaterais", "funções puras"]
 date_created: 2026-04-25
-date_updated: 2026-12-02
-source_count: 11
+date_updated: 2026-12-04
+source_count: 12
 tags: [efeito-colateral, software-design, clean-code, funcional]
 skill: tech-mentor-backend
 status: stub
@@ -85,6 +85,10 @@ Em [[wiki/sources/javascript-ninja-arrays-join-reverse-sort]], o critério vai p
 
 Em [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]], a coleção viva de `getElementsByTagName` é chamada de efeito colateral: "aquela variável tem dois itens, e depois aquela variável [é] automaticamente alterada", o que "pode ser um problema [em] aplicações grandes". `[external]` O sentido é largo: a variável guarda sempre o mesmo objeto, que é uma vista viva do DOM; ninguém a reatribui. O risco prático é o mesmo do estado compartilhado mutável, e a saída da aula (`querySelectorAll`, estático) é a recomendada hoje ([[wiki/concepts/htmlcollection-e-nodelist]]).
 
+## No JavaScript Ninja, aula bônus (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-diferencas-entre-console-log-e-return]], uma função que calcula `true`/`false` e só faz `console.log` tem efeito (imprimir) e nenhum resultado (`undefined`). "Funções devem sempre retornar valores": vale para funções que calculam; as que existem pelo efeito podem retornar `undefined`. O erro é misturar os dois papéis.
+
 ## Key sources (adição 2026-11-03)
 
 - [[wiki/sources/cinco-design-patterns-strategy-observer-adapter-state-machine-retry-circuit-breaker]] — testar notificações exige não enviar e-mail de verdade ao cliente; Strategy com dependência injetada como solução
@@ -95,3 +99,4 @@ Em [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]
 - [[wiki/sources/javascript-ninja-arrays-slice-e-splice]]: JavaScript Ninja, semana 13, vídeo 02: slice sem efeito × splice com
 - [[wiki/sources/javascript-ninja-js-no-browser-queryselector-e-colecoes-vivas]]: JavaScript Ninja, semana 20, vídeo 03: coleção viva do DOM como "efeito colateral"
 - [[wiki/sources/filosofia-do-design-de-software-cap-13-comentarios-devem-descrever-o-que-nao-e-obvio]] — 13.5: definição de efeito colateral e obrigação de documentá-lo na interface
+- [[wiki/sources/javascript-ninja-diferencas-entre-console-log-e-return]]: JavaScript Ninja, aula bônus, vídeo 05: função que imprime em vez de retornar

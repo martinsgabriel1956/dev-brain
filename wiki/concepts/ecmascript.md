@@ -3,8 +3,8 @@ type: concept
 title: "ECMAScript (ES6, ES2015 e as edições anuais)"
 aliases: ["ES", "ES6", "ES2015", "ES6+", "ECMA-262", "TC39"]
 date_created: 2026-11-16
-date_updated: 2026-12-01
-source_count: 9
+date_updated: 2026-12-04
+source_count: 10
 tags: [ecmascript, javascript, es6, es2015, tc39, especificacao]
 skill: lang-dynamic
 status: stub
@@ -54,6 +54,10 @@ Em [[wiki/sources/javascript-ninja-a-importancia-de-nomear-funcoes]], a aula mos
 
 Em [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]], o `'use strict'` é apresentado como novidade do ES5 para corrigir "problemas" do ES3. A aula chama o ECMAScript de "consórcio" que cria os padrões; `[external]` é a especificação (ECMA-262), publicada pela Ecma International via TC39. Também diz que o IE 8 já roda ES5: o IE 8 tinha só partes, o ES5 completo veio no IE 9 e o modo estrito no IE 10 ([[wiki/concepts/modo-estrito-javascript]]).
 
+## Na aula bônus do JavaScript Ninja (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-aula-bonus-introducao-e-metodos-depreciados]], o ES6 é "uma nova forma" que traz features e não remove nada do ES5; o curso inteiro segue válido. A aula diz que a linguagem é "mantida pela comunidade" e que "pouca coisa mudou" em 20 anos; as duas coisas pedem precisão: o TC39 decide, com propostas abertas, e desde 2015 sai uma edição por ano. Recurso depreciado raramente some, pelo princípio de não quebrar a web (`RegExp.$1` ainda funciona no Node 22, conferido).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, módulo de JavaScript, aula 01: ES vem de ECMAScript; versões por ano
@@ -65,3 +69,4 @@ Em [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]], o `'use stric
 - [[wiki/sources/frontpush-jsx-webpack-babel-react-createelement-create-react-app]]: FrontPUSH, React aula 06: novas sintaxes do ECMAScript que o browser "demora para poder entender"
 - [[wiki/sources/javascript-ninja-a-importancia-de-nomear-funcoes]]: JavaScript Ninja, semana 8, vídeo 01: inferência de Function.name no ES2015 desatualiza a demonstração
 - [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: use strict como novidade do ES5; ECMAScript chamado de consórcio; IE 8 × ES5
+- [[wiki/sources/javascript-ninja-aula-bonus-introducao-e-metodos-depreciados]]: JavaScript Ninja, aula bônus, vídeo 01: ES6 não torna o ES5 obsoleto; depreciado ≠ removido

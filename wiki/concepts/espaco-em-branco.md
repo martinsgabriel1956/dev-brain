@@ -3,8 +3,8 @@ type: concept
 title: "Espaço em Branco"
 aliases: ["whitespace", "espaço negativo", "negative space", "respiro", "micro espaço", "macro espaço", "micro e macro espaço"]
 date_created: 2026-11-13
-date_updated: 2026-12-03
-source_count: 14
+date_updated: 2026-12-04
+source_count: 15
 tags: [ui, ui-design, layout, espaco-em-branco, simplicidade, hierarquia-visual, espacamento, grid-de-8-pontos]
 skill: ux-ui-mentor
 status: draft
@@ -74,6 +74,10 @@ Em [[wiki/sources/alinhamento-e-espacamento-de-texto]], o vão entre parágrafos
 
 A 18.1 de [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] aplica o mesmo princípio ao código: o vazio mostra a estrutura. Três usos: a descrição de cada `@param` indentada sob o nome, para ver quantos parâmetros há e onde cada um termina; linhas em branco entre os blocos de um método, com um comentário no topo de cada bloco; espaços dentro de uma instrução (`for (int pass = 1; pass >= 0 && !empty; pass--)`). Paralelo da wiki: é a proximidade da UI agrupando e separando, agora em texto de programa ([[wiki/concepts/codigo-obvio]]).
 
+## Espaço em branco em código (JavaScript Ninja, aula bônus)
+
+Em [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]], [[wiki/entities/fernando-daciuk|Fernando Daciuk]] critica pular linha "pra cada comando": linha em branco diz que ali começa outra parte. Declarações de variável ficam juntas, "elas fazem parte de um todo"; uma linha separa uma função da outra. O mesmo princípio de agrupar e separar do design de interface, aplicado a código, como no cap. 18 acima.
+
 ## Key Sources
 
 - [[wiki/sources/principios-do-design-eixo-simetria-consistencia-simplicidade]] — espaço em branco como ferramenta de simplicidade
@@ -90,3 +94,4 @@ A 18.1 de [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-
 - [[wiki/sources/frontpush-justify-content-align-items-box-sizing]]: `space-around` deixa "um espacinho" nas pontas; `space-between` cola os itens nos cantos
 - [[wiki/sources/frontpush-align-content-linhas-flex-wrap]]: `space-around`/`space-between` de novo, agora entre linhas (`align-content`)
 - [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — 18.1: espaço em branco em código (documentação de parâmetros, blocos de método, dentro da instrução)
+- [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]]: JavaScript Ninja, aula bônus, vídeo 06: linha em branco separa partes do código; variáveis juntas
