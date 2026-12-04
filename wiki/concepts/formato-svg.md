@@ -3,8 +3,8 @@ type: concept
 title: "SVG (Scalable Vector Graphics)"
 aliases: ["svg", "scalable vector graphics", "imagem vetorial", "vector image"]
 date_created: 2026-07-29
-date_updated: 2026-11-21
-source_count: 24
+date_updated: 2026-12-04
+source_count: 25
 tags: [formatos-de-imagem, svg, vetorial, frontend]
 skill: cs-fundamentals
 status: stub
@@ -102,6 +102,10 @@ Em [[wiki/sources/frontpush-como-usar-svg-img-background-object-inline]]: `<img>
 
 Em [[wiki/sources/frontpush-estrutura-svg-viewport-viewbox-formas-basicas-path-defs]]: viewport × viewBox ([[wiki/concepts/viewbox-svg]]), formas básicas (`rect`, `circle`, `ellipse`, `line`, `polyline`, `polygon`), [[wiki/concepts/path-svg]] com `M`/`L`/`A`/`Z`, `fill` em vez de `background`, e `defs` com filtros e gradientes chamados por ID. Precisões: Y cresce para baixo; `background` não pinta formas SVG; `fill`/`stroke` no atributo são CSS de especificidade zero, que a folha de estilo sobrescreve; `filter0_d` repete entre exports.
 
+## Logo SVG com rótulo (Rocketseat, acessibilidade aula 03)
+
+Em [[wiki/sources/rocketseat-acessibilidade-03-funcionalidades-da-web-acessivel]], a logo SVG da WAI tem rótulo "W3C", exatamente o texto da logo, e os ícones decorativos têm `aria-hidden="true"`. Para SVG inline, o nome acessível vem de `aria-label`, `aria-labelledby` ou `<title>`, já que não existe `alt` ([[wiki/concepts/aria]]). `[skill: tech-mentor-frontend]`
+
 ## Key Sources
 
 - [[wiki/sources/historia-dos-formatos-de-imagem]]
@@ -128,3 +132,4 @@ Em [[wiki/sources/frontpush-estrutura-svg-viewport-viewbox-formas-basicas-path-d
 - [[wiki/sources/frontpush-propriedades-svg-introducao-o-que-e-por-que-usar]]: FrontPUSH, mini curso de CSS Animations, propriedades SVG aula 01: SVG XML adimensional; espelho do Figma; desvantagem do inline
 - [[wiki/sources/frontpush-como-usar-svg-img-background-object-inline]]: FrontPUSH, mini curso de CSS Animations, propriedades SVG aula 02: quatro formas de inserir; 8KB × 728KB
 - [[wiki/sources/frontpush-estrutura-svg-viewport-viewbox-formas-basicas-path-defs]]: FrontPUSH, mini curso de CSS Animations, propriedades SVG aula 03: estrutura: viewBox, formas, path, defs, fill
+- [[wiki/sources/rocketseat-acessibilidade-03-funcionalidades-da-web-acessivel]]: Rocketseat, acessibilidade aula 03: logo SVG rotulada "W3C"; ícone com `aria-hidden`

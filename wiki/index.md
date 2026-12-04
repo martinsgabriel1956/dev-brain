@@ -26,6 +26,10 @@ date_updated: 2026-12-04
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/rocketseat-acessibilidade-01-introducao-a-acessibilidade-na-web]] | Rocketseat, módulo de acessibilidade, aula 01 ([[wiki/entities/joseph-oliveira\|Joseph Oliveira]], inferido): acessibilidade para todos, "principalmente" pessoas com deficiência; pessoa cega deve poder ouvir; o mouse quebrado e o foco perdido; impedimento temporário também conta |
+| [[wiki/sources/rocketseat-acessibilidade-01-anexo-documento-acessibilidade]] | Documento do Notion de Joseph Oliveira: "melhor para todos"; WAI (1997) e [[wiki/concepts/wcag]] 2.1 (61/78 critérios; A 30, AA 20, AAA 28); POUR; doze critérios comentados (1.1.1, 1.4.3, 1.4.4, 1.4.6, 2.1.1, 2.1.3, 3.1.1, 3.1.3, 3.2.3, 3.3.1, 4.1.3, 1.4.7); Radix UI. Datado: 2.2 é a atual, 3.0 ainda rascunho |
+| [[wiki/sources/rocketseat-acessibilidade-02-guidelines-de-acessibilidade]] | Aula 02: WAI do W3C, guidelines seguidas por governos; POUR com exemplos; níveis cumulativos; `alt` vazio em imagem decorativa; 1.4.7 (20 dB); onde achar a norma. Lapso: diz que o AA "não é obrigatório" (o documento diz AAA) |
+| [[wiki/sources/rocketseat-acessibilidade-03-funcionalidades-da-web-acessivel]] | Aula 03: inspeção da WAI (`lang`, logo SVG "W3C" sem redundância, contraste 7,13, `aria-hidden` em ícone decorativo) e do Facebook (`aria-label` com o nome, `alt` gerado por IA); 7,13 também passa no AAA |
 | [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]] | Aula bônus de [[wiki/entities/matheus-leandro-ferreira|Matheus Leandro Ferreira]] com 7 erros do iniciante: pular a [[wiki/concepts/logica-de-programacao|lógica]], não planejar ([[wiki/concepts/pseudocodigo|pseudocódigo/fluxograma]] no Whimsical, compras na construção civil), não comentar, [[wiki/concepts/naming|nomes]] ruins, não usar [[wiki/concepts/git|Git]], não testar (API Spring Boot + [[wiki/entities/rest-assured|REST Assured]], na prática teste de integração) e ignorar erros e [[wiki/concepts/validacao-de-entrada|entradas inválidas]] |
 | [[wiki/sources/aula-bonus-como-iniciar-desenvolvimento-de-software-carrilho-galego]] | Aula bônus de [[wiki/entities/lucas-carrilho|Lucas Carrilho]] (Dev Magro) no curso de [[wiki/entities/augusto-galego|Galego]]: [[wiki/concepts/faculdade-como-porta-de-estagio|faculdade como porta de estágio]] (particular remota × federal); três portas (privada, concurso, freela) com faixas CLT de estágio a sênior; falta de foco é o erro nº 1; analogia da hamburgueria; base antes do framework e IA como tutor; diferenciais: [[wiki/concepts/build-in-public|build in public]], comunidades e eventos, cara de pau e [[wiki/concepts/mentoria-tecnica|mentoria]] |
 | [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]] | Tradução do usuário do cap. 2 de *A Philosophy of Software Design* ([[wiki/entities/john-ousterhout\|Ousterhout]]): complexidade relativa à tarefa e ponderada pelo tempo ($C = \sum_p c_p t_p$); três [[wiki/concepts/sintomas-de-complexidade-ousterhout\|sintomas]] com o banner da Figura 2.1; [[wiki/concepts/causas-de-complexidade-ousterhout\|dependências e obscuridade]]; [[wiki/concepts/complexidade-incremental\|complexidade incremental]] e tolerância zero. Corrige a leitura do podcast: amplificação de mudanças não exige dependência oculta |
@@ -1282,6 +1286,14 @@ date_updated: 2026-12-04
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Rocketseat, módulo de acessibilidade, aulas 01 a 03 (2026-12-04)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/aria]] | `aria-label`, `aria-hidden`, `aria-live`/`role="status"`; HTML nativo primeiro; nunca `aria-hidden` em elemento focável |
+| [[wiki/concepts/tecnologia-assistiva]] | Leitor de tela, text-to-speech, controle por voz; lê a árvore de acessibilidade, não a tela; axe cobre só 30 a 40% |
+| [[wiki/concepts/navegacao-por-teclado]] | WCAG 2.1.1 (A) e 2.1.3 (AAA); o mouse quebrado; teclado sem foco visível não basta; Radix UI pronta |
 
 ### React: The Complete Guide, módulo 02 (2026-12-04)
 
@@ -4893,6 +4905,13 @@ date_updated: 2026-12-04
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### Rocketseat, módulo de acessibilidade, aulas 01 a 03 (2026-12-04)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/joseph-oliveira]] | Educador da Rocketseat; autor do documento de acessibilidade e instrutor do módulo (inferido) |
+| [[wiki/entities/web-accessibility-initiative]] | WAI, iniciativa do W3C (1997) que publica a WCAG, o WAI-ARIA e os tutoriais |
 
 ### React: The Complete Guide, módulo 02 (2026-12-04)
 

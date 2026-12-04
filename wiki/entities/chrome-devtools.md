@@ -4,7 +4,7 @@ title: "Chrome DevTools"
 aliases: ["DevTools", "Inspecionar", "console do Chrome", "editor de cubic-bezier do Chrome"]
 date_created: 2026-11-20
 date_updated: 2026-12-04
-source_count: 12
+source_count: 13
 tags: [ferramenta, chrome, devtools, css, debug, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -43,6 +43,10 @@ Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], a aba Network mostra o 
 
 Em [[wiki/sources/javascript-ninja-uglifyjs-parte-1]], a aba Sources lista os arquivos carregados. Em [[wiki/sources/javascript-ninja-uglifyjs-parte-2]], o pretty print reformata o código minificado, mas não devolve os nomes. Em [[wiki/sources/javascript-ninja-sourcemaps-e-uso-correto-do-ternario]], o DevTools detecta o [[wiki/concepts/source-map]] e mostra o fonte original, com breakpoints no lugar certo.
 
+## Contraste e atributos de acessibilidade (Rocketseat, acessibilidade aula 03)
+
+Em [[wiki/sources/rocketseat-acessibilidade-03-funcionalidades-da-web-acessivel]], o painel de elementos mostra `lang`, `aria-hidden` e `alt`, e o seletor de cor mostra a razão de contraste (7,13) com o check de AA ([[wiki/concepts/razao-de-contraste]]). `[skill: tech-mentor-frontend]` O painel Accessibility mostra a árvore de acessibilidade e o nome computado, que a aula não usa.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-propriedade-transform-parte-2-transform-origin-transform-style-preserve-3d]]: FrontPUSH, mini curso de CSS Animations, básico CSS aula 02: inspecionar e editar o CSS ao vivo
@@ -57,3 +61,4 @@ Em [[wiki/sources/javascript-ninja-uglifyjs-parte-1]], a aba Sources lista os ar
 - [[wiki/sources/javascript-ninja-uglifyjs-parte-1]]: JavaScript Ninja, aula bônus, vídeo 02: aba Sources
 - [[wiki/sources/javascript-ninja-uglifyjs-parte-2]]: JavaScript Ninja, aula bônus, vídeo 03: pretty print de código minificado
 - [[wiki/sources/javascript-ninja-sourcemaps-e-uso-correto-do-ternario]]: JavaScript Ninja, aula bônus, vídeo 04: source map detectado
+- [[wiki/sources/rocketseat-acessibilidade-03-funcionalidades-da-web-acessivel]]: Rocketseat, acessibilidade aula 03: contraste no seletor de cor, atributos ARIA

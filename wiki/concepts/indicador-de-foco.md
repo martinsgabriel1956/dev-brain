@@ -3,8 +3,8 @@ type: concept
 title: "Indicador de foco (outline, :focus-visible, :focus-within)"
 aliases: ["indicador de foco", "focus indicator", "outline", "outline: none", "focus visible", ":focus-visible", ":focus-within"]
 date_created: 2026-11-16
-date_updated: 2026-11-24
-source_count: 3
+date_updated: 2026-12-04
+source_count: 4
 tags: [css, acessibilidade, foco, teclado, wcag, formulario, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -35,8 +35,13 @@ Mesma linha de foco do Mayk, agora em React: `outline: 0` no input e `.input-blo
 
 Na [[wiki/sources/frontpush-dashboards-wireframes-e-fluxos|aula 07 do módulo de dashboards]], hover em listas e tabelas aparece como "resposta à interação". Em toque não há hover, e no teclado quem responde é o foco: os dois estados precisam existir.
 
+## "Não sabia onde eu estava" (Rocketseat, aula 01)
+
+Em [[wiki/sources/rocketseat-acessibilidade-01-introducao-a-acessibilidade-na-web]], com o mouse quebrado, o instrutor navegou pelo teclado, mas "não conseguia saber onde que eu tava". É o sintoma de foco invisível. Na aula 03, o ícone decorativo da WAI "não é focusable", o par certo do `aria-hidden` ([[wiki/concepts/aria]], [[wiki/concepts/navegacao-por-teclado]]).
+
 ## Key sources
 
 - [[wiki/sources/nlw-2-dia-2-landing-page-grid-pagina-de-estudo-proffy]]: `outline: 0` nos campos, linha com `:focus-within::after` só no input, select sem substituto
 - [[wiki/sources/nlw-2-diego-fernandes-dia-1-react-typescript-mobile-first-proffy]]: NLW #2, Diego, dia 1: :focus-within::after em React
 - [[wiki/sources/frontpush-dashboards-wireframes-e-fluxos]]: FrontPUSH, dashboards aula 07: hover em listas e tabelas
+- [[wiki/sources/rocketseat-acessibilidade-01-introducao-a-acessibilidade-na-web]]: Rocketseat, acessibilidade aula 01: o mouse quebrado e o foco perdido

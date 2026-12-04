@@ -3,8 +3,8 @@ type: concept
 title: "Texto alternativo (alt text)"
 aliases: ["alt text", "atributo alt", "alt", "texto alternativo de imagem", "descrição de imagem"]
 date_created: 2026-11-13
-date_updated: 2026-11-19
-source_count: 4
+date_updated: 2026-12-04
+source_count: 7
 tags: [acessibilidade, a11y, alt-text, imagens, ilustracoes, html, leitor-de-tela, wcag]
 skill: ux-ui-mentor
 status: stub
@@ -41,9 +41,22 @@ Em [[wiki/sources/nlw-2-dia-1-programacao-web-html-css-proffy]], o `alt` é "uma
 
 Em [[wiki/sources/frontpush-google-pagespeed-core-web-vitals-acessibilidade-meta-tags]], o `alt` ("out" na legenda) é a descrição para quem "não consegue enxergar a imagem". Falta o caso da imagem decorativa, com `alt=""`.
 
+## Decorativa, logo e foto de perfil (Rocketseat, aulas 02 e 03)
+
+O critério 1.1.1 lista as exceções: inputs, fundo e decoração, arte sensorial e testes cuja descrição entregaria a resposta ([[wiki/sources/rocketseat-acessibilidade-01-anexo-documento-acessibilidade]]). Na aula 02, um círculo decorativo leva "uma alt vazia para a imagem para que ela seja completamente ignorada"; descrevê-lo "pode confundir a pessoa que usa tecnologias assistivas" ([[wiki/sources/rocketseat-acessibilidade-02-guidelines-de-acessibilidade]]).
+
+A aula 03 ([[wiki/sources/rocketseat-acessibilidade-03-funcionalidades-da-web-acessivel]]) traz três casos:
+
+- **Logo:** o rótulo é o que está escrito nela ("W3C", "Rocketseat"), sem "logo" ou "imagem de", porque o leitor já anuncia que é imagem.
+- **Foto enviada pelo usuário:** o nome da pessoa não descreve a foto ("imagina se ele tivesse colocado uma foto de cachorrinho"). O Facebook usa `alt` gerado por IA ("pode ser uma imagem de uma pessoa").
+- **Ressalva:** a aula oferece `alt` vazio para foto de conteúdo desconhecido. Isso só serve se a informação já estiver no texto ao lado; foto informativa sem descrição perde conteúdo.
+
 ## Key Sources
 
 - [[wiki/sources/imagens-e-ilustracoes-ilustracoes-mascotes-consistencia-svg]] — "sempre coloque um texto alternativo"
 - [[wiki/sources/acessibilidade-wcag-contraste-textos-invisiveis-kiss-patterns]] — "textos invisíveis" para o text-to-speech
 - [[wiki/sources/nlw-2-dia-1-programacao-web-html-css-proffy]]: NLW #2, dia 1: alt como alternativa e para leitor de tela
 - [[wiki/sources/frontpush-google-pagespeed-core-web-vitals-acessibilidade-meta-tags]]: FrontPUSH, otimização aula 05: `alt` no relatório
+- [[wiki/sources/rocketseat-acessibilidade-01-anexo-documento-acessibilidade]]: Rocketseat, documento do Notion: 1.1.1 e suas exceções
+- [[wiki/sources/rocketseat-acessibilidade-02-guidelines-de-acessibilidade]]: Rocketseat, aula 02: `alt` vazio em imagem decorativa
+- [[wiki/sources/rocketseat-acessibilidade-03-funcionalidades-da-web-acessivel]]: Rocketseat, aula 03: logo sem redundância; `alt` por IA no Facebook

@@ -3,8 +3,8 @@ type: concept
 title: "Acessibilidade (em interfaces)"
 aliases: ["a11y", "acessibilidade digital", "acessibilidade web", "design acessível", "design inclusivo", "accessibility"]
 date_created: 2026-11-15
-date_updated: 2026-11-20
-source_count: 27
+date_updated: 2026-12-04
+source_count: 31
 tags: [acessibilidade, a11y, ux, ui-design, wcag, contraste, alt-text, carga-cognitiva, html-semantico]
 skill: ux-ui-mentor
 status: stub
@@ -115,6 +115,10 @@ Em [[wiki/sources/frontpush-propriedade-animation-parte-1-keyframes-from-to-dura
 
 Em [[wiki/sources/frontpush-propriedade-animation-pratica-keyframes-parent-box-varias-animacoes]], três animações `infinite`, uma trocando de cor a cada segundo. Abaixo do limite de clarões da WCAG 2.3.1, mas sem pausa (2.2.2) e sem `prefers-reduced-motion`.
 
+## Impedimento temporário e o mouse quebrado (Rocketseat, aulas 01 a 03)
+
+O módulo de acessibilidade da [[wiki/entities/rocketseat]] ([[wiki/entities/joseph-oliveira|Joseph Oliveira]]) amplia a definição: acessibilidade é "tornar a experiência da Web melhor para todos", e o motivo para usá-la pode ser deficiência, preferência pessoal ou impedimento temporário. O exemplo é do instrutor: com o mouse quebrado, chegou ao site pelo teclado, mas não sabia onde estava ([[wiki/concepts/navegacao-por-teclado]], [[wiki/concepts/indicador-de-foco]]). A legenda serve a surdos, a quem está em lugar barulhento e a quem prefere ler ([[wiki/sources/rocketseat-acessibilidade-01-anexo-documento-acessibilidade]]). A aula 03 mostra a prática em sites reais: `lang`, logo SVG sem redundância, `aria-hidden` em ícone decorativo e `alt` gerado por IA no Facebook ([[wiki/concepts/aria]], [[wiki/concepts/tecnologia-assistiva]]).
+
 ## Key Sources
 
 - [[wiki/sources/acessibilidade-wcag-contraste-textos-invisiveis-kiss-patterns]] — aula dedicada: nós não somos o usuário; contraste A/AA/AAA; textos invisíveis; KISS; patterns e guidelines
@@ -142,3 +146,7 @@ Em [[wiki/sources/frontpush-propriedade-animation-pratica-keyframes-parent-box-v
 - [[wiki/sources/frontpush-como-usar-o-motion-vantagens-boas-praticas-pontos-de-atencao]]: FrontPUSH, mini curso de CSS Animations, aula 02: cor, piscar e movimento sem limites
 - [[wiki/sources/frontpush-propriedade-animation-parte-1-keyframes-from-to-duration-direction-fill-mode]]: FrontPUSH, mini curso de CSS Animations, básico CSS aula 03: infinite alternate como padrão × WCAG 2.2.2
 - [[wiki/sources/frontpush-propriedade-animation-pratica-keyframes-parent-box-varias-animacoes]]: FrontPUSH, mini curso de CSS Animations, básico CSS aula 05: três loops infinitos sem pausa
+- [[wiki/sources/rocketseat-acessibilidade-01-introducao-a-acessibilidade-na-web]]: Rocketseat, acessibilidade aula 01: impedimento temporário e o mouse quebrado
+- [[wiki/sources/rocketseat-acessibilidade-01-anexo-documento-acessibilidade]]: Rocketseat, documento do Notion: "melhor para todos"; 12 critérios da WCAG 2.1
+- [[wiki/sources/rocketseat-acessibilidade-02-guidelines-de-acessibilidade]]: Rocketseat, acessibilidade aula 02: WAI, POUR, níveis e `alt` vazio
+- [[wiki/sources/rocketseat-acessibilidade-03-funcionalidades-da-web-acessivel]]: Rocketseat, acessibilidade aula 03: inspeção da WAI e do Facebook
