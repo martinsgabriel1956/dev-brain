@@ -3,8 +3,8 @@ type: entity
 title: "Create React App"
 aliases: ["CRA", "create-react-app", "react-scripts"]
 date_created: 2026-11-16
-date_updated: 2026-11-17
-source_count: 6
+date_updated: 2026-12-04
+source_count: 9
 tags: [react, build, scaffolding, ferramenta, descontinuado]
 skill: tech-mentor-frontend
 status: stub
@@ -34,3 +34,13 @@ Em [[wiki/sources/frontpush-dom-parte-2-criar-elementos-createelement-appendchil
 - [[wiki/sources/frontpush-dom-parte-2-criar-elementos-createelement-appendchild]]: FrontPUSH, JavaScript aula 09: "create-react-app" atribuído à div#app (impreciso)
 - [[wiki/sources/frontpush-spa-componentes-estrutura-app-js-componentizacao]]: FrontPUSH, React aula 05: a convenção App.js anunciada para as próximas aulas
 - [[wiki/sources/frontpush-jsx-webpack-babel-react-createelement-create-react-app]]: FrontPUSH, React aula 06: adotado para não configurar Babel e Webpack à mão ("uma função que o próprio Facebook disponibiliza"); descontinuado em 2025
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+A ferramenta "oficialmente recomendada" de 2017 ([[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]]): `npm install create-react-app -g` e `create-react-app react-complete-guide --scripts-version 1.1.5`, `npm start` em `localhost:3000` ([[wiki/sources/react-the-complete-guide-modulo-03-03-usando-create-react-app]]); estrutura com `react-scripts`, `public/index.html` com `div#root`, `manifest.json` (PWA básico), `registerServiceWorker.js` e CSS global ([[wiki/sources/react-the-complete-guide-modulo-03-04-entendendo-a-estrutura-de-pastas]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-03-usando-create-react-app]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-04-entendendo-a-estrutura-de-pastas]]

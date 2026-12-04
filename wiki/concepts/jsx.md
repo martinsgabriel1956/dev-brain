@@ -4,7 +4,7 @@ title: "JSX"
 aliases: ["JavaScript XML", "React markup"]
 date_created: 2026-04-22
 date_updated: 2026-12-04
-source_count: 9
+source_count: 15
 tags: [react, jsx, sintaxe, compilador]
 skill: tech-mentor-frontend
 status: stable
@@ -76,3 +76,21 @@ Em [[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-r
 ### Key sources (adição 2026-12-04)
 
 - [[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-react]]
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+- `.js` ou `.jsx`, "não está ligado à extensão" ([[wiki/sources/react-the-complete-guide-modulo-03-05-entendendo-o-basico-de-componentes]]).
+- Reescrito com `React.createElement(tipo, config, ...filhos)`; a string `'h1'` vira texto; "pelo menos três argumentos" está errado, só o tipo é obrigatório ([[wiki/sources/react-the-complete-guide-modulo-03-06-entendendo-jsx]]).
+- `className` e raiz única; o React 16 "afrouxou" (arrays, Fragment) ([[wiki/sources/react-the-complete-guide-modulo-03-07-restricoes-do-jsx]]).
+- Minúscula reservada às tags nativas, maiúscula para componente ([[wiki/sources/react-the-complete-guide-modulo-03-08-criando-um-componente-funcional]]).
+- Chaves simples só com "expressões de uma linha" (o critério real é expressão × statement) ([[wiki/sources/react-the-complete-guide-modulo-03-10-exibindo-conteudo-dinamico]]).
+- `style={objeto}` com propriedades em camelCase ([[wiki/sources/react-the-complete-guide-modulo-03-21-entendendo-estilos-inline]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-05-entendendo-o-basico-de-componentes]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-06-entendendo-jsx]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-07-restricoes-do-jsx]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-08-criando-um-componente-funcional]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-10-exibindo-conteudo-dinamico]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-21-entendendo-estilos-inline]]

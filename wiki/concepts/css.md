@@ -3,8 +3,8 @@ type: concept
 title: "CSS (Cascading Style Sheets)"
 aliases: ['CSS', 'folhas de estilo em cascata']
 date_created: 2026-10-14
-date_updated: 2026-11-20
-source_count: 25
+date_updated: 2026-12-04
+source_count: 28
 tags: [css, frontend, web, historia, box-model, shorthand-css]
 skill: tech-mentor-frontend
 status: draft
@@ -116,3 +116,13 @@ Em [[wiki/sources/frontpush-principios-motion-linha-do-tempo-keyframes-transicao
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, JavaScript aula 01: CSS como estilo e pré-requisito do JS
 - [[wiki/sources/frontpush-introducao-motion-design-css-animations-grade-do-curso]]: FrontPUSH, mini curso de CSS Animations, aula 01: estilização, layout e animação; "linguagem de marcação" (lapso)
 - [[wiki/sources/frontpush-principios-motion-linha-do-tempo-keyframes-transicao-entre-estados]]: FrontPUSH, mini curso de CSS Animations, aula 03: @keyframes como "propriedade do CSS3"
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+Em React com CRA, `App.css` e `index.css` são globais apesar do nome ([[wiki/sources/react-the-complete-guide-modulo-03-04-entendendo-a-estrutura-de-pastas]]); `Person.css` importado no componente continua global, por isso a classe leva o nome do componente ([[wiki/sources/react-the-complete-guide-modulo-03-20-estilizando-com-folhas-de-estilo]]); estilo inline tem escopo mas perde `:hover` e media queries ([[wiki/sources/react-the-complete-guide-modulo-03-21-entendendo-estilos-inline]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-04-entendendo-a-estrutura-de-pastas]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-20-estilizando-com-folhas-de-estilo]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-21-entendendo-estilos-inline]]

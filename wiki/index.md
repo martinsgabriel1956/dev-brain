@@ -26,6 +26,28 @@ date_updated: 2026-12-04
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/react-the-complete-guide-modulo-03-01-introducao]] | Módulo 03 (sintaxe básica), aula 01 de [[wiki/entities/react-the-complete-guide\|React: The Complete Guide]] ([[wiki/entities/maximilian-schwarzmuller\|Max]], traduzida): projeto local em vez do CodePen. A pasta diz `02`, mas é o terceiro módulo |
+| [[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]] | Aula 02: por que um build (otimizar, ES6+, autoprefixo, lint) e com quê ([[wiki/entities/npm\|npm]], [[wiki/entities/webpack\|webpack]], Babel, dev server). Datado: webpack "padrão de fato", navegadores "sem arquivos divididos" |
+| [[wiki/sources/react-the-complete-guide-modulo-03-03-usando-create-react-app]] | Aula 03: Node 8.5, `npm install create-react-app -g`, `--scripts-version 1.1.5`, `npm start` em `localhost:3000`. CRA descontinuado em 2025; `npx`/Vite |
+| [[wiki/sources/react-the-complete-guide-modulo-03-04-entendendo-a-estrutura-de-pastas]] | Aula 04 + PDF de editor: `package.json` com `react-scripts`, `public/index.html` com `div#root`, PWA e service worker, CSS global; [[wiki/entities/visual-studio-code\|VS Code]] com Dark+ e Material Icons |
+| [[wiki/sources/react-the-complete-guide-modulo-03-05-entendendo-o-basico-de-componentes]] | Aula 05: um componente raiz; [[wiki/concepts/componente-de-classe-react\|classe]] com `render` obrigatório; `.js` × `.jsx`. Precisões: quem renderiza é o ReactDOM; `import React` dispensável desde o 17 |
+| [[wiki/sources/react-the-complete-guide-modulo-03-06-entendendo-jsx]] | Aula 06: JSX reescrito com `React.createElement`; `'h1'` vira texto; `className` na config. Erro: "pelo menos três argumentos" (só o tipo é obrigatório) |
+| [[wiki/sources/react-the-complete-guide-modulo-03-07-restricoes-do-jsx]] | Aula 07: `className` porque `class` é reservada; um elemento raiz, "afrouxado" no React 16 (arrays no 16.0, Fragment no 16.2) |
+| [[wiki/sources/react-the-complete-guide-modulo-03-08-criando-um-componente-funcional]] | Aula 08 + PDF de componentes: `Person.js` como arrow function, `import React`, `export default`; maiúscula distingue componente de tag. PDF: funcional = burro, classe = inteligente, "use funções sempre que possível" |
+| [[wiki/sources/react-the-complete-guide-modulo-03-09-trabalhando-com-componentes]] | Aula 09: componentes focam o código, são reutilizáveis e configuráveis; próximo passo, conteúdo dinâmico |
+| [[wiki/sources/react-the-complete-guide-modulo-03-10-exibindo-conteudo-dinamico]] | Aula 10: chaves simples rodam JS; `Math.floor(Math.random() * 30)`. Precisão: o critério é expressão × statement, não "uma linha" |
+| [[wiki/sources/react-the-complete-guide-modulo-03-11-trabalhando-com-props]] | Aula 11 + cartão de props: [[wiki/concepts/props-react\|props]] como um argumento com todos os atributos; Max 28, Manu 29, Stephanie 26. Hoje se desestrutura |
+| [[wiki/sources/react-the-complete-guide-modulo-03-12-entendendo-a-propriedade-children]] | Aula 12: [[wiki/concepts/children-react\|props.children]] para o conteúdo entre as tags; `<p>` vazio quando não há. Precisão: é `undefined`, não `null` |
+| [[wiki/sources/react-the-complete-guide-modulo-03-13-entendendo-e-usando-state]] | Aula 13 + cartão de state: `state` como campo de classe, `this.state.persons[0].name`; "use state com cuidado". Cartão diz que [[wiki/concepts/setstate\|setState]] "muta" (não muta) |
+| [[wiki/sources/react-the-complete-guide-modulo-03-14-tratando-eventos]] | Aula 14: `onClick` com C maiúsculo, `switchNameHandler` como campo-arrow, sem parênteses; o `this` se perde com método comum |
+| [[wiki/sources/react-the-complete-guide-modulo-03-15-manipulando-o-state]] | Aula 15: mutar não re-renderiza; `setState` mescla e preserva `otherState`. Precisões: mescla rasa; "só state e props atualizam" é simplificação |
+| [[wiki/sources/react-the-complete-guide-modulo-03-16-hook-usestate]] | Aula 16 + cartão: [[wiki/concepts/useState\|useState]] devolve sempre dois elementos e **substitui** (não mescla); um `useState` por fatia. Aposta errada: Hooks "nem é certo" que vinguem |
+| [[wiki/sources/react-the-complete-guide-modulo-03-17-componentes-stateless-vs-stateful]] | Aula 17: stateful = container, stateless = apresentação, independente de classe; state espalhado = código espaguete. Dan Abramov relativizou o padrão em 2019 |
+| [[wiki/sources/react-the-complete-guide-modulo-03-18-passando-referencias-de-metodos]] | Aula 18: função como prop (`click`), `bind(this, 'Max!')` × arrow no JSX. Erro: `bind` no render custa o mesmo que a arrow |
+| [[wiki/sources/react-the-complete-guide-modulo-03-19-adicionando-two-way-binding]] | Aula 19: `onChange` + `value` = [[wiki/concepts/two-way-binding\|two-way binding]] (componente controlado). O aviso não é "alarme falso": vem dos inputs sem handler |
+| [[wiki/sources/react-the-complete-guide-modulo-03-20-estilizando-com-folhas-de-estilo]] | Aula 20: `Person.css` global importado no componente; webpack injeta `<style>` e autoprefixa. Em produção o CSS vira arquivo; CSS Modules é o "meio" |
+| [[wiki/sources/react-the-complete-guide-modulo-03-21-entendendo-estilos-inline]] | Aula 21: `style={objeto}` em camelCase; escopo no elemento, mas sem `:hover` e media queries. React aceita números (px automático) |
+| [[wiki/sources/react-the-complete-guide-modulo-03-22-solucao-do-exercicio]] | Aula 22: as dez tarefas de `UserInput`/`UserOutput`: props, state `supermax`, handler, `value` + `onChange`, estilo inline e CSS. Código conferido nos anexos |
 | [[wiki/sources/rocketseat-acessibilidade-01-introducao-a-acessibilidade-na-web]] | Rocketseat, módulo de acessibilidade, aula 01 ([[wiki/entities/joseph-oliveira\|Joseph Oliveira]], inferido): acessibilidade para todos, "principalmente" pessoas com deficiência; pessoa cega deve poder ouvir; o mouse quebrado e o foco perdido; impedimento temporário também conta |
 | [[wiki/sources/rocketseat-acessibilidade-01-anexo-documento-acessibilidade]] | Documento do Notion de Joseph Oliveira: "melhor para todos"; WAI (1997) e [[wiki/concepts/wcag]] 2.1 (61/78 critérios; A 30, AA 20, AAA 28); POUR; doze critérios comentados (1.1.1, 1.4.3, 1.4.4, 1.4.6, 2.1.1, 2.1.3, 3.1.1, 3.1.3, 3.2.3, 3.3.1, 4.1.3, 1.4.7); Radix UI. Datado: 2.2 é a atual, 3.0 ainda rascunho |
 | [[wiki/sources/rocketseat-acessibilidade-02-guidelines-de-acessibilidade]] | Aula 02: WAI do W3C, guidelines seguidas por governos; POUR com exemplos; níveis cumulativos; `alt` vazio em imagem decorativa; 1.4.7 (20 dB); onde achar a norma. Lapso: diz que o AA "não é obrigatório" (o documento diz AAA) |
@@ -1286,6 +1308,15 @@ date_updated: 2026-12-04
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### React: The Complete Guide, módulo 03 (2026-12-04)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/setstate]] | `this.setState` mescla (rasa), é assíncrono e agrupado; comparado ao setter do `useState`, que substitui |
+| [[wiki/concepts/componente-de-classe-react]] | `extends Component` com `render`; único com state até o 16.8; legado, salvo Error Boundaries; o problema do `this` |
+| [[wiki/concepts/children-react]] | Conteúdo entre as tags vira `props.children`; mecanismo de composição; `undefined` sem conteúdo |
+| [[wiki/concepts/two-way-binding]] | Dado e campo se espelham; automático no Angular/Vue, manual no React (`value` + `onChange` = componente controlado) |
 
 ### Rocketseat, módulo de acessibilidade, aulas 01 a 03 (2026-12-04)
 
@@ -4912,6 +4943,14 @@ date_updated: 2026-12-04
 |---|---|
 | [[wiki/entities/joseph-oliveira]] | Educador da Rocketseat; autor do documento de acessibilidade e instrutor do módulo (inferido) |
 | [[wiki/entities/web-accessibility-initiative]] | WAI, iniciativa do W3C (1997) que publica a WCAG, o WAI-ARIA e os tutoriais |
+
+### React: The Complete Guide, módulo 03 (2026-12-04)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/webpack]] | Bundler com loaders (Babel, CSS); padrão do React até Vite/Turbopack |
+| [[wiki/entities/npm]] | Gerenciador de pacotes do Node; `package.json`, `node_modules`, `npm start`/`npm run` |
+| [[wiki/entities/visual-studio-code]] | Editor gratuito da Microsoft; o do curso do Max (Dark+, Material Icons) |
 
 ### React: The Complete Guide, módulo 02 (2026-12-04)
 

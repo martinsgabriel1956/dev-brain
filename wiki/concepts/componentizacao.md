@@ -4,7 +4,7 @@ title: "Componentização"
 aliases: ["componentes", "component-based UI", "componente React"]
 date_created: 2026-11-16
 date_updated: 2026-12-04
-source_count: 14
+source_count: 17
 tags: [frontend, react, componentes, reuso, organizacao]
 skill: tech-mentor-frontend
 status: stub
@@ -65,3 +65,13 @@ Para [[wiki/entities/maximilian-schwarzmuller|Maximilian Schwarzmüller]], "dá 
 - [[wiki/sources/react-the-complete-guide-02-o-que-e-react]]
 - [[wiki/sources/react-the-complete-guide-03-apps-web-reais-com-react]]
 - [[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-react]]
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+Um componente raiz (`App`) com o resto aninhado ([[wiki/sources/react-the-complete-guide-modulo-03-05-entendendo-o-basico-de-componentes]]); árvore de componentes e "funções sempre que possível" no PDF ([[wiki/sources/react-the-complete-guide-modulo-03-08-criando-um-componente-funcional]]); foco por arquivo, reutilização e configuração ([[wiki/sources/react-the-complete-guide-modulo-03-09-trabalhando-com-componentes]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-05-entendendo-o-basico-de-componentes]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-08-criando-um-componente-funcional]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-09-trabalhando-com-componentes]]

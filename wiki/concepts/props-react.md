@@ -4,7 +4,7 @@ title: "Props (React)"
 aliases: ["props", "propriedades", "propriedades de componente"]
 date_created: 2026-11-16
 date_updated: 2026-12-04
-source_count: 8
+source_count: 12
 tags: [react, componentes, typescript]
 skill: tech-mentor-frontend
 status: stub
@@ -56,3 +56,17 @@ Em [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-eco
 ### Key sources (adição 2026-12-04)
 
 - [[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-react]]
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+- Um argumento com todos os atributos; cartão de props: "tem que bater", `this.props` em classe ([[wiki/sources/react-the-complete-guide-modulo-03-11-trabalhando-com-props]]).
+- `props.children` para o conteúdo entre as tags ([[wiki/concepts/children-react]]) ([[wiki/sources/react-the-complete-guide-modulo-03-12-entendendo-a-propriedade-children]]).
+- Função como prop (`click={this.switchNameHandler}`) para o filho mudar o state do pai ([[wiki/sources/react-the-complete-guide-modulo-03-18-passando-referencias-de-metodos]]).
+- Props diferenciam maiúsculas, ao contrário de atributos HTML ([[wiki/sources/react-the-complete-guide-modulo-03-22-solucao-do-exercicio]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-11-trabalhando-com-props]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-12-entendendo-a-propriedade-children]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-18-passando-referencias-de-metodos]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-22-solucao-do-exercicio]]

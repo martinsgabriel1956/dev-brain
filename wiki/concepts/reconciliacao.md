@@ -3,8 +3,8 @@ type: concept
 title: "Reconciliação (Reconciliation)"
 aliases: ["reconciliation", "algoritmo de diffing", "keys em listas"]
 date_created: 2026-08-03
-date_updated: 2026-11-17
-source_count: 5
+date_updated: 2026-12-04
+source_count: 6
 tags: [frontend, react, virtual-dom, reconciliacao, keys, performance]
 skill: tech-mentor-frontend
 status: stable
@@ -53,3 +53,11 @@ Só que gerar essa nova versão não significa que o DOM real vai ser tocado. No
 - [[wiki/sources/desafio-sistema-notificacao-system-design-reprova-senior-ana]] — job de reconciliação que reescala canal para notificação crítica sem confirmação.
 - [[wiki/sources/frontpush-conceitos-gerais-react-interface-dinamica-spa-virtual-dom-jsx]]: FrontPUSH, React aula 03: "comparar quais são as reais modificações" (sem o nome)
 - [[wiki/sources/frontpush-spa-componentes-estrutura-app-js-componentizacao]]: FrontPUSH, React aula 05: "header e footer eu não preciso mexer": é a reconciliação que garante, não a componentização
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+"Ele basicamente analisa o código que já renderizou no DOM e o código que renderizaria agora" e só atualiza onde precisa; o gatilho "só state e props" é simplificação ([[wiki/sources/react-the-complete-guide-modulo-03-15-manipulando-o-state]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-15-manipulando-o-state]]

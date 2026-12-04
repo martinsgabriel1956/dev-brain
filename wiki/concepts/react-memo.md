@@ -3,8 +3,8 @@ type: concept
 title: "React.memo"
 aliases: ["memo", "React.memo()", "memoização de componente"]
 date_created: 2026-08-04
-date_updated: 2026-08-04
-source_count: 1
+date_updated: 2026-12-04
+source_count: 2
 tags: [react, hooks, performance, memoização, react-memo, shallow-compare]
 skill: tech-mentor-frontend
 status: stable
@@ -59,3 +59,11 @@ Por padrão, a comparação é uma [[wiki/concepts/shallow-compare]] prop a prop
 ## Key Sources
 
 - [[wiki/sources/react-reconciliacao-memo-usememo-usecallback]]
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+Max diz que arrow inline no `onClick` "pode ser ineficiente" e recomenda `bind`; os dois criam função nova a cada render e quebram igualmente o `memo` do filho ([[wiki/sources/react-the-complete-guide-modulo-03-18-passando-referencias-de-metodos]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-18-passando-referencias-de-metodos]]

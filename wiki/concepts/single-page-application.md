@@ -4,7 +4,7 @@ title: "SPA (Single Page Application)"
 aliases: ['SPA', 'single page apps']
 date_created: 2026-10-14
 date_updated: 2026-12-04
-source_count: 17
+source_count: 18
 tags: [spa, frontend, estado, historia]
 skill: tech-mentor-frontend
 status: draft
@@ -66,3 +66,11 @@ Para [[wiki/entities/maximilian-schwarzmuller|Maximilian Schwarzmüller]] ([[wik
 - [[wiki/sources/react-the-complete-guide-01-introducao]]
 - [[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-react]]
 - [[wiki/sources/react-the-complete-guide-07-spa-vs-mpa]]
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+`public/index.html` é "a página única"; projeto multipágina com CRA seriam vários projetos ([[wiki/sources/react-the-complete-guide-modulo-03-04-entendendo-a-estrutura-de-pastas]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-04-entendendo-a-estrutura-de-pastas]]

@@ -4,7 +4,7 @@ title: "Bundler (Webpack, Vite, esbuild, Rollup)"
 aliases: ["module bundler", "empacotador", "Webpack", "Vite", "empacotamento de módulos"]
 date_created: 2026-11-17
 date_updated: 2026-12-04
-source_count: 3
+source_count: 5
 tags: [frontend, build, webpack, vite, esbuild, rollup, modulos, tooling]
 skill: tech-mentor-frontend
 status: stub
@@ -41,3 +41,12 @@ Em [[wiki/sources/javascript-ninja-uglifyjs-parte-1]], o JavaScript Ninja minifi
 - [[wiki/sources/frontpush-jsx-webpack-babel-react-createelement-create-react-app]]: FrontPUSH, React aula 06: o Webpack ao lado do Babel
 - [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: rolldown-vite apresentado como "compiler" (é bundler)
 - [[wiki/sources/javascript-ninja-uglifyjs-parte-1]]: JavaScript Ninja, aula bônus, vídeo 02: minificação à mão com UglifyJS, antes do bundler
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+[[wiki/entities/webpack]] como "padrão de fato" de 2017, motivado por arquivos divididos e muitas requisições ([[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]]); `import './Person.css'` em JS, com `<style>` injetado em dev ([[wiki/sources/react-the-complete-guide-modulo-03-20-estilizando-com-folhas-de-estilo]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-20-estilizando-com-folhas-de-estilo]]

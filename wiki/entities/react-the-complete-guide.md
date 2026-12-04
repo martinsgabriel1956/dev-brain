@@ -4,7 +4,7 @@ title: "React: The Complete Guide (Maximilian Schwarzmüller, versão React 16)"
 aliases: ["React - The Complete Guide", "React 16 - The Complete Guide", "curso de React do Max", "react-course-old", "Burger Builder"]
 date_created: 2026-12-04
 date_updated: 2026-12-04
-source_count: 19
+source_count: 41
 tags: [curso, react, udemy, frontend, burger-builder, redux, react-router]
 skill: tech-mentor-frontend
 status: stub
@@ -49,6 +49,33 @@ Os arquivos de legenda das aulas 5 a 8 vieram com o nome da aula seguinte (`06` 
 
 Demos no [[wiki/entities/jsbin|JS Bin]]. Os raws têm prefixo `react-the-complete-guide-modulo-02-` (o módulo 01 ficou sem o número do módulo). Erros registrados nas sources: `age` "undefined" na desestruturação (é `ReferenceError`), "`let` é o mesmo que `var`", classes "substituem protótipos", spread como "cópia real" (é rasa), `sort` listado junto de `map` sem avisar que muta.
 
+## Módulo 03: sintaxe básica (Base Syntax)
+
+1. [[wiki/sources/react-the-complete-guide-modulo-03-01-introducao]]: projeto local em vez do CodePen
+2. [[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]]: npm, webpack, Babel, dev server
+3. [[wiki/sources/react-the-complete-guide-modulo-03-03-usando-create-react-app]]: `create-react-app --scripts-version 1.1.5`, `npm start`
+4. [[wiki/sources/react-the-complete-guide-modulo-03-04-entendendo-a-estrutura-de-pastas]]: `public`, `src`, `div#root`, PWA; PDF de editor (anexo)
+5. [[wiki/sources/react-the-complete-guide-modulo-03-05-entendendo-o-basico-de-componentes]]: componente raiz, classe com `render`
+6. [[wiki/sources/react-the-complete-guide-modulo-03-06-entendendo-jsx]]: JSX → `React.createElement`
+7. [[wiki/sources/react-the-complete-guide-modulo-03-07-restricoes-do-jsx]]: `className`, raiz única
+8. [[wiki/sources/react-the-complete-guide-modulo-03-08-criando-um-componente-funcional]]: `Person.js` como função; PDF de componentes (anexo)
+9. [[wiki/sources/react-the-complete-guide-modulo-03-09-trabalhando-com-componentes]]: reutilizar e configurar
+10. [[wiki/sources/react-the-complete-guide-modulo-03-10-exibindo-conteudo-dinamico]]: chaves simples
+11. [[wiki/sources/react-the-complete-guide-modulo-03-11-trabalhando-com-props]]: `props`; cartão de props (anexo)
+12. [[wiki/sources/react-the-complete-guide-modulo-03-12-entendendo-a-propriedade-children]]: `props.children`
+13. [[wiki/sources/react-the-complete-guide-modulo-03-13-entendendo-e-usando-state]]: `state` em classe; cartão de state (anexo)
+14. [[wiki/sources/react-the-complete-guide-modulo-03-14-tratando-eventos]]: `onClick`, handler sem parênteses
+15. [[wiki/sources/react-the-complete-guide-modulo-03-15-manipulando-o-state]]: `setState` mescla; só state e props atualizam
+16. [[wiki/sources/react-the-complete-guide-modulo-03-16-hook-usestate]]: `useState` substitui; cartão de useState (anexo)
+17. [[wiki/sources/react-the-complete-guide-modulo-03-17-componentes-stateless-vs-stateful]]: containers × apresentação
+18. [[wiki/sources/react-the-complete-guide-modulo-03-18-passando-referencias-de-metodos]]: função como prop, `bind` × arrow
+19. [[wiki/sources/react-the-complete-guide-modulo-03-19-adicionando-two-way-binding]]: `onChange` + `value`
+20. [[wiki/sources/react-the-complete-guide-modulo-03-20-estilizando-com-folhas-de-estilo]]: `Person.css` global importado
+21. [[wiki/sources/react-the-complete-guide-modulo-03-21-entendendo-estilos-inline]]: `style={objeto}`
+22. [[wiki/sources/react-the-complete-guide-modulo-03-22-solucao-do-exercicio]]: `UserInput`/`UserOutput`
+
+A pasta se chama `02 Base Syntax`, mas é o terceiro módulo; raws com prefixo `react-the-complete-guide-modulo-03-`. A aula de `useState` (VTT sem número, gravada para o React 16.8) entra depois da 15, como a própria aula 15 anuncia; os VTT `16` a `20` viram as aulas 17 a 21. O enunciado do exercício só existe no `App.js` do anexo. Erros registrados nas sources: `createElement` com "pelo menos três argumentos", "só state e props atualizam o DOM", `bind` "mais eficiente" que arrow, "alarme falso" no aviso de `value`, `props.children` "null", "obrigatório envolver" com React 16, e a aposta de que Hooks talvez não vingassem.
+
 ## Key sources
 
-- As oito sources do módulo 01 e as onze do módulo 02 acima.
+- As oito sources do módulo 01, as onze do módulo 02 e as 22 do módulo 03 acima.

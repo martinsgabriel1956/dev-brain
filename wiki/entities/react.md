@@ -4,7 +4,7 @@ title: "React"
 aliases: ["ReactJS", "React.js"]
 date_created: 2026-04-22
 date_updated: 2026-12-04
-source_count: 40
+source_count: 43
 tags: [react, frontend, biblioteca, facebook, meta]
 skill: tech-mentor-frontend
 status: stable
@@ -143,3 +143,13 @@ No curso de [[wiki/entities/maximilian-schwarzmuller|Maximilian Schwarzmüller]]
 - [[wiki/sources/react-the-complete-guide-06-alternativas-ao-react]]
 - [[wiki/sources/react-the-complete-guide-07-spa-vs-mpa]]
 - [[wiki/sources/react-the-complete-guide-08-visao-geral-do-curso]]
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+Componente de classe com `render` obrigatório ([[wiki/sources/react-the-complete-guide-modulo-03-05-entendendo-o-basico-de-componentes]]); só mudança de state ou props atualiza o DOM, com comparação antes de tocar nele (simplificação, ver a source) ([[wiki/sources/react-the-complete-guide-modulo-03-15-manipulando-o-state]]); Hooks no 16.8, que o curso trata como opcionais ([[wiki/sources/react-the-complete-guide-modulo-03-16-hook-usestate]]). Ver [[wiki/concepts/componente-de-classe-react]] e [[wiki/concepts/setstate]].
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-05-entendendo-o-basico-de-componentes]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-15-manipulando-o-state]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-16-hook-usestate]]

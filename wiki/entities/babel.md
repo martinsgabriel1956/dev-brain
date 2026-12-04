@@ -4,7 +4,7 @@ title: "Babel"
 aliases: ["Babel.js", "babeljs", "@babel/core"]
 date_created: 2026-12-04
 date_updated: 2026-12-04
-source_count: 3
+source_count: 5
 tags: [ferramenta, transpilador, javascript, jsx, build, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -33,3 +33,12 @@ No módulo 02, o Babel aparece como opção "ES6 / Babel" do [[wiki/entities/jsb
 
 - [[wiki/sources/react-the-complete-guide-modulo-02-06-propriedades-e-metodos-de-classe]]
 - [[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]
+
+## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
+
+Compilador com presets plugado no [[wiki/entities/webpack]] ([[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]]); é ele que gera o `React.createElement` mostrado à mão na aula 06 ([[wiki/sources/react-the-complete-guide-modulo-03-06-entendendo-jsx]]).
+
+### Key sources (adição 2026-12-04, módulo 03)
+
+- [[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]]
+- [[wiki/sources/react-the-complete-guide-modulo-03-06-entendendo-jsx]]

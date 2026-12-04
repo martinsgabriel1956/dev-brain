@@ -1,0 +1,7 @@
+# Trabalhando com componentes e reutilizando-os
+
+Na última aula, criamos nosso próprio componente, o componente Person. A pergunta é: qual é a grande vantagem disso? Componentes são incríveis porque podemos focar nosso código em cada arquivo e, portanto, torná-lo muito mais fácil de manter, não colocar tudo no arquivo App.js, que pode realmente ficar lotado em apps maiores, e este componente também é reutilizável e configurável.
+
+Agora, vou voltar à parte de configurar; reutilizá-lo é bem simples: podemos simplesmente copiá-lo e colá-lo quantas vezes quisermos, talvez três vezes, e, simplesmente fazendo isso e salvando esse arquivo, obtemos a saída várias vezes, e essa é uma forma superfácil de reutilizá-lo em qualquer lugar na nossa aplicação. E, se nossa aplicação contivesse mais e mais componentes, isso tornaria superfácil construí-la com todos esses componentes e usá-los onde precisarmos usá-los no nosso app; este agora é efetivamente nosso elemento HTML personalizado.
+
+Também podemos configurá-lo, porém; antes de fazermos isso, vamos mudar outra coisa no nosso código React, porque agora tudo ainda é estático: temos nosso componente personalizado, mas, dentro dele, ainda temos só um pouco de HTML estático, um pouco de texto, um pouco de conteúdo HTML no fim. Agora, muitas vezes, seus templates, seu código JSX, deveriam ser dinâmicos, deveriam exibir coisas diferentes dependendo do estado da sua aplicação ou de alguma entrada do usuário. Agora, vamos fazer isso muito ao longo do curso, mas vamos lançar as bases para isso na próxima aula.
