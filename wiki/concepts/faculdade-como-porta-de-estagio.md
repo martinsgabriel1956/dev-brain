@@ -4,7 +4,7 @@ title: "Faculdade como porta de estágio"
 aliases: ["faculdade para estagiar", "faculdade vale a pena para TI", "federal vs particular remota"]
 date_created: 2026-12-02
 date_updated: 2026-12-04
-source_count: 2
+source_count: 3
 tags: [carreira, faculdade, estagio, primeira-vaga, iniciante, ead]
 skill: tech-mentor-leadership
 status: stub
@@ -40,3 +40,9 @@ Critério de escolha da particular: 100% ou 90% remota e com apoio à documenta�
 [[wiki/sources/curriculo-google-metodo-xyz-galego]]: para estudante, a educação vem logo após o contato, acima da experiência, porque "a coisa mais relevante sua é a sua educação". Quanto mais recente, mais detalhe vale pôr: pesquisa, monitoria, lab, empresa júnior, formatura com honras, GPA/IAA se for alto. Com senioridade a educação vai para o fim e encolhe ao grau e às datas. Ver [[wiki/concepts/estrutura-de-curriculo]].
 
 - [[wiki/sources/curriculo-google-metodo-xyz-galego]]
+
+## Educação detalhada quando falta experiência (2026-12-04)
+
+[[wiki/sources/formato-de-um-bom-curriculo-galego]]: com pouca experiência, a educação absorve o detalhe: principais matérias de tecnologia (banco de dados, sistemas operacionais), projeto de semestre, empresa júnior, lab ("sistemas embarcados para carrinhos de Lego, utilizando o C"), IAA alto. Data de término futura com "expected". Sem faculdade, vale o ensino médio; com faculdade, não.
+
+- [[wiki/sources/formato-de-um-bom-curriculo-galego]]

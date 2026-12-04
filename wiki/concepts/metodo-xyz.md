@@ -4,7 +4,7 @@ title: "Método XYZ (fórmula de currículo do Google)"
 aliases: ["método XYZ", "fórmula XYZ", "XYZ formula", "Accomplished X as measured by Y by doing Z", "método XYZ do Google"]
 date_created: 2026-12-04
 date_updated: 2026-12-04
-source_count: 4
+source_count: 5
 tags: [carreira, curriculo, bullet-points]
 skill: tech-mentor-leadership
 status: draft
@@ -62,3 +62,9 @@ Na aula dedicada ao STAR ([[wiki/sources/metodo-star-galego]]), Galego repete a 
 [[wiki/sources/checklist-de-curriculo-galego]] tem o item "Nas experiências, está sendo utilizado o método XYZ ou o método STAR?", ao lado de "as conquistas atingidas no trabalho estão quantificadas?" e "evitam frases vagas e focam em resultados e impacto?". Ver [[wiki/concepts/checklist-de-curriculo]].
 
 - [[wiki/sources/checklist-de-curriculo-galego]]
+
+## Na prática, dentro do currículo (2026-12-04)
+
+[[wiki/sources/formato-de-um-bom-curriculo-galego]] usa XYZ nos bullets de experiência ("serviço de processamento de pagamentos, serverless, em Java, para lidar com 5 mil requisições por dia e 99,99% de availability") e aceita também STAR ou só "qual resultado eu obtive através da utilização de qual tecnologia". Ressalva: 5 mil requisições por dia é carga baixa (~0,06/s), e o número escolhido diz tanto quanto o formato.
+
+- [[wiki/sources/formato-de-um-bom-curriculo-galego]]

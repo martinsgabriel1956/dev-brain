@@ -3,8 +3,8 @@ type: concept
 title: "Fragmentação de títulos de cargos de IA"
 aliases: ["nomes alternativos de vagas","job title aliases IA"]
 date_created: 2026-10-07
-date_updated: 2026-10-07
-source_count: 1
+date_updated: 2026-12-04
+source_count: 2
 tags: [carreira, busca-de-vagas, cargos-ia, nomenclatura]
 skill: tech-mentor-leadership
 status: stub
@@ -26,3 +26,9 @@ Convergente com a "Fragmentação de Nomenclatura" já registrada em [[wiki/conc
 ## Key Sources
 
 - [[wiki/sources/novos-cargos-ia-e-hunting-de-vagas-fora-do-linkedin]]
+
+## Traduzir o título interno (2026-12-04)
+
+Do lado do candidato, [[wiki/sources/formato-de-um-bom-curriculo-galego]] recomenda trocar o título interno pelo "título que é reconhecido no mercado" quando ele descreve o trabalho real. É a resposta prática à fragmentação: o recrutador busca pelo nome comum.
+
+- [[wiki/sources/formato-de-um-bom-curriculo-galego]]

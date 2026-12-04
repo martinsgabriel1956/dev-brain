@@ -3,8 +3,8 @@ type: concept
 title: "Freelance Como Alavanca de Renda"
 aliases: ["freela para aumentar renda", "side income dev", "renda extra programador"]
 date_created: 2026-07-09
-date_updated: 2026-12-02
-source_count: 11
+date_updated: 2026-12-04
+source_count: 12
 tags: [financas-pessoais, carreira, freelance, renda, precificacao]
 skill: tech-mentor-leadership
 status: stub
@@ -78,3 +78,9 @@ Passo seguinte do funil: [[wiki/sources/5-modelos-economicos-para-vender-servico
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-descobrir-o-nicho-ideal]]: digitalização e o caso da plataforma de cursos
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-cobrar-hora-ou-projeto]]: começar por hora, abaixo do mercado
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-criar-boas-ofertas]]: freela × agência no custo
+
+## Freela como projeto no currículo (2026-12-04)
+
+[[wiki/sources/formato-de-um-bom-curriculo-galego]]: um projeto feito como freela entra na seção de projetos, logo abaixo do estágio, para quem tem pouca experiência formal.
+
+- [[wiki/sources/formato-de-um-bom-curriculo-galego]]

@@ -4,7 +4,7 @@ title: "Checklist de currículo"
 aliases: ["checklist de CV", "resume checklist", "revisão final do currículo"]
 date_created: 2026-12-04
 date_updated: 2026-12-04
-source_count: 1
+source_count: 2
 tags: [carreira, curriculo, checklist, ats]
 skill: tech-mentor-leadership
 status: draft
@@ -49,3 +49,9 @@ Lista de conferência para a revisão final do currículo, do curso de carreira 
 ## Key Sources
 
 - [[wiki/sources/checklist-de-curriculo-galego]]: vídeo e lista de 52 itens
+
+## O checklist em uso (2026-12-04)
+
+Em [[wiki/sources/formato-de-um-bom-curriculo-galego]], Galego preenche um currículo no Google Docs conferindo os itens: design simples, sem imagens nem tabelas, fonte preta, sem foto, summary conciso, endereço só com cidade, `mailto:`. Duas pequenas divergências: ele aceita **cor nos títulos** (o checklist pede fonte preta) e põe o corte de uma página em **~5 anos** de experiência.
+
+- [[wiki/sources/formato-de-um-bom-curriculo-galego]]

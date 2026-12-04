@@ -4,7 +4,7 @@ title: "Estrutura de currículo"
 aliases: ["estrutura de CV", "CV preto no branco", "barra de habilidade no currículo", "porcentagem de habilidade"]
 date_created: 2026-11-23
 date_updated: 2026-12-04
-source_count: 4
+source_count: 5
 tags: [carreira, curriculo, cv, primeira-vaga, t-shaped]
 skill: tech-mentor-leadership
 status: stub
@@ -65,3 +65,11 @@ O modelo de [[wiki/entities/nasser|Násser]] acima põe a mesma ordem para profi
 O checklist prometido saiu: [[wiki/sources/checklist-de-curriculo-galego]], consolidado em [[wiki/concepts/checklist-de-curriculo]]. Acrescenta ao modelo acima: datas no mesmo formato, negrito só para o importante, nome do arquivo com seu nome, links clicáveis, línguas faladas, localização em cada experiência, e remover experiência irrelevante para o nível atual. No vídeo, o limite é "apenas uma página, no máximo duas".
 
 - [[wiki/sources/checklist-de-curriculo-galego]] — checklist de 52 itens (formatação, header, corpo)
+
+## Seções imprescindíveis e opcionais (2026-12-04)
+
+[[wiki/sources/formato-de-um-bom-curriculo-galego]] organiza o CV em camadas. **Sempre:** contato, experiência e educação (profissional: experiência maior; estudante: educação maior). **Opcionais, com menos destaque:** honors e awards, projetos, certificações, tech skills, idiomas, [[wiki/concepts/profile-summary]], atividades extracurriculares e hobbies ("faixa preta no jiu-jitsu") se sobrar espaço. Cada experiência leva data ("present" no atual), localização ("remote" basta), empresa, título reconhecido pelo mercado, bullets [[wiki/concepts/metodo-xyz|XYZ]] e tech stack. Educação leva grau, data prevista com "expected", IAA/GPA se for alto e, para quem tem pouca experiência, matérias e projetos; nada de antes da faculdade. Sem foto; título pode ter cor; tudo numa língua só.
+
+**Tamanho, três versões no mesmo curso:** uma página até ~5 anos e duas acima (esta aula; ele já conseguiu emprego com três); uma página até 10 anos ([[wiki/sources/curriculo-google-metodo-xyz-galego|aula do XYZ]]); "uma página, no máximo duas" (checklist).
+
+- [[wiki/sources/formato-de-um-bom-curriculo-galego]] — seções imprescindíveis e opcionais, tamanho, ferramentas, preenchimento passo a passo

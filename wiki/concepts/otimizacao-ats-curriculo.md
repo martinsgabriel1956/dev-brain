@@ -4,7 +4,7 @@ title: "Otimização de Currículo para ATS"
 aliases: ["ATS", "applicant tracking system", "robô que lê currículo", "keyword matching currículo"]
 date_created: 2026-07-15
 date_updated: 2026-12-04
-source_count: 11
+source_count: 12
 tags: [carreira, contratação, ats, currículo]
 skill: tech-mentor-leadership
 status: draft
@@ -91,3 +91,9 @@ Em [[wiki/sources/acompanhando-as-applications-galego]], a aplicação seletiva 
 [[wiki/sources/checklist-de-curriculo-galego]] transforma esta página em itens: Ctrl F acha as palavras-chave no PDF exportado; o CV passa numa ferramenta de ATS (nenhuma citada); sem imagens nem tabelas "que possam dificultar a leitura por máquinas"; linguagens e ferramentas "proeminentemente visíveis"; e nenhuma "dependência" de tecnologia faltando (Django → Python; Node.js → JavaScript, às vezes TypeScript). O mesmo checklist pede tecnologia dentro de cada atividade, o que responde à objeção da habilidade solta. Ver [[wiki/concepts/checklist-de-curriculo]].
 
 - [[wiki/sources/checklist-de-curriculo-galego]] — itens de ATS, Ctrl F e dependências de tecnologia
+
+## Lido primeiro por máquina (2026-12-04)
+
+[[wiki/sources/formato-de-um-bom-curriculo-galego]]: como o CV "vai ser lido primeiro por máquinas e depois por pessoas", qualquer ferramenta serve, desde que "cuspa um PDF que tenha links" e permita "buscar por palavras". A tech stack por emprego põe as tecnologias com contexto e, segundo ele, dispensa a seção solta de skills.
+
+- [[wiki/sources/formato-de-um-bom-curriculo-galego]]
