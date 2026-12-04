@@ -3,8 +3,8 @@ type: concept
 title: "Normalização de dados"
 aliases: ["normalização", "normalization", "formas normais", "primeira forma normal", "1FN", "3FN"]
 date_created: 2026-11-16
-date_updated: 2026-11-16
-source_count: 1
+date_updated: 2026-12-04
+source_count: 2
 tags: [banco-de-dados, modelagem, normalizacao, relacional, sql]
 skill: tech-mentor-data
 status: stub
@@ -30,3 +30,9 @@ Em [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]], o Proffy ganha tr�
 ## Key sources
 
 - [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]]: três tabelas para não repetir os dados do professor
+
+## Normalização não é otimização de leitura (2026-12-04)
+
+Num exemplo de currículo, [[wiki/sources/curriculo-google-metodo-xyz-galego]] atribui uma queda de 5 s para 1 s nas requisições à "normalização e indexação de tabelas no Postgres". `[skill: tech-mentor-data]` (`references/data/data-modeling-patterns.md`, desnormalização para leitura) A normalização reduz redundância e anomalias de escrita; ela tende a aumentar joins, e é a desnormalização que costuma acelerar leitura. O ganho do exemplo vem do [[wiki/concepts/database-index|índice]]. O autor reconhece que a descrição "não está super bem específica".
+
+- [[wiki/sources/curriculo-google-metodo-xyz-galego]] — exemplo que credita ganho de desempenho à normalização

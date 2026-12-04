@@ -43,7 +43,7 @@ Aula de abertura (~2:48) do módulo de currículo do curso de carreira de [[wiki
 
 ## Open Questions
 
-- **XYZ ≠ STAR?** A aula anuncia dois métodos. Na wiki, [[wiki/concepts/metodo-star-bullet-points]] tinha "método XYZ do Google" como alias, como se fossem o mesmo. Foram separados: XYZ é a fórmula de Laszlo Bock para bullets de currículo; STAR nasceu como roteiro de resposta comportamental `[external]`. Falta a aula do módulo para saber como o autor os diferencia.
+- **XYZ ≠ STAR?** A aula anuncia dois métodos. Na wiki, [[wiki/concepts/metodo-star-bullet-points]] tinha "método XYZ do Google" como alias, como se fossem o mesmo. Foram separados: XYZ é a fórmula de Laszlo Bock para bullets de currículo; STAR nasceu como roteiro de resposta comportamental `[external]`. Respondido em [[wiki/sources/curriculo-google-metodo-xyz-galego]]: o autor os acha "parecidos" ou "complementares" e prefere XYZ por ser "menos prolixa".
 - **Múltiplos currículos: até que ponto?** A resposta fica para outra aula. A tensão: um currículo por vaga ajuda no ATS, mas multiplica manutenção e versões divergentes.
 - **Quem é o Murilo?** Só nome, cidade e tempo de casa (incerto: "seis anos, mais ou menos sete"). Sem página até a aula dele ser ingerida.
 - **Viés comercial:** aula de um curso pago do autor.
@@ -56,3 +56,5 @@ Aula de abertura (~2:48) do módulo de currículo do curso de carreira de [[wiki
 ## Notas de ingest
 
 Legenda SRT em português, limpa com **text-cleaner** sem tradução. Autoria inferida pela pasta `transcricoes/galego/`, como nas outras aulas do curso. As aulas seguintes do módulo não estão na wiki.
+
+A aula do método XYZ foi ingerida depois: [[wiki/sources/curriculo-google-metodo-xyz-galego]].

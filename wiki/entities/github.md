@@ -3,8 +3,8 @@ type: entity
 title: "GitHub"
 aliases: ["github.com"]
 date_created: 2026-09-23
-date_updated: 2026-12-02
-source_count: 21
+date_updated: 2026-12-04
+source_count: 22
 tags: [plataforma, git, incidente, sistemas-distribuidos, security]
 skill: tech-mentor-system-design
 status: stub
@@ -78,3 +78,9 @@ Em [[wiki/sources/javascript-ninja-metodos-de-objeto-continuacao]], o curso vive
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-construir-um-portfolio]]: FrontPUSH, Monetização e Freelancer aula 05: README como portfólio mínimo ([[wiki/concepts/estrutura-de-readme]])
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-descobrir-o-nicho-ideal]]: FrontPUSH, Monetização e Freelancer aulas 06 e 07: basta para vaga, sem site
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-continuacao]]: JavaScript Ninja, semana 3, vídeo 03: fork, pull request e issues como estrutura do curso
+
+## Link no topo do currículo (2026-12-04)
+
+[[wiki/sources/curriculo-google-metodo-xyz-galego]]: entre os contatos do currículo, "muito importante ter o seu link do GitHub ali".
+
+- [[wiki/sources/curriculo-google-metodo-xyz-galego]]

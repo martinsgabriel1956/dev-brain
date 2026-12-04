@@ -4,7 +4,7 @@ title: "Augusto Galego"
 aliases: ["Augusto Galego", "augustogalego.com"]
 date_created: 2026-07-20
 date_updated: 2026-12-04
-source_count: 30
+source_count: 31
 tags: [pessoa, programador, youtuber, brasil, devops, system-design, carreira, agentes-ia, code-review]
 skill: tech-mentor-infra
 status: stub
@@ -145,3 +145,9 @@ O curso de carreira inclui uma aula bônus dada por [[wiki/entities/lucas-carril
 [[wiki/sources/introducao-curriculo-e-cover-letter-galego]] (autoria inferida) abre o módulo de currículo: métodos [[wiki/concepts/metodo-xyz]] e STAR, checklist no Notion, múltiplos currículos, aulão com o convidado Murilo (currículo para a gringa), [[wiki/concepts/cover-letter]] e ATS.
 
 - [[wiki/sources/introducao-curriculo-e-cover-letter-galego]] — introdução do módulo Currículo e Cover Letter (autoria inferida)
+
+## Módulo "Currículo e Cover Letter": currículo Google e método XYZ
+
+[[wiki/sources/curriculo-google-metodo-xyz-galego]]: formatação simples, uma página, concisão e a [[wiki/concepts/metodo-xyz|fórmula XYZ]], que ele prefere ao STAR. Cita o próprio currículo: CTO numa "empresa T" (2025), dev sênior nas empresas M (2024) e J (2022), bacharel em Sistemas de Informação na UFSC (2014–2019).
+
+- [[wiki/sources/curriculo-google-metodo-xyz-galego]] — currículo Google e método XYZ

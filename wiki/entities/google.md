@@ -3,8 +3,8 @@ type: entity
 title: "Google"
 aliases: ["Google DeepMind", "Gemini"]
 date_created: 2026-07-03
-date_updated: 2026-11-30
-source_count: 52
+date_updated: 2026-12-04
+source_count: 53
 tags: [google, gemini, llm, storage, organização]
 skill: tech-mentor-ai
 status: stub
@@ -213,3 +213,9 @@ Em [[wiki/sources/frontpush-propriedade-animation-parte-2-curvas-cubic-bezier-ed
 - [[wiki/sources/frontpush-relatorio-pagespeed-imagens-render-blocking-dom-regra-80-20]]: FrontPUSH, otimização aula 06: avisos do PageSpeed
 - [[wiki/sources/frontpush-otimizacao-de-animacoes-pipeline-renderizacao-transform-opacity-compositor]]: FrontPUSH, otimização aula 07: web.dev sobre animações
 - [[wiki/sources/frontpush-propriedade-animation-parte-2-curvas-cubic-bezier-editor-chrome]]: FrontPUSH, mini curso de CSS Animations, básico CSS aula 04: editor de curvas do Chrome
+
+## Dicas de currículo do Google (2026-12-04)
+
+[[wiki/sources/curriculo-google-metodo-xyz-galego]]: o que o Google "valoriza nos currículos" (formatação simples, PDF, bullets concisos, [[wiki/concepts/metodo-xyz|fórmula XYZ]]) e o fato de raramente pedir [[wiki/concepts/cover-letter]]. Galego não sabe se são guidelines oficiais; `[external]` a fórmula XYZ foi divulgada por Laszlo Bock, então chefe de People Operations do Google.
+
+- [[wiki/sources/curriculo-google-metodo-xyz-galego]]

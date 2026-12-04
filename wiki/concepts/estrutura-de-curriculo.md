@@ -4,7 +4,7 @@ title: "Estrutura de currículo"
 aliases: ["estrutura de CV", "CV preto no branco", "barra de habilidade no currículo", "porcentagem de habilidade"]
 date_created: 2026-11-23
 date_updated: 2026-12-04
-source_count: 2
+source_count: 3
 tags: [carreira, curriculo, cv, primeira-vaga, t-shaped]
 skill: tech-mentor-leadership
 status: stub
@@ -43,3 +43,19 @@ O CV deve ser "da mesma forma que o portfólio, objetivo, direto, preto no branc
 O módulo de currículo de [[wiki/entities/augusto-galego]] promete um checklist com template no Notion para conferir formatação, como abordar as experiências e o tipo de arquivo exportado ([[wiki/sources/introducao-curriculo-e-cover-letter-galego]]). Para as experiências, ele anuncia [[wiki/concepts/metodo-xyz]] e [[wiki/concepts/metodo-star-bullet-points]]. A carta que acompanha o CV: [[wiki/concepts/cover-letter]].
 
 - [[wiki/sources/introducao-curriculo-e-cover-letter-galego]] — checklist, XYZ/STAR, múltiplos currículos
+
+## Currículo para o Google (2026-12-04)
+
+[[wiki/sources/curriculo-google-metodo-xyz-galego]] dá o modelo de [[wiki/entities/augusto-galego]], que ele diz valer para qualquer vaga:
+
+- **Formatação "até chata":** fonte preta em fundo branco, tipografia decente, sem fotos nem gráficos. Sempre PDF, não DOCX. Nenhum erro de digitação; IA pode revisar, mas não reescrever.
+- **Bullet points concisos**, não texto corrido; cada frase cabendo numa linha. Experiências em [[wiki/concepts/metodo-xyz|XYZ]].
+- **Uma página** se você tem menos de 10 anos de experiência ("não é regra absoluta").
+- **Contato no topo:** e-mail, LinkedIn, GitHub ("muito importante") e telefone ("na gringa a galera gosta de telefonar").
+- **Ordem:** estudante põe educação antes da experiência; profissional, experiência acima, e a educação perde peso com a senioridade.
+- **Datas em toda entrada**, em ordem cronológica inversa; "atualmente" no emprego atual.
+- **Educação:** grau (bacharel, técnico, mestrado); GPA ou IAA só se for alto; quanto mais júnior, mais detalhe (pesquisa, monitoria, lab, empresa júnior, honras).
+
+O modelo de [[wiki/entities/nasser|Násser]] acima põe a mesma ordem para profissional (experiência, depois cursos e educação).
+
+- [[wiki/sources/curriculo-google-metodo-xyz-galego]] — formatação, uma página, ordem das seções, datas e educação

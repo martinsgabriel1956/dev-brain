@@ -4,7 +4,7 @@ title: "Método STAR em Bullet Points de Currículo"
 aliases: ["método STAR", "STAR method resume", "bullet points objetivos"]
 date_created: 2026-09-04
 date_updated: 2026-12-04
-source_count: 3
+source_count: 4
 tags: [carreira, currículo, entrevistas, comunicação]
 skill: tech-mentor-leadership
 status: stub
@@ -45,3 +45,9 @@ Bullet points objetivos, além de comunicarem melhor para um leitor humano, tend
 - [[wiki/sources/analise-curriculo-vaga-junior-desenvolvedor]] — exemplos concretos de bullet vago vs. objetivo tirados de currículos reais de candidatos júnior
 - [[wiki/sources/erros-dev-brasileiro-aplicar-vaga-gringa-augusto-galego]] — versão falada do mesmo princípio: resposta com desafio, ação e impacto medido ([[wiki/concepts/storytelling-em-entrevista]])
 - [[wiki/sources/introducao-curriculo-e-cover-letter-galego]] — anuncia XYZ e STAR como dois métodos; a página deixou de tratar XYZ como alias (ver [[wiki/concepts/metodo-xyz]])
+
+## STAR ou XYZ? A preferência de Galego (2026-12-04)
+
+Em [[wiki/sources/curriculo-google-metodo-xyz-galego]], [[wiki/entities/augusto-galego]] chama os dois de "parecidos" ou "complementares" e diz que "ambas são perfeitamente adequadas", mas prefere a [[wiki/concepts/metodo-xyz|fórmula XYZ]] "porque eu acho que ela é um pouco menos prolixa". A aula do STAR no curso dele ainda não está na wiki.
+
+- [[wiki/sources/curriculo-google-metodo-xyz-galego]] — XYZ preferido ao STAR por concisão
