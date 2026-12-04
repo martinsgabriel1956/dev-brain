@@ -3,8 +3,8 @@ type: concept
 title: "jQuery"
 aliases: ["JQuery", "write less do more"]
 date_created: 2026-08-04
-date_updated: 2026-11-16
-source_count: 3
+date_updated: 2026-12-04
+source_count: 5
 tags: [jquery, javascript, frontend, dom, legado, biblioteca]
 skill: tech-mentor-backend
 status: stub
@@ -35,3 +35,12 @@ Em [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]], [[wiki/entit
 ## Key sources (adição 2026-10-14)
 - [[wiki/sources/historia-do-front-end-akita-ep4]] — 1ª geração de bibliotecas de compatibilidade entre navegadores ([[wiki/concepts/biblioteca-javascript-de-compatibilidade]])
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, JavaScript aula 01: jQuery como sintoma do JS pré-ES6
+
+## No React: The Complete Guide (Maximilian Schwarzmüller)
+
+[[wiki/entities/maximilian-schwarzmuller|Maximilian Schwarzmüller]]: com jQuery "percorrer o DOM é mais fácil", mas o problema de estado continua ([[wiki/sources/react-the-complete-guide-05-por-que-usar-react]]); "não tanto uma alternativa" ao React, porque trata "só de percorrer o DOM e selecionar elementos" ([[wiki/sources/react-the-complete-guide-06-alternativas-ao-react]]).
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-05-por-que-usar-react]]
+- [[wiki/sources/react-the-complete-guide-06-alternativas-ao-react]]

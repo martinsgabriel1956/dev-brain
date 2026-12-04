@@ -3,8 +3,8 @@ type: concept
 title: "Client-Side Routing (Roteamento no Cliente)"
 aliases: ["roteamento no cliente", "SPA routing", "History API", "pushState", "popstate"]
 date_created: 2026-08-03
-date_updated: 2026-11-21
-source_count: 6
+date_updated: 2026-12-04
+source_count: 8
 tags: [frontend, spa, routing, history-api, browser]
 skill: tech-mentor-frontend
 status: stable
@@ -52,3 +52,12 @@ Em [[wiki/sources/frontpush-website-estatico-vs-aplicacao-web-php-apache-xampp-r
 - [[wiki/sources/frontpush-conceitos-gerais-react-interface-dinamica-spa-virtual-dom-jsx]]: FrontPUSH, React aula 03: "reconstruída [...] dependendo da rota", mas o exemplo (KaBuM) recarrega
 - [[wiki/sources/frontpush-spa-componentes-estrutura-app-js-componentizacao]]: FrontPUSH, React aula 05: "as rotas que a gente cria [...] não necessita outra requisição de outra página completa"
 - [[wiki/sources/frontpush-website-estatico-vs-aplicacao-web-php-apache-xampp-react]]: FrontPUSH, hospedagem aula 03: navegação React em hospedagem estática
+
+## No React: The Complete Guide (Maximilian Schwarzmüller)
+
+No roteiro de [[wiki/entities/maximilian-schwarzmuller|Maximilian Schwarzmüller]] ([[wiki/sources/react-the-complete-guide-08-visao-geral-do-curso]]): "tecnicamente, só tenhamos uma página HTML e simplesmente façamos o parsing da URL com JavaScript e renderizemos de novo as partes do DOM" para exibir uma nova "página". É o motivo do foco em SPA ([[wiki/sources/react-the-complete-guide-07-spa-vs-mpa]]).
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-07-spa-vs-mpa]]
+- [[wiki/sources/react-the-complete-guide-08-visao-geral-do-curso]]

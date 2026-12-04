@@ -3,8 +3,8 @@ type: concept
 title: "JSX"
 aliases: ["JavaScript XML", "React markup"]
 date_created: 2026-04-22
-date_updated: 2026-11-17
-source_count: 8
+date_updated: 2026-12-04
+source_count: 9
 tags: [react, jsx, sintaxe, compilador]
 skill: tech-mentor-frontend
 status: stable
@@ -68,3 +68,11 @@ No RN, `{'\n'}` no lugar de `<br>`, `{' '}` para espaço, fragment `<>...</>` pa
 - [[wiki/sources/nlw-2-diego-fernandes-dia-4-mobile-react-native-expo-navegacao-proffy]]: NLW #2, Diego, dia 4: quebra de linha, espaço e fragment no RN
 - [[wiki/sources/frontpush-conceitos-gerais-react-interface-dinamica-spa-virtual-dom-jsx]]: FrontPUSH, React aula 03: "não é HTML, é um negócio que parece com HTML"; compilado no build
 - [[wiki/sources/frontpush-jsx-webpack-babel-react-createelement-create-react-app]]: FrontPUSH, React aula 06: JSX → React.createElement no REPL; maiúscula muda o tipo, `class` é `className`, nova transformação do React 17
+
+## No React: The Complete Guide (Maximilian Schwarzmüller)
+
+Em [[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-react]], [[wiki/entities/maximilian-schwarzmuller|Maximilian Schwarzmüller]]: "parece HTML mas não é", "só açúcar sintático" compilado pelo [[wiki/entities/babel|Babel]]; `class` vira `className` ("a melhor prova"); `{props.name}` com "só um par de chaves"; exige um elemento raiz, com "formas de contornar" (Fragment). Componente com inicial maiúscula: é assim que o JSX distingue componente de tag do DOM.
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-react]]

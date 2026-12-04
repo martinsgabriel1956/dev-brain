@@ -3,8 +3,8 @@ type: entity
 title: "React Router"
 aliases: ["react-router-dom", "React Router DOM", "BrowserRouter"]
 date_created: 2026-11-16
-date_updated: 2026-11-17
-source_count: 6
+date_updated: 2026-12-04
+source_count: 9
 tags: [react, roteamento, spa, biblioteca]
 skill: tech-mentor-frontend
 status: stub
@@ -44,3 +44,13 @@ v5 no Proffy: `BrowserRouter`, `Route path exact component`, `Link to`, e a aba 
 - [[wiki/sources/nlw-2-diego-fernandes-dia-3-formulario-estado-axios-proffy]]: NLW #2, Diego, dia 3: useHistory no cadastro de aula
 - [[wiki/sources/frontpush-conceitos-gerais-react-interface-dinamica-spa-virtual-dom-jsx]]: FrontPUSH, React aula 03: citado como pacote do ecossistema que faz do React um framework
 - [[wiki/sources/frontpush-spa-componentes-estrutura-app-js-componentizacao]]: FrontPUSH, React aula 05: rotas no cliente na definição de SPA, sem nomear a biblioteca
+
+## No React: The Complete Guide (Maximilian Schwarzmüller)
+
+[[wiki/entities/maximilian-schwarzmuller|Maximilian Schwarzmüller]] justifica o foco em SPA porque ela "permite usar algumas bibliotecas, como o React Router" ([[wiki/sources/react-the-complete-guide-07-spa-vs-mpa]]); no roteiro, roteamento é "superimportante" e feito "com um pacote" ([[wiki/sources/react-the-complete-guide-08-visao-geral-do-curso]], [[wiki/sources/react-the-complete-guide-01-introducao]]).
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-01-introducao]]
+- [[wiki/sources/react-the-complete-guide-07-spa-vs-mpa]]
+- [[wiki/sources/react-the-complete-guide-08-visao-geral-do-curso]]

@@ -3,8 +3,8 @@ type: entity
 title: "CodePen"
 aliases: ["codepen.io", "Pen"]
 date_created: 2026-11-16
-date_updated: 2026-11-16
-source_count: 2
+date_updated: 2026-12-04
+source_count: 3
 tags: [ferramenta, editor-online, javascript, html, css]
 skill: tech-mentor-frontend
 status: stub
@@ -24,3 +24,11 @@ Em [[wiki/sources/frontpush-introducao-sass-pre-processador-sass-vs-scss]], [[wi
 
 - [[wiki/sources/nlw-1-dia-2-media-queries-formulario-javascript-ecoleta]]: ambiente do beabá de JavaScript
 - [[wiki/sources/frontpush-introducao-sass-pre-processador-sass-vs-scss]]: demonstração de Sass e SCSS
+
+## No React: The Complete Guide (Maximilian Schwarzmüller)
+
+Em [[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-react]], [[wiki/entities/maximilian-schwarzmuller|Maximilian Schwarzmüller]] monta o primeiro app React num pen: quick add de React (15.6.1) e ReactDOM, Babel no dropdown de pré-processador e o painel de HTML com os pontos de montagem `#p1`, `#p2` e depois `#app`. Ele avisa que o CodePen é playground; o curso usa setup local.
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-react]]

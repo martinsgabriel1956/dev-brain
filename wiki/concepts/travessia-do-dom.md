@@ -3,8 +3,8 @@ type: concept
 title: "Travessia do DOM (parentNode, childNodes, children, siblings)"
 aliases: ["percorrer o DOM", "DOM traversal", "parentNode", "childNodes", "children", "firstChild", "lastChild", "nextSibling", "previousSibling", "firstElementChild", "lastElementChild", "nextElementSibling", "previousElementSibling", "childElementCount", "parentElement", "nós de texto em branco", "whitespace text nodes"]
 date_created: 2026-12-02
-date_updated: 2026-12-02
-source_count: 4
+date_updated: 2026-12-04
+source_count: 5
 tags: [javascript, dom, travessia-do-dom, nodelist, htmlcollection, no-de-texto, es5]
 skill: lang-dynamic
 status: stub
@@ -59,3 +59,11 @@ Em [[wiki/sources/javascript-ninja-dom-o-que-e-e-como-percorrer-a-arvore]], `par
 - [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-1]]: JavaScript Ninja, semana 26, vídeo 02: encadear firstChild.nextSibling.nodeValue
 - [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-2]]: JavaScript Ninja, semana 26, vídeo 03: children e as propriedades só de elementos
 - [[wiki/sources/javascript-ninja-dom-metodos-parte-1]]: JavaScript Ninja, semana 26, vídeo 04: hasChildNodes
+
+## No React: The Complete Guide (Maximilian Schwarzmüller)
+
+[[wiki/entities/maximilian-schwarzmuller|Maximilian Schwarzmüller]] usa a fragilidade da travessia como motivo para o React: se a estrutura do HTML muda, "há chances de que vá precisar mudar a forma como selecionou seus elementos, porque usou querySelector" ([[wiki/sources/react-the-complete-guide-05-por-que-usar-react]]).
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-05-por-que-usar-react]]

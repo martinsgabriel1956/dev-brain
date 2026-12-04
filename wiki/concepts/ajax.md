@@ -3,8 +3,8 @@ type: concept
 title: "AJAX"
 aliases: ['Asynchronous JavaScript and XML']
 date_created: 2026-10-14
-date_updated: 2026-12-03
-source_count: 9
+date_updated: 2026-12-04
+source_count: 10
 tags: [ajax, javascript, web, historia]
 skill: tech-mentor-frontend
 status: draft
@@ -37,3 +37,11 @@ Em [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]], [[wik
 - [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw e try/catch
 - [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]]: JavaScript Ninja, semana 32, vídeo 01: revisão do XHR e introdução a API REST
 - [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: JavaScript Ninja, semana 32, vídeo 04: XHR síncrono, abort e POST com setRequestHeader
+
+## No React: The Complete Guide (Maximilian Schwarzmüller)
+
+No roteiro de [[wiki/entities/maximilian-schwarzmuller|Maximilian Schwarzmüller]], o módulo de HTTP conecta o app React ao servidor "com requisições HTTP assíncronas (Ajax)", em SPA ou MPA ([[wiki/sources/react-the-complete-guide-08-visao-geral-do-curso]]).
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-08-visao-geral-do-curso]]

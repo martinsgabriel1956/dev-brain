@@ -3,8 +3,8 @@ type: concept
 title: "SPA (Single Page Application)"
 aliases: ['SPA', 'single page apps']
 date_created: 2026-10-14
-date_updated: 2026-11-21
-source_count: 14
+date_updated: 2026-12-04
+source_count: 17
 tags: [spa, frontend, estado, historia]
 skill: tech-mentor-frontend
 status: draft
@@ -56,3 +56,13 @@ Em [[wiki/sources/frontpush-website-estatico-vs-aplicacao-web-php-apache-xampp-r
 - [[wiki/sources/frontpush-introducao-otimizacao-web-minificacao-css-js]]: FrontPUSH, otimização aula 01: web app "otimiza sozinho" × landing page
 - [[wiki/sources/frontpush-cache-e-cdn-css-js-inline-incorporado-externo]]: FrontPUSH, otimização aula 02: SPA reativa, CSS dividido
 - [[wiki/sources/frontpush-website-estatico-vs-aplicacao-web-php-apache-xampp-react]]: FrontPUSH, hospedagem aula 03: SPA tratada como não estática (ressalva)
+
+## No React: The Complete Guide (Maximilian Schwarzmüller)
+
+Para [[wiki/entities/maximilian-schwarzmuller|Maximilian Schwarzmüller]] ([[wiki/sources/react-the-complete-guide-07-spa-vs-mpa]]): o servidor devolve um HTML só, na primeira visita; um componente raiz "exclusivamente sob o controle do React" e uma única chamada a `ReactDOM.render`; nunca se volta ao servidor para recarregar. Contraposta à [[wiki/concepts/multi-page-application]]. O primeiro app da aula 04 já termina nesse formato ([[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-react]]). Em 2017 era o padrão recomendado; em 2026 o padrão é híbrido com SSR.
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-01-introducao]]
+- [[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-react]]
+- [[wiki/sources/react-the-complete-guide-07-spa-vs-mpa]]

@@ -3,8 +3,8 @@ type: entity
 title: "Vue.js"
 aliases: ["Vue", "Vue 3", "Vue.js"]
 date_created: 2026-11-12
-date_updated: 2026-11-17
-source_count: 7
+date_updated: 2026-12-04
+source_count: 10
 tags: [frontend, framework, javascript, vue, reatividade]
 skill: tech-mentor-frontend
 status: stub
@@ -31,3 +31,13 @@ Em [[wiki/sources/frontpush-desestruturacao-objetos-arrays-mousemove]], o Vue ap
 - [[wiki/sources/frontpush-desestruturacao-objetos-arrays-mousemove]]: FrontPUSH, JavaScript aula 18: citado como motivo da desestruturação
 - [[wiki/sources/frontpush-spa-metodos-tradicional-vs-spa-json-api-multiplos-clientes]]: FrontPUSH, React aula 04: citado com o React como biblioteca do método SPA
 - [[wiki/sources/frontpush-spa-componentes-estrutura-app-js-componentizacao]]: FrontPUSH, React aula 05: o esquema de HTML, CSS e JS por componente lembra o single-file component
+
+## No React: The Complete Guide (Maximilian Schwarzmüller)
+
+[[wiki/entities/maximilian-schwarzmuller|Maximilian Schwarzmüller]] cita o Vue.js como a alternativa ao React, junto do Angular, e recomenda testar os dois ([[wiki/sources/react-the-complete-guide-06-alternativas-ao-react]]); a busca na Udemy usada como exemplo de componentes é por Vue.js ([[wiki/sources/react-the-complete-guide-03-apps-web-reais-com-react]]). SPA e MPA valem igualmente para React, Angular e Vue ([[wiki/sources/react-the-complete-guide-07-spa-vs-mpa]]).
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-03-apps-web-reais-com-react]]
+- [[wiki/sources/react-the-complete-guide-06-alternativas-ao-react]]
+- [[wiki/sources/react-the-complete-guide-07-spa-vs-mpa]]
