@@ -4,7 +4,7 @@ title: "Babel"
 aliases: ["Babel.js", "babeljs", "@babel/core"]
 date_created: 2026-12-04
 date_updated: 2026-12-04
-source_count: 1
+source_count: 3
 tags: [ferramenta, transpilador, javascript, jsx, build, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -24,3 +24,12 @@ Em [[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-r
 
 - [[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-react]]
 - [[wiki/sources/frontpush-jsx-webpack-babel-react-createelement-create-react-app]]: Babel e Webpack no FrontPUSH (citado antes desta página existir)
+
+## No React: The Complete Guide, módulo 02 (Maximilian Schwarzmüller)
+
+No módulo 02, o Babel aparece como opção "ES6 / Babel" do [[wiki/entities/jsbin|JSBin]] para rodar campos de classe, então uma proposta ([[wiki/sources/react-the-complete-guide-modulo-02-06-propriedades-e-metodos-de-classe]]), e como o compilador implícito do setup prometido no encerramento ([[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]).
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-modulo-02-06-propriedades-e-metodos-de-classe]]
+- [[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]

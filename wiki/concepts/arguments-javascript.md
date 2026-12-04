@@ -3,8 +3,8 @@ type: concept
 title: "arguments (JavaScript)"
 aliases: ["arguments", "objeto arguments", "arguments object", "array-like", "objeto array-like", "rest parameter", "...args"]
 date_created: 2026-11-30
-date_updated: 2026-12-02
-source_count: 7
+date_updated: 2026-12-04
+source_count: 8
 tags: [javascript, funcoes, arguments, parametros, array-like, rest-parameter, es5]
 skill: lang-dynamic
 status: stub
@@ -71,3 +71,11 @@ Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], `
 - [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: JavaScript Ninja, semana 22, vídeo 04: forEach e reduce emprestados para o arguments
 - [[wiki/sources/javascript-ninja-debug-parte-1]]: JavaScript Ninja, semana 23, vídeo 01: arguments no painel Scope do depurador; reduce.call(arguments)
 - [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: arguments é [object Arguments]
+
+## No React: The Complete Guide, módulo 02 (Maximilian Schwarzmüller)
+
+Em [[wiki/sources/react-the-complete-guide-modulo-02-07-operadores-spread-e-rest]], o rest `(...args)` é apresentado como forma de receber "uma quantidade ilimitada de argumentos" já como array; `arguments` não é citado ([[wiki/concepts/spread-e-rest-javascript]]).
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-modulo-02-07-operadores-spread-e-rest]]

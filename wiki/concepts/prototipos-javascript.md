@@ -3,8 +3,8 @@ type: concept
 title: "Protótipos e cadeia de protótipos (JavaScript)"
 aliases: ["prototype", "Object.prototype", "cadeia de protótipos", "encadeamento de protótipos", "prototype chain", "herança prototípica", "prototypal inheritance", "Object.create", "__proto__", "Object.getPrototypeOf", "hasOwnProperty", "shadowing", "herança pai e filho"]
 date_created: 2026-11-27
-date_updated: 2026-12-02
-source_count: 9
+date_updated: 2026-12-04
+source_count: 11
 tags: [javascript, objetos, prototipo, heranca, object-create]
 skill: lang-dynamic
 status: stub
@@ -84,3 +84,12 @@ Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], `
 - [[wiki/sources/javascript-ninja-prototype]]: JavaScript Ninja, semana 22, vídeo 03: Construtor.prototype, protótipo vivo, ordem de leitura
 - [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: JavaScript Ninja, semana 22, vídeo 04: métodos de Array.prototype usados com call
 - [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: Object.prototype.toString emprestado para ler o tipo
+
+## No React: The Complete Guide, módulo 02 (Maximilian Schwarzmüller)
+
+Em [[wiki/sources/react-the-complete-guide-modulo-02-05-classes]], a herança com `extends` "é comparável a protótipos", o que está certo: `class` monta a mesma cadeia ([[wiki/concepts/classes-javascript]]). O PDF ([[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]) erra ao dizer que classes "substituem funções construtoras e protótipos": não substituem protótipos, são feitas deles.
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-modulo-02-05-classes]]
+- [[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]

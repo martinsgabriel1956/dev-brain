@@ -4,7 +4,7 @@ title: "JavaScript"
 aliases: ["JS", "Javascript"]
 date_created: 2026-11-16
 date_updated: 2026-12-04
-source_count: 130
+source_count: 131
 tags: [linguagem, javascript, ecmascript, frontend, backend, web]
 skill: lang-dynamic
 status: stub
@@ -437,3 +437,11 @@ Em [[wiki/sources/javascript-ninja-aula-bonus-introducao-e-metodos-depreciados]]
 - [[wiki/sources/javascript-ninja-escrevendo-mais-testes]]: JavaScript Ninja, semana 33, vídeo 04: isNumber com toString.call, refactor, testes como documentação
 - [[wiki/sources/javascript-ninja-aula-bonus-introducao-e-metodos-depreciados]]: JavaScript Ninja, aula bônus, vídeo 01: ES3 → ES5 → ES6; recursos depreciados
 - [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]]: JavaScript Ninja, aula bônus, vídeo 06: JavaScript multiparadigma
+
+## No React: The Complete Guide, módulo 02 (Maximilian Schwarzmüller)
+
+O módulo 02 de [[wiki/entities/react-the-complete-guide]] revisa o JS moderno usado em React (let/const, arrow, módulos, classes, spread/rest, desestruturação, referência, métodos de array): "ainda é JavaScript, só usando alguns recursos mais modernos" ([[wiki/sources/react-the-complete-guide-modulo-02-01-introducao]]).
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-modulo-02-01-introducao]]

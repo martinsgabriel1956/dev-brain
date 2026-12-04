@@ -4,7 +4,7 @@ title: "Valor e referência em JavaScript"
 aliases: ["passagem por referência", "manipulado por referência", "call by sharing", "cópia de objeto", "referência de objeto", "cópia rasa", "shallow copy", "deep copy", "structuredClone"]
 date_created: 2026-11-27
 date_updated: 2026-12-04
-source_count: 11
+source_count: 12
 tags: [javascript, objetos, referencia, mutabilidade, copia, igualdade]
 skill: lang-dynamic
 status: stub
@@ -90,3 +90,11 @@ Em [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]], 
 - [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: JavaScript Ninja, semana 25, vídeo 03: removeEventListener exige a mesma referência de função
 - [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: arr2 = arr é referência; map e slice copiam (raso)
 - [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]]: JavaScript Ninja, aula bônus, vídeo 06: duas variáveis, um objeto; literais iguais são objetos diferentes
+
+## No React: The Complete Guide, módulo 02 (Maximilian Schwarzmüller)
+
+Em [[wiki/sources/react-the-complete-guide-modulo-02-09-tipos-primitivos-e-de-referencia]]: primitivos copiam o valor; objetos e arrays guardam "um ponteiro", e `secondPerson = person` copia o ponteiro. A saída do curso é `{...person}`, chamada de "cópia real"; é rasa, como registrado acima. O motivo React dado (mexer no mesmo objeto em dois lugares) é o mais fraco; o principal é que o React compara referências para decidir o render ([[wiki/concepts/shallow-compare]]).
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-modulo-02-09-tipos-primitivos-e-de-referencia]]

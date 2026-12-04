@@ -3,8 +3,8 @@ type: concept
 title: "Arrow functions em JavaScript"
 aliases: ["arrow function", "função de seta", "=>", "fat arrow", "retorno implícito", "this léxico"]
 date_created: 2026-11-16
-date_updated: 2026-11-30
-source_count: 14
+date_updated: 2026-12-04
+source_count: 17
 tags: [javascript, funcoes, arrow-function, es6, this, react, vue]
 skill: lang-dynamic
 status: stub
@@ -96,3 +96,13 @@ Em [[wiki/sources/javascript-ninja-objeto-arguments]], o `arguments` aparece "im
 - [[wiki/sources/javascript-ninja-arrays-map-e-filter]]: JavaScript Ninja, semana 13, vídeo 04: objeto literal no map exige parênteses
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: this por chamada em função comum (contraste com arrow)
 - [[wiki/sources/javascript-ninja-objeto-arguments]]: JavaScript Ninja, semana 15, vídeo 03: arguments só em função comum
+
+## No React: The Complete Guide, módulo 02 (Maximilian Schwarzmüller)
+
+Em [[wiki/sources/react-the-complete-guide-modulo-02-03-arrow-functions]]: sintaxe com parênteses opcionais só para um argumento, `()` obrigatório para zero, retorno implícito sem chaves e sem `return` (`number => number * 2`). Vende o `this` como "o grande benefício" ("sempre mantém seu contexto"); precisão: a arrow não tem `this` próprio, usa o léxico. Faltou o objeto literal entre parênteses. Na aula 06 ([[wiki/sources/react-the-complete-guide-modulo-02-06-propriedades-e-metodos-de-classe]]), a arrow vira método como campo de classe (`printMyName = () => {}`), "sem problemas com this"; custo de uma função por instância ([[wiki/concepts/classes-javascript]]). O PDF ([[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]) mostra a sequência `function` → expressão → arrow.
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-modulo-02-03-arrow-functions]]
+- [[wiki/sources/react-the-complete-guide-modulo-02-06-propriedades-e-metodos-de-classe]]
+- [[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]

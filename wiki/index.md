@@ -1,6 +1,6 @@
 ---
 type: index
-date_updated: 2026-12-03
+date_updated: 2026-12-04
 ---
 
 
@@ -153,6 +153,17 @@ date_updated: 2026-12-03
 | [[wiki/sources/react-the-complete-guide-06-alternativas-ao-react]] | Aula 06: Angular e Vue (Backbone, Ember); jQuery não é alternativa porque o React "declara o que você vê" |
 | [[wiki/sources/react-the-complete-guide-07-spa-vs-mpa]] | Aula 07: [[wiki/concepts/single-page-application\|SPA]] (um HTML, um render, componente raiz) × [[wiki/concepts/multi-page-application\|MPA]] (widgets que não se conhecem, vários renders). Hoje: híbrido com SSR e islands |
 | [[wiki/sources/react-the-complete-guide-08-visao-geral-do-curso]] | Aula 08: roteiro (ES6 opcional, básico, debugging, estilo, ciclo de vida, HTTP, roteamento, formulários, Redux, auth, testes, deploy, bônus Next.js e Webpack) |
+| [[wiki/sources/react-the-complete-guide-modulo-02-01-introducao]] | Módulo 02 (opcional), aula 01 de [[wiki/entities/react-the-complete-guide\|React: The Complete Guide]] ([[wiki/entities/maximilian-schwarzmuller\|Max]], traduzida): JS "de próxima geração" para quem não usou ES6; o próprio React usa esses recursos |
+| [[wiki/sources/react-the-complete-guide-modulo-02-02-let-e-const]] | Aula 02, no [[wiki/entities/jsbin\|JS Bin]]: [[wiki/concepts/var-let-const\|let]] para o que muda, `const` para o resto, nunca `var`. Precisão: "o mesmo que var" é falso (bloco, zona morta, redeclaração) |
+| [[wiki/sources/react-the-complete-guide-modulo-02-03-arrow-functions]] | Aula 03: [[wiki/concepts/arrow-functions\|arrow]] com/sem parênteses, retorno implícito; `this` que "mantém o contexto". Precisão: a arrow não tem `this`, usa o léxico |
+| [[wiki/sources/react-the-complete-guide-modulo-02-04-exports-e-imports]] | Aula 04: `export default` × nomeado, `as`, `import * as` ([[wiki/concepts/modulos-nodejs\|ESM]]). Precisões: ESM nativo desde 2017–18; namespace é congelado e com vínculos vivos |
+| [[wiki/sources/react-the-complete-guide-modulo-02-05-classes]] | Aula 05: [[wiki/concepts/classes-javascript\|class]], `extends`, erro do `super`; classe como componente React. Precisões: classe é feita de protótipos; componente de classe é legado |
+| [[wiki/sources/react-the-complete-guide-modulo-02-06-propriedades-e-metodos-de-classe]] | Aula 06: campos de classe e métodos-arrow sem `constructor` ("ES6 / Babel" no JS Bin). Precisões: ES2022; método-arrow é por instância |
+| [[wiki/sources/react-the-complete-guide-modulo-02-07-operadores-spread-e-rest]] | Aula 07: [[wiki/concepts/spread-e-rest-javascript\|spread e rest]], "só três pontos"; `(...args) => args.filter(...)`. Precisões: a ordem decide o conflito; cópia rasa |
+| [[wiki/sources/react-the-complete-guide-modulo-02-08-desestruturacao]] | Aula 08: [[wiki/concepts/desestruturacao-javascript\|desestruturação]] de array (posição, `[a, , c]`) e objeto (nome). Erro: `age` não declarado dá `ReferenceError`, não `undefined` |
+| [[wiki/sources/react-the-complete-guide-modulo-02-09-tipos-primitivos-e-de-referencia]] | Aula 09: primitivo copia valor, objeto copia ponteiro ([[wiki/concepts/valor-e-referencia-javascript\|valor e referência]]); `{...person}` para copiar no React. Precisões: cópia rasa; o React compara referências |
+| [[wiki/sources/react-the-complete-guide-modulo-02-10-funcoes-de-array]] | Aula 10: [[wiki/concepts/metodos-de-array-javascript\|métodos de array]] recebem função; `map` devolve array novo. Precisão: `sort` muta o original (`toSorted`) |
+| [[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]] | Aula 11 + PDF de resumo: "ainda é JavaScript"; PDF com um default por arquivo, clone "(raso!)" e desestruturação no parâmetro; erros de `age` e "classes substituem protótipos" |
 | [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]] | Papinho Tech com [[wiki/entities/valdemar-neto\|Valdemar Neto]] ([[wiki/entities/tech-leads-club\|Tech Leads Club]]): liderança técnica é prática, não cargo; quem mais quer ser tech lead é o pleno, e sem referências nem tempo livre a [[wiki/concepts/promocao-prematura-a-tech-lead\|promoção prematura]] vira burnout; IE + controle de ego para formar os outros e virar staff ("impacto entre times"); [[wiki/concepts/disagree-and-commit\|disagree and commit]] por convicção; teste e maturidade de entrega antes de arquitetura; over engineering só contra métricas acordadas; decidir por escrito; IA não conserta fluxo nem cultura (meça antes); pós/MBA de 400h não protege; livros XP, Staff Engineer's Path, Projeto Fênix, DDIA |
 | [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]] | Vídeo de divulgação (canal não identificado): ChatGPT por gerações (GPT-3.5 a GPT-5.2), Gemini pelo ecossistema Google, Claude por segurança e texto longo, DeepSeek por raciocínio e eficiência, Llama como modelo base, [[wiki/entities/perplexity\|Perplexity]] como busca com citações, Grok pelo tempo real via X, Midjourney por imagem. Mistura [[wiki/concepts/modelo-vs-produto-de-ia\|modelo e produto]], chama Llama de "código aberto" e trata como exclusivo o que já é comum (multimodal, contexto longo) |
 | [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]] | [[wiki/entities/fabricio-veronez\|Fabrício Veronez]]: introdução ao [[wiki/concepts/opentelemetry\|OpenTelemetry]] — observabilidade em três pilares, instrumentação (expor) vs. telemetria (coletar e enviar), o problema de um SDK e um formato por backend, e a resposta: SDK único + OTLP + [[wiki/concepts/opentelemetry-collector\|Collector]]. Demo em Docker Compose: três apps Python A→B→C com erro e latência simulados → Collector → Prometheus, Loki, Jaeger e Grafana. Sem sampling, correlação nem config do Collector |
@@ -1271,6 +1282,13 @@ date_updated: 2026-12-03
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### React: The Complete Guide, módulo 02 (2026-12-04)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/classes-javascript]] | `class`, `extends`, `super` sobre protótipos; campos de classe (ES2022); método normal × campo-arrow; componente de classe legado |
+| [[wiki/concepts/spread-e-rest-javascript]] | `...` espalha (spread) ou junta (rest); cópia rasa; vence a última propriedade; atualização de estado no React |
 
 ### React: The Complete Guide, módulo 01 (2026-12-04)
 
@@ -4875,6 +4893,12 @@ date_updated: 2026-12-03
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### React: The Complete Guide, módulo 02 (2026-12-04)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/jsbin]] | Editor online com painel de console; ambiente das demos do módulo 02 do curso de React do Max |
 
 ### React: The Complete Guide, módulo 01 (2026-12-04)
 

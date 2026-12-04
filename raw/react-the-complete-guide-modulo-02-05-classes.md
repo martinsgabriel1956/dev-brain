@@ -1,0 +1,21 @@
+# Entendendo classes
+
+Aprendemos sobre imports e exports. Outro recurso central do JavaScript de próxima geração são as classes. Se você vem de alguma outra linguagem de programação, talvez já conheça classes. Classes são essencialmente plantas para objetos, no nosso caso aqui, para objetos JavaScript. Uma classe é criada com a palavra-chave class, e uma classe pode ter tanto propriedades quanto métodos. Métodos são simplesmente funções anexadas a classes, enquanto propriedades são variáveis anexadas a classes, você poderia dizer. Vamos usar os dois neste curso, e então obviamente sempre vamos explicar o que estamos fazendo aqui quando adicionamos uma propriedade ou um método assim.
+
+Uma classe é instanciada assim, com a palavra-chave new. E isso pode, claro, parecer familiar para você se você trabalhou um pouco com JavaScript: você pode conhecer de funções construtoras e, de fato, classes são meio que uma forma mais conveniente de criar funções construtoras, então você cria objetos JavaScript com classes como plantas. Essa é a ideia, e classes também suportam herança, o que significa que você tem outra classe da qual você herda, pegando todas as propriedades e métodos dela e potencialmente adicionando novas propriedades e métodos. Isso também pode parecer familiar para você: você pode conhecer de protótipos.
+
+## Na prática, no JSBin
+
+Vamos dar uma olhada nas classes em ação. Vamos criar uma nova classe aqui, vou chamá-la de Person, simplesmente assim. Então você tem chaves para marcar o corpo da classe. E agora, ali, podemos começar a usar propriedades. Agora, na sua forma mais simples, uma propriedade é adicionada adicionando um constructor, que é uma função, um método padrão, que você pode adicionar a qualquer classe, que vai ser executado sempre que você instanciar a classe, e o método é criado só com o nome do método, parênteses e então chaves. E então ali podemos agora configurar propriedades com a palavra-chave this, e poderíamos escrever this.name igual a Max, por exemplo.
+
+Agora também podemos adicionar um método, printMyName, e ali poderíamos simplesmente exibir this.name, referindo-nos à propriedade name que criamos. Agora podemos usar esta classe para guardar uma instância numa constante com new Person e então podemos executar person.printMyName. Se agora apertarmos run, vemos Max. É assim que podemos usar uma classe facilmente.
+
+## Herança e super
+
+Agora, eu disse que classes também podem herdar. Então o que podemos fazer é criar outra classe, Human, e ali também poderíamos adicionar um constructor para definir this.gender igual a male, ou female, claro, se você quiser, o que você sentir, o que você quiser, e você poderia adicionar printGender e então exibir console.log de this.gender. E agora, se Person extends, essa é uma palavra-chave de novo, extends Human, agora herdamos esta propriedade e este método printGender e podemos usar os dois na person também, então também podemos chamar person.printGender, assim.
+
+Porém, antes de rodarmos isto com sucesso, na verdade, vamos tentar. Vamos receber um erro de que precisamos chamar o super constructor na classe derivada, e isso é importante. Se você está estendendo outra classe e está implementando o constructor, o que você não tem que fazer, mas se estiver, então você tem que adicionar super, este método especial super, no constructor. É uma palavra-chave e ela simplesmente executa o constructor pai, para o qual você, claro, tem que... para inicializar corretamente a classe pai.
+
+Então agora, se você apertar clear e run, vai ver Max e male, e obviamente você poderia agora ir à sua classe Person e ainda definir gender ali como female, o que não está 100 por cento correto aqui, mas é só para mostrar que isso funciona. Agora você vê que imprimimos female, mesmo que ainda estejamos chamando printGender aqui, mas ele é estendido por Person.
+
+Então isso são classes, e classes são usadas pelo React para criar seus componentes; pelo menos esta é uma das duas formas de criar componentes. É assim que você vai me ver usá-las neste curso, e é importante entender que classes são só plantas para objetos JavaScript e são muito comparáveis a funções construtoras, enquanto a herança é comparável a protótipos.

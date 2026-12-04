@@ -3,8 +3,8 @@ type: concept
 title: "Comparação Rasa (Shallow Compare)"
 aliases: ["shallow compare", "igualdade referencial", "referential equality"]
 date_created: 2026-08-04
-date_updated: 2026-08-04
-source_count: 1
+date_updated: 2026-12-04
+source_count: 2
 tags: [react, javascript, performance, shallow-compare, igualdade-referencial]
 skill: tech-mentor-frontend
 status: stable
@@ -49,3 +49,11 @@ Isso significa que qualquer objeto, array ou função **recriado no corpo de um 
 ## Key Sources
 
 - [[wiki/sources/react-reconciliacao-memo-usememo-usecallback]]
+
+## No React: The Complete Guide, módulo 02 (Maximilian Schwarzmüller)
+
+A aula 09 do módulo 02 ([[wiki/sources/react-the-complete-guide-modulo-02-09-tipos-primitivos-e-de-referencia]]) ensina a copiar objeto com spread antes de mudar, sem dizer por quê no React: a comparação rasa por referência só detecta mudança se o objeto for novo.
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-modulo-02-09-tipos-primitivos-e-de-referencia]]
