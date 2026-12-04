@@ -3,8 +3,8 @@ type: concept
 title: "Estrutura de currículo"
 aliases: ["estrutura de CV", "CV preto no branco", "barra de habilidade no currículo", "porcentagem de habilidade"]
 date_created: 2026-11-23
-date_updated: 2026-11-23
-source_count: 1
+date_updated: 2026-12-04
+source_count: 5
 tags: [carreira, curriculo, cv, primeira-vaga, t-shaped]
 skill: tech-mentor-leadership
 status: stub
@@ -37,3 +37,39 @@ O CV deve ser "da mesma forma que o portfólio, objetivo, direto, preto no branc
 ## Key Sources
 
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-construir-um-portfolio]]: CV sem cores nem porcentagens; o modelo de John Vieira
+
+## Checklist de currículo (2026-12-04)
+
+O módulo de currículo de [[wiki/entities/augusto-galego]] promete um checklist com template no Notion para conferir formatação, como abordar as experiências e o tipo de arquivo exportado ([[wiki/sources/introducao-curriculo-e-cover-letter-galego]]). Para as experiências, ele anuncia [[wiki/concepts/metodo-xyz]] e [[wiki/concepts/metodo-star-bullet-points]]. A carta que acompanha o CV: [[wiki/concepts/cover-letter]].
+
+- [[wiki/sources/introducao-curriculo-e-cover-letter-galego]] — checklist, XYZ/STAR, múltiplos currículos
+
+## Currículo para o Google (2026-12-04)
+
+[[wiki/sources/curriculo-google-metodo-xyz-galego]] dá o modelo de [[wiki/entities/augusto-galego]], que ele diz valer para qualquer vaga:
+
+- **Formatação "até chata":** fonte preta em fundo branco, tipografia decente, sem fotos nem gráficos. Sempre PDF, não DOCX. Nenhum erro de digitação; IA pode revisar, mas não reescrever.
+- **Bullet points concisos**, não texto corrido; cada frase cabendo numa linha. Experiências em [[wiki/concepts/metodo-xyz|XYZ]].
+- **Uma página** se você tem menos de 10 anos de experiência ("não é regra absoluta").
+- **Contato no topo:** e-mail, LinkedIn, GitHub ("muito importante") e telefone ("na gringa a galera gosta de telefonar").
+- **Ordem:** estudante põe educação antes da experiência; profissional, experiência acima, e a educação perde peso com a senioridade.
+- **Datas em toda entrada**, em ordem cronológica inversa; "atualmente" no emprego atual.
+- **Educação:** grau (bacharel, técnico, mestrado); GPA ou IAA só se for alto; quanto mais júnior, mais detalhe (pesquisa, monitoria, lab, empresa júnior, honras).
+
+O modelo de [[wiki/entities/nasser|Násser]] acima põe a mesma ordem para profissional (experiência, depois cursos e educação).
+
+- [[wiki/sources/curriculo-google-metodo-xyz-galego]] — formatação, uma página, ordem das seções, datas e educação
+
+## Checklist para conferir (2026-12-04)
+
+O checklist prometido saiu: [[wiki/sources/checklist-de-curriculo-galego]], consolidado em [[wiki/concepts/checklist-de-curriculo]]. Acrescenta ao modelo acima: datas no mesmo formato, negrito só para o importante, nome do arquivo com seu nome, links clicáveis, línguas faladas, localização em cada experiência, e remover experiência irrelevante para o nível atual. No vídeo, o limite é "apenas uma página, no máximo duas".
+
+- [[wiki/sources/checklist-de-curriculo-galego]] — checklist de 52 itens (formatação, header, corpo)
+
+## Seções imprescindíveis e opcionais (2026-12-04)
+
+[[wiki/sources/formato-de-um-bom-curriculo-galego]] organiza o CV em camadas. **Sempre:** contato, experiência e educação (profissional: experiência maior; estudante: educação maior). **Opcionais, com menos destaque:** honors e awards, projetos, certificações, tech skills, idiomas, [[wiki/concepts/profile-summary]], atividades extracurriculares e hobbies ("faixa preta no jiu-jitsu") se sobrar espaço. Cada experiência leva data ("present" no atual), localização ("remote" basta), empresa, título reconhecido pelo mercado, bullets [[wiki/concepts/metodo-xyz|XYZ]] e tech stack. Educação leva grau, data prevista com "expected", IAA/GPA se for alto e, para quem tem pouca experiência, matérias e projetos; nada de antes da faculdade. Sem foto; título pode ter cor; tudo numa língua só.
+
+**Tamanho, três versões no mesmo curso:** uma página até ~5 anos e duas acima (esta aula; ele já conseguiu emprego com três); uma página até 10 anos ([[wiki/sources/curriculo-google-metodo-xyz-galego|aula do XYZ]]); "uma página, no máximo duas" (checklist).
+
+- [[wiki/sources/formato-de-um-bom-curriculo-galego]] — seções imprescindíveis e opcionais, tamanho, ferramentas, preenchimento passo a passo

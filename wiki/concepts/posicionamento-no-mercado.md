@@ -3,8 +3,8 @@ type: concept
 title: "Posicionamento no mercado"
 aliases: ["posicionamento profissional", "posicionamento de carreira", "escolher uma área", "título de portfólio"]
 date_created: 2026-11-22
-date_updated: 2026-11-23
-source_count: 5
+date_updated: 2026-12-04
+source_count: 7
 tags: [carreira, posicionamento, portfolio, freelance, t-shaped, especialista]
 skill: tech-mentor-leadership
 status: stub
@@ -41,3 +41,15 @@ Nas [[wiki/sources/frontpush-monetizacao-freelancer-como-descobrir-o-nicho-ideal
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-construir-um-portfolio]]: duas skills só com carreira longa
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-descobrir-o-nicho-ideal]]: nicho como interseção de quatro círculos
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-cobrar-hora-ou-projeto]]: respeito na expertise como base do preço por valor
+
+## Cargo no profile summary (2026-12-04)
+
+[[wiki/sources/checklist-de-curriculo-galego]] pede que o resumo no topo do currículo diga o cargo atual ou desejado ("Backend Engineer with 10 years of experience") e evite "profissional dedicado, proativo, etc.". É o título único do posicionamento escrito no currículo.
+
+- [[wiki/sources/checklist-de-curriculo-galego]]
+
+## Título reconhecido pelo mercado (2026-12-04)
+
+[[wiki/sources/formato-de-um-bom-curriculo-galego]]: se o cargo interno tem "um nome estranho" ("analista de servidores sênior") mas o trabalho é de back-end, escreva "desenvolvedor back-end sênior". O mesmo título vai embaixo do nome e no [[wiki/concepts/profile-summary]].
+
+- [[wiki/sources/formato-de-um-bom-curriculo-galego]]

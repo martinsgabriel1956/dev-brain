@@ -3,8 +3,8 @@ type: concept
 title: "Remoto com restrição de residência"
 aliases: ["remote US", "remote EU", "remote-based", "remoto não é global", "contractor vs CLT internacional"]
 date_created: 2026-11-16
-date_updated: 2026-11-16
-source_count: 2
+date_updated: 2026-12-04
+source_count: 3
 tags: [carreira, vaga-internacional, remoto-internacional, busca-de-vagas]
 skill: tech-mentor-leadership
 status: draft
@@ -33,3 +33,9 @@ A restrição a um bloco (ex.: "remoto dentro da UE") abre a [[wiki/concepts/arb
 
 - [[wiki/sources/quais-paises-podem-fazer-sentido-vagas-internacionais-galego]]
 - [[wiki/sources/novos-cargos-ia-e-hunting-de-vagas-fora-do-linkedin]] — filtro `remote` = EUA; operadores como `"must be authorized to work in"`
+
+## Timezone no lugar da cidade (2026-12-04)
+
+[[wiki/sources/formato-de-um-bom-curriculo-galego]]: em vaga remota global, o candidato pode pôr no CV o **fuso em que topa trabalhar** em vez da cidade. Galego, que já trabalhou para a Austrália, diz que a empresa pode ver a diferença de fuso como "um problema muito grande", e que declarar disposição para o horário deles "já melhora isso aqui". Atenção: ele diz que o Brasil é "GMT mais 3"; o correto é UTC−3.
+
+- [[wiki/sources/formato-de-um-bom-curriculo-galego]]

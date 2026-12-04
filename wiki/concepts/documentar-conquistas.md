@@ -3,8 +3,8 @@ type: concept
 title: "Documentar Conquistas"
 aliases: ["keep notes about wins", "registro de vitórias", "bullet journal dev"]
 date_created: 2026-04-22
-date_updated: 2026-09-30
-source_count: 5
+date_updated: 2026-12-04
+source_count: 8
 tags: [carreira, habitos, produtividade, performance, liderança]
 skill: tech-mentor-leadership
 status: stub
@@ -48,3 +48,21 @@ Registrar conquistas alimenta a comunicação de valor descrita em [[wiki/concep
 - [[wiki/sources/analise-curriculo-vaga-junior-desenvolvedor]] — bullets de currículo sem número/resultado concreto como sintoma da ausência deste hábito
 - [[wiki/sources/como-fazer-perguntas-certas-ciclo-de-2-horas]] — documentar o aprendido ao resolver bloqueios
 - [[wiki/sources/como-ser-promovido-dev-jogar-o-jogo-da-carreira-andre-casciotti]]
+
+## Ordem de grandeza basta (2026-12-04)
+
+Em [[wiki/sources/curriculo-google-metodo-xyz-galego]], Galego admite não lembrar os números exatos de uma otimização de dois anos antes, só que as requisições levavam "mais ou menos 5 segundos" e passaram a "mais ou menos 1 segundo". Para o [[wiki/concepts/metodo-xyz|XYZ]], isso basta, "desde que estejam na ordem de grandeza adequada". Registrar na hora evita depender da memória.
+
+- [[wiki/sources/curriculo-google-metodo-xyz-galego]] — número aproximado aceito no currículo
+
+## Matéria-prima do STAR (2026-12-04)
+
+[[wiki/sources/metodo-star-galego]] pede situações reais "que você pode puxar e encaixar" no STAR, com números de antes e depois (15 → 2 min). Sem registro, a Situação e o Resultado ficam vagos.
+
+- [[wiki/sources/metodo-star-galego]]
+
+## Quantificar, inclusive na educação (2026-12-04)
+
+[[wiki/sources/checklist-de-curriculo-galego]] pede conquistas quantificadas, com um exemplo acadêmico: "Graduado como melhor da turma de 50 pessoas com nota 9,85 de 10".
+
+- [[wiki/sources/checklist-de-curriculo-galego]]

@@ -3,8 +3,8 @@ type: concept
 title: "Database Index"
 aliases: ["índice de banco de dados", "índice composto", "índice parcial"]
 date_created: 2026-04-22
-date_updated: 2026-11-16
-source_count: 12
+date_updated: 2026-12-04
+source_count: 14
 tags: [banco-de-dados, performance, postgresql, index, system-design]
 skill: tech-mentor-system-design
 status: stable
@@ -95,3 +95,15 @@ Em [[wiki/sources/nlw-1-dia-5-banco-de-dados-sqlite-cadastro-pesquisa-ecoleta]],
 ## Key sources (adição 2026-11-10)
 
 - [[wiki/sources/lazy-load-eager-load-economia-dados-react-trpc]] — queries complexas indexadas para calcular regras por item, mesmo assim caras em eager
+
+## Como exemplo de currículo (2026-12-04)
+
+Em [[wiki/sources/curriculo-google-metodo-xyz-galego]], Galego usa uma otimização real como bullet [[wiki/concepts/metodo-xyz|XYZ]]: requisições de ~5 s para ~1 s "através da normalização e indexação de tabelas no Postgres", corrigido depois para indexar foreign keys. O índice é o que explica o ganho de leitura; ver a ressalva em [[wiki/concepts/normalizacao-de-dados]].
+
+- [[wiki/sources/curriculo-google-metodo-xyz-galego]]
+
+## No exemplo STAR (2026-12-04)
+
+[[wiki/sources/metodo-star-galego]]: índices nas tabelas aparecem de novo como a Ação de um exemplo de currículo, junto com I/O assíncrono (15 → 2 min). O exemplo não separa quanto veio de cada mudança.
+
+- [[wiki/sources/metodo-star-galego]]

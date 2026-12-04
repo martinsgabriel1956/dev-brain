@@ -3,8 +3,8 @@ type: concept
 title: "Contribuir com Open Source"
 aliases: ["contribuição open source", "contribuir com projetos open source"]
 date_created: 2026-07-10
-date_updated: 2026-11-25
-source_count: 3
+date_updated: 2026-12-04
+source_count: 5
 tags: [carreira, aprendizado, recursos, open-source]
 skill: tech-mentor-leadership
 status: stub
@@ -32,3 +32,15 @@ Contribuir com projetos open source que você já usa no dia a dia é apontado c
 - [[wiki/sources/5-recursos-para-ser-um-desenvolvedor-melhor]]
 - [[wiki/sources/aprenda-a-programar-do-jeito-dificil]] — API TibiaData: contribuição não remunerada como fator decisivo para o primeiro emprego
 - [[wiki/sources/networking-com-criacao-de-conteudo-galego]] — contribuição + conteúdo gera palestras e convites de emprego
+
+## Open source no módulo de currículo (2026-12-04)
+
+[[wiki/sources/introducao-curriculo-e-cover-letter-galego]] lista open source ao lado de projetos e networking entre os temas do módulo de currículo, tratado como algo que reforça o CV.
+
+- [[wiki/sources/introducao-curriculo-e-cover-letter-galego]]
+
+## Substituto de experiência no CV (2026-12-04)
+
+[[wiki/sources/formato-de-um-bom-curriculo-galego]] põe projeto open source, ao lado de projeto pessoal, freela e voluntariado, como o que alguém sem experiência "provavelmente vai ter que trazer" para conseguir emprego hoje.
+
+- [[wiki/sources/formato-de-um-bom-curriculo-galego]]

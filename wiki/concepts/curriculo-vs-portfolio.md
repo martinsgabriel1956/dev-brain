@@ -3,8 +3,8 @@ type: concept
 title: "Currículo vs Portfólio"
 aliases: ["currículo vs portfólio", "promise vs proof", "promessa vs prova"]
 date_created: 2026-04-23
-date_updated: 2026-11-25
-source_count: 17
+date_updated: 2026-12-04
+source_count: 21
 tags: [carreira, contratação, portfólio, evidência]
 skill: tech-mentor-leadership
 status: stable
@@ -113,3 +113,27 @@ Em [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]], o projeto pesso
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-construir-um-portfolio]]: o envelope, o CV e o README
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-criar-boas-ofertas]]: "o cliente está bem mais interessado no que você tem feito do que você diz que vai fazer"
 - [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]] — projeto pessoal escolhido pela contagem de requisitos
+
+## Projetos, networking e open source no módulo de currículo (2026-12-04)
+
+[[wiki/sources/introducao-curriculo-e-cover-letter-galego]] põe "projetos, networking, open source" dentro do módulo de currículo: o que entra no documento como prova, além da descrição das experiências.
+
+- [[wiki/sources/introducao-curriculo-e-cover-letter-galego]]
+
+## O link do GitHub no topo (2026-12-04)
+
+[[wiki/sources/curriculo-google-metodo-xyz-galego]] põe o GitHub entre os contatos obrigatórios do topo do currículo ("muito importante ter o seu link do GitHub ali"): é o caminho da promessa para a prova.
+
+- [[wiki/sources/curriculo-google-metodo-xyz-galego]]
+
+## GitHub com projetos recentes (2026-12-04)
+
+[[wiki/sources/checklist-de-curriculo-galego]] não pede só o link: o GitHub ou portfólio deve conter "projetos relevantes e recentes", e há item para link de "portfólio, site ou projeto pessoal". Link para perfil vazio é promessa sem prova.
+
+- [[wiki/sources/checklist-de-curriculo-galego]]
+
+## Seção de projetos (2026-12-04)
+
+[[wiki/sources/formato-de-um-bom-curriculo-galego]]: para quem tem pouca experiência, projetos ficam logo abaixo da experiência, com ano, número de usuários ou estrelas no GitHub (se houver), tecnologia e link para o site ou o repositório; se não puder linkar, descrição e tech stack. "Atualmente, pra conseguir um emprego", quem não tem experiência "provavelmente vai ter que trazer" projeto pessoal, open source, freela ou voluntariado. Com mais experiência, projetos encolhem para "um cantinho do currículo".
+
+- [[wiki/sources/formato-de-um-bom-curriculo-galego]]

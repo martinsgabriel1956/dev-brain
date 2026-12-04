@@ -3,8 +3,8 @@ type: concept
 title: "Acompanhamento de candidaturas (board de applications)"
 aliases: ["job application tracker", "board de applications", "funil de candidaturas", "trackear applications", "follow-up de candidatura"]
 date_created: 2026-11-16
-date_updated: 2026-11-25
-source_count: 3
+date_updated: 2026-12-04
+source_count: 4
 tags: [carreira, busca-de-vagas, candidatura, organizacao, follow-up]
 skill: tech-mentor-leadership
 status: draft
@@ -51,3 +51,9 @@ Outra aula do mesmo módulo, [[wiki/sources/mapear-requisitos-de-multiplas-vagas
 - [[wiki/sources/introducao-mapeando-vagas]]
 - [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]] — tabela de requisitos do mesmo módulo
 - [[wiki/sources/acompanhando-as-applications-galego]] — aplicação em volume × seletiva; colunas do board; 2 ou 3 contatos por empresa; follow-up após duas semanas
+
+## Cover letter e múltiplos currículos (2026-12-04)
+
+O módulo seguinte do curso ([[wiki/sources/introducao-curriculo-e-cover-letter-galego]]) trata de duas peças que o board guarda por candidatura: a [[wiki/concepts/cover-letter]] e a questão de mandar "currículos diferentes para diferentes vagas".
+
+- [[wiki/sources/introducao-curriculo-e-cover-letter-galego]]

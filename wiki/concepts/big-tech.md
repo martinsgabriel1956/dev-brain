@@ -3,8 +3,8 @@ type: concept
 title: "Big Tech"
 aliases: ["big techs", "FANG", "FAANG", "MAANG"]
 date_created: 2026-11-16
-date_updated: 2026-11-25
-source_count: 3
+date_updated: 2026-12-04
+source_count: 4
 tags: [carreira, big-tech, mercado, compensacao]
 skill: tech-mentor-leadership
 status: stub
@@ -43,3 +43,9 @@ Em [[wiki/sources/aula-bonus-artigo-salarios-invisiveis-galego]], Big Tech é o 
 - [[wiki/sources/big-techs-salarios-vagas-processo-de-aplicacao]]
 - [[wiki/sources/networking-com-criacao-de-conteudo-galego]] — conteúdo de LeetCode como ponte para gente de FANG
 - [[wiki/sources/aula-bonus-artigo-salarios-invisiveis-galego]] — Big Tech como Tier 3; caminho para a cauda longa
+
+## Currículo e cover letter em Big Tech (2026-12-04)
+
+[[wiki/sources/curriculo-google-metodo-xyz-galego]]: Big Techs "raramente vão te pedir uma [[wiki/concepts/cover-letter]]" e, pelo volume de candidaturas, preferem currículos padronizados e fáceis de julgar rápido. O autor também diz que elas "valorizam a academia de certa forma", por isso erro de digitação pega mal, e que "nem valorizam tanto" quais tecnologias você domina, embora valha citá-las.
+
+- [[wiki/sources/curriculo-google-metodo-xyz-galego]]

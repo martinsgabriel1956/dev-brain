@@ -3,8 +3,8 @@ type: concept
 title: "Observabilidade"
 aliases: ["observabilidade", "observability", "três pilares", "metrics logs traces"]
 date_created: 2026-04-22
-date_updated: 2026-11-30
-source_count: 21
+date_updated: 2026-12-04
+source_count: 22
 tags: [observabilidade, metricas, logs, traces, prometheus, sre, infraestrutura]
 skill: tech-mentor-system-design
 status: stable
@@ -206,3 +206,9 @@ Para uma introdução ([[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-t
 - [[wiki/sources/decisoes-de-arquitetura-tradeoffs-e-contexto-bernardo-lobato]] — observabilidade como *pré-requisito* do diagnóstico: OpenTelemetry/Jaeger/Zipkin, APM, Prometheus/Grafana e `EXPLAIN` para localizar o problema antes de qualquer migração; não usar todas as ferramentas ao mesmo tempo.
 - [[wiki/sources/load-balancer-como-funciona-algoritmos-health-check-nginx-haproxy]] — recomendação de logs e alertas para avisar quando LB/aplicação detectar queda, complementando o health check
 - [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]]: definição introdutória; instrumentação vs. telemetria
+
+## Tracing como evidência num bullet de currículo (2026-12-04)
+
+[[wiki/sources/metodo-star-galego]]: código, logs e AWS X-Ray (tracing distribuído da AWS `[external]`) são as ferramentas citadas para achar um gargalo de I/O num exemplo de currículo.
+
+- [[wiki/sources/metodo-star-galego]]

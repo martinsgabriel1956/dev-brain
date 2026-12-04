@@ -3,8 +3,8 @@ type: entity
 title: "Augusto Galego"
 aliases: ["Augusto Galego", "augustogalego.com"]
 date_created: 2026-07-20
-date_updated: 2026-12-02
-source_count: 29
+date_updated: 2026-12-04
+source_count: 34
 tags: [pessoa, programador, youtuber, brasil, devops, system-design, carreira, agentes-ia, code-review]
 skill: tech-mentor-infra
 status: stub
@@ -139,3 +139,33 @@ O curso de carreira inclui uma aula bônus dada por [[wiki/entities/lucas-carril
 - [[wiki/sources/aula-bonus-artigo-salarios-invisiveis-galego]] — leitura comentada do modelo trimodal, com exemplos brasileiros (autoria inferida)
 - [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: encurtador de URL do brainstorm ao MVP
 - [[wiki/sources/aula-bonus-como-iniciar-desenvolvimento-de-software-carrilho-galego]]: aula bônus do convidado Lucas Carrilho
+
+## Módulo "Currículo e Cover Letter": introdução
+
+[[wiki/sources/introducao-curriculo-e-cover-letter-galego]] (autoria inferida) abre o módulo de currículo: métodos [[wiki/concepts/metodo-xyz]] e STAR, checklist no Notion, múltiplos currículos, aulão com o convidado Murilo (currículo para a gringa), [[wiki/concepts/cover-letter]] e ATS.
+
+- [[wiki/sources/introducao-curriculo-e-cover-letter-galego]] — introdução do módulo Currículo e Cover Letter (autoria inferida)
+
+## Módulo "Currículo e Cover Letter": currículo Google e método XYZ
+
+[[wiki/sources/curriculo-google-metodo-xyz-galego]]: formatação simples, uma página, concisão e a [[wiki/concepts/metodo-xyz|fórmula XYZ]], que ele prefere ao STAR. Cita o próprio currículo: CTO numa "empresa T" (2025), dev sênior nas empresas M (2024) e J (2022), bacharel em Sistemas de Informação na UFSC (2014–2019).
+
+- [[wiki/sources/curriculo-google-metodo-xyz-galego]] — currículo Google e método XYZ
+
+## Módulo "Currículo e Cover Letter": método STAR
+
+[[wiki/sources/metodo-star-galego]] (autoria inferida): Situação, Tarefa, Ação, Resultado, com exemplo inventado de otimização em Java; prefere [[wiki/concepts/metodo-xyz|XYZ]] no currículo.
+
+- [[wiki/sources/metodo-star-galego]] — aula do método STAR (autoria inferida)
+
+## Módulo "Currículo e Cover Letter": checklist de currículo
+
+[[wiki/sources/checklist-de-curriculo-galego]] (autoria inferida): checklist de 52 itens com template no Notion, consolidado em [[wiki/concepts/checklist-de-curriculo]].
+
+- [[wiki/sources/checklist-de-curriculo-galego]] — checklist de currículo (autoria inferida)
+
+## Módulo "Currículo e Cover Letter": formato de um bom currículo
+
+[[wiki/sources/formato-de-um-bom-curriculo-galego]]: seções imprescindíveis e opcionais, tamanho, ferramentas e o preenchimento de um CV no Google Docs. Dados pessoais citados: "nove anos de experiência" no summary de exemplo, trabalhou para a Austrália, já conseguiu emprego com currículo de três páginas.
+
+- [[wiki/sources/formato-de-um-bom-curriculo-galego]] — formato e preenchimento de um currículo

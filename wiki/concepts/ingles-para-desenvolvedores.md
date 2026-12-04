@@ -3,8 +3,8 @@ type: concept
 title: "Inglês para Desenvolvedores"
 aliases: ["inglês como pré-requisito de carreira", "sem inglês não tem mercado global"]
 date_created: 2026-09-14
-date_updated: 2026-11-22
-source_count: 6
+date_updated: 2026-12-04
+source_count: 7
 tags: [carreira, ingles, mercado-global, remoto-internacional]
 skill: tech-mentor-leadership
 status: stub
@@ -58,3 +58,9 @@ Na [[wiki/sources/frontpush-monetizacao-freelancer-como-ganhar-dinheiro-erros-e-
 [[wiki/sources/quais-paises-podem-fazer-sentido-vagas-internacionais-galego]]: o inglês basta nos EUA, Austrália, Canadá, Irlanda, Reino Unido, Holanda, Dinamarca, Berlim e em parte da Espanha. França e Itália em geral exigem a língua local. Quem fala francês ou italiano ganha vantagem justamente nesses mercados. Ver [[wiki/concepts/criterios-para-escolher-pais-de-vaga]].
 
 - [[wiki/sources/quais-paises-podem-fazer-sentido-vagas-internacionais-galego]] — mapa de onde só inglês basta
+
+## Idioma no currículo (2026-12-04)
+
+[[wiki/sources/formato-de-um-bom-curriculo-galego]]: seção "minúscula" de idiomas; só português não precisa listar. Inglês com nível CEFR (B1 a C2) se você tiver um teste, ou autodeclarado (intermediário, fluente). "Principalmente se esse segundo idioma for inglês", vale trazer.
+
+- [[wiki/sources/formato-de-um-bom-curriculo-galego]]

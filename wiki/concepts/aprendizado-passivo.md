@@ -3,8 +3,8 @@ type: concept
 title: "Aprendizado Passivo"
 aliases: ["passive learning", "copia sem entender", "ilusão de aprendizado"]
 date_created: 2026-05-31
-date_updated: 2026-08-17
-source_count: 8
+date_updated: 2026-12-04
+source_count: 9
 tags: [aprendizado-passivo, aprendizado, iniciante, dependencia-ia, autonomia-tecnica]
 skill: tech-mentor-leadership
 status: stable
@@ -105,3 +105,9 @@ Quem tem baixa crença de eficácia tende ao aprendizado passivo porque não acr
 - [[wiki/sources/akita-oferta-procura-matematica-carreira]] — tutorial passo-a-passo pré-IA já produzia o mesmo padrão de cópia sem entendimento
 - [[wiki/sources/atrofia-cognitiva-ia-programacao]] — dev que aprendeu a programar já com IA do lado (últimos ~18 meses) nunca construiu a base que tornaria o esquecimento reversível
 - [[wiki/sources/como-usar-ia-para-aprender-programacao-sem-atrofiar]] — consumo passivo como o modo a evitar; contraposto por [[wiki/concepts/active-recall]] (IA gerando questionários que forçam recuperação)
+
+## Aplicar enquanto assiste (2026-12-04)
+
+Na abertura do módulo de currículo, [[wiki/entities/augusto-galego]] pede para não maratonar: "você não vai conseguir assistir uma vez e decorar toda a informação". A saída é deixar o currículo aberto ao lado e aplicar cada aula na hora ([[wiki/sources/introducao-curriculo-e-cover-letter-galego]]). É o mesmo remédio de [[wiki/concepts/proporcao-8020-estudo-pratica]]: prática imediata sobre o próprio artefato.
+
+- [[wiki/sources/introducao-curriculo-e-cover-letter-galego]]

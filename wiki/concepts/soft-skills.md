@@ -3,8 +3,8 @@ type: concept
 title: "Soft Skills"
 aliases: ["habilidades humanas", "habilidades interpessoais", "people skills"]
 date_created: 2026-05-19
-date_updated: 2026-12-02
-source_count: 9
+date_updated: 2026-12-04
+source_count: 11
 tags: [soft-skills, carreira, liderança, comunicação, colaboração]
 skill: tech-mentor-leadership
 status: stable
@@ -62,3 +62,15 @@ Na aula de wireframes de [[wiki/entities/nasser|Násser]] ([[wiki/sources/wirefr
 - [[wiki/sources/contribuidor-de-alto-impacto-high-agency-founder-mode-galego]] — comunicação, resiliência e curiosidade como traços recorrentes em Amazon/Stripe/YC
 - [[wiki/sources/wireframes-parte-2-briefing-objetivo-page-map-leitura-f-z]] — comunicação como soft skill central do briefing
 - [[wiki/sources/aula-bonus-como-iniciar-desenvolvimento-de-software-carrilho-galego]]: proatividade, regra das 3 tentativas, soft skills no freela
+
+## No resultado STAR (2026-12-04)
+
+[[wiki/sources/metodo-star-galego]]: a história STAR pode mostrar uma situação em que você usou "sua capacidade técnica ou das suas soft skills pra melhorar"; o resultado também pode ser aprendizado, não só número.
+
+- [[wiki/sources/metodo-star-galego]]
+
+## No currículo, sem exagero (2026-12-04)
+
+[[wiki/sources/checklist-de-curriculo-galego]] manda tirar "detalhes desnecessários, como soft skills exageradas" e frases como "profissional dedicado, proativo". Não contradiz a aula do STAR: lá a soft skill aparece demonstrada numa história, não declarada numa lista.
+
+- [[wiki/sources/checklist-de-curriculo-galego]]

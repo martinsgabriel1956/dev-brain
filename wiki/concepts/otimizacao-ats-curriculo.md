@@ -3,8 +3,8 @@ type: concept
 title: "Otimização de Currículo para ATS"
 aliases: ["ATS", "applicant tracking system", "robô que lê currículo", "keyword matching currículo"]
 date_created: 2026-07-15
-date_updated: 2026-11-25
-source_count: 8
+date_updated: 2026-12-04
+source_count: 12
 tags: [carreira, contratação, ats, currículo]
 skill: tech-mentor-leadership
 status: draft
@@ -73,3 +73,27 @@ Em [[wiki/sources/acompanhando-as-applications-galego]], a aplicação seletiva 
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-construir-um-portfolio]]: CV preto no branco
 - [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]] — contagem de requisitos define o que destacar
 - [[wiki/sources/acompanhando-as-applications-galego]] — currículo customizado por empresa, guardado no board
+
+## Um currículo por vaga: até que ponto? (2026-12-04)
+
+[[wiki/sources/introducao-curriculo-e-cover-letter-galego]] anuncia uma aula sobre "ter múltiplos currículos ou não, mandar currículos diferentes para diferentes vagas" e "até que ponto faz sentido". A resposta não está na introdução. O mesmo módulo tem um checklist com o tipo de arquivo a exportar (ver o PDF pesquisável acima) e uma aula de ATS que "todo mundo precisa assistir".
+
+- [[wiki/sources/introducao-curriculo-e-cover-letter-galego]] — múltiplos currículos e aula de ATS anunciados
+
+## O Ctrl F do recrutador (2026-12-04)
+
+[[wiki/sources/curriculo-google-metodo-xyz-galego]] trata a busca como Ctrl F humano, não só robô: o recrutador "precisa digitar JavaScript no Ctrl F e encontrar ali um bullet point". Daí duas regras: a tecnologia vai dentro do bullet ([[wiki/concepts/metodo-xyz|o Z do XYZ]]) e o currículo cita a família inteira do que você domina: quem sabe Node.js deve ter JavaScript, TypeScript e Express escritos. A tensão com a seção sobre habilidade sem evidência acima: listar tudo ajuda a ser achado, mas cada tecnologia sem contexto vira a pergunta "onde você usou isso?". O mesmo vídeo pede PDF, não DOCX.
+
+- [[wiki/sources/curriculo-google-metodo-xyz-galego]] — Ctrl F do recrutador e família de tecnologias
+
+## Itens de ATS no checklist (2026-12-04)
+
+[[wiki/sources/checklist-de-curriculo-galego]] transforma esta página em itens: Ctrl F acha as palavras-chave no PDF exportado; o CV passa numa ferramenta de ATS (nenhuma citada); sem imagens nem tabelas "que possam dificultar a leitura por máquinas"; linguagens e ferramentas "proeminentemente visíveis"; e nenhuma "dependência" de tecnologia faltando (Django → Python; Node.js → JavaScript, às vezes TypeScript). O mesmo checklist pede tecnologia dentro de cada atividade, o que responde à objeção da habilidade solta. Ver [[wiki/concepts/checklist-de-curriculo]].
+
+- [[wiki/sources/checklist-de-curriculo-galego]] — itens de ATS, Ctrl F e dependências de tecnologia
+
+## Lido primeiro por máquina (2026-12-04)
+
+[[wiki/sources/formato-de-um-bom-curriculo-galego]]: como o CV "vai ser lido primeiro por máquinas e depois por pessoas", qualquer ferramenta serve, desde que "cuspa um PDF que tenha links" e permita "buscar por palavras". A tech stack por emprego põe as tecnologias com contexto e, segundo ele, dispensa a seção solta de skills.
+
+- [[wiki/sources/formato-de-um-bom-curriculo-galego]]

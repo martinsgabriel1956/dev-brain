@@ -3,8 +3,8 @@ type: concept
 title: "Non-blocking I/O"
 aliases: ["I/O não bloqueante", "non-blocking I/O", "IO assíncrono", "blocking vs non-blocking"]
 date_created: 2026-11-16
-date_updated: 2026-11-16
-source_count: 2
+date_updated: 2026-12-04
+source_count: 3
 tags: [nodejs, io, assincrono, event-loop, epoll, concorrencia, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -37,3 +37,9 @@ Explicado como "salvar o usuário, enviar um e-mail e criptografar a senha tudo 
 
 - [[wiki/sources/jstack-como-funciona-o-nodejs]]: single thread × non-blocking I/O; termo "bloqueante" com sentido trocado
 - [[wiki/sources/nlw-2-diego-fernandes-dia-2-api-rest-node-express-knex-proffy]]: NLW #2, Diego, dia 2: I/O × CPU no exemplo do cadastro
+
+## Como Ação de um exemplo STAR (2026-12-04)
+
+[[wiki/sources/metodo-star-galego]]: num exemplo inventado de currículo, o gargalo de uma aplicação Java estava em operações de I/O, e a solução foi "refatorei pra usar I/O assíncrono" onde possível, mais índices no banco.
+
+- [[wiki/sources/metodo-star-galego]]
