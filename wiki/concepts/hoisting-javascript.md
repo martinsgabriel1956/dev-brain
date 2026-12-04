@@ -3,8 +3,8 @@ type: concept
 title: "Hoisting (JavaScript)"
 aliases: ["hoisting", "içamento", "elevação", "içar declarações", "temporal dead zone", "zona morta temporal", "TDZ", "function declaration", "function expression", "função literal"]
 date_created: 2026-11-26
-date_updated: 2026-11-30
-source_count: 5
+date_updated: 2026-12-04
+source_count: 6
 tags: [javascript, escopo, funcoes, var, let, const, hoisting]
 skill: lang-dynamic
 status: draft
@@ -52,3 +52,11 @@ Em [[wiki/sources/javascript-ninja-js-no-browser]], o trecho sobre um `console.l
 - [[wiki/sources/javascript-ninja-iife]]: JavaScript Ninja, semana 9, vídeo 03: IIFE é expressão; não cria nome no escopo
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: typeof na zona morta temporal dá ReferenceError
 - [[wiki/sources/javascript-ninja-js-no-browser]]: JavaScript Ninja, semana 15, vídeo 01: console.log antes do var local mostra undefined, não a global
+
+## No React: The Complete Guide, módulo 02 (Maximilian Schwarzmüller)
+
+Em [[wiki/sources/react-the-complete-guide-modulo-02-02-let-e-const]], `let` e `const` "mudam algo por trás dos panos sobre o escopo"; a aula não fala da zona morta temporal, que é a diferença de hoisting em relação a `var`.
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-modulo-02-02-let-e-const]]

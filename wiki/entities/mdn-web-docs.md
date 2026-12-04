@@ -4,7 +4,7 @@ title: "MDN Web Docs"
 aliases: ["MDN", "Mozilla Developer Network", "MDN da Firefox", "developer.mozilla.org"]
 date_created: 2026-11-16
 date_updated: 2026-12-04
-source_count: 26
+source_count: 28
 tags: [documentacao, web, html, css, javascript, referencia, mozilla]
 skill: tech-mentor-frontend
 status: stub
@@ -62,3 +62,12 @@ Em [[wiki/sources/javascript-ninja-aula-bonus-introducao-e-metodos-depreciados]]
 - [[wiki/sources/javascript-ninja-dom-propriedades-de-no-parte-1]]: JavaScript Ninja, semana 26, vídeo 02: compatibilidade na MDN (precisão)
 - [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw e try/catch
 - [[wiki/sources/javascript-ninja-aula-bonus-introducao-e-metodos-depreciados]]: JavaScript Ninja, aula bônus, vídeo 01: página de recursos depreciados e obsoletos
+
+## No React: The Complete Guide, módulo 02 (Maximilian Schwarzmüller)
+
+No módulo 02 de [[wiki/entities/react-the-complete-guide]], Max manda consultar a "Mozilla Developer Network" para os métodos de array ([[wiki/sources/react-the-complete-guide-modulo-02-10-funcoes-de-array]]); o PDF de resumo linka o MDN em `let`, `const` e arrow functions ([[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]).
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-modulo-02-10-funcoes-de-array]]
+- [[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]

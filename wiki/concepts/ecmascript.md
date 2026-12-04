@@ -4,7 +4,7 @@ title: "ECMAScript (ES6, ES2015 e as edições anuais)"
 aliases: ["ES", "ES6", "ES2015", "ES6+", "ECMA-262", "TC39"]
 date_created: 2026-11-16
 date_updated: 2026-12-04
-source_count: 10
+source_count: 13
 tags: [ecmascript, javascript, es6, es2015, tc39, especificacao]
 skill: lang-dynamic
 status: stub
@@ -70,3 +70,13 @@ Em [[wiki/sources/javascript-ninja-aula-bonus-introducao-e-metodos-depreciados]]
 - [[wiki/sources/javascript-ninja-a-importancia-de-nomear-funcoes]]: JavaScript Ninja, semana 8, vídeo 01: inferência de Function.name no ES2015 desatualiza a demonstração
 - [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: use strict como novidade do ES5; ECMAScript chamado de consórcio; IE 8 × ES5
 - [[wiki/sources/javascript-ninja-aula-bonus-introducao-e-metodos-depreciados]]: JavaScript Ninja, aula bônus, vídeo 01: ES6 não torna o ES5 obsoleto; depreciado ≠ removido
+
+## No React: The Complete Guide, módulo 02 (Maximilian Schwarzmüller)
+
+O módulo 02 chama de "JavaScript de próxima geração" o ES2015 e propostas da época ([[wiki/sources/react-the-complete-guide-modulo-02-01-introducao]]). Datas que a aula não dá: spread de objeto é ES2018 (por isso o erro no JSBin, [[wiki/sources/react-the-complete-guide-modulo-02-07-operadores-spread-e-rest]]); campos de classe, ES2022, rodavam só com Babel em 2017 ([[wiki/sources/react-the-complete-guide-modulo-02-06-propriedades-e-metodos-de-classe]]).
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-modulo-02-01-introducao]]
+- [[wiki/sources/react-the-complete-guide-modulo-02-06-propriedades-e-metodos-de-classe]]
+- [[wiki/sources/react-the-complete-guide-modulo-02-07-operadores-spread-e-rest]]

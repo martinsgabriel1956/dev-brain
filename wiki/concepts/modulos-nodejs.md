@@ -3,8 +3,8 @@ type: concept
 title: "Módulos no Node.js (CommonJS e ESM)"
 aliases: ["CommonJS", "CJS", "require", "module.exports", "ES Modules", "ESM", "import/export", "módulos do Node"]
 date_created: 2026-11-16
-date_updated: 2026-12-03
-source_count: 9
+date_updated: 2026-12-04
+source_count: 11
 tags: [nodejs, javascript, modulos, commonjs, esm, require, import, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -81,3 +81,12 @@ Em [[wiki/sources/javascript-ninja-escrevendo-os-primeiros-testes]], o teste faz
 - [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: return com os métodos públicos no papel do export
 - [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express, app.get e o primeiro erro de CORS
 - [[wiki/sources/javascript-ninja-escrevendo-os-primeiros-testes]]: JavaScript Ninja, semana 33, vídeo 02: Chai, --save-dev, primeiro ciclo red-green-refactor
+
+## No React: The Complete Guide, módulo 02 (Maximilian Schwarzmüller)
+
+Em [[wiki/sources/react-the-complete-guide-modulo-02-04-exports-e-imports]]: `export default` (importado com qualquer nome) × exports nomeados (nome exato entre chaves), alias com `as` e `import * as bundled`. Na gravação (2017), "nem os navegadores mais modernos suportam"; `[external]` ESM roda nativo desde Chrome 61/Safari 10.1/Firefox 60, e o bundler hoje é por desempenho e resolução de pacotes. `import * as` dá um *module namespace object* congelado e com vínculos vivos, não um objeto comum. O PDF ([[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]) acrescenta: um default por arquivo, misturável com nomeados.
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-modulo-02-04-exports-e-imports]]
+- [[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]

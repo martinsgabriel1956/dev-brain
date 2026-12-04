@@ -3,8 +3,8 @@ type: concept
 title: "useState"
 aliases: ["use state", "estado local React"]
 date_created: 2026-04-22
-date_updated: 2026-11-16
-source_count: 6
+date_updated: 2026-12-04
+source_count: 7
 tags: [react, hooks, estado, useState]
 skill: tech-mentor-frontend
 status: stable
@@ -77,3 +77,11 @@ Os horários "infinitos" do Proffy: `push` não muda a tela, `useState` sem `set
 - [[wiki/sources/nlw-1-diego-fernandes-dia-3-front-end-react-typescript-leaflet-ecoleta]]: contador, array [valor, set], estado tipado
 - [[wiki/sources/nlw-2-diego-fernandes-dia-3-formulario-estado-axios-proffy]]: NLW #2, Diego, dia 3: scheduleItems e campos controlados
 - [[wiki/sources/nlw-2-diego-fernandes-dia-5-listagem-filtros-api-favoritos-mobile-proffy]]: NLW #2, Diego, dia 5: estado inicial vindo de prop
+
+## No React: The Complete Guide, módulo 02 (Maximilian Schwarzmüller)
+
+A aula 08 do módulo 02 ([[wiki/sources/react-the-complete-guide-modulo-02-08-desestruturacao]]) ensina desestruturação de array dizendo que o curso "não vai usar com frequência"; em React com Hooks, `const [x, setX] = useState()` é exatamente isso.
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-modulo-02-08-desestruturacao]]

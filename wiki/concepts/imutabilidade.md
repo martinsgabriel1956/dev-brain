@@ -3,8 +3,8 @@ type: concept
 title: "Imutabilidade"
 aliases: ["immutability", "dados imutáveis", "readonly"]
 date_created: 2026-04-25
-date_updated: 2026-12-02
-source_count: 23
+date_updated: 2026-12-04
+source_count: 25
 tags: [imutabilidade, software-design, estado, clean-code, programacao-funcional, datomic, event-sourcing, strings, encoding]
 skill: tech-mentor-backend
 status: stable
@@ -168,3 +168,12 @@ Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: "ele também n
 - [[wiki/sources/javascript-ninja-objeto-string]]: JavaScript Ninja, semana 16, vídeo 04: métodos de string não modificam a original
 - [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: JavaScript Ninja, semana 16, vídeo 05: atribuir de volta o resultado de métodos de string
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]: imutabilidade como a restrição que define a programação funcional (disciplina sobre atribuição)
+
+## No React: The Complete Guide, módulo 02 (Maximilian Schwarzmüller)
+
+Em [[wiki/sources/react-the-complete-guide-modulo-02-09-tipos-primitivos-e-de-referencia]], copiar "de forma imutável" é criar um objeto novo com spread em vez de reatribuir a referência; na aula 07 ([[wiki/sources/react-the-complete-guide-modulo-02-07-operadores-spread-e-rest]]), spread para "copiar com segurança". As duas omitem que a cópia é rasa, ressalva que só o PDF faz ([[wiki/concepts/spread-e-rest-javascript]]).
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-modulo-02-09-tipos-primitivos-e-de-referencia]]
+- [[wiki/sources/react-the-complete-guide-modulo-02-07-operadores-spread-e-rest]]

@@ -3,8 +3,8 @@ type: concept
 title: "var, let e const (JavaScript)"
 aliases: ["var", "let", "const", "declaração de variável", "variáveis em JavaScript"]
 date_created: 2026-11-16
-date_updated: 2026-12-01
-source_count: 18
+date_updated: 2026-12-04
+source_count: 20
 tags: [javascript, variaveis, escopo, lang-dynamic]
 skill: tech-mentor-frontend
 status: stub
@@ -109,3 +109,12 @@ Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], `var m
 - [[wiki/sources/javascript-ninja-o-objeto-this]]: JavaScript Ninja, semana 15, vídeo 02: sem var vira propriedade do window
 - [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: sem var vira ReferenceError com use strict
 - [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: JavaScript Ninja, semana 16, vídeo 03: delete não apaga variável declarada com var
+
+## No React: The Complete Guide, módulo 02 (Maximilian Schwarzmüller)
+
+Em [[wiki/sources/react-the-complete-guide-modulo-02-02-let-e-const]], `let` é "o novo var" e `const` é para o que se atribui uma vez; no curso, "na maior parte das vezes é const". `[external]` A aula diz que `let` "é simplesmente o mesmo que var, só que mais moderno": falso, faltam escopo de bloco, zona morta temporal e a proibição de redeclarar. A demo de `const` só mostra a reatribuição; que `const` não congela o objeto aparece sem comentário na aula 09 ([[wiki/sources/react-the-complete-guide-modulo-02-09-tipos-primitivos-e-de-referencia]]). O PDF ([[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]) resume: "`let` e `const` basicamente substituem `var`".
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-modulo-02-02-let-e-const]]
+- [[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]

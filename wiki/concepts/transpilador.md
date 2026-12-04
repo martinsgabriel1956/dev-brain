@@ -4,7 +4,7 @@ title: "Transpilador (Sass, Less, CoffeeScript, Babel)"
 aliases: ['transpiler', 'pré-processador']
 date_created: 2026-10-14
 date_updated: 2026-12-04
-source_count: 9
+source_count: 11
 tags: [transpilador, build, javascript, css, historia]
 skill: tech-mentor-frontend
 status: draft
@@ -47,3 +47,12 @@ No CodePen, [[wiki/entities/maximilian-schwarzmuller|Maximilian Schwarzmüller]]
 ### Key sources (adição 2026-12-04)
 
 - [[wiki/sources/react-the-complete-guide-04-escrevendo-nosso-primeiro-codigo-react]]
+
+## No React: The Complete Guide, módulo 02 (Maximilian Schwarzmüller)
+
+Na aula 06 ([[wiki/sources/react-the-complete-guide-modulo-02-06-propriedades-e-metodos-de-classe]]), campos de classe só rodam com o JavaScript do JSBin trocado para "ES6 / Babel". O encerramento ([[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]) anuncia o setup que compila tudo para "navegadores mais antigos" (o create-react-app da época).
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-modulo-02-06-propriedades-e-metodos-de-classe]]
+- [[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]

@@ -3,8 +3,8 @@ type: concept
 title: "Métodos de array em JavaScript (forEach, map, filter, reduce...)"
 aliases: ["forEach", "map", "filter", "reduce", "find", "some", "every", "métodos de array", "array methods", "pop", "push"]
 date_created: 2026-11-16
-date_updated: 2026-12-03
-source_count: 24
+date_updated: 2026-12-04
+source_count: 26
 tags: [javascript, array, foreach, map, filter, reduce, callback, imutabilidade]
 skill: lang-dynamic
 status: stub
@@ -156,3 +156,12 @@ Em [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]], a API c
 - [[wiki/sources/javascript-ninja-debug-parte-2]]: JavaScript Ninja, semana 23, vídeo 02: reduce sem valor inicial acompanhado no depurador
 - [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: slice e map para copiar array
 - [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]]: JavaScript Ninja, semana 32, vídeo 05: app.post, body-parser e some/filter
+
+## No React: The Complete Guide, módulo 02 (Maximilian Schwarzmüller)
+
+Em [[wiki/sources/react-the-complete-guide-modulo-02-10-funcoes-de-array]]: os métodos "recebem uma função" e a executam em cada elemento; `map(num => num * 2)` devolve array novo e não toca o original. `[external]` A aula lista `sort` junto, sem avisar que ele **muta** o array (verificado: `a.sort() === a`); a versão sem mutação é `toSorted` (ES2023). Na aula 07 ([[wiki/sources/react-the-complete-guide-modulo-02-07-operadores-spread-e-rest]]), `filter` sobre o array criado pelo rest: `(...args) => args.filter(el => el === 1)`.
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-modulo-02-10-funcoes-de-array]]
+- [[wiki/sources/react-the-complete-guide-modulo-02-07-operadores-spread-e-rest]]

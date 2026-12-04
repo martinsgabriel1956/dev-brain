@@ -3,8 +3,8 @@ type: concept
 title: "this (JavaScript)"
 aliases: ["this", "palavra-chave this", "contexto de execução", "binding de this", "this binding", "valor de this"]
 date_created: 2026-11-30
-date_updated: 2026-12-02
-source_count: 9
+date_updated: 2026-12-04
+source_count: 11
 tags: [javascript, this, funcoes, metodos, objetos, modo-estrito]
 skill: lang-dynamic
 status: stub
@@ -68,3 +68,12 @@ Em [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]], "o this, dentro 
 - [[wiki/sources/javascript-ninja-prototype]]: JavaScript Ninja, semana 22, vídeo 03: this no método do prototype é a instância
 - [[wiki/sources/javascript-ninja-array-like-e-editorconfig]]: JavaScript Ninja, semana 22, vídeo 04: thisArg do forEach
 - [[wiki/sources/javascript-ninja-mais-eventos-por-elemento]]: JavaScript Ninja, semana 25, vídeo 03: this.value no callback de input e change
+
+## No React: The Complete Guide, módulo 02 (Maximilian Schwarzmüller)
+
+Em [[wiki/sources/react-the-complete-guide-modulo-02-03-arrow-functions]], `this` numa arrow "sempre mantém seu contexto e não o muda de forma surpreendente em tempo de execução". `[external]` Mais preciso: a arrow não tem `this`, herda o do escopo de criação, e `call`/`bind` não o mudam. Na aula 06 ([[wiki/sources/react-the-complete-guide-modulo-02-06-propriedades-e-metodos-de-classe]]), o método como campo-arrow numa classe captura a instância: era a solução para `onClick={this.handleClick}` em componentes de classe, antes feita com `bind` no constructor ([[wiki/concepts/classes-javascript]]).
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-modulo-02-03-arrow-functions]]
+- [[wiki/sources/react-the-complete-guide-modulo-02-06-propriedades-e-metodos-de-classe]]

@@ -3,8 +3,8 @@ type: concept
 title: "Desestruturação (JavaScript)"
 aliases: ["desestruturação", "destructuring", "destructuring assignment", "desestruturar objeto", "desestruturar array"]
 date_created: 2026-11-16
-date_updated: 2026-12-01
-source_count: 9
+date_updated: 2026-12-04
+source_count: 11
 tags: [javascript, sintaxe, objeto, array, lang-dynamic]
 skill: tech-mentor-data
 status: stub
@@ -65,3 +65,12 @@ Em [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]], o `with` 
 - [[wiki/sources/javascript-ninja-parametros-de-funcoes-como-arrays-e-objetos]]: JavaScript Ninja, semana 5, vídeo 02: objeto recebido sem defesa; hoje, padrão `{ curso } = {}`
 - [[wiki/sources/javascript-ninja-objeto-arguments]]: JavaScript Ninja, semana 15, vídeo 03: arguments, que o rest parameter substitui
 - [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: JavaScript Ninja, semana 16, vídeo 02: desestruturação como substituto do with
+
+## No React: The Complete Guide, módulo 02 (Maximilian Schwarzmüller)
+
+Em [[wiki/sources/react-the-complete-guide-modulo-02-08-desestruturacao]]: array pela posição (`[num1, , num3]` pula um), objeto pelo nome; spread pega todos, desestruturação pega individuais. Erro da aula, repetido no PDF ([[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]): depois de `const {name} = myObj`, `console.log(age)` não dá `undefined`, lança `ReferenceError` (verificado no Node 22). "Não vou usar com frequência" envelheceu: é o padrão em `useState` e em props ([[wiki/concepts/useState]]). O PDF já mostra o uso no parâmetro, `({name}) => ...`.
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-modulo-02-08-desestruturacao]]
+- [[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]

@@ -3,8 +3,8 @@ type: concept
 title: "Função construtora e operador new (JavaScript)"
 aliases: ["função construtora", "construtor", "constructor function", "operador new", "new", "palavra-chave new", "new Object"]
 date_created: 2026-11-30
-date_updated: 2026-12-02
-source_count: 6
+date_updated: 2026-12-04
+source_count: 7
 tags: [javascript, funcoes, objetos, new, this, prototipo, es5]
 skill: lang-dynamic
 status: stub
@@ -73,3 +73,11 @@ Em [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]], 
 - [[wiki/sources/javascript-ninja-objeto-regexp]]: JavaScript Ninja, semana 19, vídeo 03: RegExp como construtor nativo
 - [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]]: JavaScript Ninja, semana 22, vídeo 01: new cria o objeto que é o this
 - [[wiki/sources/javascript-ninja-prototype]]: JavaScript Ninja, semana 22, vídeo 03: métodos em Construtor.prototype; protótipo vivo
+
+## No React: The Complete Guide, módulo 02 (Maximilian Schwarzmüller)
+
+Em [[wiki/sources/react-the-complete-guide-modulo-02-05-classes]], classes são "uma forma mais conveniente de criar funções construtoras". `[external]` Quase: além da sintaxe, classe exige `new`, não é içada utilizável e roda em modo estrito ([[wiki/concepts/classes-javascript]]).
+
+### Key sources (adição 2026-12-04)
+
+- [[wiki/sources/react-the-complete-guide-modulo-02-05-classes]]
