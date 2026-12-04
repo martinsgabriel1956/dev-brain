@@ -4,7 +4,7 @@ title: "Maximilian Schwarzmüller"
 aliases: ["Max", "Maximilian", "Academind", "Max Schwarzmüller"]
 date_created: 2026-12-04
 date_updated: 2026-12-04
-source_count: 41
+source_count: 44
 tags: [instrutor, react, frontend, udemy, academind, pessoa]
 skill: tech-mentor-frontend
 status: stub
@@ -66,3 +66,7 @@ Módulo 03 (sintaxe básica): 22 aulas, de `create-react-app` a state, eventos, 
 - [[wiki/sources/react-the-complete-guide-modulo-03-20-estilizando-com-folhas-de-estilo]]
 - [[wiki/sources/react-the-complete-guide-modulo-03-21-entendendo-estilos-inline]]
 - [[wiki/sources/react-the-complete-guide-modulo-03-22-solucao-do-exercicio]]
+
+## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
+
+Opinião registrada: gosta de styled-components, mas prefere CSS em arquivos `.css` (JS menos inchado, melhor autocompletar) com [[wiki/concepts/css-modules]], e adota essa forma no resto do curso ([[wiki/sources/react-the-complete-guide-modulo-05-10-css-modules]], [[wiki/sources/react-the-complete-guide-modulo-05-11-mais-sobre-css-modules]]). Módulo completo: [[wiki/sources/react-the-complete-guide-modulo-05-01-introducao]] a [[wiki/sources/react-the-complete-guide-modulo-05-11-mais-sobre-css-modules]].

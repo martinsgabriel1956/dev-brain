@@ -3,8 +3,8 @@ type: concept
 title: "classList (JavaScript)"
 aliases: ["classList", "classList.toggle", "classList.add", "classList.remove"]
 date_created: 2026-11-16
-date_updated: 2026-12-03
-source_count: 5
+date_updated: 2026-12-04
+source_count: 6
 tags: [javascript, dom, css, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -41,3 +41,7 @@ Em [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]], `classList` �
 - [[wiki/sources/frontpush-dom-parte-3-eventos-addeventlistener-target-keydown]]: FrontPUSH, JavaScript aula 10: toggle no clique e no teclado
 - [[wiki/sources/javascript-ninja-dom-atributos]]: JavaScript Ninja, semana 26, vídeo 06: className substitui todas as classes
 - [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: JavaScript Ninja, semana 30, vídeo 01: contains, add, remove e toggle no clique
+
+## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
+
+No React, o equivalente declarativo é montar a string de `className` (array + `join(' ')`) ([[wiki/sources/react-the-complete-guide-modulo-05-04-definindo-nomes-de-classe-dinamicamente]], [[wiki/concepts/classname-dinamico-react]]).

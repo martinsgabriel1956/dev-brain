@@ -3,8 +3,8 @@ type: concept
 title: "Template literals (template strings) em JavaScript"
 aliases: ["template string", "template strings", "crase", "interpolação de string", "concatenação de strings"]
 date_created: 2026-11-16
-date_updated: 2026-12-01
-source_count: 7
+date_updated: 2026-12-04
+source_count: 9
 tags: [javascript, string, es6, template-literals, concatenacao, interpolacao]
 skill: lang-dynamic
 status: stub
@@ -60,3 +60,8 @@ Em [[wiki/sources/javascript-ninja-objeto-regexp]], a aula escapa aspas com `\'`
 - [[wiki/sources/javascript-ninja-metodos-de-objeto-continuacao]]: JavaScript Ninja, semana 3, vídeo 03: [NOME] [SOBRENOME] nos enunciados, resolvidos por concatenação
 - [[wiki/sources/javascript-ninja-truthy-e-falsy]]: JavaScript Ninja, semana 4, vídeo 01: string vazia com crase também é falsy
 - [[wiki/sources/javascript-ninja-objeto-regexp]]: JavaScript Ninja, semana 19, vídeo 03: alternativa a \' e à barra dupla
+
+## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
+
+- Aula 07: `` styled.div`...` `` como **tagged template**: uma chamada de função com o texto entre crases como argumento, "JavaScript normal" e não React ([[wiki/sources/react-the-complete-guide-modulo-05-07-apresentando-styled-components]]).
+- Aula 09: `${props => props.alt ? 'red' : 'green'}`: a função interpolada só faz sentido porque a tag (`styled.button`) a recebe; o styled-components a chama com as props ([[wiki/sources/react-the-complete-guide-modulo-05-09-conteudo-dinamico-em-styled-components]]).

@@ -4,7 +4,7 @@ title: "npm"
 aliases: ["Node Package Manager", "npm install", "npm start", "npm run"]
 date_created: 2026-12-04
 date_updated: 2026-12-04
-source_count: 3
+source_count: 6
 tags: [ferramenta, gerenciador-de-pacotes, nodejs, javascript, dependencias]
 skill: tech-mentor-frontend
 status: stub
@@ -25,3 +25,7 @@ Gerenciador de pacotes que vem com o [[wiki/entities/nodejs|Node.js]] e o regist
 - [[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]]
 - [[wiki/sources/react-the-complete-guide-modulo-03-03-usando-create-react-app]]
 - [[wiki/sources/react-the-complete-guide-modulo-03-04-entendendo-a-estrutura-de-pastas]]
+
+## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
+
+- `npm install --save radium` e `npm install --save styled-components` ([[wiki/sources/react-the-complete-guide-modulo-05-05-adicionando-e-usando-radium]], [[wiki/sources/react-the-complete-guide-modulo-05-07-apresentando-styled-components]]); `npm run eject` ([[wiki/sources/react-the-complete-guide-modulo-05-10-css-modules]]).

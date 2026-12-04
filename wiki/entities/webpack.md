@@ -4,7 +4,7 @@ title: "Webpack"
 aliases: ["webpack", "Webpack 4", "Webpack 5"]
 date_created: 2026-12-04
 date_updated: 2026-12-04
-source_count: 3
+source_count: 4
 tags: [ferramenta, bundler, build, javascript, css, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -29,3 +29,7 @@ Também citado na wiki em [[wiki/sources/frontpush-jsx-webpack-babel-react-creat
 - [[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]]
 - [[wiki/sources/react-the-complete-guide-modulo-03-20-estilizando-com-folhas-de-estilo]]
 - [[wiki/sources/react-the-complete-guide-modulo-03-22-solucao-do-exercicio]]
+
+## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
+
+- Aula 10: após `npm run eject`, `webpack.config.dev.js` e `webpack.config.prod.js` ganham `modules: true` e `localIdentName: '[name]__[local]__[hash:base64:5]'` no `css-loader`, ligando [[wiki/concepts/css-modules]] ([[wiki/sources/react-the-complete-guide-modulo-05-10-css-modules]]).

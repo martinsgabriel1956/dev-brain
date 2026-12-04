@@ -4,7 +4,7 @@ title: "Poluição do escopo global (JavaScript)"
 aliases: ["poluição do escopo global", "global namespace pollution", "variável global implícita", "implicit global", "global leak", "globais acidentais"]
 date_created: 2026-11-24
 date_updated: 2026-12-04
-source_count: 16
+source_count: 18
 tags: [javascript, escopo, escopo-global, var, modo-estrito, memoria, boas-praticas]
 skill: lang-dynamic
 status: stub
@@ -106,3 +106,7 @@ Em [[wiki/sources/javascript-ninja-uglifyjs-parte-2]], um custo novo do global: 
 - [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: JavaScript Ninja, semana 30, vídeo 01: counter global mexido por outra função
 - [[wiki/sources/javascript-ninja-uglifyjs-parte-2]]: JavaScript Ninja, aula bônus, vídeo 03: globais não são renomeadas pelo mangle
 - [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]]: JavaScript Ninja, aula bônus, vídeo 06: objeto no window nunca é coletado; memory leak
+
+## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
+
+O mesmo problema no CSS: uma classe `.Button` em arquivo global estiliza qualquer `.Button` do app ([[wiki/sources/react-the-complete-guide-modulo-05-02-delineando-o-problema]]). [[wiki/concepts/css-modules]] resolve gerando nomes únicos por arquivo no build ([[wiki/sources/react-the-complete-guide-modulo-05-10-css-modules]]).

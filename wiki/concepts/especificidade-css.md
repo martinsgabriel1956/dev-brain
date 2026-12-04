@@ -3,8 +3,8 @@ type: concept
 title: "Especificidade no CSS"
 aliases: ["especificidade", "CSS specificity", "specificity"]
 date_created: 2026-11-16
-date_updated: 2026-11-19
-source_count: 9
+date_updated: 2026-12-04
+source_count: 11
 tags: [css, cascata, seletores, especificidade, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -69,3 +69,8 @@ Em [[wiki/sources/frontpush-cache-e-cdn-css-js-inline-incorporado-externo]]: o C
 - [[wiki/sources/nlw-2-diego-fernandes-dia-1-react-typescript-mobile-first-proffy]]: NLW #2, Diego, dia 1: id × classe no container
 - [[wiki/sources/nlw-2-diego-fernandes-dia-3-formulario-estado-axios-proffy]]: NLW #2, Diego, dia 3: !important no schedule-item
 - [[wiki/sources/frontpush-cache-e-cdn-css-js-inline-incorporado-externo]]: FrontPUSH, otimização aula 02: prioridade do CSS inline
+
+## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
+
+- Aula 06: o `style` inline "vai sobrescrever a configuração da minha classe, pelas regras padrão do CSS" ([[wiki/sources/react-the-complete-guide-modulo-05-06-usando-radium-para-media-queries]]).
+- Aula 08: o styled-components gera classes, não inline; a especificidade de uma classe deixa o estilo sobrescrevível de fora ([[wiki/sources/react-the-complete-guide-modulo-05-08-mais-sobre-styled-components]]).

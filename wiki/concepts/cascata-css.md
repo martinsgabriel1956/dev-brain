@@ -3,8 +3,8 @@ type: concept
 title: "Cascata do CSS (prioridade entre estilos)"
 aliases: ["cascade", "cascata CSS", "prioridade do CSS", "estilo inline", "estilo incorporado", "CSS externo", "formas de aplicar CSS"]
 date_created: 2026-11-16
-date_updated: 2026-11-16
-source_count: 11
+date_updated: 2026-12-04
+source_count: 12
 tags: [css, cascata, especificidade, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -79,3 +79,7 @@ Em [[wiki/sources/frontpush-nesting-aninhamento-sass]], o nesting é "a criaçã
 - [[wiki/sources/nlw-2-dia-3-formulario-dar-aulas-javascript-proffy]]: NLW #2, dia 3: "profundidade de cascata" e !important
 - [[wiki/sources/frontpush-import-e-partials-sass]]: "o CSS lê linha a linha" × ordem de compilação do Sass
 - [[wiki/sources/frontpush-nesting-aninhamento-sass]]: "efeito cascata" usado para seletor descendente
+
+## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
+
+Max defende o styled-components porque, com inline, "você não está realmente aproveitando a natureza em cascata do CSS"; as classes geradas no `<head>` voltam a participar da cascata ([[wiki/sources/react-the-complete-guide-modulo-05-08-mais-sobre-styled-components]]).

@@ -3,8 +3,8 @@ type: concept
 title: "Pseudo-classe CSS"
 aliases: ["pseudo-classe", "pseudo-class", "pseudo-classes CSS", ":hover", ":focus", ":checked", ":nth-child", ":root"]
 date_created: 2026-11-16
-date_updated: 2026-11-20
-source_count: 13
+date_updated: 2026-12-04
+source_count: 16
 tags: [css, frontend, seletores-css, pseudo-classe, estados, formularios]
 skill: tech-mentor-frontend
 status: draft
@@ -81,3 +81,9 @@ Em [[wiki/sources/frontpush-propriedade-transform-parte-2-transform-origin-trans
 - [[wiki/sources/frontpush-nesting-aninhamento-sass]]: Sass aula 05: `&:hover`
 - [[wiki/sources/nlw-2-diego-fernandes-dia-1-react-typescript-mobile-first-proffy]]: NLW #2, Diego, dia 1: :focus-within, :hover, :first-child
 - [[wiki/sources/frontpush-propriedade-transform-parte-2-transform-origin-transform-style-preserve-3d]]: FrontPUSH, mini curso de CSS Animations, básico CSS aula 02: hover chamado de pseudo-element; simulado por clique
+
+## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
+
+- Aula 02: estilo inline não aceita `:hover` ([[wiki/sources/react-the-complete-guide-modulo-05-02-delineando-o-problema]]).
+- Aula 05: o Radium aceita a chave `':hover'` no objeto de estilo; diz suportar "todos" os pseudosseletores, mas só simula `:hover`, `:focus` e `:active` ([[wiki/sources/react-the-complete-guide-modulo-05-05-adicionando-e-usando-radium]]).
+- Aula 08: `&:hover` dentro do `styled.button`, com o `&` do Sass ([[wiki/sources/react-the-complete-guide-modulo-05-08-mais-sobre-styled-components]]).

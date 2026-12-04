@@ -4,7 +4,7 @@ title: "Create React App"
 aliases: ["CRA", "create-react-app", "react-scripts"]
 date_created: 2026-11-16
 date_updated: 2026-12-04
-source_count: 9
+source_count: 11
 tags: [react, build, scaffolding, ferramenta, descontinuado]
 skill: tech-mentor-frontend
 status: stub
@@ -44,3 +44,8 @@ A ferramenta "oficialmente recomendada" de 2017 ([[wiki/sources/react-the-comple
 - [[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]]
 - [[wiki/sources/react-the-complete-guide-modulo-03-03-usando-create-react-app]]
 - [[wiki/sources/react-the-complete-guide-modulo-03-04-entendendo-a-estrutura-de-pastas]]
+
+## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
+
+- Aula 10: `npm run eject` no react-scripts 1 (pede commit no Git) expõe `config/` e `scripts/` para ligar CSS Modules; Max mantém a versão 1 por gerar componente de classe ([[wiki/sources/react-the-complete-guide-modulo-05-10-css-modules]]).
+- Aula 11: a partir do react-scripts 2, `*.module.css` funciona sem eject ([[wiki/sources/react-the-complete-guide-modulo-05-11-mais-sobre-css-modules]]).

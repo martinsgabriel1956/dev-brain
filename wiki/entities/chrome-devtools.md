@@ -4,7 +4,7 @@ title: "Chrome DevTools"
 aliases: ["DevTools", "Inspecionar", "console do Chrome", "editor de cubic-bezier do Chrome"]
 date_created: 2026-11-20
 date_updated: 2026-12-04
-source_count: 14
+source_count: 17
 tags: [ferramenta, chrome, devtools, css, debug, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -70,3 +70,8 @@ Inspecionar o DOM revela que `createElement('div', null, 'h1', '...')` gera dois
 ### Key sources (adição 2026-12-04, módulo 03)
 
 - [[wiki/sources/react-the-complete-guide-modulo-03-06-entendendo-jsx]]
+
+## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
+
+- Aulas 08 e 09: inspecionar as classes geradas pelo styled-components e as tags `<style>` no `<head>`, e ver a classe trocar com a prop ([[wiki/sources/react-the-complete-guide-modulo-05-08-mais-sobre-styled-components]], [[wiki/sources/react-the-complete-guide-modulo-05-09-conteudo-dinamico-em-styled-components]]).
+- Aula 10: a classe `App__Button__<hash>` do CSS Modules ([[wiki/sources/react-the-complete-guide-modulo-05-10-css-modules]]).
