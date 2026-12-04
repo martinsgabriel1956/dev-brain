@@ -3,8 +3,8 @@ type: concept
 title: "IIFE (Immediately-Invoked Function Expression)"
 aliases: ["IIFE", "IIFEs", "função autoexecutável", "função auto executável", "função autoinvocada", "expressão de função invocada imediatamente", "self-invoking function"]
 date_created: 2026-11-26
-date_updated: 2026-12-03
-source_count: 9
+date_updated: 2026-12-04
+source_count: 12
 tags: [javascript, funcoes, iife, escopo, function-expression, module-pattern]
 skill: lang-dynamic
 status: stub
@@ -61,6 +61,10 @@ Em [[wiki/sources/javascript-ninja-module-pattern]], a IIFE vira o envoltório d
 
 Em [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]], `var increment = (function () { ... })()`: "ao invés de receber uma função, a gente vai fazer ela receber uma IIFE", que roda "antes de atribuir o valor para increment" e deixa um `counter` privado. Cada IIFE cria o seu: com duas, os contadores são independentes.
 
+## Na aula bônus do JavaScript Ninja (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-uglifyjs-parte-1]], o compress do UglifyJS troca `(function(){})()` por `!function(){}()`: o `!` também transforma a função em expressão, com um caractere a menos. Em [[wiki/sources/javascript-ninja-uglifyjs-parte-2]], passar `window` como parâmetro da IIFE deixa o mangle renomear o global. Em [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]], a IIFE é o lugar das variáveis no browser, contra o garbage collector travado pelo `window`, e o `;` antes do `(` protege da ASI. `[external]` O UglifyJS 3, por padrão, converte a IIFE em arrow function; módulos ES substituem a IIFE como escopo.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-iife]]: JavaScript Ninja, semana 9, vídeo 03: declaração × expressão; parênteses; escopo local; desafios dentro de IIFE
@@ -72,3 +76,6 @@ Em [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]], `var incremen
 - [[wiki/sources/javascript-ninja-eventos-domcontentloaded-e-load]]: JavaScript Ninja, semana 27, vídeo 01: document passado ao IIFE como doc
 - [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: IIFE por arquivo; window.DOM exportado e recebido como parâmetro
 - [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: JavaScript Ninja, semana 30, vídeo 01: IIFE que devolve o contador
+- [[wiki/sources/javascript-ninja-uglifyjs-parte-1]]: JavaScript Ninja, aula bônus, vídeo 02: `!function(){}()` no compress
+- [[wiki/sources/javascript-ninja-uglifyjs-parte-2]]: JavaScript Ninja, aula bônus, vídeo 03: window como parâmetro para o mangle
+- [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]]: JavaScript Ninja, aula bônus, vídeo 06: IIFE contra global e GC; `;` antes do parêntese

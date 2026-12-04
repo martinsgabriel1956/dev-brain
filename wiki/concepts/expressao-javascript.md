@@ -3,8 +3,8 @@ type: concept
 title: "Expressão e instrução (JavaScript)"
 aliases: ["expressão", "expression", "instrução", "statement", "expressão vs instrução", "expression vs statement"]
 date_created: 2026-11-24
-date_updated: 2026-11-26
-source_count: 10
+date_updated: 2026-12-04
+source_count: 12
 tags: [javascript, sintaxe, expressoes, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -60,6 +60,10 @@ Em [[wiki/sources/javascript-ninja-programacao-funcional-parte-2]], "eu não est
 
 Em [[wiki/sources/javascript-ninja-iife]], a distinção decide se uma função pode ser invocada na hora: a declaração ("função literal") seguida de `()` dá "um erro sintático"; envolvida em parênteses, "agora é uma expressão [...] de função", "como se eu criasse um valor", e `(function () {})()` executa ([[wiki/concepts/iife]]).
 
+## Na aula bônus do JavaScript Ninja (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-uglifyjs-parte-1]], a razão dos parênteses da IIFE: "uma função literal eu não consigo executá-la diretamente. Eu preciso transformar [em] alguma expressão", e o `!` faz o mesmo. Em [[wiki/sources/javascript-ninja-sourcemaps-e-uso-correto-do-ternario]], o ternário "é uma expressão [...] não é uma estrutura condicional": seu valor tem de ser usado (atribuído, retornado ou passado como argumento).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-operadores-aritmeticos]]: expressão como "frase" avaliada; var x = 0 como exemplo (impreciso)
@@ -72,3 +76,5 @@ Em [[wiki/sources/javascript-ninja-iife]], a distinção decide se uma função 
 - [[wiki/sources/javascript-ninja-a-importancia-de-nomear-funcoes]]: JavaScript Ninja, semana 8, vídeo 01: function sem nome como instrução dá SyntaxError; como expressão, não
 - [[wiki/sources/javascript-ninja-programacao-funcional-parte-2]]: JavaScript Ninja, semana 8, vídeo 03: function expression no return; chamada encadeada
 - [[wiki/sources/javascript-ninja-iife]]: JavaScript Ninja, semana 9, vídeo 03: parênteses transformam a declaração de função em expressão (IIFE)
+- [[wiki/sources/javascript-ninja-uglifyjs-parte-1]]: JavaScript Ninja, aula bônus, vídeo 02: parênteses ou `!` transformam a função em expressão
+- [[wiki/sources/javascript-ninja-sourcemaps-e-uso-correto-do-ternario]]: JavaScript Ninja, aula bônus, vídeo 04: ternário é expressão, não instrução

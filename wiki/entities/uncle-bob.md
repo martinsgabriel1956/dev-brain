@@ -3,8 +3,8 @@ type: entity
 title: "Uncle Bob (Robert C. Martin)"
 aliases: ["uncle bob", "robert c. martin", "robert cecil martin"]
 date_created: 2026-07-03
-date_updated: 2026-12-02
-source_count: 29
+date_updated: 2026-12-04
+source_count: 30
 tags: [clean-code, clean-architecture, solid, autor, quality-gate]
 skill: tech-mentor-backend
 status: stub
@@ -96,6 +96,10 @@ No cap. 5 de *A Philosophy of Software Design*, Ousterhout diz que o ocultamento
 
 [[wiki/sources/filosofia-do-design-de-software-cap-12-por-que-escrever-comentarios]] (12.6) cita o capítulo de comentários de *Clean Code* ("na melhor das hipóteses, um mal necessário"; "comentários são sempre falhas") e responde que a informação dos comentários é diferente da do código e hoje não cabe nele. Critica a técnica de extrair blocos em métodos com nomes longos no lugar de comentários e teme que a filosofia leve programadores a evitar comentários "para não parecerem fracassados". É a segunda discordância nomeada do livro com Martin, depois do tamanho dos métodos (cap. 9).
 
+## No JavaScript Ninja, aula bônus
+
+Em [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]], *Clean Code* (o autor não é nomeado) é o primeiro livro da lista de [[wiki/entities/fernando-daciuk|Fernando Daciuk]]: "todo programador deveria ler esse livro", de preferência em inglês, mesmo com exemplos em Java, por ensinar nomes, funções e espaço em branco.
+
 ## Key Sources
 
 
@@ -128,3 +132,4 @@ No cap. 5 de *A Philosophy of Software Design*, Ousterhout diz que o ocultamento
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]: aula 6: cap. 3, paradigmas como restrições
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-7-programacao-estruturada]]: aula 7: cap. 4, programação estruturada e falseabilidade
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: aula 9: cap. 5, OO como inversão de dependência e arquitetura de plugins
+- [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]]: JavaScript Ninja, aula bônus, vídeo 06: Clean Code recomendado no encerramento do curso

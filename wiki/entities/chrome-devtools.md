@@ -3,8 +3,8 @@ type: entity
 title: "Chrome DevTools"
 aliases: ["DevTools", "Inspecionar", "console do Chrome", "editor de cubic-bezier do Chrome"]
 date_created: 2026-11-20
-date_updated: 2026-12-02
-source_count: 9
+date_updated: 2026-12-04
+source_count: 12
 tags: [ferramenta, chrome, devtools, css, debug, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -39,6 +39,10 @@ Toda a semana usa o DevTools para debugar JavaScript:
 
 Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], a aba Network mostra o tipo de cada requisição (`document`, `script`, `xhr`), Request Method e Status Code; o console avisa "Failed to load resource" no 404. Em [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]], os headers da resposta na mesma aba.
 
+## No JavaScript Ninja, aula bônus
+
+Em [[wiki/sources/javascript-ninja-uglifyjs-parte-1]], a aba Sources lista os arquivos carregados. Em [[wiki/sources/javascript-ninja-uglifyjs-parte-2]], o pretty print reformata o código minificado, mas não devolve os nomes. Em [[wiki/sources/javascript-ninja-sourcemaps-e-uso-correto-do-ternario]], o DevTools detecta o [[wiki/concepts/source-map]] e mostra o fonte original, com breakpoints no lugar certo.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-propriedade-transform-parte-2-transform-origin-transform-style-preserve-3d]]: FrontPUSH, mini curso de CSS Animations, básico CSS aula 02: inspecionar e editar o CSS ao vivo
@@ -50,3 +54,6 @@ Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], a aba Network mostra o 
 - [[wiki/sources/javascript-ninja-debug-parte-4]]: JavaScript Ninja, semana 23, vídeo 04: console.time e console.table
 - [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network
 - [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]: JavaScript Ninja, semana 28, vídeo 02: onreadystatechange, readyState 0 a 4 e status
+- [[wiki/sources/javascript-ninja-uglifyjs-parte-1]]: JavaScript Ninja, aula bônus, vídeo 02: aba Sources
+- [[wiki/sources/javascript-ninja-uglifyjs-parte-2]]: JavaScript Ninja, aula bônus, vídeo 03: pretty print de código minificado
+- [[wiki/sources/javascript-ninja-sourcemaps-e-uso-correto-do-ternario]]: JavaScript Ninja, aula bônus, vídeo 04: source map detectado

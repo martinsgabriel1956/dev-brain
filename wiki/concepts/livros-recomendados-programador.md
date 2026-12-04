@@ -3,8 +3,8 @@ type: concept
 title: "Livros Recomendados Para Programador"
 aliases: ["livros de programação", "biblioteca do dev", "clean code vs refactoring"]
 date_created: 2026-07-10
-date_updated: 2026-11-30
-source_count: 8
+date_updated: 2026-12-04
+source_count: 9
 tags: [carreira, aprendizado, recursos, livros]
 skill: tech-mentor-leadership
 status: stub
@@ -50,6 +50,10 @@ O contraste deliberado entre Clean Code (ressalva) e Refactoring (endosso pleno)
 
 Em [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]], [[wiki/entities/valdemar-neto]] lista para sênior+: *Extreme Programming* ([[wiki/entities/kent-beck]]), *The Staff Engineer's Path*, *O Projeto Fênix*, *Designing Data-Intensive Applications* ([[wiki/entities/martin-kleppmann]], "melhor livro técnico da atualidade") e, para lidar com dev tóxico, *Powerful*. Também cita *Creative Selection* e *The Hard Thing About Hard Things*. A ressalva dele: ler o livro em vez de pedir resumo à IA. É a terceira fonte da wiki endossando DDIA.
 
+## A lista de saída do JavaScript Ninja
+
+Em [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]], [[wiki/entities/fernando-daciuk|Fernando Daciuk]] encerra o curso com quatro livros: *Clean Code* ([[wiki/entities/uncle-bob]]), "todo programador deveria ler", sem a ressalva que a seleção acima faz; *JavaScript: O Guia Definitivo* (citado na 6ª edição; a atual é a 7ª, de 2020); *JavaScript de Alto Desempenho* (Nicholas Zakas, 2010, técnicas em parte superadas pelos motores atuais) e *Segredos do Ninja JavaScript* ([[wiki/entities/john-resig]], 2ª edição em 2016) `[external]`. A recomendação sem reservas de *Clean Code* contrasta com a opinião registrada acima ("metade bom, metade duvidoso").
+
 ## Key sources
 
 - [[wiki/sources/o-que-estudar-vale-a-pena-aprender-programar-com-ia]] — segunda fonte independente endossando *Designing Data-Intensive Applications*; recomenda também o blog de Martin Fowler e o Serverless Land (AWS) como hábito contínuo de estudo
@@ -60,3 +64,4 @@ Em [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]], [[wiki/ent
 - [[wiki/sources/busca-binaria-fila-protocolos-atendimento-live-coding]] — *Entendendo Algoritmos* citado e lido ao vivo como material de apoio para ensinar busca binária
 - [[wiki/sources/ordenacao-selection-quicksort-bubble-sort-live-coding]] — capítulos de Selection Sort (com o exemplo de artistas/plays) e Quicksort de *Entendendo Algoritmos* lidos ao vivo, incluindo o quadro ilustrativo de tempos de execução a 10 ops/s
 - [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]: roadmap sênior+: XP, Staff Engineer's Path, Projeto Fênix, DDIA
+- [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]]: JavaScript Ninja, aula bônus, vídeo 06: Clean Code, O Guia Definitivo, JavaScript de Alto Desempenho, Segredos do Ninja JavaScript

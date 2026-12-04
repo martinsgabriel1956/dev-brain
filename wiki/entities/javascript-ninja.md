@@ -3,8 +3,8 @@ type: entity
 title: "JavaScript Ninja (curso)"
 aliases: ["Curso JavaScript Ninja", "JS Ninja", "Javascript Ninja"]
 date_created: 2026-11-24
-date_updated: 2026-12-03
-source_count: 109
+date_updated: 2026-12-04
+source_count: 115
 tags: [curso, javascript, educacao, fundamentos]
 skill: lang-dynamic
 status: stub
@@ -249,6 +249,17 @@ Numeração pelo desafio lançado no vídeo 06 ("o desafio da semana 33"). A sem
 - [[wiki/sources/javascript-ninja-tdd-style-assert]] (vídeo 05): assert do Node × asserções do Chai.
 - [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]] (vídeo 06): hooks do Mocha, Istanbul e code coverage; desafio 33.
 
+## Aula bônus
+
+Depois da aula 33, "a última aula com um desafio do curso", uma aula bônus de seis vídeos encerra o curso, sem desafio. Juntos, os vídeos 01 a 04 são uma pequena unidade de performance: [[wiki/concepts/minificacao-de-codigo|minificação]] com o [[wiki/entities/uglifyjs|UglifyJS]] e [[wiki/concepts/source-map|source maps]]. Os vídeos 04 a 06 respondem dúvidas recorrentes dos alunos (ternário, `console.log` × `return`, objetos na memória) e fecham com ponto e vírgula, [[wiki/concepts/linter|linters]], livros, próximos passos e o certificado. Legendas ruins nos nomes técnicos ("free jazz" para UglifyJS, "Mengo" para mangle, "6 metros" para source maps); passagens ambíguas ficaram literais.
+
+- [[wiki/sources/javascript-ninja-aula-bonus-introducao-e-metodos-depreciados]] (vídeo 01): métodos depreciados na MDN; ES6 não torna o ES5 obsoleto.
+- [[wiki/sources/javascript-ninja-uglifyjs-parte-1]] (vídeo 02): instalação do UglifyJS, output e compress.
+- [[wiki/sources/javascript-ninja-uglifyjs-parte-2]] (vídeo 03): mangle, globais e código morto; o problema do debug.
+- [[wiki/sources/javascript-ninja-sourcemaps-e-uso-correto-do-ternario]] (vídeo 04): source maps e o uso correto do ternário.
+- [[wiki/sources/javascript-ninja-diferencas-entre-console-log-e-return]] (vídeo 05): `console.log` não é retorno.
+- [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]] (vídeo 06): objetos, garbage collector, ASI, linters, livros e encerramento.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-variaveis-e-tipos-de-dados]]: aula 01, parte 2: variáveis e tipos de dados
@@ -361,3 +372,9 @@ Numeração pelo desafio lançado no vídeo 06 ("o desafio da semana 33"). A sem
 - [[wiki/sources/javascript-ninja-escrevendo-mais-testes]]: JavaScript Ninja, semana 33, vídeo 04: isNumber, refactor e testes como documentação
 - [[wiki/sources/javascript-ninja-tdd-style-assert]]: JavaScript Ninja, semana 33, vídeo 05: assert do Node × asserções do Chai
 - [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]]: JavaScript Ninja, semana 33, vídeo 06: hooks do Mocha, Istanbul e code coverage; desafio 33
+- [[wiki/sources/javascript-ninja-aula-bonus-introducao-e-metodos-depreciados]]: JavaScript Ninja, aula bônus, vídeo 01: métodos depreciados; ES6 não torna o ES5 obsoleto
+- [[wiki/sources/javascript-ninja-uglifyjs-parte-1]]: JavaScript Ninja, aula bônus, vídeo 02: UglifyJS: instalação, output e compress
+- [[wiki/sources/javascript-ninja-uglifyjs-parte-2]]: JavaScript Ninja, aula bônus, vídeo 03: mangle, globais e código morto
+- [[wiki/sources/javascript-ninja-sourcemaps-e-uso-correto-do-ternario]]: JavaScript Ninja, aula bônus, vídeo 04: source maps e o uso correto do ternário
+- [[wiki/sources/javascript-ninja-diferencas-entre-console-log-e-return]]: JavaScript Ninja, aula bônus, vídeo 05: console.log × return
+- [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]]: JavaScript Ninja, aula bônus, vídeo 06: objetos, garbage collector, ASI, linters, livros; encerramento do curso

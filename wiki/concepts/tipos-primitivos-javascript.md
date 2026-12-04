@@ -3,8 +3,8 @@ type: concept
 title: "Tipos Primitivos em JavaScript"
 aliases: ["8 tipos de javascript", "typeof javascript", "primitive types javascript", "Object.prototype.toString"]
 date_created: 2026-07-10
-date_updated: 2026-12-02
-source_count: 28
+date_updated: 2026-12-04
+source_count: 29
 tags: [javascript, tipagem, type-checking, fundamentos]
 skill: lang-dynamic
 status: draft
@@ -153,6 +153,10 @@ Em [[wiki/sources/javascript-ninja-objeto-regexp]], a regex aparece como "um tip
 
 Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], `Object.prototype.toString.call` é "a maneira mais segura" de saber o tipo, com helpers `isArray`, `isFunction`, `isObject`, `isNumber`. `[external]` Desde o ES2015 o rótulo vem de `Symbol.toStringTag` e pode ser forjado; o `[[Class]]` da tabela acima é a explicação ES5 ([[wiki/concepts/object-prototype-tostring-javascript]]).
 
+## No JavaScript Ninja, aula bônus (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]], "cinco tipos" primitivos (number, string, boolean, null, undefined) e todo o resto é objeto, inclusive função e array. Era a conta do ES5; hoje são sete, com `symbol` (ES2015) e `bigint` (ES2020) (`typeof` conferido no Node 22).
+
 ## Key sources
 
 - [[wiki/sources/8-tipos-de-javascript]]
@@ -183,3 +187,4 @@ Em [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]], `
 - [[wiki/sources/javascript-ninja-regex-parte-2]]: JavaScript Ninja, semana 17, vídeo 02: repete regex como primitivo
 - [[wiki/sources/javascript-ninja-objeto-regexp]]: JavaScript Ninja, semana 19, vídeo 03: regex é objeto, não primitivo
 - [[wiki/sources/javascript-ninja-tecnicas-ninja-copiar-arrays-e-tipo-real]]: JavaScript Ninja, semana 27, vídeo 02: toString.call e funções is*
+- [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]]: JavaScript Ninja, aula bônus, vídeo 06: cinco primitivos no ES5; hoje sete

@@ -3,8 +3,8 @@ type: concept
 title: "Debugging"
 aliases: ["depuração", "encontrar bugs"]
 date_created: 2026-07-09
-date_updated: 2026-12-02
-source_count: 15
+date_updated: 2026-12-04
+source_count: 18
 tags: [debugging, resolucao-de-problemas, pensamento-estruturado]
 skill: tech-mentor-leadership
 status: stub
@@ -71,6 +71,10 @@ Em [[wiki/sources/javascript-ninja-a-importancia-de-nomear-funcoes]], [[wiki/ent
 
 A semana inteira é sobre debug no navegador ([[wiki/sources/javascript-ninja-debug-parte-1]] a [[wiki/sources/javascript-ninja-debug-parte-4]]). Debugar é "pegar o teu código e entender o que está acontecendo [...] em cada linha", e "serve para [...] qualquer linguagem de programação". Duas ferramentas: o [[wiki/concepts/breakpoint-de-depuracao]], que pausa e mostra Call Stack e escopo, e a [[wiki/concepts/console-api]], que mostra valores sem pausar. Conclusão do instrutor: "o que você vai precisar mesmo é dos breakpoints". O exemplo é ver o que o `reduce` faz "por conta própria" a cada volta.
 
+## Código minificado (JavaScript Ninja, aula bônus)
+
+Em [[wiki/sources/javascript-ninja-uglifyjs-parte-2]], o erro aponta para a linha 1 de um arquivo de uma linha só; o pretty print ajuda pouco porque os nomes foram trocados. Em [[wiki/sources/javascript-ninja-sourcemaps-e-uso-correto-do-ternario]], o [[wiki/concepts/source-map]] devolve o fonte original ao DevTools. Em [[wiki/sources/javascript-ninja-diferencas-entre-console-log-e-return]], `console.log` é ferramenta de debug, não de retorno.
+
 ## Key sources (adição 2026-10-14)
 
 - [[wiki/sources/como-sair-do-ciclo-de-bugs-e-retrabalho-andre-casciotti]] — debug diagnostica mas **não prova** a correção; evidenciar o erro antes e repetir o mesmo teste depois ([[wiki/concepts/evidenciar-o-problema]], [[wiki/concepts/provar-que-corrigiu]])
@@ -81,3 +85,6 @@ A semana inteira é sobre debug no navegador ([[wiki/sources/javascript-ninja-de
 - [[wiki/sources/javascript-ninja-debug-parte-2]]: JavaScript Ninja, semana 23, vídeo 02: reduce acompanhado volta a volta
 - [[wiki/sources/javascript-ninja-debug-parte-3]]: JavaScript Ninja, semana 23, vídeo 03: step into/out, API de console, debugger
 - [[wiki/sources/javascript-ninja-debug-parte-4]]: JavaScript Ninja, semana 23, vídeo 04: console.time e console.table
+- [[wiki/sources/javascript-ninja-uglifyjs-parte-2]]: JavaScript Ninja, aula bônus, vídeo 03: debugar código minificado
+- [[wiki/sources/javascript-ninja-sourcemaps-e-uso-correto-do-ternario]]: JavaScript Ninja, aula bônus, vídeo 04: source map
+- [[wiki/sources/javascript-ninja-diferencas-entre-console-log-e-return]]: JavaScript Ninja, aula bônus, vídeo 05: console.log só para debugar

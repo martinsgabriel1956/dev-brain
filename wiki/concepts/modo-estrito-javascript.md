@@ -3,8 +3,8 @@ type: concept
 title: "Modo estrito em JavaScript ('use strict')"
 aliases: ["use strict", "'use strict'", "\"use strict\"", "modo estrito", "strict mode", "diretiva use strict", "sloppy mode", "modo não estrito"]
 date_created: 2026-12-01
-date_updated: 2026-12-01
-source_count: 4
+date_updated: 2026-12-04
+source_count: 6
 tags: [javascript, modo-estrito, use-strict, es5, escopo, boas-praticas]
 skill: lang-dynamic
 status: stub
@@ -56,9 +56,15 @@ Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], três 
 
 Em [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]], o `with` "está sendo removido do JavaScript". `[external]` O que existe é a proibição no modo estrito (e portanto em módulos e classes): `SyntaxError: Strict mode code may not include a with statement` no Node 22. Em script clássico, o `with` continua valendo ([[wiki/concepts/with-javascript]]).
 
+## Na aula bônus do JavaScript Ninja (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-aula-bonus-introducao-e-metodos-depreciados]], o `use strict` volta como exemplo de como a linguagem corrige erros sem quebrar o legado: uma string que o browser do ES3 ignora e o do ES5 entende, ativando o modo estrito só na função onde aparece. No vídeo 02 o UglifyJS 3 mostra o outro lado: tratando a entrada como módulo ES, ele apaga o `'use strict'`, porque módulo já é estrito ([[wiki/sources/javascript-ninja-uglifyjs-parte-1]]).
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-use-strict-variaveis-sem-var]]: JavaScript Ninja, semana 16, vídeo 01: diretiva do ES5; variável sem var vira ReferenceError; topo do arquivo × dentro da IIFE
 - [[wiki/sources/javascript-ninja-use-strict-with-e-this-undefined]]: JavaScript Ninja, semana 16, vídeo 02: with proibido; this de função solta é undefined; construtor sem new lança TypeError
 - [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: JavaScript Ninja, semana 16, vídeo 03: delete de variável, propriedades e parâmetros duplicados
 - [[wiki/sources/javascript-ninja-js-no-browser-window-alert-with-prompt]]: JavaScript Ninja, semana 20, vídeo 01: with não some do JS; só é proibido no estrito
+- [[wiki/sources/javascript-ninja-aula-bonus-introducao-e-metodos-depreciados]]: JavaScript Ninja, aula bônus, vídeo 01: use strict como ponte ES3 → ES5
+- [[wiki/sources/javascript-ninja-uglifyjs-parte-1]]: JavaScript Ninja, aula bônus, vídeo 02: o UglifyJS 3 remove o 'use strict' ao tratar a entrada como módulo

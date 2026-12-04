@@ -3,8 +3,8 @@ type: concept
 title: "Funções em JavaScript"
 aliases: ["função", "function", "arrow function", "função anônima", "callback", "argumento", "parâmetro", "return"]
 date_created: 2026-11-16
-date_updated: 2026-12-02
-source_count: 40
+date_updated: 2026-12-04
+source_count: 42
 tags: [javascript, funcoes, arrow-function, callback, lang-dynamic]
 skill: tech-mentor-frontend
 status: stub
@@ -161,6 +161,10 @@ Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], `myFun
 
 Em [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]], a função como objeto, com propriedades e métodos próprios: `name`; `length`, que "conta a quantidade de parâmetros que essa função pode receber" (`[external]` para no primeiro parâmetro com valor padrão e ignora o rest: `(function (a, b = 1, ...r) {}).length` é `1`, verificado); `toString`, que devolve o código da função "inclusive com os parâmetros"; e `call`, que invoca escolhendo o `this`. Em [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]], o `apply`, que recebe os argumentos num array ([[wiki/concepts/call-e-apply-javascript]]).
 
+## No JavaScript Ninja, aula bônus (Fernando Daciuk)
+
+Em [[wiki/sources/javascript-ninja-diferencas-entre-console-log-e-return]], sem `return` a função devolve `undefined`, e é isso que a variável, o `alert` ou o teste recebem, mesmo que o console tenha mostrado `true` (conferido no Node 22). Em [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]], função é objeto: aceita propriedades e métodos, como array.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-2-media-queries-formulario-javascript-ecoleta]]: registrar x executar, argumento, anônima, arrow, referência
@@ -203,3 +207,5 @@ Em [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]], 
 - [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: JavaScript Ninja, semana 16, vídeo 03: parâmetros duplicados; SyntaxError no modo estrito
 - [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-1]]: JavaScript Ninja, semana 22, vídeo 01: name, length, toString e call
 - [[wiki/sources/javascript-ninja-propriedades-e-metodos-de-funcoes-parte-2]]: JavaScript Ninja, semana 22, vídeo 02: argumentos no call e apply
+- [[wiki/sources/javascript-ninja-diferencas-entre-console-log-e-return]]: JavaScript Ninja, aula bônus, vídeo 05: sem return, a função devolve undefined
+- [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]]: JavaScript Ninja, aula bônus, vídeo 06: função é objeto

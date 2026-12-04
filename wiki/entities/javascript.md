@@ -3,8 +3,8 @@ type: entity
 title: "JavaScript"
 aliases: ["JS", "Javascript"]
 date_created: 2026-11-16
-date_updated: 2026-12-03
-source_count: 128
+date_updated: 2026-12-04
+source_count: 130
 tags: [linguagem, javascript, ecmascript, frontend, backend, web]
 skill: lang-dynamic
 status: stub
@@ -301,6 +301,10 @@ Modularização da era ES5: [[wiki/concepts/module-pattern|module pattern]] com 
 
 A semana de testes revisita armadilhas da linguagem pelo `sum`: função sem `return` devolve `undefined`; `'a' + 'b'` concatena em vez de dar erro; `0` falsy derruba `!num1`; `typeof new Number(9)` é `'object'`; `isNaN('9')` é `false` por coerção ([[wiki/sources/javascript-ninja-red-green-blue]], [[wiki/sources/javascript-ninja-escrevendo-mais-testes]]).
 
+## Na aula bônus do JavaScript Ninja
+
+Em [[wiki/sources/javascript-ninja-aula-bonus-introducao-e-metodos-depreciados]], a linha do tempo contada pelo curso: ES3 com problemas, ES5 com `use strict` para corrigi-los sem quebrar o legado, e ES6 (ECMAScript 2015) que "não remove a funcionalidade de nada". Em [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]], a linguagem como multiparadigma (orientada a objeto, estruturada, funcional). Precisões: a especificação é decidida pelo TC39, e o ES2015 inaugurou edições anuais `[external]`.
+
 ## Key sources
 
 - [[wiki/sources/frontpush-introducao-javascript-es6-ecmascript]]: FrontPUSH, módulo de JavaScript, aula 01: o que é JS e o que é ES6+
@@ -431,3 +435,5 @@ A semana de testes revisita armadilhas da linguagem pelo `sum`: função sem `re
 - [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]]: JavaScript Ninja, semana 32, vídeo 06: cadastro em memória; desafio 32
 - [[wiki/sources/javascript-ninja-red-green-blue]]: JavaScript Ninja, semana 33, vídeo 03: baby steps (return 10), testes de erro com return new Error
 - [[wiki/sources/javascript-ninja-escrevendo-mais-testes]]: JavaScript Ninja, semana 33, vídeo 04: isNumber com toString.call, refactor, testes como documentação
+- [[wiki/sources/javascript-ninja-aula-bonus-introducao-e-metodos-depreciados]]: JavaScript Ninja, aula bônus, vídeo 01: ES3 → ES5 → ES6; recursos depreciados
+- [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]]: JavaScript Ninja, aula bônus, vídeo 06: JavaScript multiparadigma
