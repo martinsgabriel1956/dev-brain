@@ -44,4 +44,4 @@ date_ingested: 2026-12-04
 
 ## Continuação
 
-- Fim do módulo 05. O módulo 06 (Debugging) não foi ingerido.
+- Fim do módulo 05. Próximo: [[wiki/sources/react-the-complete-guide-modulo-06-01-introducao]] (módulo 06, Debugging).

@@ -4,7 +4,7 @@ title: "Debugging"
 aliases: ["depuração", "encontrar bugs"]
 date_created: 2026-07-09
 date_updated: 2026-12-04
-source_count: 18
+source_count: 22
 tags: [debugging, resolucao-de-problemas, pensamento-estruturado]
 skill: tech-mentor-leadership
 status: stub
@@ -88,3 +88,14 @@ Em [[wiki/sources/javascript-ninja-uglifyjs-parte-2]], o erro aponta para a linh
 - [[wiki/sources/javascript-ninja-uglifyjs-parte-2]]: JavaScript Ninja, aula bônus, vídeo 03: debugar código minificado
 - [[wiki/sources/javascript-ninja-sourcemaps-e-uso-correto-do-ternario]]: JavaScript Ninja, aula bônus, vídeo 04: source map
 - [[wiki/sources/javascript-ninja-diferencas-entre-console-log-e-return]]: JavaScript Ninja, aula bônus, vídeo 05: console.log só para debugar
+
+## No React: The Complete Guide, módulo 06 (Maximilian Schwarzmüller)
+
+Módulo inteiro sobre debugging em React: ler a mensagem de erro do topo e ir à linha ([[wiki/sources/react-the-complete-guide-modulo-06-02-entendendo-mensagens-de-erro]]), achar [[wiki/concepts/erro-logico|erros lógicos]] com [[wiki/concepts/breakpoint-de-depuracao|breakpoints]] e [[wiki/concepts/source-map|source maps]] ([[wiki/sources/react-the-complete-guide-modulo-06-03-encontrando-erros-logicos]]), inspecionar e editar props e state com o [[wiki/entities/react-developer-tools]] ([[wiki/sources/react-the-complete-guide-modulo-06-04-trabalhando-com-o-react-developer-tools]]) e conter falhas de runtime com [[wiki/concepts/error-boundary]] ([[wiki/sources/react-the-complete-guide-modulo-06-05-usando-error-boundaries]]). "Não fique com medo, não entre em pânico": a mensagem diz o quê e onde, a correção é sua.
+
+### Key sources (adição 2026-12-04, módulo 06)
+
+- [[wiki/sources/react-the-complete-guide-modulo-06-01-introducao]]
+- [[wiki/sources/react-the-complete-guide-modulo-06-02-entendendo-mensagens-de-erro]]
+- [[wiki/sources/react-the-complete-guide-modulo-06-03-encontrando-erros-logicos]]
+- [[wiki/sources/react-the-complete-guide-modulo-06-04-trabalhando-com-o-react-developer-tools]]

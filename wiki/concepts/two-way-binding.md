@@ -4,7 +4,7 @@ title: "Two-way binding"
 aliases: ["two way binding", "ligação bidirecional", "data binding bidirecional", "v-model"]
 date_created: 2026-12-04
 date_updated: 2026-12-04
-source_count: 2
+source_count: 4
 tags: [frontend, react, formularios, input, data-binding, angular, vue]
 skill: tech-mentor-frontend
 status: stub
@@ -25,3 +25,12 @@ Ligação em que um dado e um campo de formulário se espelham: mudar o dado atu
 
 - [[wiki/sources/react-the-complete-guide-modulo-03-19-adicionando-two-way-binding]]
 - [[wiki/sources/react-the-complete-guide-modulo-03-22-solucao-do-exercicio]]
+
+## No React: The Complete Guide, módulo 06 (Maximilian Schwarzmüller)
+
+Duas formas de quebrar o binding do `Person`: `event.input.value` lança erro ao digitar ([[wiki/sources/react-the-complete-guide-modulo-06-02-entendendo-mensagens-de-erro]]); `p.userId === id` no `findIndex` não lança nada e o nome simplesmente não atualiza, o que Max descreve como "quebrei o two-way binding" ([[wiki/sources/react-the-complete-guide-modulo-06-03-encontrando-erros-logicos]], [[wiki/concepts/erro-logico]]).
+
+### Key sources (adição 2026-12-04, módulo 06)
+
+- [[wiki/sources/react-the-complete-guide-modulo-06-02-entendendo-mensagens-de-erro]]
+- [[wiki/sources/react-the-complete-guide-modulo-06-03-encontrando-erros-logicos]]

@@ -4,7 +4,7 @@ title: "Source map"
 aliases: ["source maps", "sourcemap", "sourcemaps", "mapa de código-fonte", "sourceMappingURL", ".map", "ECMA-426"]
 date_created: 2026-12-04
 date_updated: 2026-12-04
-source_count: 2
+source_count: 4
 tags: [javascript, source-map, debugging, minificacao, devtools, build]
 skill: lang-dynamic
 status: stub
@@ -30,3 +30,12 @@ A aula diz que o mapa não precisa ir para produção, "no servidor de teste" ba
 
 - [[wiki/sources/javascript-ninja-sourcemaps-e-uso-correto-do-ternario]]: JavaScript Ninja, aula bônus, vídeo 04: `--source-map`, o JSON e o DevTools
 - [[wiki/sources/javascript-ninja-uglifyjs-parte-2]]: JavaScript Ninja, aula bônus, vídeo 03: o problema de debugar código minificado
+
+## No React: The Complete Guide, módulo 06 (Maximilian Schwarzmüller)
+
+Em [[wiki/sources/react-the-complete-guide-modulo-06-03-encontrando-erros-logicos]], os source maps gerados pelo build do [[wiki/entities/create-react-app]] ("arquivos de tradução") mostram a pasta `src` original na aba Sources sob `localhost`, e o breakpoint para no código como foi escrito, embora o navegador rode o bundle otimizado. Recapitulado em [[wiki/sources/react-the-complete-guide-modulo-06-06-encerramento]]. Mesmo papel do `--source-map` do UglifyJS no JavaScript Ninja, sem configuração. A skill recomenda `sourcemap: 'hidden'` + envio ao Sentry em produção `[skill: tech-mentor-frontend]` (`frontend-devtools.md`).
+
+### Key sources (adição 2026-12-04, módulo 06)
+
+- [[wiki/sources/react-the-complete-guide-modulo-06-03-encontrando-erros-logicos]]
+- [[wiki/sources/react-the-complete-guide-modulo-06-06-encerramento]]

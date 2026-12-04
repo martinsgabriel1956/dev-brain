@@ -3,8 +3,8 @@ type: concept
 title: "Breakpoint de depuração"
 aliases: ["breakpoint (debugger)", "ponto de parada", "debugger statement", "palavra-chave debugger", "step into", "step over", "step out", "Paused in debugger", "Deactivate breakpoints"]
 date_created: 2026-12-02
-date_updated: 2026-12-02
-source_count: 4
+date_updated: 2026-12-04
+source_count: 6
 tags: [debugging, breakpoint, devtools, javascript, call-stack, escopo]
 skill: lang-dynamic
 status: stub
@@ -43,3 +43,12 @@ Linha marcada onde o depurador pausa a execução antes de rodá-la. Parado, dá
 - [[wiki/sources/javascript-ninja-debug-parte-2]]: JavaScript Ninja, semana 23, vídeo 02: continuar, ordem de parada, reduce passo a passo, console no escopo
 - [[wiki/sources/javascript-ninja-debug-parte-3]]: JavaScript Ninja, semana 23, vídeo 03: desativar, step into/out, a palavra debugger
 - [[wiki/sources/javascript-ninja-debug-parte-4]]: JavaScript Ninja, semana 23, vídeo 04: breakpoints como a ferramenta principal
+
+## No React: The Complete Guide, módulo 06 (Maximilian Schwarzmüller)
+
+Em [[wiki/sources/react-the-complete-guide-modulo-06-03-encontrando-erros-logicos]]: breakpoint no `nameChangedHandler`, digitar uma letra para pausar (o input já mostra a letra, porque o React ainda não sobrescreveu o valor), *step into* no `findIndex` e hover nas variáveis para ver `p.id` definido e `p.userId` `undefined`. O fluxo é o mesmo da semana 23 do JavaScript Ninja, aplicado a código React via [[wiki/concepts/source-map]]. A aula 04 lembra que o [[wiki/entities/react-developer-tools]] leva direto ao código do componente para pôr breakpoints ([[wiki/sources/react-the-complete-guide-modulo-06-04-trabalhando-com-o-react-developer-tools]]).
+
+### Key sources (adição 2026-12-04, módulo 06)
+
+- [[wiki/sources/react-the-complete-guide-modulo-06-03-encontrando-erros-logicos]]
+- [[wiki/sources/react-the-complete-guide-modulo-06-04-trabalhando-com-o-react-developer-tools]]

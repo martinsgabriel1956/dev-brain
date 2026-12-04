@@ -4,7 +4,7 @@ title: "Create React App"
 aliases: ["CRA", "create-react-app", "react-scripts"]
 date_created: 2026-11-16
 date_updated: 2026-12-04
-source_count: 11
+source_count: 13
 tags: [react, build, scaffolding, ferramenta, descontinuado]
 skill: tech-mentor-frontend
 status: stub
@@ -49,3 +49,8 @@ A ferramenta "oficialmente recomendada" de 2017 ([[wiki/sources/react-the-comple
 
 - Aula 10: `npm run eject` no react-scripts 1 (pede commit no Git) expõe `config/` e `scripts/` para ligar CSS Modules; Max mantém a versão 1 por gerar componente de classe ([[wiki/sources/react-the-complete-guide-modulo-05-10-css-modules]]).
 - Aula 11: a partir do react-scripts 2, `*.module.css` funciona sem eject ([[wiki/sources/react-the-complete-guide-modulo-05-11-mais-sobre-css-modules]]).
+
+## No React: The Complete Guide, módulo 06 (Maximilian Schwarzmüller)
+
+- Aula 02: o overlay de erro "no meio" da tela é do ambiente de desenvolvimento (`react-error-overlay`, via `react-dev-utils`), não do React; some no build de produção ([[wiki/sources/react-the-complete-guide-modulo-06-02-entendendo-mensagens-de-erro]]).
+- Aula 03: o build gera os [[wiki/concepts/source-map|source maps]] automaticamente ([[wiki/sources/react-the-complete-guide-modulo-06-03-encontrando-erros-logicos]]).
