@@ -4,7 +4,7 @@ title: "Documentar Conquistas"
 aliases: ["keep notes about wins", "registro de vitórias", "bullet journal dev"]
 date_created: 2026-04-22
 date_updated: 2026-12-04
-source_count: 6
+source_count: 7
 tags: [carreira, habitos, produtividade, performance, liderança]
 skill: tech-mentor-leadership
 status: stub
@@ -54,3 +54,9 @@ Registrar conquistas alimenta a comunicação de valor descrita em [[wiki/concep
 Em [[wiki/sources/curriculo-google-metodo-xyz-galego]], Galego admite não lembrar os números exatos de uma otimização de dois anos antes, só que as requisições levavam "mais ou menos 5 segundos" e passaram a "mais ou menos 1 segundo". Para o [[wiki/concepts/metodo-xyz|XYZ]], isso basta, "desde que estejam na ordem de grandeza adequada". Registrar na hora evita depender da memória.
 
 - [[wiki/sources/curriculo-google-metodo-xyz-galego]] — número aproximado aceito no currículo
+
+## Matéria-prima do STAR (2026-12-04)
+
+[[wiki/sources/metodo-star-galego]] pede situações reais "que você pode puxar e encaixar" no STAR, com números de antes e depois (15 → 2 min). Sem registro, a Situação e o Resultado ficam vagos.
+
+- [[wiki/sources/metodo-star-galego]]

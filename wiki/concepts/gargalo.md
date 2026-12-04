@@ -3,8 +3,8 @@ type: concept
 title: "Gargalo"
 aliases: ["bottleneck", "gargalo de sistema", "ponto de contenção"]
 date_created: 2026-06-26
-date_updated: 2026-11-03
-source_count: 6
+date_updated: 2026-12-04
+source_count: 7
 tags: [system-design, performance, escalabilidade, debugging, monitoramento]
 skill: tech-mentor-system-design
 status: draft
@@ -83,3 +83,9 @@ Mensagem central da fonte: a pergunta não é "o que é um load balancer", e sim
 
 - [[wiki/sources/decisoes-de-arquitetura-tradeoffs-e-contexto-bernardo-lobato]] — mesmo sintoma (lentidão) com quatro causas possíveis (consulta, síncrono, acoplamento, componente sobrecarregado); diagnóstico com tracing/APM, métricas e `EXPLAIN` antes de reestruturar ([[wiki/concepts/diagnostico-antes-de-reestruturar]]).
 - [[wiki/sources/por-que-cpus-nao-evoluem-como-antes-power-wall-gpus]] — memória e disco como limite dos programas; GPU esconde essa latência
+
+## Achar o gargalo antes de otimizar (2026-12-04)
+
+[[wiki/sources/metodo-star-galego]]: no exemplo STAR, a Ação começa por "analisei o código, os logs, o X-Ray da Amazon" e só então "identifiquei o gargalo como sendo em I/O". A ordem medir → identificar → corrigir é o que dá credibilidade ao resultado.
+
+- [[wiki/sources/metodo-star-galego]]

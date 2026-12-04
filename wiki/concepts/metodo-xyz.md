@@ -4,7 +4,7 @@ title: "Método XYZ (fórmula de currículo do Google)"
 aliases: ["método XYZ", "fórmula XYZ", "XYZ formula", "Accomplished X as measured by Y by doing Z", "método XYZ do Google"]
 date_created: 2026-12-04
 date_updated: 2026-12-04
-source_count: 2
+source_count: 3
 tags: [carreira, curriculo, bullet-points]
 skill: tech-mentor-leadership
 status: draft
@@ -50,3 +50,9 @@ O Z de "normalização e indexação" mistura técnicas: o índice explica o gan
 
 - [[wiki/sources/introducao-curriculo-e-cover-letter-galego]]: anunciado ao lado do STAR, sem definição
 - [[wiki/sources/curriculo-google-metodo-xyz-galego]]: definição, três exemplos, preferência sobre o STAR e regras de especificidade
+
+## A aula do STAR (2026-12-04)
+
+Na aula dedicada ao STAR ([[wiki/sources/metodo-star-galego]]), Galego repete a preferência: XYZ é "um pouco mais conciso", e STAR em todo bullet "fica muito verboso". Os dois podem ser usados juntos, mesclados ou intercalados. O mesmo tipo de exemplo (otimização com índice no banco) aparece nas duas aulas: em XYZ cabe numa linha; em STAR vira quatro partes.
+
+- [[wiki/sources/metodo-star-galego]] — STAR mais verboso que XYZ; podem ser combinados

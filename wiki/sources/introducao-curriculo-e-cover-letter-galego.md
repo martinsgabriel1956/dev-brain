@@ -58,3 +58,5 @@ Aula de abertura (~2:48) do módulo de currículo do curso de carreira de [[wiki
 Legenda SRT em português, limpa com **text-cleaner** sem tradução. Autoria inferida pela pasta `transcricoes/galego/`, como nas outras aulas do curso. As aulas seguintes do módulo não estão na wiki.
 
 A aula do método XYZ foi ingerida depois: [[wiki/sources/curriculo-google-metodo-xyz-galego]].
+
+A aula do STAR também foi ingerida e confirma o nome inferido na transcrição: [[wiki/sources/metodo-star-galego]].
