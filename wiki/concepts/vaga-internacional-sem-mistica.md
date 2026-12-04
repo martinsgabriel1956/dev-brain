@@ -3,8 +3,8 @@ type: concept
 title: "Vaga Internacional sem Mística"
 aliases: ["empresa gringa não é especial", "perder o medo da vaga fora"]
 date_created: 2026-10-07
-date_updated: 2026-11-16
-source_count: 6
+date_updated: 2026-12-04
+source_count: 7
 tags: [carreira, vaga-internacional, mercado-global]
 skill: tech-mentor-leadership
 status: draft
@@ -56,3 +56,9 @@ Em [[wiki/sources/onde-encontrar-vagas-workshop-roadmap-emprego-galego]], [[wiki
 ## Big Tech: relocation e visto (2026-11-16)
 
 [[wiki/sources/big-techs-salarios-vagas-processo-de-aplicacao]]: Big Techs têm escritórios em vários países, oferecem relocation interno (Spotify Suécia → Madrid) e [[wiki/concepts/visa-sponsorship]] "para basicamente qualquer país" se você for bom o suficiente; EUA é o mais difícil. Costumam pagar a passagem para a entrevista on-site.
+
+## Currículo para a gringa (2026-12-04)
+
+[[wiki/sources/introducao-curriculo-e-cover-letter-galego]] anuncia um aulão do convidado Murilo, dev em Londres há "uns seis anos, mais ou menos sete", sobre currículo para a gringa. A tese do autor: "um bom currículo é um bom currículo aqui e nos Estados Unidos", então as dicas valem também para o Brasil. `[external]` Isso apaga diferenças conhecidas entre mercados (foto, data de nascimento e extensão do CV, comuns no Brasil e evitadas nos EUA).
+
+- [[wiki/sources/introducao-curriculo-e-cover-letter-galego]]

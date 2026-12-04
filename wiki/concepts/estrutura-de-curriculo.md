@@ -3,8 +3,8 @@ type: concept
 title: "Estrutura de currículo"
 aliases: ["estrutura de CV", "CV preto no branco", "barra de habilidade no currículo", "porcentagem de habilidade"]
 date_created: 2026-11-23
-date_updated: 2026-11-23
-source_count: 1
+date_updated: 2026-12-04
+source_count: 2
 tags: [carreira, curriculo, cv, primeira-vaga, t-shaped]
 skill: tech-mentor-leadership
 status: stub
@@ -37,3 +37,9 @@ O CV deve ser "da mesma forma que o portfólio, objetivo, direto, preto no branc
 ## Key Sources
 
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-construir-um-portfolio]]: CV sem cores nem porcentagens; o modelo de John Vieira
+
+## Checklist de currículo (2026-12-04)
+
+O módulo de currículo de [[wiki/entities/augusto-galego]] promete um checklist com template no Notion para conferir formatação, como abordar as experiências e o tipo de arquivo exportado ([[wiki/sources/introducao-curriculo-e-cover-letter-galego]]). Para as experiências, ele anuncia [[wiki/concepts/metodo-xyz]] e [[wiki/concepts/metodo-star-bullet-points]]. A carta que acompanha o CV: [[wiki/concepts/cover-letter]].
+
+- [[wiki/sources/introducao-curriculo-e-cover-letter-galego]] — checklist, XYZ/STAR, múltiplos currículos

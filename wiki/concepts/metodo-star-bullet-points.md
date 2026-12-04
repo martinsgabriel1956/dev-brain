@@ -1,10 +1,10 @@
 ---
 type: concept
 title: "Método STAR em Bullet Points de Currículo"
-aliases: ["método STAR", "STAR method resume", "método XYZ do Google", "bullet points objetivos"]
+aliases: ["método STAR", "STAR method resume", "bullet points objetivos"]
 date_created: 2026-09-04
-date_updated: 2026-10-07
-source_count: 2
+date_updated: 2026-12-04
+source_count: 3
 tags: [carreira, currículo, entrevistas, comunicação]
 skill: tech-mentor-leadership
 status: stub
@@ -12,7 +12,7 @@ status: stub
 
 # Método STAR em Bullet Points de Currículo
 
-Framework (Situação, Tarefa, Ação, Resultado — também referenciado como "método XYZ do Google") usado para transformar bullet points vagos de experiência profissional em descrições objetivas de impacto: o que foi feito, com qual tecnologia, e qual resultado mensurável.
+Framework (Situação, Tarefa, Ação, Resultado) usado para transformar bullet points vagos de experiência profissional em descrições objetivas de impacto: o que foi feito, com qual tecnologia, e qual resultado mensurável.
 
 ## O problema que resolve
 
@@ -36,7 +36,12 @@ Bullet points objetivos, além de comunicarem melhor para um leitor humano, tend
 - [[wiki/concepts/documentar-conquistas]] — a prática do dia a dia (registrar vitórias conforme acontecem) que alimenta a matéria-prima desses bullet points depois
 - [[wiki/concepts/comunicacao-tecnica]] — ser entendido, não apenas descrever, aplicado ao texto escrito do currículo
 
+## STAR e XYZ são métodos distintos
+
+[[wiki/sources/introducao-curriculo-e-cover-letter-galego]] anuncia "o método XYZ e o método [STAR]" (nome inferido: a legenda corta) como duas técnicas para descrever experiências. Versões anteriores desta página tratavam XYZ como outro nome do STAR. `[external]` XYZ é a fórmula de bullet de Laszlo Bock (resultado, métrica, ação); STAR é uma narrativa de situação a resultado, mais usada em entrevista. Ver [[wiki/concepts/metodo-xyz]].
+
 ## Key Sources
 
 - [[wiki/sources/analise-curriculo-vaga-junior-desenvolvedor]] — exemplos concretos de bullet vago vs. objetivo tirados de currículos reais de candidatos júnior
 - [[wiki/sources/erros-dev-brasileiro-aplicar-vaga-gringa-augusto-galego]] — versão falada do mesmo princípio: resposta com desafio, ação e impacto medido ([[wiki/concepts/storytelling-em-entrevista]])
+- [[wiki/sources/introducao-curriculo-e-cover-letter-galego]] — anuncia XYZ e STAR como dois métodos; a página deixou de tratar XYZ como alias (ver [[wiki/concepts/metodo-xyz]])

@@ -3,8 +3,8 @@ type: concept
 title: "Applicant Tracking System (ATS)"
 aliases: ["ats","application tracking system"]
 date_created: 2026-10-07
-date_updated: 2026-11-16
-source_count: 2
+date_updated: 2026-12-04
+source_count: 3
 tags: [carreira, contratacao, busca-de-vagas, ats]
 skill: tech-mentor-leadership
 status: stub
@@ -25,3 +25,9 @@ Em [[wiki/sources/buscadores-e-outsourcing-galego]], o [[wiki/entities/lever]] �
 ## Key sources (adição 2026-11-16)
 
 - [[wiki/sources/buscadores-e-outsourcing-galego]]
+
+## Aula de ATS no módulo de currículo (2026-12-04)
+
+[[wiki/sources/introducao-curriculo-e-cover-letter-galego]] lista o ATS ("Applicant Tracking System") entre as aulas do módulo Currículo e Cover Letter e diz que "todo mundo precisa assistir". Do lado do candidato, ver [[wiki/concepts/otimizacao-ats-curriculo]].
+
+- [[wiki/sources/introducao-curriculo-e-cover-letter-galego]]

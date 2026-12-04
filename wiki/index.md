@@ -408,6 +408,7 @@ date_updated: 2026-12-03
 | [[wiki/sources/desafio-sistema-notificacao-system-design-reprova-senior-ana]] | Ana: sistema de notificação reprova seniores por hábito — [[wiki/concepts/api-e-consequencia-nao-ponto-de-partida|API primeiro]], ignorar custo, sem entidades; resposta: [[wiki/concepts/filas-separadas-por-prioridade|3 tópicos por prioridade]], [[wiki/concepts/channel-router-custo-fallback|channel router]], [[wiki/concepts/confirmacao-de-entrega-nao-confiavel|reconciliação]] |
 | [[wiki/sources/erros-dev-brasileiro-aplicar-vaga-gringa-augusto-galego]] | [[wiki/entities/augusto-galego|Augusto Galego]]: sete erros de devs brasileiros ao aplicar para a gringa — [[wiki/concepts/ingles-tecnico-suficiente-vs-perfeito|inglês técnico suficiente]], [[wiki/concepts/storytelling-em-entrevista|storytelling]], LeetCode/System Design (building blocks antes de praticar), [[wiki/concepts/explicar-o-porque-das-decisoes|explicar o porquê]], [[wiki/concepts/pensar-em-voz-alta-na-entrevista|pensar em voz alta]] e [[wiki/concepts/pesquisar-a-empresa-antes-da-entrevista|pesquisar a empresa]] (15 min); tese: [[wiki/concepts/vaga-internacional-sem-mistica|sem mística]], processo parecido com o do Brasil |
 | [[wiki/sources/introducao-mapeando-vagas]] | [[wiki/entities/augusto-galego|Augusto Galego]] (inferido): abertura do módulo Mapeando Vagas — buscadores, outsourcing e Big Techs; requisitos, board de candidaturas e faixas salariais |
+| [[wiki/sources/introducao-curriculo-e-cover-letter-galego]] | [[wiki/entities/augusto-galego|Augusto Galego]] (inferido): abertura do módulo Currículo e Cover Letter — métodos XYZ e STAR, checklist no Notion, múltiplos currículos, aulão de currículo para a gringa (Murilo), cover letter e ATS; aplicar cada aula com o CV aberto ao lado |
 | [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]] | [[wiki/entities/augusto-galego|Augusto Galego]] (inferido, módulo Mapeando Vagas): [[wiki/concepts/mapeamento-de-requisitos-de-vagas|tabela de requisitos]] com categoria, prioridade, contagem e proficiência; vagas de [[wiki/entities/nubank]], Brex e [[wiki/entities/itau]]; 10 a 15 vagas viram currículo, estudo e projeto |
 | [[wiki/sources/networking-com-criacao-de-conteudo-galego]] | [[wiki/entities/augusto-galego|Augusto Galego]] (inferido): [[wiki/concepts/criacao-de-conteudo-tecnico|criar conteúdo]] não é pré-requisito; motivos são aprender e interagir; ganho inicial é [[wiki/concepts/networking-de-carreira|network]] e visibilidade; post na íntegra, link nos comentários |
 | [[wiki/sources/acompanhando-as-applications-galego]] | [[wiki/entities/augusto-galego|Augusto Galego]] (inferido, módulo Mapeando Vagas): aplicar em volume × núcleo de 20 a 30 empresas; [[wiki/concepts/acompanhamento-de-candidaturas|board]] com LinkedIn, e-mail, Applied, entrevistas; 2 ou 3 contatos por empresa; follow-up após duas semanas |
@@ -1252,6 +1253,13 @@ date_updated: 2026-12-03
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Introdução ao módulo Currículo e Cover Letter (2026-12-04)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/metodo-xyz]] | "Accomplished X as measured by Y, by doing Z" (Laszlo Bock, Google): resultado, métrica, ação num bullet; separado do STAR |
+| [[wiki/concepts/cover-letter]] | Carta que acompanha o currículo; secundária no módulo do Galego, mais pedida em vaga no exterior |
 
 ### JavaScript Ninja, semana 33, vídeos 01 a 06: testes (2026-12-03)
 

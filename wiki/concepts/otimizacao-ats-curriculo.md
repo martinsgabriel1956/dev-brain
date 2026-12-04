@@ -3,8 +3,8 @@ type: concept
 title: "Otimização de Currículo para ATS"
 aliases: ["ATS", "applicant tracking system", "robô que lê currículo", "keyword matching currículo"]
 date_created: 2026-07-15
-date_updated: 2026-11-25
-source_count: 8
+date_updated: 2026-12-04
+source_count: 9
 tags: [carreira, contratação, ats, currículo]
 skill: tech-mentor-leadership
 status: draft
@@ -73,3 +73,9 @@ Em [[wiki/sources/acompanhando-as-applications-galego]], a aplicação seletiva 
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-construir-um-portfolio]]: CV preto no branco
 - [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]] — contagem de requisitos define o que destacar
 - [[wiki/sources/acompanhando-as-applications-galego]] — currículo customizado por empresa, guardado no board
+
+## Um currículo por vaga: até que ponto? (2026-12-04)
+
+[[wiki/sources/introducao-curriculo-e-cover-letter-galego]] anuncia uma aula sobre "ter múltiplos currículos ou não, mandar currículos diferentes para diferentes vagas" e "até que ponto faz sentido". A resposta não está na introdução. O mesmo módulo tem um checklist com o tipo de arquivo a exportar (ver o PDF pesquisável acima) e uma aula de ATS que "todo mundo precisa assistir".
+
+- [[wiki/sources/introducao-curriculo-e-cover-letter-galego]] — múltiplos currículos e aula de ATS anunciados

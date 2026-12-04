@@ -3,8 +3,8 @@ type: concept
 title: "Currículo vs Portfólio"
 aliases: ["currículo vs portfólio", "promise vs proof", "promessa vs prova"]
 date_created: 2026-04-23
-date_updated: 2026-11-25
-source_count: 17
+date_updated: 2026-12-04
+source_count: 18
 tags: [carreira, contratação, portfólio, evidência]
 skill: tech-mentor-leadership
 status: stable
@@ -113,3 +113,9 @@ Em [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]], o projeto pesso
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-construir-um-portfolio]]: o envelope, o CV e o README
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-criar-boas-ofertas]]: "o cliente está bem mais interessado no que você tem feito do que você diz que vai fazer"
 - [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]] — projeto pessoal escolhido pela contagem de requisitos
+
+## Projetos, networking e open source no módulo de currículo (2026-12-04)
+
+[[wiki/sources/introducao-curriculo-e-cover-letter-galego]] põe "projetos, networking, open source" dentro do módulo de currículo: o que entra no documento como prova, além da descrição das experiências.
+
+- [[wiki/sources/introducao-curriculo-e-cover-letter-galego]]
