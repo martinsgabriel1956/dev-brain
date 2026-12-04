@@ -3,8 +3,8 @@ type: concept
 title: "Design Responsivo"
 aliases: ['responsive design', 'media queries']
 date_created: 2026-10-14
-date_updated: 2026-11-23
-source_count: 39
+date_updated: 2026-12-04
+source_count: 42
 tags: [css, responsivo, mobile, historia, unidades-de-medida-css]
 skill: tech-mentor-frontend
 status: draft
@@ -144,3 +144,7 @@ Em [[wiki/sources/frontpush-propriedades-svg-introducao-o-que-e-por-que-usar]]: 
 - [[wiki/sources/frontpush-otimizacao-de-imagens-mobile-desktop-classes-mixin]]: FrontPUSH, otimização aula 04: classes de visibilidade por breakpoint
 - [[wiki/sources/frontpush-propriedades-svg-introducao-o-que-e-por-que-usar]]: FrontPUSH, mini curso de CSS Animations, propriedades SVG aula 01: SVG exportado do Figma tornado fluido
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-criar-boas-ofertas]]: responsivo como item da oferta, ligado a acessibilidade
+
+## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
+
+A mesma media query mobile-first do `Person` (60% por padrão, `@media (min-width: 500px)` → 450px) escrita de três jeitos: chave `'@media ...'` no objeto do Radium, que exige `StyleRoot` ([[wiki/sources/react-the-complete-guide-modulo-05-06-usando-radium-para-media-queries]]); bloco `@media` sem seletor dentro do `styled.div` ([[wiki/sources/react-the-complete-guide-modulo-05-07-apresentando-styled-components]]); e CSS normal num arquivo de [[wiki/concepts/css-modules]] ([[wiki/sources/react-the-complete-guide-modulo-05-11-mais-sobre-css-modules]]).

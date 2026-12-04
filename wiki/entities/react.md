@@ -4,7 +4,7 @@ title: "React"
 aliases: ["ReactJS", "React.js"]
 date_created: 2026-04-22
 date_updated: 2026-12-04
-source_count: 43
+source_count: 46
 tags: [react, frontend, biblioteca, facebook, meta]
 skill: tech-mentor-frontend
 status: stable
@@ -153,3 +153,7 @@ Componente de classe com `render` obrigatório ([[wiki/sources/react-the-complet
 - [[wiki/sources/react-the-complete-guide-modulo-03-05-entendendo-o-basico-de-componentes]]
 - [[wiki/sources/react-the-complete-guide-modulo-03-15-manipulando-o-state]]
 - [[wiki/sources/react-the-complete-guide-modulo-03-16-hook-usestate]]
+
+## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
+
+Módulo de estilo: inline, `className` dinâmico, [[wiki/entities/radium]], [[wiki/entities/styled-components]] e [[wiki/concepts/css-modules]], que o curso adota ([[wiki/sources/react-the-complete-guide-modulo-05-01-introducao]] a [[wiki/sources/react-the-complete-guide-modulo-05-11-mais-sobre-css-modules]]). O React não traz solução de escopo para CSS; ela vem do build ou de bibliotecas.

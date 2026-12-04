@@ -3,8 +3,8 @@ type: concept
 title: "Breakpoint"
 aliases: ["breakpoints", "ponto de quebra", "media query breakpoint", "small medium large extra-large", "sm md lg xl xxl"]
 date_created: 2026-11-15
-date_updated: 2026-12-02
-source_count: 17
+date_updated: 2026-12-04
+source_count: 18
 tags: [ui, ui-design, layout, grid, responsividade, design-responsivo, breakpoint, breakpoints, media-query, resolucao, css]
 skill: ux-ui-mentor
 status: stub
@@ -135,3 +135,7 @@ Na [[wiki/sources/frontpush-dashboards-grids-e-patterns|aula 03 do módulo de da
 - [[wiki/sources/frontpush-otimizacao-de-imagens-mobile-desktop-classes-mixin]]: FrontPUSH, otimização aula 04: breakpoint de 960 px
 - [[wiki/sources/frontpush-principios-motion-linha-do-tempo-keyframes-transicao-entre-estados]]: FrontPUSH, mini curso de CSS Animations, aula 03: keyframe chamado de "breakpoint"
 - [[wiki/sources/frontpush-dashboards-grids-e-patterns]]: FrontPUSH, dashboards aula 03: grid fixo, breakpoints prometidos
+
+## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
+
+O breakpoint de 500px do `Person`, implementado com Radium ([[wiki/sources/react-the-complete-guide-modulo-05-06-usando-radium-para-media-queries]]).

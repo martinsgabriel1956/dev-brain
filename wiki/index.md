@@ -26,6 +26,17 @@ date_updated: 2026-12-04
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/react-the-complete-guide-modulo-05-01-introducao]] | Módulo 05 (estilização), aula 01 de [[wiki/entities/react-the-complete-guide\|React: The Complete Guide]] ([[wiki/entities/maximilian-schwarzmuller\|Max]], traduzida): o dilema inline (escopo, sem `:hover`/media query) × CSS importado (completo, global). Módulo 04 não ingerido |
+| [[wiki/sources/react-the-complete-guide-modulo-05-02-delineando-o-problema]] | Aula 02: botão sem hover por ser inline; CSS global pegaria todos os botões; meta de botão verde/vermelho conforme `showPersons` |
+| [[wiki/sources/react-the-complete-guide-modulo-05-03-definindo-estilos-dinamicamente]] | Aula 03: `style.backgroundColor = 'red'` dentro do `if`; `const` não congela o objeto; "tudo é JavaScript" |
+| [[wiki/sources/react-the-complete-guide-modulo-05-04-definindo-nomes-de-classe-dinamicamente]] | Aula 04: `.red`/`.bold` globais, array + `push` em dois `if` + `join(' ')` no `className`. `let` não é "só var do ES6" |
+| [[wiki/sources/react-the-complete-guide-modulo-05-05-adicionando-e-usando-radium]] | Aula 05: [[wiki/entities/radium\|Radium]] como HOC, `':hover'` no objeto, `style[':hover']`; não suporta "todos" os pseudosseletores; projeto arquivado |
+| [[wiki/sources/react-the-complete-guide-modulo-05-06-usando-radium-para-media-queries]] | Aula 06: `'@media (min-width: 500px)'` no `Person` e o `StyleRoot` obrigatório para media queries e keyframes |
+| [[wiki/sources/react-the-complete-guide-modulo-05-07-apresentando-styled-components]] | Aula 07: [[wiki/entities/styled-components]], tagged template, `styled.div` devolve componente; media query sem seletor. Biblioteca em manutenção desde 2025 |
+| [[wiki/sources/react-the-complete-guide-modulo-05-08-mais-sobre-styled-components]] | Aula 08: classes geradas e `<style>` no `<head>` (não inline), `StyledButton` com CSS normal e `&:hover` |
+| [[wiki/sources/react-the-complete-guide-modulo-05-09-conteudo-dinamico-em-styled-components]] | Aula 09: prop `alt` + `${props => props.alt ? 'red' : 'green'}`; uma classe por variante. `alt` vaza ao DOM (hoje `$alt`) |
+| [[wiki/sources/react-the-complete-guide-modulo-05-10-css-modules]] | Aula 10: [[wiki/concepts/css-modules\|CSS Modules]] via `npm run eject` + `modules`/`localIdentName` no webpack; `classes.Button`, `classes.Red`; escopo por arquivo |
+| [[wiki/sources/react-the-complete-guide-modulo-05-11-mais-sobre-css-modules]] | Aula 11: `classes.Person` com media query no CSS; `*.module.css` sem eject no react-scripts 2+; o curso adota CSS Modules |
 | [[wiki/sources/react-the-complete-guide-modulo-03-01-introducao]] | Módulo 03 (sintaxe básica), aula 01 de [[wiki/entities/react-the-complete-guide\|React: The Complete Guide]] ([[wiki/entities/maximilian-schwarzmuller\|Max]], traduzida): projeto local em vez do CodePen. A pasta diz `02`, mas é o terceiro módulo |
 | [[wiki/sources/react-the-complete-guide-modulo-03-02-o-fluxo-de-build]] | Aula 02: por que um build (otimizar, ES6+, autoprefixo, lint) e com quê ([[wiki/entities/npm\|npm]], [[wiki/entities/webpack\|webpack]], Babel, dev server). Datado: webpack "padrão de fato", navegadores "sem arquivos divididos" |
 | [[wiki/sources/react-the-complete-guide-modulo-03-03-usando-create-react-app]] | Aula 03: Node 8.5, `npm install create-react-app -g`, `--scripts-version 1.1.5`, `npm start` em `localhost:3000`. CRA descontinuado em 2025; `npx`/Vite |
@@ -1308,6 +1319,16 @@ date_updated: 2026-12-04
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### React: The Complete Guide, módulo 05 (2026-12-04)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/css-modules]] | Classes com escopo por arquivo via hash no build; `*.module.css`; zero runtime, padrão no App Router |
+| [[wiki/concepts/css-in-js]] | Estilo no JS: Radium (inline), styled-components/Emotion (runtime), Vanilla Extract/StyleX (zero runtime) |
+| [[wiki/concepts/estilo-inline-react]] | Prop `style` com objeto camelCase; escopo e dinâmico, mas sem `:hover`, media query nem keyframes |
+| [[wiki/concepts/classname-dinamico-react]] | `className` é string: array + `join`, ternário ou `clsx`; com CSS Modules, `classes.x` |
+| [[wiki/concepts/higher-order-component]] | Função que recebe um componente e devolve outro envolvido (`Radium(App)`); hoje trocado por hooks |
 
 ### React: The Complete Guide, módulo 03 (2026-12-04)
 
@@ -4936,6 +4957,13 @@ date_updated: 2026-12-04
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### React: The Complete Guide, módulo 05 (2026-12-04)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/radium]] | HOC da Formidable que dava `:hover` e `@media` a estilos inline; exige `StyleRoot`; arquivado |
+| [[wiki/entities/styled-components]] | CSS-in-JS por tagged template que devolve componente; classes geradas no `<head>`; em manutenção desde 2025 |
 
 ### Rocketseat, módulo de acessibilidade, aulas 01 a 03 (2026-12-04)
 

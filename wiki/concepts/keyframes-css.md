@@ -3,8 +3,8 @@ type: concept
 title: "Keyframes e animation no CSS"
 aliases: ["@keyframes", "keyframe", "quadro-chave", "CSS Animations", "animation CSS", "linha do tempo no CSS"]
 date_created: 2026-11-20
-date_updated: 2026-11-23
-source_count: 6
+date_updated: 2026-12-04
+source_count: 7
 tags: [keyframes, animacao, css, motion-design, linha-do-tempo, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -87,3 +87,7 @@ O [[wiki/concepts/start-frame-e-end-frame|start frame e end frame]] da geração
 - [[wiki/sources/frontpush-propriedade-animation-parte-2-curvas-cubic-bezier-editor-chrome]]: FrontPUSH, mini curso de CSS Animations, básico CSS aula 04: timing function trocada por cubic-bezier
 - [[wiki/sources/frontpush-propriedade-animation-pratica-keyframes-parent-box-varias-animacoes]]: FrontPUSH, mini curso de CSS Animations, básico CSS aula 05: dois keyframes, várias animações por vírgula, contagem finita
 - [[wiki/sources/frontpush-ia-como-eu-crio-imagens-e-videos-com-ia]]: FrontPUSH, módulo de IA aula 01: start/end frame como keyframes
+
+## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
+
+No Radium, keyframes e media queries exigem o `StyleRoot`, porque não cabem em atributo `style` ([[wiki/sources/react-the-complete-guide-modulo-05-06-usando-radium-para-media-queries]]).

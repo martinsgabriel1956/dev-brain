@@ -4,7 +4,7 @@ title: "CSS (Cascading Style Sheets)"
 aliases: ['CSS', 'folhas de estilo em cascata']
 date_created: 2026-10-14
 date_updated: 2026-12-04
-source_count: 28
+source_count: 32
 tags: [css, frontend, web, historia, box-model, shorthand-css]
 skill: tech-mentor-frontend
 status: draft
@@ -126,3 +126,7 @@ Em React com CRA, `App.css` e `index.css` são globais apesar do nome ([[wiki/so
 - [[wiki/sources/react-the-complete-guide-modulo-03-04-entendendo-a-estrutura-de-pastas]]
 - [[wiki/sources/react-the-complete-guide-modulo-03-20-estilizando-com-folhas-de-estilo]]
 - [[wiki/sources/react-the-complete-guide-modulo-03-21-entendendo-estilos-inline]]
+
+## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
+
+O módulo de estilo inteiro gira em torno de um dilema: CSS em arquivo é completo mas global; inline tem escopo mas perde pseudo-classes e media queries ([[wiki/sources/react-the-complete-guide-modulo-05-01-introducao]], [[wiki/sources/react-the-complete-guide-modulo-05-02-delineando-o-problema]]). As saídas mostradas: [[wiki/entities/radium]], [[wiki/entities/styled-components]] e, adotada pelo curso, [[wiki/concepts/css-modules]], em que se escreve "CSS normal" e só o import muda ([[wiki/sources/react-the-complete-guide-modulo-05-10-css-modules]], [[wiki/sources/react-the-complete-guide-modulo-05-11-mais-sobre-css-modules]]).

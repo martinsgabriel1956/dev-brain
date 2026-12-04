@@ -4,7 +4,7 @@ title: "Imutabilidade"
 aliases: ["immutability", "dados imutáveis", "readonly"]
 date_created: 2026-04-25
 date_updated: 2026-12-04
-source_count: 26
+source_count: 27
 tags: [imutabilidade, software-design, estado, clean-code, programacao-funcional, datomic, event-sourcing, strings, encoding]
 skill: tech-mentor-backend
 status: stable
@@ -185,3 +185,7 @@ Em [[wiki/sources/react-the-complete-guide-modulo-02-09-tipos-primitivos-e-de-re
 ### Key sources (adição 2026-12-04, módulo 03)
 
 - [[wiki/sources/react-the-complete-guide-modulo-03-15-manipulando-o-state]]
+
+## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
+
+`const style` e `style.backgroundColor = 'red'`: "não atribuímos um novo valor, então ele ainda é uma constante". `const` não congela o objeto ([[wiki/sources/react-the-complete-guide-modulo-05-03-definindo-estilos-dinamicamente]]).

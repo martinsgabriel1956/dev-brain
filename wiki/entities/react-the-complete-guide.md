@@ -1,10 +1,10 @@
 ---
 type: entity
 title: "React: The Complete Guide (Maximilian Schwarzmüller, versão React 16)"
-aliases: ["React - The Complete Guide", "React 16 - The Complete Guide", "curso de React do Max", "react-course-old", "Burger Builder"]
+aliases: ["React - The Complete Guide", "React 16 - The Complete Guide", "curso de React do Max", "react-course-old", "Burger Builder", "Max React módulo 05"]
 date_created: 2026-12-04
 date_updated: 2026-12-04
-source_count: 41
+source_count: 52
 tags: [curso, react, udemy, frontend, burger-builder, redux, react-router]
 skill: tech-mentor-frontend
 status: stub
@@ -76,6 +76,22 @@ Demos no [[wiki/entities/jsbin|JS Bin]]. Os raws têm prefixo `react-the-complet
 
 A pasta se chama `02 Base Syntax`, mas é o terceiro módulo; raws com prefixo `react-the-complete-guide-modulo-03-`. A aula de `useState` (VTT sem número, gravada para o React 16.8) entra depois da 15, como a própria aula 15 anuncia; os VTT `16` a `20` viram as aulas 17 a 21. O enunciado do exercício só existe no `App.js` do anexo. Erros registrados nas sources: `createElement` com "pelo menos três argumentos", "só state e props atualizam o DOM", `bind` "mais eficiente" que arrow, "alarme falso" no aviso de `value`, `props.children` "null", "obrigatório envolver" com React 16, e a aposta de que Hooks talvez não vingassem.
 
+## Módulo 05: estilização (Styling)
+
+1. [[wiki/sources/react-the-complete-guide-modulo-05-01-introducao]]: inline (escopo) × CSS importado (global)
+2. [[wiki/sources/react-the-complete-guide-modulo-05-02-delineando-o-problema]]: botão sem hover; meta verde/vermelho
+3. [[wiki/sources/react-the-complete-guide-modulo-05-03-definindo-estilos-dinamicamente]]: `style.backgroundColor = 'red'` no `if`
+4. [[wiki/sources/react-the-complete-guide-modulo-05-04-definindo-nomes-de-classe-dinamicamente]]: array de classes + `join(' ')`
+5. [[wiki/sources/react-the-complete-guide-modulo-05-05-adicionando-e-usando-radium]]: Radium como HOC, `':hover'`
+6. [[wiki/sources/react-the-complete-guide-modulo-05-06-usando-radium-para-media-queries]]: `'@media ...'` e `StyleRoot`
+7. [[wiki/sources/react-the-complete-guide-modulo-05-07-apresentando-styled-components]]: tagged template, `styled.div`
+8. [[wiki/sources/react-the-complete-guide-modulo-05-08-mais-sobre-styled-components]]: classes no `<head>`, `&:hover`
+9. [[wiki/sources/react-the-complete-guide-modulo-05-09-conteudo-dinamico-em-styled-components]]: `${props => ...}`
+10. [[wiki/sources/react-the-complete-guide-modulo-05-10-css-modules]]: `npm run eject`, `localIdentName`, `classes.Button`
+11. [[wiki/sources/react-the-complete-guide-modulo-05-11-mais-sobre-css-modules]]: `classes.Person`, `*.module.css`; o curso adota CSS Modules
+
+A pasta `05 Styling` é de fato o quinto módulo; o quarto (Lists & Conditionals) não foi ingerido, e o roteiro da aula 08 do módulo 01 punha debugging antes de estilo. Código conferido nos anexos `styling--01-radium`, `--02-styled-components` e `--03-finished` (React 16.10, react-scripts 1.0.13, Radium 0.19, styled-components 4.4). Datado: Radium arquivado, styled-components em manutenção, eject do CRA; CSS Modules segue atual.
+
 ## Key sources
 
-- As oito sources do módulo 01, as onze do módulo 02 e as 22 do módulo 03 acima.
+- As oito sources do módulo 01, as onze do módulo 02, as 22 do módulo 03 e as onze do módulo 05 acima.

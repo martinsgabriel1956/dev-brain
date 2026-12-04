@@ -57,3 +57,4 @@ date_ingested: 2026-12-04
 ## Continuação
 
 - [[wiki/sources/react-the-complete-guide-modulo-03-22-solucao-do-exercicio]]
+- O "módulo inteiro" prometido: [[wiki/sources/react-the-complete-guide-modulo-05-01-introducao]] a [[wiki/sources/react-the-complete-guide-modulo-05-11-mais-sobre-css-modules]] (Radium, styled-components, CSS Modules).

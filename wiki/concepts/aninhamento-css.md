@@ -3,8 +3,8 @@ type: concept
 title: "Aninhamento no CSS (nesting)"
 aliases: ["nesting", "CSS nesting", "aninhamento SCSS", "regras aninhadas"]
 date_created: 2026-11-16
-date_updated: 2026-11-16
-source_count: 4
+date_updated: 2026-12-04
+source_count: 5
 tags: [css, scss, sass, nesting, seletores]
 skill: tech-mentor-frontend
 status: stub
@@ -46,3 +46,7 @@ Em [[wiki/sources/frontpush-mixin-e-content-sass]], o `@include responsive { ...
 - [[wiki/sources/frontpush-import-e-partials-sass]]: `h1` com `span` aninhado; CSS gerado
 - [[wiki/sources/frontpush-nesting-aninhamento-sass]]: aula dedicada: tags, `&`, propriedades
 - [[wiki/sources/frontpush-mixin-e-content-sass]]: media query dentro do seletor via mixin
+
+## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
+
+O `&:hover` dentro de um `styled.button` usa o `&` do aninhamento ([[wiki/sources/react-the-complete-guide-modulo-05-08-mais-sobre-styled-components]]).
