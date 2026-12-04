@@ -4,7 +4,7 @@ title: "Chrome DevTools"
 aliases: ["DevTools", "Inspecionar", "console do Chrome", "editor de cubic-bezier do Chrome"]
 date_created: 2026-11-20
 date_updated: 2026-12-04
-source_count: 17
+source_count: 20
 tags: [ferramenta, chrome, devtools, css, debug, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -75,3 +75,9 @@ Inspecionar o DOM revela que `createElement('div', null, 'h1', '...')` gera dois
 
 - Aulas 08 e 09: inspecionar as classes geradas pelo styled-components e as tags `<style>` no `<head>`, e ver a classe trocar com a prop ([[wiki/sources/react-the-complete-guide-modulo-05-08-mais-sobre-styled-components]], [[wiki/sources/react-the-complete-guide-modulo-05-09-conteudo-dinamico-em-styled-components]]).
 - Aula 10: a classe `App__Button__<hash>` do CSS Modules ([[wiki/sources/react-the-complete-guide-modulo-05-10-css-modules]]).
+
+## No React: The Complete Guide, módulo 06 (Maximilian Schwarzmüller)
+
+- Aula 03: aba Sources com o `src` original sob `localhost` via [[wiki/concepts/source-map]], breakpoint no handler e step into no `findIndex` ([[wiki/sources/react-the-complete-guide-modulo-06-03-encontrando-erros-logicos]]).
+- Aula 04: a extensão [[wiki/entities/react-developer-tools]] adiciona as abas Components e Profiler e liga componentes ao Elements e ao Sources ([[wiki/sources/react-the-complete-guide-modulo-06-04-trabalhando-com-o-react-developer-tools]]).
+- Aula 06: recapitulação ([[wiki/sources/react-the-complete-guide-modulo-06-06-encerramento]]).

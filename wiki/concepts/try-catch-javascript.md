@@ -3,8 +3,8 @@ type: concept
 title: "try/catch e throw em JavaScript"
 aliases: ["try/catch", "try catch", "throw", "throw new Error", "SyntaxError", "finally"]
 date_created: 2026-12-02
-date_updated: 2026-12-02
-source_count: 1
+date_updated: 2026-12-04
+source_count: 2
 tags: [javascript, try-catch, throw, error, excecoes, tratamento-de-erros, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -43,3 +43,11 @@ Em [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-ajax-parte-4-tratamento-de-erros-throw-e-try-catch]]: JavaScript Ninja, semana 28, vídeo 04: SyntaxError do JSON.parse, throw new Error e try/catch como fallback
+
+## No React: The Complete Guide, módulo 06 (Maximilian Schwarzmüller)
+
+`try/catch` não pega erro lançado durante o render de um filho, porque o React chama o componente depois, fora do bloco. Para isso existe o [[wiki/concepts/error-boundary]], o "catch" declarativo da árvore ([[wiki/sources/react-the-complete-guide-modulo-06-05-usando-error-boundaries]]). O critério de Max (capturar só o que foge ao controle) é o mesmo de usar `try/catch` com parcimônia.
+
+### Key sources (adição 2026-12-04, módulo 06)
+
+- [[wiki/sources/react-the-complete-guide-modulo-06-05-usando-error-boundaries]]

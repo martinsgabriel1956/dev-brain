@@ -4,7 +4,7 @@ title: "Webpack"
 aliases: ["webpack", "Webpack 4", "Webpack 5"]
 date_created: 2026-12-04
 date_updated: 2026-12-04
-source_count: 4
+source_count: 5
 tags: [ferramenta, bundler, build, javascript, css, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -33,3 +33,7 @@ Também citado na wiki em [[wiki/sources/frontpush-jsx-webpack-babel-react-creat
 ## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
 
 - Aula 10: após `npm run eject`, `webpack.config.dev.js` e `webpack.config.prod.js` ganham `modules: true` e `localIdentName: '[name]__[local]__[hash:base64:5]'` no `css-loader`, ligando [[wiki/concepts/css-modules]] ([[wiki/sources/react-the-complete-guide-modulo-05-10-css-modules]]).
+
+## No React: The Complete Guide, módulo 06 (Maximilian Schwarzmüller)
+
+Em [[wiki/sources/react-the-complete-guide-modulo-06-03-encontrando-erros-logicos]], o código que chega ao navegador é "otimizado e empacotado"; os [[wiki/concepts/source-map|source maps]] gerados no build permitem debugar o original.

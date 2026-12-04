@@ -3,8 +3,8 @@ type: concept
 title: "null e undefined no JavaScript"
 aliases: ["null", "undefined", "Cannot read property of null", "Cannot read properties of null", "TypeError null"]
 date_created: 2026-11-16
-date_updated: 2026-12-01
-source_count: 19
+date_updated: 2026-12-04
+source_count: 21
 tags: [javascript, tipos, null, undefined, erros, dom, frontend]
 skill: tech-mentor-frontend
 status: stub
@@ -103,3 +103,13 @@ Em [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]], `match` sem re
 - [[wiki/sources/javascript-ninja-typeof]]: JavaScript Ninja, semana 10, vídeo 02: typeof null é object; testar com === null
 - [[wiki/sources/javascript-ninja-regex-parte-2]]: JavaScript Ninja, semana 17, vídeo 02: match devolve null
 - [[wiki/sources/javascript-ninja-metodos-de-string-com-regex]]: JavaScript Ninja, semana 19, vídeo 02: match devolve null; search devolve -1
+
+## No React: The Complete Guide, módulo 06 (Maximilian Schwarzmüller)
+
+- *Cannot read property 'value' of undefined* (hoje *Cannot read properties of undefined (reading 'value')*): "a parte antes de `value`" é `undefined`, porque `event.input` não existe ([[wiki/sources/react-the-complete-guide-modulo-06-02-entendendo-mensagens-de-erro]]).
+- Ler `p.userId` inexistente dá `undefined` sem erro, e `undefined === 'asfa1'` é só `false`: vira [[wiki/concepts/erro-logico]] ([[wiki/sources/react-the-complete-guide-modulo-06-03-encontrando-erros-logicos]]).
+
+### Key sources (adição 2026-12-04, módulo 06)
+
+- [[wiki/sources/react-the-complete-guide-modulo-06-02-entendendo-mensagens-de-erro]]
+- [[wiki/sources/react-the-complete-guide-modulo-06-03-encontrando-erros-logicos]]

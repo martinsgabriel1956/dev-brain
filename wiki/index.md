@@ -26,6 +26,12 @@ date_updated: 2026-12-04
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/react-the-complete-guide-modulo-06-01-introducao]] | Módulo 06 (debugging), aula 01 de [[wiki/entities/react-the-complete-guide\|React: The Complete Guide]] ([[wiki/entities/maximilian-schwarzmuller\|Max]], traduzida): erros são inevitáveis, e o erro lógico é pior que a mensagem de erro |
+| [[wiki/sources/react-the-complete-guide-modulo-06-02-entendendo-mensagens-de-erro]] | Aula 02: `event.input.value` → *cannot read property value of undefined*; ler do topo, ir à linha; o overlay é do CRA |
+| [[wiki/sources/react-the-complete-guide-modulo-06-03-encontrando-erros-logicos]] | Aula 03: `p.userId` nunca casa e o binding quebra em silêncio; aba Sources, source maps, breakpoint e step into |
+| [[wiki/sources/react-the-complete-guide-modulo-06-04-trabalhando-com-o-react-developer-tools]] | Aula 04: extensão React DevTools, abas Components/Profiler, inspecionar e editar props e state |
+| [[wiki/sources/react-the-complete-guide-modulo-06-05-usando-error-boundaries]] | Aula 05: `ErrorBoundary` de classe com `componentDidCatch`, `key` no elemento externo; só para falhas fora do controle. Bug do anexo: renderiza o objeto `Error` |
+| [[wiki/sources/react-the-complete-guide-modulo-06-06-encerramento]] | Aula 06: recapitulação das quatro ferramentas de debugging; não exagerar nos boundaries |
 | [[wiki/sources/react-the-complete-guide-modulo-05-01-introducao]] | Módulo 05 (estilização), aula 01 de [[wiki/entities/react-the-complete-guide\|React: The Complete Guide]] ([[wiki/entities/maximilian-schwarzmuller\|Max]], traduzida): o dilema inline (escopo, sem `:hover`/media query) × CSS importado (completo, global). Módulo 04 não ingerido |
 | [[wiki/sources/react-the-complete-guide-modulo-05-02-delineando-o-problema]] | Aula 02: botão sem hover por ser inline; CSS global pegaria todos os botões; meta de botão verde/vermelho conforme `showPersons` |
 | [[wiki/sources/react-the-complete-guide-modulo-05-03-definindo-estilos-dinamicamente]] | Aula 03: `style.backgroundColor = 'red'` dentro do `if`; `const` não congela o objeto; "tudo é JavaScript" |
@@ -1319,6 +1325,12 @@ date_updated: 2026-12-04
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### React: The Complete Guide, módulo 06 (2026-12-04)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/erro-logico]] | Código que roda sem lançar e dá o resultado errado; em JS, `undefined` silencioso; acha-se com breakpoints e se previne com tipos e testes |
 
 ### React: The Complete Guide, módulo 05 (2026-12-04)
 
@@ -4957,6 +4969,12 @@ date_updated: 2026-12-04
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### React: The Complete Guide, módulo 06 (2026-12-04)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/react-developer-tools]] | Extensão do navegador do React: aba Components (árvore, props, state, hooks, edição ao vivo) e Profiler (renders) |
 
 ### React: The Complete Guide, módulo 05 (2026-12-04)
 

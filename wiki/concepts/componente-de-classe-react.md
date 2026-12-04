@@ -4,7 +4,7 @@ title: "Componente de classe (React)"
 aliases: ["class component", "componente baseado em classe", "class-based component", "extends Component"]
 date_created: 2026-12-04
 date_updated: 2026-12-04
-source_count: 6
+source_count: 7
 tags: [react, componente, componente-de-classe, legado, state, this]
 skill: tech-mentor-frontend
 status: draft
@@ -37,3 +37,11 @@ Passar `onClick={this.handler}` entrega a função solta, e o `this` dentro dela
 - [[wiki/sources/react-the-complete-guide-modulo-03-16-hook-usestate]]
 - [[wiki/sources/react-the-complete-guide-modulo-03-17-componentes-stateless-vs-stateful]]
 - [[wiki/sources/react-the-complete-guide-modulo-03-22-solucao-do-exercicio]]
+
+## No React: The Complete Guide, módulo 06 (Maximilian Schwarzmüller)
+
+Em [[wiki/sources/react-the-complete-guide-modulo-06-05-usando-error-boundaries]], o error boundary precisa ser classe: usa state e o método de ciclo de vida `componentDidCatch`. Max reforça que em classe as props são `this.props` (`this.props.children`), assim como `this.state`. `[external]` Ainda em 2026 não há equivalente em hook para error boundaries; é o último uso corrente de classes no React, normalmente escondido atrás de `react-error-boundary`.
+
+### Key sources (adição 2026-12-04, módulo 06)
+
+- [[wiki/sources/react-the-complete-guide-modulo-06-05-usando-error-boundaries]]

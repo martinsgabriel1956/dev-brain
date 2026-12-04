@@ -4,7 +4,7 @@ title: "Reconciliação (Reconciliation)"
 aliases: ["reconciliation", "algoritmo de diffing", "keys em listas"]
 date_created: 2026-08-03
 date_updated: 2026-12-04
-source_count: 6
+source_count: 7
 tags: [frontend, react, virtual-dom, reconciliacao, keys, performance]
 skill: tech-mentor-frontend
 status: stable
@@ -61,3 +61,11 @@ Só que gerar essa nova versão não significa que o DOM real vai ser tocado. No
 ### Key sources (adição 2026-12-04, módulo 03)
 
 - [[wiki/sources/react-the-complete-guide-modulo-03-15-manipulando-o-state]]
+
+## No React: The Complete Guide, módulo 06 (Maximilian Schwarzmüller)
+
+Em [[wiki/sources/react-the-complete-guide-modulo-06-05-usando-error-boundaries]], ao envolver `Person` com `ErrorBoundary` dentro do `map`, a `key` sai de `Person` e vai para o `ErrorBoundary`: "a `key` sempre tem de estar no elemento externo num método `map`, porque esse é o elemento que de fato replicamos". É o elemento que o React compara entre renders.
+
+### Key sources (adição 2026-12-04, módulo 06)
+
+- [[wiki/sources/react-the-complete-guide-modulo-06-05-usando-error-boundaries]]

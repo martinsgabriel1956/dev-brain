@@ -4,7 +4,7 @@ title: "children (React)"
 aliases: ["props.children", "children prop", "conteúdo entre as tags"]
 date_created: 2026-12-04
 date_updated: 2026-12-04
-source_count: 1
+source_count: 2
 tags: [react, props, children, composicao]
 skill: tech-mentor-frontend
 status: stub
@@ -25,3 +25,11 @@ Também em [[wiki/concepts/props-react]] (NLW #2, `PageHeader` com `props.childr
 ## Key sources
 
 - [[wiki/sources/react-the-complete-guide-modulo-03-12-entendendo-a-propriedade-children]]
+
+## No React: The Complete Guide, módulo 06 (Maximilian Schwarzmüller)
+
+Em [[wiki/sources/react-the-complete-guide-modulo-06-05-usando-error-boundaries]], o `ErrorBoundary` devolve `this.props.children` no caso normal: "o que quer que envolvamos dentro do `ErrorBoundary`". É o padrão de componente envolvente por composição.
+
+### Key sources (adição 2026-12-04, módulo 06)
+
+- [[wiki/sources/react-the-complete-guide-modulo-06-05-usando-error-boundaries]]

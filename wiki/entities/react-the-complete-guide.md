@@ -4,7 +4,7 @@ title: "React: The Complete Guide (Maximilian Schwarzmüller, versão React 16)"
 aliases: ["React - The Complete Guide", "React 16 - The Complete Guide", "curso de React do Max", "react-course-old", "Burger Builder", "Max React módulo 05"]
 date_created: 2026-12-04
 date_updated: 2026-12-04
-source_count: 52
+source_count: 58
 tags: [curso, react, udemy, frontend, burger-builder, redux, react-router]
 skill: tech-mentor-frontend
 status: stub
@@ -92,6 +92,17 @@ A pasta se chama `02 Base Syntax`, mas é o terceiro módulo; raws com prefixo `
 
 A pasta `05 Styling` é de fato o quinto módulo; o quarto (Lists & Conditionals) não foi ingerido, e o roteiro da aula 08 do módulo 01 punha debugging antes de estilo. Código conferido nos anexos `styling--01-radium`, `--02-styled-components` e `--03-finished` (React 16.10, react-scripts 1.0.13, Radium 0.19, styled-components 4.4). Datado: Radium arquivado, styled-components em manutenção, eject do CRA; CSS Modules segue atual.
 
+## Módulo 06: debugging
+
+1. [[wiki/sources/react-the-complete-guide-modulo-06-01-introducao]]: erros são inevitáveis; erro lógico é pior que mensagem
+2. [[wiki/sources/react-the-complete-guide-modulo-06-02-entendendo-mensagens-de-erro]]: `event.input.value`, *cannot read property value of undefined*, linha 27
+3. [[wiki/sources/react-the-complete-guide-modulo-06-03-encontrando-erros-logicos]]: `p.userId`, aba Sources, source maps, breakpoint e step into
+4. [[wiki/sources/react-the-complete-guide-modulo-06-04-trabalhando-com-o-react-developer-tools]]: React DevTools, abas Components/Profiler, editar props e state
+5. [[wiki/sources/react-the-complete-guide-modulo-06-05-usando-error-boundaries]]: `ErrorBoundary` de classe, `componentDidCatch`, `key` no elemento externo
+6. [[wiki/sources/react-the-complete-guide-modulo-06-06-encerramento]]: recapitulação das quatro ferramentas
+
+Pasta `06 Debugging`, sexto módulo de fato (o 04 segue não ingerido). Código conferido no anexo `debugging--01-finished` (React `^16.0.0-rc.3`, projeto ejetado com `react-dev-utils` 4). A aula 04 foi regravada (abas da DevTools v4). Precisões registradas nas sources: o `ErrorBoundary` do anexo renderiza o objeto `Error` (deveria ser `error.message`), "higher-order component" para um wrapper por children, `getDerivedStateFromError` ausente (veio no 16.6), e o texto da mensagem de `undefined` mudou no V8.
+
 ## Key sources
 
-- As oito sources do módulo 01, as onze do módulo 02, as 22 do módulo 03 e as onze do módulo 05 acima.
+- As oito sources do módulo 01, as onze do módulo 02, as 22 do módulo 03, as onze do módulo 05 e as seis do módulo 06 acima.

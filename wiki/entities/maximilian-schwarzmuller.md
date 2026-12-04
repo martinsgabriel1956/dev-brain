@@ -4,7 +4,7 @@ title: "Maximilian Schwarzmüller"
 aliases: ["Max", "Maximilian", "Academind", "Max Schwarzmüller"]
 date_created: 2026-12-04
 date_updated: 2026-12-04
-source_count: 44
+source_count: 50
 tags: [instrutor, react, frontend, udemy, academind, pessoa]
 skill: tech-mentor-frontend
 status: stub
@@ -70,3 +70,7 @@ Módulo 03 (sintaxe básica): 22 aulas, de `create-react-app` a state, eventos, 
 ## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
 
 Opinião registrada: gosta de styled-components, mas prefere CSS em arquivos `.css` (JS menos inchado, melhor autocompletar) com [[wiki/concepts/css-modules]], e adota essa forma no resto do curso ([[wiki/sources/react-the-complete-guide-modulo-05-10-css-modules]], [[wiki/sources/react-the-complete-guide-modulo-05-11-mais-sobre-css-modules]]). Módulo completo: [[wiki/sources/react-the-complete-guide-modulo-05-01-introducao]] a [[wiki/sources/react-the-complete-guide-modulo-05-11-mais-sobre-css-modules]].
+
+## No React: The Complete Guide, módulo 06 (Maximilian Schwarzmüller)
+
+Postura registrada sobre erros: "não fique com medo, não entre em pânico", ler a mensagem do topo e ir à linha; error boundaries só onde a falha foge do controle, nunca espalhados ([[wiki/sources/react-the-complete-guide-modulo-06-02-entendendo-mensagens-de-erro]], [[wiki/sources/react-the-complete-guide-modulo-06-05-usando-error-boundaries]]). Módulo completo: [[wiki/sources/react-the-complete-guide-modulo-06-01-introducao]] a [[wiki/sources/react-the-complete-guide-modulo-06-06-encerramento]].
