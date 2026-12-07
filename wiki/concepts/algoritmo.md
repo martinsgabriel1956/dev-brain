@@ -3,8 +3,8 @@ type: concept
 title: "Algoritmo"
 aliases: ["algorithm", "propriedades do algoritmo"]
 date_created: 2026-10-09
-date_updated: 2026-11-16
-source_count: 5
+date_updated: 2026-12-07
+source_count: 7
 tags: [algoritmo, fundamentos, cs-fundamentals]
 skill: cs-fundamentals
 status: draft
@@ -57,3 +57,12 @@ Em [[wiki/sources/nlw-2-dia-3-formulario-dar-aulas-javascript-proffy]], o algori
 - [[wiki/sources/nlw-1-dia-3-itens-de-coleta-modal-pagina-de-resultados-ecoleta]]: algoritmo em comentários antes do código
 - [[wiki/sources/nlw-2-dia-1-programacao-web-html-css-proffy]]: NLW #2, dia 1: rotina matinal detalhada
 - [[wiki/sources/nlw-2-dia-3-formulario-dar-aulas-javascript-proffy]]: NLW #2, dia 3: caminhos e condições
+
+## No Curso Java COMPLETO (Nelio Alves)
+
+Mesma definição, só com a finitude: "sequência finita de instruções para se resolver um problema", que "aplica-se a diversas áreas de conhecimento". Exemplo: lavar roupa suja em oito passos, na ordem em que aparecem. Daí a ponte: um programa é um algoritmo executado pelo computador, e a máquina que executa um algoritmo é [[wiki/concepts/automacao]] ([[wiki/sources/curso-java-completo-cap-02-01-algoritmo-automacao-programa-de-computador]]). O computador só automatiza algoritmos computacionais (processamento de dados, cálculos): "ele não lava roupa suja" ([[wiki/concepts/hardware-e-software]]).
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/curso-java-completo-cap-02-01-algoritmo-automacao-programa-de-computador]]: Java COMPLETO, cap. 02, aula 01: lavar roupa, automação, programa = algoritmo
+- [[wiki/sources/curso-java-completo-cap-02-slides-conceitos-de-programacao]]: os oito passos e a lavadora nos slides

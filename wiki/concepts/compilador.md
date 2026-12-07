@@ -3,8 +3,8 @@ type: concept
 title: "Compilador"
 aliases: ["compiler", "compilação", "interpretador", "AST", "análise léxica"]
 date_created: 2026-06-26
-date_updated: 2026-12-02
-source_count: 13
+date_updated: 2026-12-07
+source_count: 17
 tags: [cs-fundamentals, compiladores, interpretadores, ast, linguagens-de-programacao]
 skill: cs-fundamentals
 status: draft
@@ -133,3 +133,14 @@ Em [[wiki/sources/javascript-ninja-estrutura-lexica]], as regras que o lexer de 
 - [[wiki/sources/frontpush-instalacao-sass-live-sass-compiler-scout-app]]: Sass compilado para CSS (FrontPUSH)
 - [[wiki/sources/javascript-ninja-estrutura-lexica]]: JavaScript Ninja, semana 2, vídeo 03: regras léxicas de JavaScript (o que o lexer aplica)
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-5-breve-historia-da-computacao]]: Grace Hopper (1951) e o compilador FORTRAN (1957) na linha do tempo
+
+## No Curso Java COMPLETO (Nelio Alves)
+
+Versão introdutória do mesmo quadro: o compilador transforma [[wiki/concepts/codigo-fonte-e-codigo-objeto|código fonte em código objeto]] fazendo análise léxica (ortografia) e sintática (gramática), e aborta se houver erro. A aula 05 separa três [[wiki/concepts/modelos-de-execucao]] (compilação, interpretação, híbrida com [[wiki/concepts/bytecode]] e [[wiki/concepts/maquina-virtual]]), que batem com as seções "Compilador vs Interpretador" e "meio-termo" acima. O curso omite a análise semântica, chama o linker de "gerador de código" e classifica PHP, JavaScript e Python como interpretadas puras; a seção V8 desta página já mostra por que essa fronteira não é binária. O exemplo léxico do curso (`maim` no lugar de `main`) é, para o lexer, um identificador válido ([[wiki/sources/curso-java-completo-cap-02-03-linguagem-de-programacao-lexica-sintatica]]).
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/curso-java-completo-cap-02-02-o-que-e-preciso-para-fazer-um-programa-de-computador]]: compilador como terceira das quatro necessidades
+- [[wiki/sources/curso-java-completo-cap-02-03-linguagem-de-programacao-lexica-sintatica]]: léxica × sintática pela analogia escolar
+- [[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]]: compilação, interpretação, abordagem híbrida, demos no Code::Blocks e no Eclipse
+- [[wiki/sources/curso-java-completo-cap-02-slides-conceitos-de-programacao]]: os três diagramas

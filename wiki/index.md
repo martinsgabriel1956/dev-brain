@@ -1,6 +1,6 @@
 ---
 type: index
-date_updated: 2026-12-04
+date_updated: 2026-12-07
 ---
 
 
@@ -26,6 +26,12 @@ date_updated: 2026-12-04
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/curso-java-completo-cap-02-01-algoritmo-automacao-programa-de-computador]] | Cap. 02, aula 01 do [[wiki/entities/curso-java-completo-nelio-alves\|Curso Java COMPLETO]] ([[wiki/entities/nelio-alves\|Nelio Alves]]): algoritmo (lavar roupa), automação, hardware e software, programa = algoritmo executado pelo computador |
+| [[wiki/sources/curso-java-completo-cap-02-02-o-que-e-preciso-para-fazer-um-programa-de-computador]] | Aula 02: as quatro necessidades: linguagem, IDE, compilador, gerador de código ou máquina virtual |
+| [[wiki/sources/curso-java-completo-cap-02-03-linguagem-de-programacao-lexica-sintatica]] | Aula 03: léxica = ortografia, sintática = gramática; média em C, C++, C#, Java; `maim` é identificador válido (precisão) |
+| [[wiki/sources/curso-java-completo-cap-02-04-ide-ambiente-integrado-de-desenvolvimento]] | Aula 04: IDE e suas funções; Code::Blocks, Eclipse, NetBeans, Visual Studio |
+| [[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]] | Aula 05: compilação, interpretação e abordagem híbrida (bytecode + VM); "gerador de código" é o linker; JIT na JVM |
+| [[wiki/sources/curso-java-completo-cap-02-slides-conceitos-de-programacao]] | Slides do cap. 02: código completo da média em quatro linguagens, três diagramas, quadro de vantagens, pilha em camadas |
 | [[wiki/sources/react-the-complete-guide-modulo-06-01-introducao]] | Módulo 06 (debugging), aula 01 de [[wiki/entities/react-the-complete-guide\|React: The Complete Guide]] ([[wiki/entities/maximilian-schwarzmuller\|Max]], traduzida): erros são inevitáveis, e o erro lógico é pior que a mensagem de erro |
 | [[wiki/sources/react-the-complete-guide-modulo-06-02-entendendo-mensagens-de-erro]] | Aula 02: `event.input.value` → *cannot read property value of undefined*; ler do topo, ir à linha; o overlay é do CRA |
 | [[wiki/sources/react-the-complete-guide-modulo-06-03-encontrando-erros-logicos]] | Aula 03: `p.userId` nunca casa e o binding quebra em silêncio; aba Sources, source maps, breakpoint e step into |
@@ -1325,6 +1331,19 @@ date_updated: 2026-12-04
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Curso Java COMPLETO, cap. 02 (2026-12-07)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/automacao]] | Máquina executando um algoritmo de forma automática ou semiautomática; o computador automatiza só algoritmos computacionais |
+| [[wiki/concepts/hardware-e-software]] | Parte física e parte lógica do computador; software em camadas sobre o SO e o hardware |
+| [[wiki/concepts/linguagem-de-programacao]] | Regras léxicas e sintáticas para escrever programas; a analogia escolar e o que ela omite (semântica) |
+| [[wiki/concepts/ide]] | Ambiente integrado de desenvolvimento: edição, depuração, build, templates; útil, não obrigatória |
+| [[wiki/concepts/codigo-fonte-e-codigo-objeto]] | Fonte → objeto (`.o`, `.class`) → executável; o passo final é a ligação |
+| [[wiki/concepts/modelos-de-execucao]] | Compilação × interpretação × híbrida; na skill, AOT × interpretado × JIT; "interpretado" é implementação |
+| [[wiki/concepts/bytecode]] | Código intermediário pré-compilado (`.class`, CIL) que a máquina virtual executa |
+| [[wiki/concepts/maquina-virtual]] | VM de processo (JVM, CLR): executa bytecode, faz JIT, troca-se por SO |
 
 ### React: The Complete Guide, módulo 06 (2026-12-04)
 
@@ -4969,6 +4988,15 @@ date_updated: 2026-12-04
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### Curso Java COMPLETO, cap. 02 (2026-12-07)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/curso-java-completo-nelio-alves]] | Curso de Java de Nelio Alves; cap. 02 (introdução sobre programação) com cinco aulas e slides |
+| [[wiki/entities/nelio-alves]] | Professor do Curso Java COMPLETO (educandoweb) |
+| [[wiki/entities/java]] | Linguagem do curso; `.java` → `javac` → `.class` → JVM |
+| [[wiki/entities/eclipse-ide]] | IDE adotada no curso; `src/` e `bin/` no projeto Java |
 
 ### React: The Complete Guide, módulo 06 (2026-12-04)
 

@@ -3,8 +3,8 @@ type: concept
 title: "CLR e Garbage Collector (.NET)"
 aliases: ["CLR", "common language runtime", "garbage collector .net", "CTS", "GC .net"]
 date_created: 2026-09-28
-date_updated: 2026-09-28
-source_count: 1
+date_updated: 2026-12-07
+source_count: 2
 tags: [dotnet, csharp, runtime, performance, fundamentos]
 skill: tech-mentor-leadership
 status: stub
@@ -32,3 +32,11 @@ O autor recomenda que isso seja estudado **em paralelo** com a prática, não co
 ## Key Sources
 
 - [[wiki/sources/o-que-estudar-guia-para-iniciantes-andre-casciotti]]
+
+## No Curso Java COMPLETO (Nelio Alves)
+
+O curso diz que a máquina virtual que executa o bytecode C# "é chamada de Microsoft .NET Framework". A VM é a CLR; o .NET Framework é a plataforma só de Windows que a contém, e o .NET atual é multiplataforma `[external]`. Na demo, o `Program.cs` vira um `.exe` que "não é um `.exe` comum": ao rodar, aciona a CLR ([[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]], [[wiki/concepts/maquina-virtual]], [[wiki/concepts/bytecode]]).
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]]: C# na abordagem híbrida

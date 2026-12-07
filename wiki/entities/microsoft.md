@@ -3,8 +3,8 @@ type: entity
 title: "Microsoft"
 aliases: []
 date_created: 2026-07-16
-date_updated: 2026-12-02
-source_count: 15
+date_updated: 2026-12-07
+source_count: 17
 tags: [empresa, custo-ia, token-economics, demissao, capital-de-tokens]
 skill: tech-mentor-ai
 status: stub
@@ -87,3 +87,12 @@ Na 14.5 de [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nome
 ## Key sources (adição 2026-12-02)
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — 14.5: notação húngara
+
+## No Curso Java COMPLETO (Nelio Alves)
+
+Microsoft Visual Studio como a [[wiki/concepts/ide]] do C# e da plataforma .NET ([[wiki/sources/curso-java-completo-cap-02-04-ide-ambiente-integrado-de-desenvolvimento]]), e "Microsoft .NET Framework" como a máquina virtual do C# (a VM em si é a CLR: [[wiki/concepts/clr-e-garbage-collector]]) ([[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]]).
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/curso-java-completo-cap-02-04-ide-ambiente-integrado-de-desenvolvimento]]: Visual Studio
+- [[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]]: .NET Framework

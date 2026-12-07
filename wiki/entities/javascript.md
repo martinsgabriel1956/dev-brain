@@ -3,8 +3,8 @@ type: entity
 title: "JavaScript"
 aliases: ["JS", "Javascript"]
 date_created: 2026-11-16
-date_updated: 2026-12-04
-source_count: 131
+date_updated: 2026-12-07
+source_count: 134
 tags: [linguagem, javascript, ecmascript, frontend, backend, web]
 skill: lang-dynamic
 status: stub
@@ -445,3 +445,13 @@ O módulo 02 de [[wiki/entities/react-the-complete-guide]] revisa o JS moderno u
 ### Key sources (adição 2026-12-04)
 
 - [[wiki/sources/react-the-complete-guide-modulo-02-01-introducao]]
+
+## No Curso Java COMPLETO (Nelio Alves)
+
+Classificada como interpretada, com PHP e Python ([[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]]). Nos motores atuais, o V8 interpreta bytecode e compila JIT, o que a põe mais perto da abordagem híbrida ([[wiki/concepts/modelos-de-execucao]], [[wiki/concepts/compilador]]).
+
+### Key sources (adição 2026-12-07)
+
+- [[wiki/sources/curso-java-completo-cap-02-03-linguagem-de-programacao-lexica-sintatica]]
+- [[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]]
+- [[wiki/sources/curso-java-completo-cap-02-slides-conceitos-de-programacao]]

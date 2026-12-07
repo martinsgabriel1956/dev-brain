@@ -3,8 +3,8 @@ type: concept
 title: "Portabilidade de Código entre Arquiteturas"
 aliases: ["interoperabilidade de arquitetura", "compile once, target many", "portabilidade de C"]
 date_created: 2026-10-14
-date_updated: 2026-10-14
-source_count: 1
+date_updated: 2026-12-07
+source_count: 2
 tags: [lang-systems, portabilidade, compiladores, historia, c]
 skill: lang-systems
 status: draft
@@ -19,3 +19,11 @@ Preço: ao se afastar do hardware, a linguagem precisa de conceitos abstratos (f
 ## Key sources
 
 - [[wiki/sources/por-que-c-e-alto-nivel-abstracao-portabilidade-hardware]]
+
+## Três respostas à portabilidade (Curso Java COMPLETO)
+
+Nelio Alves compara: o executável compilado é específico do sistema operacional e exige recompilar; a linguagem interpretada leva o mesmo fonte, trocando o interpretador; a híbrida leva o mesmo [[wiki/concepts/bytecode]], trocando a [[wiki/concepts/maquina-virtual]] ([[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]], [[wiki/concepts/modelos-de-execucao]]). O curso fala só em sistema operacional; esta página lembra que a CPU também conta.
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]]
