@@ -3,8 +3,8 @@ type: concept
 title: "Linguagem C"
 aliases: ["C", "C language", "linguagem C como fundação"]
 date_created: 2026-08-13
-date_updated: 2026-12-02
-source_count: 6
+date_updated: 2026-12-07
+source_count: 8
 tags: [cs-fundamentals, lang-systems, linguagens, aprendizado, fundamentos, performance, baixo-nivel]
 skill: cs-fundamentals
 status: stub
@@ -56,3 +56,12 @@ Em [[wiki/sources/c-linguagem-do-futuro-na-era-da-ia-bora-tomar-cafe]], um artig
 
 - [[wiki/sources/por-que-c-e-alto-nivel-abstracao-portabilidade-hardware]] — por que C é "alto nível" para quem é de baixo nível: abstrai a arquitetura e ganha portabilidade ([[wiki/concepts/alto-nivel-vs-baixo-nivel]], [[wiki/concepts/portabilidade-de-codigo-entre-arquiteturas]], [[wiki/concepts/comportamento-indefinido]])
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: C como prova de que encapsulamento, herança e polimorfismo existiam antes da OO
+
+## No Curso Java COMPLETO (Nelio Alves)
+
+C abre a comparação do programa da média (`scanf("%lf", &x)`, `printf("Media = %.1f\n", media)`) e é o exemplo típico de compilação: fonte → objeto → executável específico do sistema operacional ([[wiki/sources/curso-java-completo-cap-02-03-linguagem-de-programacao-lexica-sintatica]], [[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]]). Em C, digitar `maim` no lugar de `main` compila e só falha na ligação.
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/curso-java-completo-cap-02-03-linguagem-de-programacao-lexica-sintatica]]: programa da média em C
+- [[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]]: C e C++ como linguagens compiladas

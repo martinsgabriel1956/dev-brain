@@ -3,8 +3,8 @@ type: entity
 title: "PHP"
 aliases: ["php", "PHP: Hypertext Preprocessor"]
 date_created: 2026-11-21
-date_updated: 2026-11-21
-source_count: 3
+date_updated: 2026-12-07
+source_count: 6
 tags: [linguagem, backend, server-side, hospedagem-compartilhada]
 skill: tech-mentor-networking
 status: stub
@@ -31,3 +31,13 @@ Em [[wiki/sources/frontpush-hostgator-parte-3-upload-public-html-filezilla-domin
 - [[wiki/sources/frontpush-website-estatico-vs-aplicacao-web-php-apache-xampp-react]]: FrontPUSH feito em PHP; "precisa do Apache"
 - [[wiki/sources/frontpush-hostgator-parte-2-cpanel-recursos-ftp-ssl-email]]: FrontPUSH, hospedagem aula 05: PHP pronto no compartilhado
 - [[wiki/sources/frontpush-hostgator-parte-3-upload-public-html-filezilla-dominios-adicionais-autossl]]: FrontPUSH, hospedagem aula 06: por que o FrontPUSH é PHP
+
+## No Curso Java COMPLETO (Nelio Alves)
+
+Aparece como exemplo de linguagem interpretada, ao lado de JavaScript e Python: um interpretador lê o fonte e gera código sob demanda ([[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]]). Precisão: o PHP compila para opcodes, guarda no OPcache e tem JIT desde o 8.0 `[external]` ([[wiki/concepts/modelos-de-execucao]]).
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/curso-java-completo-cap-02-03-linguagem-de-programacao-lexica-sintatica]]: na lista de linguagens
+- [[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]]: PHP como interpretada
+- [[wiki/sources/curso-java-completo-cap-02-slides-conceitos-de-programacao]]

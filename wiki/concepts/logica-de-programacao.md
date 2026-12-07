@@ -3,8 +3,8 @@ type: concept
 title: "Lógica de Programação"
 aliases: ["programming logic", "raciocínio lógico em código"]
 date_created: 2026-05-13
-date_updated: 2026-12-02
-source_count: 17
+date_updated: 2026-12-07
+source_count: 19
 tags: [logica-de-programacao, fundamentos, cs-fundamentals, carreira, aprendizado]
 skill: cs-fundamentals
 status: stable
@@ -128,3 +128,12 @@ Em [[wiki/sources/frontpush-arrays-e-loops-for-while-javascript]], o roteiro che
 - [[wiki/sources/frontpush-estruturas-condicionais-booleanos-comparadores-javascript]]: FrontPUSH, JavaScript aula 03: condicionais
 - [[wiki/sources/frontpush-arrays-e-loops-for-while-javascript]]: FrontPUSH, JavaScript aula 06: arrays e repetição
 - [[wiki/sources/aula-bonus-erros-de-devs-iniciantes-matheus-leandro-ferreira-galego]]: lógica como erro nº 1; exercício par/ímpar; analogia dos acordes
+
+## No Curso Java COMPLETO (Nelio Alves)
+
+O programa da média escrito em C, C++, C# e Java mostra a tese: "todos eles são muito similares porque obedecem à mesma lógica", o que muda são as regras léxicas e sintáticas de cada [[wiki/concepts/linguagem-de-programacao]] ([[wiki/sources/curso-java-completo-cap-02-03-linguagem-de-programacao-lexica-sintatica]]). O primeiro conceito de um curso de lógica é o [[wiki/concepts/algoritmo]] ([[wiki/sources/curso-java-completo-cap-02-01-algoritmo-automacao-programa-de-computador]]).
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/curso-java-completo-cap-02-01-algoritmo-automacao-programa-de-computador]]: algoritmo como primeiro conceito
+- [[wiki/sources/curso-java-completo-cap-02-03-linguagem-de-programacao-lexica-sintatica]]: mesma lógica em quatro linguagens

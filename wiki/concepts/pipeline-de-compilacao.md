@@ -3,8 +3,8 @@ type: concept
 title: "Pipeline de Compilação"
 aliases: ["compilation pipeline", "fases do compilador", "GCC phases"]
 date_created: 2026-05-02
-date_updated: 2026-10-14
-source_count: 4
+date_updated: 2026-12-07
+source_count: 6
 tags: [compilacao, gcc, toolchain, sistemas, assembly]
 skill: lang-systems
 status: stable
@@ -77,3 +77,12 @@ Em vez de implementar a fase de otimização/geração de código do zero, uma l
 
 ## Key sources (adição 2026-10-14)
 - [[wiki/sources/historia-do-front-end-akita-ep4]] — análogo no front end: [[wiki/concepts/pipeline-de-assets]] e [[wiki/concepts/transpilador]]
+
+## O "gerador de código" do Curso Java COMPLETO
+
+Nelio Alves descreve a compilação de C/C++ em dois passos: compilador (fonte → objeto) e "gerador de código" (objeto → executável, o build). O segundo passo é a fase de **ligação** deste pipeline; "geração de código" na teoria é a última etapa interna do compilador. Na demo do Code::Blocks, `main.cpp` vira `obj/.../main.o` e depois `bin/.../*.exe` ([[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]], [[wiki/concepts/codigo-fonte-e-codigo-objeto]]).
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/curso-java-completo-cap-02-02-o-que-e-preciso-para-fazer-um-programa-de-computador]]: gerador de código como quarta necessidade
+- [[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]]: compilar e "construir" em C++

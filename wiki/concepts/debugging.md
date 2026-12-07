@@ -3,8 +3,8 @@ type: concept
 title: "Debugging"
 aliases: ["depuração", "encontrar bugs"]
 date_created: 2026-07-09
-date_updated: 2026-12-04
-source_count: 22
+date_updated: 2026-12-07
+source_count: 23
 tags: [debugging, resolucao-de-problemas, pensamento-estruturado]
 skill: tech-mentor-leadership
 status: stub
@@ -99,3 +99,11 @@ Módulo inteiro sobre debugging em React: ler a mensagem de erro do topo e ir à
 - [[wiki/sources/react-the-complete-guide-modulo-06-02-entendendo-mensagens-de-erro]]
 - [[wiki/sources/react-the-complete-guide-modulo-06-03-encontrando-erros-logicos]]
 - [[wiki/sources/react-the-complete-guide-modulo-06-04-trabalhando-com-o-react-developer-tools]]
+
+## Depuração como função da IDE (Curso Java COMPLETO)
+
+Nelio Alves lista "depuração e testes" entre as funcionalidades de uma [[wiki/concepts/ide]], ao lado de edição, build e templates ([[wiki/sources/curso-java-completo-cap-02-04-ide-ambiente-integrado-de-desenvolvimento]]).
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/curso-java-completo-cap-02-04-ide-ambiente-integrado-de-desenvolvimento]]
