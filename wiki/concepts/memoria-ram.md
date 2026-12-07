@@ -3,8 +3,8 @@ type: concept
 title: "Memória RAM"
 aliases: ["RAM", "random access memory", "memória de trabalho", "memória volátil"]
 date_created: 2026-08-26
-date_updated: 2026-09-29
-source_count: 2
+date_updated: 2026-12-07
+source_count: 3
 tags: [hardware, memoria, cs-fundamentals, ram, volatil]
 skill: cs-fundamentals
 status: stub
@@ -37,3 +37,11 @@ O padrão dominante em PCs, notebooks e servidores desde os anos 2000 é o **DDR
 
 - [[wiki/sources/evolucao-memorias-ram-ddr1-a-ddr5]]
 - [[wiki/sources/historia-do-captcha-do-teste-de-turing-ao-turnstile]] — RAM cara de escalar como base do [[wiki/concepts/proof-of-space]]
+
+## Na aula de hardware do CS50 Understanding Technology
+
+Malan mostra pentes de desktop e de laptop (mesma ideia, formato diferente) com o entalhe assimétrico que impede encaixar ao contrário. A RAM guarda o que foi aberto com clique duplo enquanto está em uso e perde tudo sem energia. Na [[wiki/concepts/hierarquia-de-memoria]] ela fica entre o disco e os caches de CPU. A quantidade de RAM decide quantos programas rodam juntos sem precisar fechar nenhum. ([[wiki/sources/cs50-understanding-technology-hardware]])
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/cs50-understanding-technology-hardware]]: pentes, volatilidade, lugar no funil

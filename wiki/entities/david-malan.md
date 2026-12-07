@@ -3,8 +3,8 @@ type: entity
 title: "David Malan"
 aliases: ["David J. Malan", "Malan"]
 date_created: 2026-08-13
-date_updated: 2026-08-24
-source_count: 2
+date_updated: 2026-12-07
+source_count: 3
 tags: [pessoa, educacao, harvard, cs-fundamentals, scratch]
 skill: cs-fundamentals
 status: stub
@@ -30,3 +30,11 @@ Em [[wiki/sources/cs50-2026-semana-0-representacao-dados-algoritmos-scratch]], M
 
 - [[wiki/sources/por-que-comecar-com-c-em-2026-cs50-david-malan]]
 - [[wiki/sources/cs50-2026-semana-0-representacao-dados-algoritmos-scratch]] — aula de abertura completa (semana 0)
+
+## Na aula de hardware do CS50 Understanding Technology
+
+Em [[wiki/sources/cs50-understanding-technology-hardware]] (2017), Malan explica hardware para leigos com objetos físicos: luminárias para o binário, uma loja de doces para o cache e um funil para a [[wiki/concepts/hierarquia-de-memoria]]. No laboratório final, desmonta computadores com Colton Ogden. ([[wiki/sources/cs50-understanding-technology-hardware]])
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/cs50-understanding-technology-hardware]]: aula de hardware do Understanding Technology

@@ -3,8 +3,8 @@ type: concept
 title: "HD (Disco Rígido / HDD)"
 aliases: ["HD", "HDD", "disco rígido", "hard disk drive", "disco magnético"]
 date_created: 2026-08-13
-date_updated: 2026-10-30
-source_count: 3
+date_updated: 2026-12-07
+source_count: 4
 tags: [storage, hardware, hdd, magnetico, cs-fundamentals]
 skill: tech-mentor-data
 status: stub
@@ -36,3 +36,11 @@ Barato e de alta capacidade, mas **tem partes mecânicas** — vulnerável a cho
 ## Key sources (adição 2026-10-30)
 
 - [[wiki/sources/historia-do-computador-da-antikythera-ao-computador-quantico]] — RAMAC 305 como primeiro HD (5 MB, 50 discos)
+
+## Na aula de hardware do CS50 Understanding Technology
+
+A aula mostra um HD de 3,5" aberto (dois pratos, dados nas duas faces de cada um) e uma animação: um pulso de corrente na cabeça liga um eletroímã que inverte a polaridade das partículas do prato, e o sentido da corrente decide se é 0 ou 1. Para ler, o processo se inverte. A energia só é necessária para ler e escrever, não para manter os dados. Riscos citados: pancada faz a cabeça riscar o prato; 7.200 ou 10.000 rpm é muito mais lento que a RAM. ([[wiki/sources/cs50-understanding-technology-hardware]])
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/cs50-understanding-technology-hardware]]: animação da cabeça magnética, HD aberto

@@ -3,8 +3,8 @@ type: concept
 title: "Unicode"
 aliases: ["unicode", "codepoint", "unicode charset", "universal character set"]
 date_created: 2026-06-10
-date_updated: 2026-12-01
-source_count: 12
+date_updated: 2026-12-07
+source_count: 13
 tags: [unicode, charset, utf-8, strings, cs-fundamentals, internacionalização, surrogate-pair, codepoint-maximo, iso-8859-1]
 skill: cs-fundamentals
 status: stable
@@ -110,3 +110,11 @@ Em [[wiki/sources/javascript-ninja-objeto-string]], `length` "conta a quantidade
 ## No JavaScript Ninja, semana 16, vídeo 05 (Fernando Daciuk)
 
 Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], `toUpperCase`/`toLowerCase` para caixa alta e baixa. `[external]` A conversão depende do idioma: `'ß'.toUpperCase()` dá `'SS'` e `'i'.toLocaleUpperCase('tr')` dá `'İ'` (verificado no Node 22); para texto de usuário, `toLocaleUpperCase` ([[wiki/concepts/metodos-de-string-javascript]]).
+
+## Na aula de hardware do CS50 Understanding Technology
+
+Malan apresenta o Unicode como superconjunto do ASCII que cobre línguas asiáticas e emoji, "padronizando" qual padrão de bits é uma carinha feliz. O "superconjunto" vale para o charset (os 128 primeiros codepoints são o ASCII), não para o encoding. ([[wiki/sources/cs50-understanding-technology-hardware]])
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/cs50-understanding-technology-hardware]]: Unicode como superconjunto do ASCII, para leigos
