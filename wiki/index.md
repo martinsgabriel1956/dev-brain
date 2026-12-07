@@ -26,6 +26,7 @@ date_updated: 2026-12-07
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/cs50-understanding-technology-hardware]] | [[wiki/entities/david-malan\|David Malan]] (CS50 Understanding Technology, 2017, traduzida): binário com lâmpadas, ASCII ("HI" = 72 73), Unicode, [[wiki/concepts/cpu\|CPU]], núcleos e [[wiki/concepts/hyper-threading\|hyper-threading]], RAM, HD, SSD, flash, a [[wiki/concepts/hierarquia-de-memoria\|hierarquia de memória]] como funil (loja de doces), USB, Bluetooth, [[wiki/concepts/sistema-operacional\|SO]] e drivers; laboratório desmontando computadores |
 | [[wiki/sources/curso-java-completo-cap-02-01-algoritmo-automacao-programa-de-computador]] | Cap. 02, aula 01 do [[wiki/entities/curso-java-completo-nelio-alves\|Curso Java COMPLETO]] ([[wiki/entities/nelio-alves\|Nelio Alves]]): algoritmo (lavar roupa), automação, hardware e software, programa = algoritmo executado pelo computador |
 | [[wiki/sources/curso-java-completo-cap-02-02-o-que-e-preciso-para-fazer-um-programa-de-computador]] | Aula 02: as quatro necessidades: linguagem, IDE, compilador, gerador de código ou máquina virtual |
 | [[wiki/sources/curso-java-completo-cap-02-03-linguagem-de-programacao-lexica-sintatica]] | Aula 03: léxica = ortografia, sintática = gramática; média em C, C++, C#, Java; `maim` é identificador válido (precisão) |
@@ -1340,6 +1341,16 @@ date_updated: 2026-12-07
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### CS50 Understanding Technology, Hardware (2026-12-07)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/cpu]] | O cérebro do computador: núcleos, soquete, turbo; GHz conta ciclos, não "coisas por segundo" |
+| [[wiki/concepts/hierarquia-de-memoria]] | Funil disco → RAM → L3 → L2 → L1 → registradores: cada nível menor, mais rápido e mais caro |
+| [[wiki/concepts/hyper-threading]] | SMT: cada núcleo físico aparece como dois lógicos; divide as unidades de execução, não dobra o desempenho |
+| [[wiki/concepts/sistema-operacional]] | Software que faz o hardware conversar com os programas; carregado do disco para a RAM ao ligar |
+| [[wiki/concepts/driver-de-dispositivo]] | Software que ensina o SO a falar com um modelo de hardware; baixado do fabricante |
 
 ### Curso Java COMPLETO, cap. 03 (2026-12-07)
 

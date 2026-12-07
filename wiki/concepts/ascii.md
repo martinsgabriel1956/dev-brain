@@ -3,8 +3,8 @@ type: concept
 title: "ASCII"
 aliases: ["ascii", "american standard code for information interchange", "tabela ascii"]
 date_created: 2026-06-10
-date_updated: 2026-12-01
-source_count: 7
+date_updated: 2026-12-07
+source_count: 8
 tags: [ascii, charset, encoding, strings, cs-fundamentals, representacao, decode, iso-8859-1]
 skill: cs-fundamentals
 status: stable
@@ -85,3 +85,11 @@ Em [[wiki/sources/javascript-ninja-regex-parte-3]], a aula mostra na tabela os c
 - [[wiki/sources/gzip-deflate-huffman-lz77]] — ASCII (largura fixa) como contraste didático para explicar o Huffman coding (largura variável)
 - [[wiki/sources/javascript-ninja-regex-parte-2]]: JavaScript Ninja, semana 17, vídeo 02: [A-z] pega os seis símbolos entre Z e a
 - [[wiki/sources/javascript-ninja-regex-parte-3]]: JavaScript Ninja, semana 17, vídeo 03: os seis entre Z e a, mostrados na tabela
+
+## Na aula de hardware do CS50 Understanding Technology
+
+Com a tabela do asciichart.com, Malan mostra que o mesmo padrão de bits é número ou letra conforme o programa que o lê: para o Word ou o Google Docs, 65 é A; para uma calculadora, é 65. Exemplo final: os bytes 72 e 73 formam "HI". Ele diz que o ASCII usava 7 bits, ou 8 no "ASCII estendido", que na prática não é um padrão único, e sim várias code pages. ([[wiki/sources/cs50-understanding-technology-hardware]])
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/cs50-understanding-technology-hardware]]: contexto decide número × letra; 72 73 = HI

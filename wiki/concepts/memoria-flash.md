@@ -3,8 +3,8 @@ type: concept
 title: "Memória Flash (NAND)"
 aliases: ["memória flash", "flash memory", "NAND", "célula NAND"]
 date_created: 2026-08-13
-date_updated: 2026-10-08
-source_count: 3
+date_updated: 2026-12-07
+source_count: 4
 tags: [storage, hardware, flash, nand, cs-fundamentals]
 skill: tech-mentor-data
 status: stub
@@ -31,3 +31,11 @@ Flash é **não volátil** (retém dado sem energia) mas ordens de magnitude mai
 - [[wiki/sources/tipos-de-armazenamento-de-dados]] — NAND como base comum de SSD, pen drive e cartão
 - [[wiki/sources/evolucao-memorias-ram-ddr1-a-ddr5]] — contraste com RAM volátil (DDR), que é a camada de trabalho acima da flash na hierarquia de memória
 - [[wiki/sources/tipos-de-ssd-sata-ahci-m2-pci-express-nvme-explicados]]: [[wiki/concepts/ahci]] não foi feito para flash; [[wiki/concepts/nvme]] sim
+
+## Na aula de hardware do CS50 Understanding Technology
+
+A aula reforça que a velocidade depende da interface: um SSD externo rápido ligado por um cabo USB antigo fica limitado pelo cabo. Pendrives são mais lentos, menos confiáveis e mais baratos que SSDs, mas usam tecnologia "muito parecida em espírito". No laboratório, Ogden diz que o SSD "armazena os dados em eletricidade". O mais preciso é carga presa na célula, que não precisa de energia para se manter. ([[wiki/sources/cs50-understanding-technology-hardware]])
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/cs50-understanding-technology-hardware]]: pendrive × SSD externo, USB como gargalo

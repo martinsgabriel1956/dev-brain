@@ -3,8 +3,8 @@ type: concept
 title: "Transistor"
 aliases: ["FinFET", "transistor tipo N", "transistor tipo P", "gate/canal/dielétrico"]
 date_created: 2026-08-25
-date_updated: 2026-11-03
-source_count: 4
+date_updated: 2026-12-07
+source_count: 5
 tags: [cs-fundamentals, hardware, transistor, finfet, cmos]
 skill: cs-fundamentals
 status: stub
@@ -66,3 +66,11 @@ A transição de estado de um transistor individual — e a lógica completa de 
 
 - [[wiki/sources/historia-do-computador-da-antikythera-ao-computador-quantico]] — transistor como marco da 2ª geração; CI e microprocessador como 3ª e 4ª
 - [[wiki/sources/por-que-cpus-nao-evoluem-como-antes-power-wall-gpus]] — mais transistor e frequência como receita antiga de desempenho; dificuldade atual
+
+## Na aula de hardware do CS50 Understanding Technology
+
+Para leigos, Malan descreve o transistor como um interruptor de luz minúsculo, com bilhões deles num computador moderno: desligado guarda 0, ligado guarda 1 (a aula inverte e se corrige na mesma frase). É a ponte entre a eletricidade da tomada ou da bateria e os bits. ([[wiki/sources/cs50-understanding-technology-hardware]])
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/cs50-understanding-technology-hardware]]: transistor como interruptor, bilhões por computador

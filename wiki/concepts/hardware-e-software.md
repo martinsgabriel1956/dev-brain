@@ -4,7 +4,7 @@ title: "Hardware e software"
 aliases: ["hardware", "software", "parte física e parte lógica"]
 date_created: 2026-12-07
 date_updated: 2026-12-07
-source_count: 2
+source_count: 3
 tags: [hardware, software, fundamentos, computador]
 skill: cs-fundamentals
 status: stub
@@ -34,3 +34,11 @@ O software não fala direto com o hardware: o executável roda sobre o sistema o
 
 - [[wiki/sources/curso-java-completo-cap-02-01-algoritmo-automacao-programa-de-computador]]
 - [[wiki/sources/curso-java-completo-cap-02-slides-conceitos-de-programacao]]
+
+## Na aula de hardware do CS50 Understanding Technology
+
+Malan fecha a parte teórica dizendo que é a interseção de hardware e software que torna os computadores tão poderosos. O exemplo é o [[wiki/concepts/driver-de-dispositivo]]: o [[wiki/concepts/sistema-operacional]] aprende a falar com hardware novo trocando só um pedaço de software. ([[wiki/sources/cs50-understanding-technology-hardware]])
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/cs50-understanding-technology-hardware]]: drivers como ponto de encontro

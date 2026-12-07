@@ -3,8 +3,8 @@ type: concept
 title: "Arquitetura e Organização de Computadores"
 aliases: ["computer architecture", "arquitetura de von neumann", "organização de computadores", "pipeline de execução", "registradores"]
 date_created: 2026-08-27
-date_updated: 2026-12-02
-source_count: 5
+date_updated: 2026-12-07
+source_count: 6
 tags: [cs-fundamentals, lang-systems, arquitetura, hardware, baixo-nivel]
 skill: cs-fundamentals
 status: stub
@@ -52,3 +52,11 @@ A Máquina Analítica de [[wiki/entities/charles-babbage]] (1837) já separava p
 - [[wiki/sources/historia-do-computador-da-antikythera-ao-computador-quantico]] — Máquina Analítica como precursora; lacuna sobre von Neumann
 - [[wiki/sources/por-que-cpus-nao-evoluem-como-antes-power-wall-gpus]] — power wall, microarquitetura, multicore e GPU
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-5-breve-historia-da-computacao]]: von Neumann: programa e dados na mesma memória, com uma unidade central de processamento
+
+## Na aula de hardware do CS50 Understanding Technology
+
+Malan apresenta registradores para leigos: a menor memória (1, 4 ou 8 bytes), onde a CPU guarda os operandos, faz a conta e grava o resultado antes de devolvê-lo pela [[wiki/concepts/hierarquia-de-memoria]]. Também mostra a placa-mãe como hub, com soquete de [[wiki/concepts/cpu]], slots de RAM, PCI e SATA. ([[wiki/sources/cs50-understanding-technology-hardware]])
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/cs50-understanding-technology-hardware]]: registradores e placa-mãe para leigos

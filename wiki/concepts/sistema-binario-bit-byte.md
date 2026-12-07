@@ -3,8 +3,8 @@ type: concept
 title: "Sistema Binário, Bit e Byte"
 aliases: ["bit", "byte", "sistema binário", "binary digit", "representação binária"]
 date_created: 2026-08-07
-date_updated: 2026-11-14
-source_count: 6
+date_updated: 2026-12-07
+source_count: 7
 tags: [cs-fundamentals, sistema-binario, bit, byte, numero-binario, representacao, rgb, unicode]
 skill: cs-fundamentals
 status: draft
@@ -84,3 +84,11 @@ O padrão se repete: representar qualquer tipo de mídia é uma questão de conv
 
 - [[wiki/sources/historia-do-computador-da-antikythera-ao-computador-quantico]] — Leibniz e o binário; Z1 de Zuse
 - [[wiki/sources/representacao-da-cor-em-codigos-hsb-hexadecimal-rgb]] — hexadecimal como base 16 e conversão de um canal de cor (com o erro F = 16 apontado)
+
+## Na aula de hardware do CS50 Understanding Technology
+
+Malan conta de 0 a 7 com três luminárias de pesos 4, 2 e 1 e explica a base 2 pela física: representar dois estados é mais fácil do que dez, e cada bit é um [[wiki/concepts/transistor]] ligado ou desligado. Mostra também o byte como dois grupos de 8 bits: `01001000 01001001` = 72 e 73 = "HI" em [[wiki/concepts/ascii]]. ([[wiki/sources/cs50-understanding-technology-hardware]])
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/cs50-understanding-technology-hardware]]: lâmpadas de 0 a 7, byte, "HI"

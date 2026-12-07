@@ -3,8 +3,8 @@ type: concept
 title: "Multicore"
 aliases: ["processador multicore", "multi-core", "múltiplos núcleos", "dual-core"]
 date_created: 2026-11-03
-date_updated: 2026-11-03
-source_count: 1
+date_updated: 2026-12-07
+source_count: 2
 tags: [cs-fundamentals, hardware, cpu, paralelismo, performance]
 skill: cs-fundamentals
 status: stub
@@ -34,3 +34,11 @@ Tabela conforme `parallel-distributed-computing.md`. [skill: cs-fundamentals]
 ## Key sources
 
 - [[wiki/sources/por-que-cpus-nao-evoluem-como-antes-power-wall-gpus]]
+
+## Na aula de hardware do CS50 Understanding Technology
+
+A aula mostra núcleos lidos na prática: no Gerenciador de Tarefas do Windows, 1 soquete, 2 núcleos e 4 processadores lógicos (com [[wiki/concepts/hyper-threading]]); no System Profiler de um MacBook Pro, 2 núcleos. Malan liga múltiplos núcleos a rodar programas em paralelo (imprimir, tocar vídeo, corrigir ortografia) e ao preço do computador. Ver [[wiki/concepts/cpu]]. ([[wiki/sources/cs50-understanding-technology-hardware]])
+
+## Key sources (adição 2026-12-07)
+
+- [[wiki/sources/cs50-understanding-technology-hardware]]: núcleos no Gerenciador de Tarefas, físicos × lógicos
