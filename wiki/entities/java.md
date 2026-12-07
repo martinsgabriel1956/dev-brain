@@ -4,8 +4,8 @@ title: "Java"
 aliases: ["linguagem Java", "Java SE", "JDK"]
 date_created: 2026-12-07
 date_updated: 2026-12-07
-source_count: 5
-tags: [java, linguagem, jvm, bytecode, lang-managed]
+source_count: 14
+tags: [java, linguagem, jvm, bytecode, lang-managed, lts, jdk, java-25]
 skill: cs-fundamentals
 status: stub
 ---
@@ -42,6 +42,16 @@ Fonte: [[wiki/sources/curso-java-completo-cap-02-slides-conceitos-de-programacao
 - Ferramenta do curso: [[wiki/entities/eclipse-ide]].
 - [[wiki/concepts/javadoc-api-reference]] e [[wiki/concepts/javaspaces]] tratam de partes do ecossistema.
 
+## Linguagem e plataforma (cap. 03)
+
+- **Linguagem e plataforma:** regras sintáticas + API + ambientes de execução ([[wiki/concepts/jdk-jre-jvm]]).
+- **História:** criado pela [[wiki/entities/sun-microsystems]] em meados dos anos 90 para resolver memória manual, portabilidade falha e dispositivos diversos; da [[wiki/entities/oracle]] desde 2010 ([[wiki/sources/curso-java-completo-cap-03-03-historico-e-edicoes-de-java]]).
+- **Edições:** SE, ME, EE (hoje Jakarta EE) ([[wiki/concepts/edicoes-do-java]]).
+- **Versões:** uma a cada seis meses, LTS a cada dois anos (8, 11, 17, 21, 25) ([[wiki/concepts/lts-long-term-support]]; mapa por versão em [[wiki/sources/curso-java-completo-cap-03-material-04-versoes-do-java]]).
+- **Execução:** bytecode "platform agnostic" e [[wiki/concepts/compilacao-jit]] na JVM.
+- **Estrutura:** classe → [[wiki/concepts/pacote-java]] → [[wiki/concepts/modulo-java-jpms]] → aplicação.
+- **Ponto de entrada:** `public static void main(String[] args)` ou, desde o Java 25, `void main()` com `IO.println` ([[wiki/concepts/metodo-main-java]]).
+
 ## Key sources
 
 - [[wiki/sources/curso-java-completo-cap-02-02-o-que-e-preciso-para-fazer-um-programa-de-computador]]: a linguagem do curso; precisa de máquina virtual
@@ -49,3 +59,12 @@ Fonte: [[wiki/sources/curso-java-completo-cap-02-slides-conceitos-de-programacao
 - [[wiki/sources/curso-java-completo-cap-02-04-ide-ambiente-integrado-de-desenvolvimento]]: Eclipse e NetBeans
 - [[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]]: `.java` → `.class` → JVM
 - [[wiki/sources/curso-java-completo-cap-02-slides-conceitos-de-programacao]]
+- [[wiki/sources/curso-java-completo-cap-03-01-visao-geral-do-capitulo]]
+- [[wiki/sources/curso-java-completo-cap-03-02-entendendo-as-versoes-do-java]]: LTS × intermediárias
+- [[wiki/sources/curso-java-completo-cap-03-material-04-versoes-do-java]]: recursos por versão
+- [[wiki/sources/curso-java-completo-cap-03-03-historico-e-edicoes-de-java]]: histórico e edições
+- [[wiki/sources/curso-java-completo-cap-03-04-jdk-jvm-maquina-virtual-do-java]]: JVM e JIT
+- [[wiki/sources/curso-java-completo-cap-03-05-estrutura-de-uma-aplicacao-java]]: classe, pacote, módulo
+- [[wiki/sources/curso-java-completo-cap-03-06-primeiro-programa-java-no-eclipse]]: Olá mundo clássico
+- [[wiki/sources/curso-java-completo-cap-03-07-sintaxe-simplificada-do-java-25]]: `void main()`
+- [[wiki/sources/curso-java-completo-cap-03-slides-introducao-linguagem-java]]

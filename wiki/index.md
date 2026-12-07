@@ -32,6 +32,15 @@ date_updated: 2026-12-07
 | [[wiki/sources/curso-java-completo-cap-02-04-ide-ambiente-integrado-de-desenvolvimento]] | Aula 04: IDE e suas funções; Code::Blocks, Eclipse, NetBeans, Visual Studio |
 | [[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]] | Aula 05: compilação, interpretação e abordagem híbrida (bytecode + VM); "gerador de código" é o linker; JIT na JVM |
 | [[wiki/sources/curso-java-completo-cap-02-slides-conceitos-de-programacao]] | Slides do cap. 02: código completo da média em quatro linguagens, três diagramas, quadro de vantagens, pilha em camadas |
+| [[wiki/sources/curso-java-completo-cap-03-01-visao-geral-do-capitulo]] | Cap. 03, aula 01 do [[wiki/entities/curso-java-completo-nelio-alves\|Curso Java COMPLETO]]: o que o capítulo de introdução à linguagem Java cobre |
+| [[wiki/sources/curso-java-completo-cap-03-02-entendendo-as-versoes-do-java]] | Aula 02: LTS × versões intermediárias; use sempre LTS; "três em três anos" está desatualizado (dois desde 2021) |
+| [[wiki/sources/curso-java-completo-cap-03-material-04-versoes-do-java]] | Material de apoio: recursos de cada versão do Java 8 ao 25, conferidos contra as JEPs (19, 23 e 24 imprecisos) |
+| [[wiki/sources/curso-java-completo-cap-03-03-historico-e-edicoes-de-java]] | Aula 03: linguagem e plataforma, problemas que o Java resolveu, Sun → Oracle, edições ME/SE/EE (hoje Jakarta EE) |
+| [[wiki/sources/curso-java-completo-cap-03-04-jdk-jvm-maquina-virtual-do-java]] | Aula 04: compilado × interpretado × híbrido por SO; JVM por SO; JIT convive com interpretação (precisão) |
+| [[wiki/sources/curso-java-completo-cap-03-05-estrutura-de-uma-aplicacao-java]] | Aula 05: classe → pacote → módulo (Java 9+) → aplicação; lógico × físico |
+| [[wiki/sources/curso-java-completo-cap-03-06-primeiro-programa-java-no-eclipse]] | Aula 06: primeiro projeto no Eclipse, módulo desmarcado, `public static void main` e `System.out.println` |
+| [[wiki/sources/curso-java-completo-cap-03-07-sintaxe-simplificada-do-java-25]] | Aula 07: `void main()` e `IO.println` do Java 25 (JEP 512) |
+| [[wiki/sources/curso-java-completo-cap-03-slides-introducao-linguagem-java]] | Slides do cap. 03 ("Curso Java e OO", DevSuperior): modelo de execução com JIT; bug `nextInt` em `double` |
 | [[wiki/sources/react-the-complete-guide-modulo-06-01-introducao]] | Módulo 06 (debugging), aula 01 de [[wiki/entities/react-the-complete-guide\|React: The Complete Guide]] ([[wiki/entities/maximilian-schwarzmuller\|Max]], traduzida): erros são inevitáveis, e o erro lógico é pior que a mensagem de erro |
 | [[wiki/sources/react-the-complete-guide-modulo-06-02-entendendo-mensagens-de-erro]] | Aula 02: `event.input.value` → *cannot read property value of undefined*; ler do topo, ir à linha; o overlay é do CRA |
 | [[wiki/sources/react-the-complete-guide-modulo-06-03-encontrando-erros-logicos]] | Aula 03: `p.userId` nunca casa e o binding quebra em silêncio; aba Sources, source maps, breakpoint e step into |
@@ -1331,6 +1340,18 @@ date_updated: 2026-12-07
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Curso Java COMPLETO, cap. 03 (2026-12-07)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/lts-long-term-support]] | LTS × versões semestrais do Java; LTS a cada dois anos desde 2021 (8, 11, 17, 21, 25) |
+| [[wiki/concepts/compilacao-jit]] | Compilar durante a execução: HotSpot interpreta, perfila, C1/C2, desotimiza; aquecimento |
+| [[wiki/concepts/jdk-jre-jvm]] | JVM ⊂ JRE ⊂ JDK; quem roda × quem desenvolve; sem JRE avulso desde o Java 11 |
+| [[wiki/concepts/edicoes-do-java]] | Java SE, ME e EE; Java EE virou Jakarta EE (`javax` → `jakarta`) |
+| [[wiki/concepts/pacote-java]] | Agrupamento lógico de classes, namespace e visibilidade package-private; por camada × por funcionalidade |
+| [[wiki/concepts/modulo-java-jpms]] | Módulos do Java 9: `module-info.java`, `requires`/`exports`, encapsulamento forte, `jlink` |
+| [[wiki/concepts/metodo-main-java]] | `public static void main(String[] args)` explicado e o `void main()` + `IO.println` do Java 25 |
 
 ### Curso Java COMPLETO, cap. 02 (2026-12-07)
 
@@ -4988,6 +5009,13 @@ date_updated: 2026-12-07
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### Curso Java COMPLETO, cap. 03 (2026-12-07)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/sun-microsystems]] | Criadora do Java (1995/1996), comprada pela Oracle em 2010 |
+| [[wiki/entities/devsuperior]] | Escola de Nelio Alves; material do curso em `github.com/devsuperior/curso-java` |
 
 ### Curso Java COMPLETO, cap. 02 (2026-12-07)
 

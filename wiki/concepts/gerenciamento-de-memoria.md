@@ -3,9 +3,9 @@ type: concept
 title: "Gerenciamento de Memória (Linguagens de Programação)"
 aliases: ["memory management", "garbage collector", "GC", "ownership", "manual memory management"]
 date_created: 2026-07-09
-date_updated: 2026-12-03
-source_count: 10
-tags: [cs-fundamentals, lang-systems, linguagens-de-programacao, memoria, garbage-collector, rust, runtime, raii, cpp, baixo-nivel]
+date_updated: 2026-12-07
+source_count: 11
+tags: [cs-fundamentals, lang-systems, linguagens-de-programacao, memoria, garbage-collector, rust, runtime, raii, cpp, baixo-nivel, java]
 skill: cs-fundamentals
 status: draft
 ---
@@ -61,6 +61,10 @@ Em [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]], "ele n
 
 A 20.1 de [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] põe a alocação dinâmica (`malloc`, `new`) na lista de [[wiki/concepts/operacoes-caras]]: alocação, liberação e coleta de lixo têm sobrecarga significativa. O exemplo: em C ou C++, guardar as structs dentro do array exige uma alocação grande, enquanto um array de ponteiros exige uma por struct. A classe `Buffer` do [[wiki/entities/ramcloud]] existe para cortar cópias e alocações dinâmicas, com uma pequena alocação embutida para *chunks* internos.
 
+## Como motivação histórica do Java (Nelio Alves, cap. 03)
+
+No fim dos anos 80 e início dos 90, ponteiros e controle manual de memória em C e C++ tornavam os programas "mais suscetíveis a terem erros"; o [[wiki/entities/java]] nasceu, entre outros motivos, para eliminar essa dificuldade, com coletor de lixo e sem aritmética de ponteiros ([[wiki/sources/curso-java-completo-cap-03-03-historico-e-edicoes-de-java]]).
+
 ## Key sources
 
 - [[wiki/sources/como-criar-uma-linguagem-de-programacao]]
@@ -73,3 +77,4 @@ A 20.1 de [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-
 - [[wiki/sources/javascript-ninja-escopo-de-variaveis-e-funcoes]]: JavaScript Ninja, semana 4, vídeo 03: GC como vantagem do escopo local
 - [[wiki/sources/javascript-ninja-use-strict-delete-objetos-e-funcoes]]: JavaScript Ninja, semana 16, vídeo 03: delete não libera objetos
 - [[wiki/sources/filosofia-do-design-de-software-cap-20-projetando-para-desempenho]] — 20.1: alocação dinâmica na lista de operações caras; array de structs × de ponteiros
+- [[wiki/sources/curso-java-completo-cap-03-03-historico-e-edicoes-de-java]]: memória manual como um dos problemas que o Java resolveu
