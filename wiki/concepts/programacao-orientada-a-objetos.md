@@ -3,9 +3,9 @@ type: concept
 title: "Programação Orientada a Objetos"
 aliases: ["POO", "OOP", "object-oriented programming", "orientação a objetos"]
 date_created: 2026-11-03
-date_updated: 2026-12-03
-source_count: 14
-tags: [poo, oop, paradigma, historia-do-software, encapsulamento, polimorfismo, heranca]
+date_updated: 2026-12-07
+source_count: 16
+tags: [poo, oop, paradigma, historia-do-software, encapsulamento, polimorfismo, heranca, java]
 skill: tech-mentor-backend
 status: draft
 ---
@@ -81,6 +81,10 @@ Em *Clean Architecture* (cap. 5), recontado em [[wiki/sources/arquitetura-limpa-
 
 A 19.1 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] reconhece classes, herança e membros privados como ideias importantes, que ajudam se usadas com cuidado: `private` impede dependências externas, herança de interface reaproveita conhecimento. Mas herança de implementação acopla a hierarquia ([[wiki/concepts/heranca-vs-composicao]]), e classes rasas, de interface complexa ou com estado acessível de fora continuam complexas com ou sem POO.
 
+## Em Java (Nelio Alves, cap. 03)
+
+Java foi revolução no mercado corporativo por ser "totalmente orientada a objetos"; a classe é "a unidade lógica básica de um programa orientado a objetos", e todo código fica dentro de classes ([[wiki/sources/curso-java-completo-cap-03-03-historico-e-edicoes-de-java]], [[wiki/sources/curso-java-completo-cap-03-05-estrutura-de-uma-aplicacao-java]]). Precisões: Java tem tipos primitivos e métodos `static`, por isso não é OO "pura" como Smalltalk; e desde o Java 25 um arquivo compacto dispensa a declaração de classe ([[wiki/concepts/metodo-main-java]]) `[external]`.
+
 ## Key sources
 
 - [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]] — história do paradigma e tese de que ele mudou de lugar na arquitetura
@@ -97,3 +101,5 @@ A 19.1 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-so
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]: disciplina sobre o desvio de controle indireto
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: três definições testadas e descartadas; o que sobra é polimorfismo seguro e inversão de dependência
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.1: POO ajuda mas não garante bom design; herança de implementação com cautela
+- [[wiki/sources/curso-java-completo-cap-03-03-historico-e-edicoes-de-java]]: Java "totalmente orientada a objetos" (precisão)
+- [[wiki/sources/curso-java-completo-cap-03-05-estrutura-de-uma-aplicacao-java]]: classe como unidade lógica básica

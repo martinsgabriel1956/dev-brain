@@ -4,8 +4,8 @@ title: "Modelos de execução: compilação, interpretação e abordagem híbrid
 aliases: ["compilado vs interpretado", "linguagem compilada", "linguagem interpretada", "abordagem híbrida", "interpretador", "AOT vs interpretado vs JIT"]
 date_created: 2026-12-07
 date_updated: 2026-12-07
-source_count: 3
-tags: [compilador, interpretador, bytecode, maquina-virtual, jit, portabilidade, fundamentos]
+source_count: 5
+tags: [compilador, interpretador, bytecode, maquina-virtual, jit, portabilidade, fundamentos, lang-managed]
 skill: cs-fundamentals
 status: draft
 ---
@@ -45,8 +45,17 @@ A "abordagem híbrida" do curso é o JIT sobre bytecode. E "interpretado" descre
 - [[wiki/concepts/transpilador]]: fonte para fonte, outro caminho.
 - [[wiki/concepts/clr-e-garbage-collector]]: a VM do .NET.
 
+## No cap. 03 do curso
+
+O mesmo quadro, agora com diagramas por SO e código em C++, PHP e Java ([[wiki/sources/curso-java-completo-cap-03-slides-introducao-linguagem-java]]). A aula acrescenta dois argumentos ([[wiki/sources/curso-java-completo-cap-03-04-jdk-jvm-maquina-virtual-do-java]]):
+
+- Compiladas são "muito menos suscetíveis a bugs" porque o compilador verifica tipos; interpretadas teriam "tipagem mais fraca". **Tensão:** tipagem estática × dinâmica é eixo da linguagem, não do modelo de execução (TypeScript é estático e transpilado; Python é dinâmico e forte).
+- A híbrida tem "vantagens dos dois mundos"; o passo da VM é a [[wiki/concepts/compilacao-jit]], que na verdade convive com interpretação.
+
 ## Key sources
 
 - [[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]]: os três modelos, vantagens, camadas
 - [[wiki/sources/curso-java-completo-cap-02-slides-conceitos-de-programacao]]: diagramas e quadro de setas
 - [[wiki/sources/curso-java-completo-cap-02-02-o-que-e-preciso-para-fazer-um-programa-de-computador]]: gerador de código ou máquina virtual, "dependendo do caso"
+- [[wiki/sources/curso-java-completo-cap-03-04-jdk-jvm-maquina-virtual-do-java]]: diagramas por SO, tipagem × modelo (tensão)
+- [[wiki/sources/curso-java-completo-cap-03-slides-introducao-linguagem-java]]: código C++/PHP/Java e o modelo de execução com JIT

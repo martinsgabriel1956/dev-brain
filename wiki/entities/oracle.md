@@ -3,9 +3,9 @@ type: entity
 title: "Oracle"
 aliases: ["Oracle Corporation"]
 date_created: 2026-08-06
-date_updated: 2026-08-06
-source_count: 1
-tags: [oracle, layoff, dba, agentes-ia, market-cap, larry-ellison]
+date_updated: 2026-12-07
+source_count: 3
+tags: [oracle, layoff, dba, agentes-ia, market-cap, larry-ellison, java]
 skill: tech-mentor-ai
 status: stub
 ---
@@ -18,6 +18,12 @@ Demitiu entre 20.000 e 30.000 trabalhadores num único evento, via e-mail autom�
 
 Notável por ser a empresa que historicamente cunhou o próprio conceito de DBA — o que reforça a leitura de que a automação dessa função, se real, é significativa como sinal de mercado mesmo sem confirmação oficial.
 
+## Dona do Java
+
+Comprou a [[wiki/entities/sun-microsystems]] em 2010 e, com ela, o [[wiki/entities/java]] ([[wiki/sources/curso-java-completo-cap-03-03-historico-e-edicoes-de-java]]). Mantém o Oracle JDK, a documentação oficial do Java SE e define a cadência de [[wiki/concepts/lts-long-term-support|LTS]] a cada dois anos desde 2021. Em 2017 entregou o Java EE à Eclipse Foundation, que o rebatizou de Jakarta EE ([[wiki/concepts/edicoes-do-java]]) `[external]`.
+
 ## Key Sources
 
 - [[wiki/sources/oracle-demite-milhares-anatomia-agente-dba-autonomo]]
+- [[wiki/sources/curso-java-completo-cap-03-03-historico-e-edicoes-de-java]]: compra do Java em 2010; página de especificações
+- [[wiki/sources/curso-java-completo-cap-03-slides-introducao-linguagem-java]]: links da Oracle para edições e documentação

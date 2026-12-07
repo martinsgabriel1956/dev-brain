@@ -4,8 +4,8 @@ title: "Máquina virtual (de processo)"
 aliases: ["máquina virtual", "VM", "JVM", "Java Virtual Machine", "process virtual machine", "runtime"]
 date_created: 2026-12-07
 date_updated: 2026-12-07
-source_count: 3
-tags: [maquina-virtual, jvm, clr, bytecode, java, portabilidade, fundamentos]
+source_count: 6
+tags: [maquina-virtual, jvm, clr, bytecode, java, portabilidade, fundamentos, lang-managed]
 skill: cs-fundamentals
 status: stub
 ---
@@ -33,8 +33,15 @@ Não confundir com a VM de sistema (VirtualBox, KVM, instâncias de nuvem), que 
 - [[wiki/entities/java]]: a linguagem do curso, que depende da JVM.
 - [[wiki/concepts/portabilidade-de-codigo-entre-arquiteturas]]: o problema que a VM resolve de outro jeito que C.
 
+## No cap. 03 do curso
+
+A JVM é "necessária para executar sistemas em Java" e precisa estar no computador do cliente; o diagrama mostra uma JVM por SO sobre o mesmo bytecode ([[wiki/sources/curso-java-completo-cap-03-04-jdk-jvm-maquina-virtual-do-java]]). A divisão JVM × JRE × JDK ficou em [[wiki/concepts/jdk-jre-jvm]]; o funcionamento do JIT (interpretação, C1, C2, aquecimento), em [[wiki/concepts/compilacao-jit]].
+
 ## Key sources
 
 - [[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]]: JVM, .NET, camadas, entrega
 - [[wiki/sources/curso-java-completo-cap-02-02-o-que-e-preciso-para-fazer-um-programa-de-computador]]: quarta necessidade, "no caso do Java"
 - [[wiki/sources/curso-java-completo-cap-02-slides-conceitos-de-programacao]]
+- [[wiki/sources/curso-java-completo-cap-03-04-jdk-jvm-maquina-virtual-do-java]]: JVM por SO, JIT
+- [[wiki/sources/curso-java-completo-cap-03-03-historico-e-edicoes-de-java]]: ambiente de execução × kit de desenvolvimento
+- [[wiki/sources/curso-java-completo-cap-03-slides-introducao-linguagem-java]]
