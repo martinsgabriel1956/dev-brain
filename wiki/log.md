@@ -18868,3 +18868,19 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 - **Também:** index.md e log.md.
 
 **Notas:** (1) **Contradição:** [[wiki/entities/augusto-galego]] diz que conteúdo é opcional ("redondamente mentira" que é preciso); aqui é "o primeiro passo" e "o maior diferencial". Registrada em [[wiki/concepts/criacao-de-conteudo-tecnico]]. (2) **Pirâmide da aprendizagem** citada como "cientificamente comprovada": não tem base; a técnica de aprender ensinando não depende dela. (3) **S3:** o post citado diz 99.999% de durabilidade; são 11 noves. (4) **Engajamento × visual:** três posts comparados sem controle; causalidade não demonstrada. (5) **Contra a skill:** a referência pede 1 post/mês e desconfia de post sobre o que só se usou em POC; o vídeo pede 2-3 por semana sobre o que se acabou de estudar. (6) **Conflito de interesse:** o plano vem junto da venda do Mapa do Arquiteto.
+
+## [2026-12-09] ingest | Desconstruindo o monolito: o monolito modular da Shopify (Kirsten Westeinde)
+
+**Fonte:** post do blog de engenharia da Shopify ([Kirsten Westeinde](https://shopify.engineering/deconstructing-monolith-designing-software-maximizes-developer-productivity), 21 fev. 2019), lido inteiro pelo navegador embutido. Virou `raw/desconstruindo-o-monolito-shopify.md` como **fichamento em português** que segue as seções do original, não tradução integral: o texto é protegido por direitos autorais e não foi reproduzido. Para o texto exato, a página de source aponta a URL.
+
+**Skill:** tech-mentor-backend (referências `architecture-foundations.md`: regra de ouro de módulo só pela interface pública, Dependency Cruiser, tabela monolito modular × microsserviços; `architecture-evolutionary.md`: fitness functions). Domínio secundário: system design (escala evolutiva), nas tags.
+
+**Criados:** [[wiki/sources/desconstruindo-o-monolito-shopify]]; 1 concept: [[wiki/concepts/design-stamina-hypothesis]]; 3 entities: [[wiki/entities/wedge-shopify]], [[wiki/entities/kirsten-westeinde]], [[wiki/entities/simon-brown]].
+
+**Tocadas (14 existentes):**
+- **Concepts:** monolito-modular, monolito, microsservicos, monolith-first, fitness-functions, onboarding-de-codebase, acoplamento, bounded-context, carga-cognitiva, soa-service-oriented-architecture.
+- **Entities:** shopify, martin-fowler, ruby-on-rails.
+- **Sources:** introducao-arquitetura-de-software-conceitos-decisoes-kiper-academy (contradição registrada).
+- **Também:** index.md e log.md.
+
+**Notas:** (1) **Contradição:** a Kiper Academy diz que a Shopify migrou de monolito para microsserviços; a fonte primária diz que recusou microsserviços e foi para monolito modular. Marcado em microsservicos, shopify e na source da Kiper. (2) **Contra a skill:** a tabela da referência põe monolito modular para times de 1 a 5 pessoas; aqui são mais de mil devs. Heurística, não regra. (3) **Sem métricas:** nenhum número de antes e depois (CI, onboarding); o único ganho concreto é a troca do motor de impostos. (4) **Datado (2019):** a imposição de fronteiras era plano; `[external, não verificado]` em 2020 a Shopify publicou "Under Deconstruction" e abriu o Packwerk, candidatos a próxima ingestão. (5) **Lacuna fechada:** a wiki não tinha a Design Stamina Hypothesis nem um caso real de fitness function de acoplamento medida em runtime.

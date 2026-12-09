@@ -3,8 +3,8 @@ type: concept
 title: "Onboarding de Codebase"
 aliases: ["aprender nova codebase", "entrar em projeto existente", "ramp-up técnico"]
 date_created: 2026-06-20
-date_updated: 2026-12-03
-source_count: 2
+date_updated: 2026-12-09
+source_count: 3
 tags: [onboarding, aprendizado, codebase, carreira]
 skill: tech-mentor-leadership
 status: stable
@@ -43,3 +43,4 @@ A 17.2 de [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] v
 
 - [[wiki/sources/como-aprender-novas-codebases]]
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — 17.2: novatos e convenções; "Em Roma, faça como os romanos"
+- [[wiki/sources/desconstruindo-o-monolito-shopify]] — monolito acoplado obrigava o novato do time de frete a entender pedidos e pagamentos antes da primeira feature; fronteiras por domínio reduzem o contexto necessário

@@ -3,8 +3,8 @@ type: entity
 title: "Shopify"
 aliases: ["shopify inc"]
 date_created: 2026-07-07
-date_updated: 2026-10-06
-source_count: 3
+date_updated: 2026-12-09
+source_count: 4
 tags: [e-commerce, mysql, redis, skip-locked, escala, grande-rollback, claude-code, agents-md, agentes-ia]
 skill: tech-mentor-backend
 status: stub
@@ -32,6 +32,12 @@ Tobi Lütke declarou publicamente estar considerando banir o [[wiki/entities/cla
 - [[wiki/entities/37signals]] — referenciada como precedente/inspiração no artigo técnico da Shopify
 - [[wiki/concepts/agents-md-vs-claude-md]] — controvérsia pública sobre configuração de agentes
 
+## Monolito modular (2017-2019)
+
+Segundo [[wiki/sources/desconstruindo-o-monolito-shopify]] ([[wiki/entities/kirsten-westeinde]], 2019), o codebase central é um dos maiores em Rails do mundo (mais de dez anos, mais de mil devs). Em 2016 o monolito ficou frágil e difícil de aprender; a empresa recusou microsserviços e lançou o projeto Componentization: reorganização por domínio num PR big bang (~6.000 classes rotuladas numa planilha), API pública e posse de dados por componente, e o [[wiki/entities/wedge-shopify|Wedge]] para medir violações. Resultado citado: troca do motor de impostos legado.
+
+**Correção:** a nota da Kiper Academy abaixo ("migrou de monolito para microsserviços") contradiz a fonte primária, que descreve monolito → monolito modular.
+
 ## Key Sources
 
 - [[wiki/sources/shopify-redis-para-mysql-skip-locked-black-friday]]
@@ -40,3 +46,4 @@ Tobi Lütke declarou publicamente estar considerando banir o [[wiki/entities/cla
 ## Key sources (adição 2026-10-06)
 
 - [[wiki/sources/introducao-arquitetura-de-software-conceitos-decisoes-kiper-academy]] — citada como caso de transição de monolito para microsserviços (relato do áudio, não verificado).
+- [[wiki/sources/desconstruindo-o-monolito-shopify]] — monolito modular, Componentization, Wedge; fonte primária

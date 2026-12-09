@@ -3,8 +3,8 @@ type: concept
 title: "Acoplamento"
 aliases: ["coupling", "baixo acoplamento", "alto acoplamento"]
 date_created: 2026-04-25
-date_updated: 2026-12-01
-source_count: 23
+date_updated: 2026-12-09
+source_count: 24
 tags: [acoplamento, software-design, clean-code, arquitetura, under-engineering]
 skill: tech-mentor-backend
 status: stable
@@ -161,3 +161,4 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sist
 - [[wiki/sources/filosofia-do-design-de-software-cap-05-ocultacao-de-informacao-e-vazamento]] — vazamento pela porta dos fundos como acoplamento sem dependência explícita
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] — API especializada amarra UI e classe de texto; *callbacks* do desfazer
 - [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]] — repasse e variável de passagem como dependência sem ganho
+- [[wiki/sources/desconstruindo-o-monolito-shopify]] — caso Shopify: impostos afetando frete, testes em cascata; associação entre componentes como violação

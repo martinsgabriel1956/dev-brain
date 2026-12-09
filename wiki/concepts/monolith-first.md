@@ -3,8 +3,8 @@ type: concept
 title: "Monolith First"
 aliases: ["monolito primeiro", "monolith first", "martinfowler.com/bliki/monolithfirst"]
 date_created: 2026-08-18
-date_updated: 2026-10-07
-source_count: 7
+date_updated: 2026-12-09
+source_count: 8
 tags: [monolito, monolito-modular, microsservicos, martin-fowler, arquitetura, ddd, yagni, bounded-context]
 skill: tech-mentor-backend
 status: stable
@@ -49,6 +49,10 @@ Distinto mas complementar a [[wiki/sources/arquitetura-de-sacrificio]] (outro ar
 
 [[wiki/sources/o-que-estudar-vale-a-pena-aprender-programar-com-ia]] registra um motivador de popularidade do monolito **ausente de todas as fontes anteriores desta página**: agentes de IA de codificação têm mais contexto de todo o sistema quando o código fica num único repositório, o que facilita o trabalho do agente — segundo a fonte, essa é uma razão real pela qual "as pessoas estão preferindo deixar tudo no monolito" no mercado atual. A fonte é explícita em não tratar isso como justificativa suficiente por si só ("isso tem trade-offs, não é só jogar tudo no monolito e tá tudo certo — existe arquitetura de microsserviço por um motivo"), o que mantém coerência com o argumento estrutural já documentado nesta página (conhecimento de domínio, não conveniência de ferramenta, é o critério central do princípio de Fowler). Nenhum dado ou fonte técnica é citado para sustentar o vínculo causal "IA → preferência por monolito" — é observação de mercado da autora, candidata a verificação futura se surgir uma fonte dedicada ao tema.
 
+## Aplicado na prática: Shopify
+
+[[wiki/sources/desconstruindo-o-monolito-shopify]] cita este princípio e a [[wiki/concepts/design-stamina-hypothesis]] na conclusão: refatorar e rearquitetar o mais tarde possível, porque o conhecimento do domínio cresce; monolito, monolito modular e SOA como escala evolutiva separada por "períodos de dor". É um caso do caminho 1 de Fowler (monolito modular), mas chegando nele depois do monolito puro, não desde o início.
+
 ## Key Sources
 
 - [[wiki/sources/o-que-estudar-vale-a-pena-aprender-programar-com-ia]] — motivador novo (não presente nas fontes anteriores): monolito preferido atualmente em parte por dar mais contexto de repositório único a agentes de IA
@@ -59,3 +63,4 @@ Distinto mas complementar a [[wiki/sources/arquitetura-de-sacrificio]] (outro ar
 - [[wiki/sources/arquitetura-distribuida-introducao-historico-desafios-bernardo-lobato]] — mesma ideia por outro ângulo: [[wiki/concepts/desenhar-distribuido-implementar-monolito]]; autor não escolhe lado, exige que o sistema possa mudar com mínimo efeito colateral
 
 - [[wiki/sources/decisoes-de-arquitetura-tradeoffs-e-contexto-bernardo-lobato]] — decidir por contexto e diagnóstico, não por estilo "melhor"; migração pode ser fila, cache, índice ou reorganizar módulos.
+- [[wiki/sources/desconstruindo-o-monolito-shopify]] — Shopify cita Monolith First e Design Stamina na conclusão

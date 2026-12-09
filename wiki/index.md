@@ -27,6 +27,7 @@ date_updated: 2026-12-09
 | Página | TL;DR |
 |---|---|
 | [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] | [[wiki/entities/renato-augusto\|Renato Augusto]]: carreira "à prova de crises" começa por [[wiki/concepts/criacao-de-conteudo-tecnico\|criar conteúdo]] no LinkedIn mesmo sendo júnior; GitHub de CRUDs gerados por IA já não prova nada; post sobre fundamento + diagrama animado ([[wiki/entities/nikki-siapno]]); conteúdo básico tem público; não copiar nem virar [[wiki/concepts/conteudo-generico-gerado-por-ia\|spam de IA]]; desafio de 60 dias. Precisões: [[wiki/concepts/piramide-da-aprendizagem\|pirâmide da aprendizagem]] sem base, S3 tem 11 noves; contradiz o "opcional" de Galego |
+| [[wiki/sources/desconstruindo-o-monolito-shopify]] | Post da [[wiki/entities/shopify]] ([[wiki/entities/kirsten-westeinde\|Kirsten Westeinde]], 2019): monolito Rails com mais de mil devs fica frágil e difícil de aprender em 2016; microsserviços recusados por custo; [[wiki/concepts/monolito-modular\|monolito modular]] com fronteiras impostas em três fases (organização por domínio num PR big bang, API pública e posse de dados medidas pelo [[wiki/entities/wedge-shopify\|Wedge]], imposição em runtime); [[wiki/concepts/design-stamina-hypothesis]] e [[wiki/concepts/monolith-first]] na conclusão. Contradiz a nota da Kiper Academy sobre microsserviços |
 | [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] | Vídeo de opinião (autor "Wayne", não confirmado) sobre o [[wiki/entities/artcraft]], suíte aberta em Rust feita com Claude como alternativa à [[wiki/entities/adobe]] e ao Office: "não clonaram a Adobe", porque um software é código, docs, devs, processos, infra, suporte e marca ([[wiki/concepts/software-alem-do-codigo]]); na [[wiki/concepts/venda-corporativa-b2b\|venda corporativa]] se compra SLA, gerente de contas e continuidade, não funcionalidade; código vazado não quebra empresa; "uma coisa é rodar, outra é funcionar" |
 | [[wiki/sources/cs50-understanding-technology-hardware]] | [[wiki/entities/david-malan\|David Malan]] (CS50 Understanding Technology, 2017, traduzida): binário com lâmpadas, ASCII ("HI" = 72 73), Unicode, [[wiki/concepts/cpu\|CPU]], núcleos e [[wiki/concepts/hyper-threading\|hyper-threading]], RAM, HD, SSD, flash, a [[wiki/concepts/hierarquia-de-memoria\|hierarquia de memória]] como funil (loja de doces), USB, Bluetooth, [[wiki/concepts/sistema-operacional\|SO]] e drivers; laboratório desmontando computadores |
 | [[wiki/sources/curso-java-completo-cap-02-01-algoritmo-automacao-programa-de-computador]] | Cap. 02, aula 01 do [[wiki/entities/curso-java-completo-nelio-alves\|Curso Java COMPLETO]] ([[wiki/entities/nelio-alves\|Nelio Alves]]): algoritmo (lavar roupa), automação, hardware e software, programa = algoritmo executado pelo computador |
@@ -1343,6 +1344,12 @@ date_updated: 2026-12-09
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Desconstruindo o monolito: Shopify (2026-12-09)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/design-stamina-hypothesis]] | Fowler: sem design anda-se rápido no início e depois a velocidade cai; investir quando a entrega desacelera |
 
 ### Criar conteúdo técnico: carreira à prova de crises (2026-12-09)
 
@@ -5036,6 +5043,14 @@ date_updated: 2026-12-09
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### Desconstruindo o monolito: Shopify (2026-12-09)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/kirsten-westeinde]] | Engenheira da Shopify, autora do post sobre o monolito modular (2019) |
+| [[wiki/entities/wedge-shopify]] | Ferramenta interna da Shopify que mede violações de fronteira pelo grafo de chamadas no CI |
+| [[wiki/entities/simon-brown]] | Criador do C4 Model; imagem monolito × microsserviços e palestra GOTO 2018 sobre monolito modular |
 
 ### Criar conteúdo técnico: carreira à prova de crises (2026-12-09)
 

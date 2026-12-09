@@ -3,8 +3,8 @@ type: concept
 title: "Monolito Modular"
 aliases: ["monolito modular", "modular monolith", "majestic monolith", "bounded modules"]
 date_created: 2026-08-10
-date_updated: 2026-10-01
-source_count: 10
+date_updated: 2026-12-09
+source_count: 11
 tags: [monolito-modular, monolito, arquitetura, ports-adapters, migracao, backend]
 skill: tech-mentor-backend
 status: draft
@@ -56,6 +56,10 @@ Contratos entre módulos garantem [[wiki/concepts/separation-of-concerns]] e [[w
 
 [[wiki/sources/bounded-context-contextos-delimitados-bernardo-lobato]] afirma que bounded contexts "facilitam a modularização" e reduzem acoplamento entre módulos/times — reforça o uso de bounded context como unidade de módulo já descrito nesta página. Ver [[wiki/concepts/bounded-context]].
 
+## Caso real em escala: Shopify (2017-2019)
+
+Em [[wiki/sources/desconstruindo-o-monolito-shopify]], a [[wiki/entities/shopify]], com mais de mil devs num codebase Rails, escolheu monolito modular em vez de microsserviços. Definição usada: uma aplicação com fronteiras **estritamente impostas** entre domínios. Três fases: reorganizar o código por domínio num único PR gerado por script; dar a cada componente API pública e posse exclusiva dos dados, medindo violações com o [[wiki/entities/wedge-shopify|Wedge]] (grafo de chamadas no CI); e impor as fronteiras em runtime (plano). O caso contradiz a heurística da skill de monolito modular só para times de 1 a 5 pessoas.
+
 ## Key sources
 
 - [[wiki/sources/monolith-first-martin-fowler]] — fonte primária de Monolith First: MicroservicePremium, YAGNI e dificuldade de bounded contexts como os dois argumentos que justificam o monolito modular como etapa inicial
@@ -68,3 +72,4 @@ Contratos entre módulos garantem [[wiki/concepts/separation-of-concerns]] e [[w
 - [[wiki/sources/tres-tipos-de-modulos-arquitetura-modular-valdemar-neto]] — os três tipos de módulo (domínio, infraestrutura pura, feature) e a estrutura interna Core/Supporting Infrastructure/Infraestrutura Pura
 - [[wiki/sources/bounded-context-contextos-delimitados-bernardo-lobato]] — bounded context como critério de modularização
 - [[wiki/sources/vertical-slice-organizar-codigo-por-funcionalidade-bernardo-lobato]] — slice como unidade de isolamento por funcionalidade dentro de um monólito, antes da extração
+- [[wiki/sources/desconstruindo-o-monolito-shopify]] — caso Shopify: Componentization, Wedge, fronteiras impostas com mais de mil devs

@@ -3,8 +3,8 @@ type: concept
 title: "Microsserviços"
 aliases: ["microsservicos", "microservices", "arquitetura de microsserviços", "decomposição por domínio"]
 date_created: 2026-07-24
-date_updated: 2026-12-01
-source_count: 39
+date_updated: 2026-12-09
+source_count: 40
 tags: [microsservicos, arquitetura, bounded-context, distributed-monolith, circuit-breaker, resiliencia]
 skill: tech-mentor-backend
 status: draft
@@ -175,7 +175,7 @@ Na demo de [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fa
 
 ## Key sources (adição 2026-10-06)
 
-- [[wiki/sources/introducao-arquitetura-de-software-conceitos-decisoes-kiper-academy]] — Shopify (monolito → microsserviços) e Uber (DOMA após 50+ microsserviços por equipe); decisão estrutural.
+- [[wiki/sources/introducao-arquitetura-de-software-conceitos-decisoes-kiper-academy]] — Shopify (monolito → microsserviços; **contradito** pela fonte primária [[wiki/sources/desconstruindo-o-monolito-shopify]], que descreve monolito → monolito modular) e Uber (DOMA após 50+ microsserviços por equipe); decisão estrutural.
 
 - [[wiki/sources/decisoes-de-arquitetura-tradeoffs-e-contexto-bernardo-lobato]] — "quebrar em microsserviços" como resposta a lentidão só faz sentido após diagnóstico: índice, fila, fronteiras ou componente isolado podem bastar; microsserviços trocam problemas por rede, consistência e operação ([[wiki/concepts/tradeoff-arquitetural]]).
 - [[wiki/sources/erros-dev-brasileiro-aplicar-vaga-gringa-augusto-galego]] — exemplo de entrevista: migração de monólito para microsserviços exige explicar por que (e não só escalar o servidor) e como a decisão foi tomada ([[wiki/concepts/explicar-o-porque-das-decisoes]])
@@ -183,3 +183,4 @@ Na demo de [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fa
 - [[wiki/sources/load-balancer-como-funciona-algoritmos-health-check-nginx-haproxy]] — exemplo de serviço de pedidos (orders) com 3–50 instâncias atrás de um LB, invisíveis ao cliente
 - [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]] — microsserviços como ponto em que a POO ficou dentro do serviço
 - [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]]: cadeia de serviços só diagnosticável com os três sinais
+- [[wiki/sources/desconstruindo-o-monolito-shopify]] — a Shopify recusou microsserviços por custo (pipelines, rede, deploys coordenados) e foi para monolito modular; corrige a nota da Kiper Academy acima
