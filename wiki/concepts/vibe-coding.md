@@ -3,8 +3,8 @@ type: concept
 title: "Vibe Coding"
 aliases: ["vibe coding", "vibe-coding", "coding por vibração", "agentic coding", "orquestração de agentes"]
 date_created: 2026-04-23
-date_updated: 2026-10-30
-source_count: 30
+date_updated: 2026-12-09
+source_count: 31
 tags: [vibe-coding, agentes-ia, produtividade, divida-cognitiva, ai-brainfry, paralelismo-cognitivo]
 skill: tech-mentor-ai
 status: stable
@@ -212,3 +212,11 @@ App de viagem em 6 h com Opus 5.5 (agregador de recomendações + LLM como class
 
 - [[wiki/sources/tendencia-vale-do-silicio-programador-generalista-vs-especialista]] — app pessoal em 6 h num voo como argumento pró-generalista
 - [[wiki/sources/no-robots-in-the-gym-ia-tarefas-de-academia-ler-e-escrever]] — vibe codar = vibe ler; 90% vibe codando não ensina a escrever código à mão
+
+## ArtCraft: Vibe Coding Alcança a Suíte, Não o Produto
+
+O [[wiki/entities/artcraft]] é o caso de uma suíte inteira (alternativas a Photoshop, Premiere, Word, Excel, PowerPoint) feita com ajuda do Claude, e as críticas são as de sempre: segurança, manutenção e um único dev sustentando tudo. [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] lembra que no começo "a gente tirava sarro" do vibe coding ("quem cospe para cima cai na testa") e muda o foco: mesmo que o código funcione, gerar funcionalidade não gera o produto, porque falta suporte, processo, marca e continuidade ([[wiki/concepts/software-alem-do-codigo]]).
+
+## Key sources (adição 2026-12-09)
+
+- [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] — ArtCraft: suíte inteira gerada com IA; o código não é o produto

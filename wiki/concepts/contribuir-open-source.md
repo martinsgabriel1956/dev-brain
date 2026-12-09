@@ -3,8 +3,8 @@ type: concept
 title: "Contribuir com Open Source"
 aliases: ["contribuição open source", "contribuir com projetos open source"]
 date_created: 2026-07-10
-date_updated: 2026-12-04
-source_count: 5
+date_updated: 2026-12-09
+source_count: 6
 tags: [carreira, aprendizado, recursos, open-source]
 skill: tech-mentor-leadership
 status: stub
@@ -44,3 +44,11 @@ Contribuir com projetos open source que você já usa no dia a dia é apontado c
 [[wiki/sources/formato-de-um-bom-curriculo-galego]] põe projeto open source, ao lado de projeto pessoal, freela e voluntariado, como o que alguém sem experiência "provavelmente vai ter que trazer" para conseguir emprego hoje.
 
 - [[wiki/sources/formato-de-um-bom-curriculo-galego]]
+
+## Por Que a Alternativa Aberta Perde no Produto (2026-12-09)
+
+[[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]]: pessoas comuns usam apps pagos mesmo quando há alternativa de código aberto, porque falta a ela "alguma coisa, principalmente a nível de produto" (suporte, marca, continuidade). Ver [[wiki/concepts/software-alem-do-codigo]].
+
+## Key sources (adição 2026-12-09)
+
+- [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] — o que falta às alternativas abertas: a camada de produto

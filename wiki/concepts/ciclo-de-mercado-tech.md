@@ -3,8 +3,8 @@ type: concept
 title: "Ciclo de Mercado Tech"
 aliases: ["ciclo de abundância e depressão", "lei da oferta e procura em tech", "ciclo de contratação tech"]
 date_created: 2026-07-03
-date_updated: 2026-10-30
-source_count: 15
+date_updated: 2026-12-09
+source_count: 16
 tags: [carreira, mercado-de-trabalho, oferta-e-procura, ciclo-economico]
 skill: tech-mentor-leadership
 status: draft
@@ -122,3 +122,11 @@ Leitura de opinião: o programador viveu "no pedestal" e havia excesso de vagas;
 ## Key sources (adição 2026-10-30)
 
 - [[wiki/sources/tendencia-vale-do-silicio-programador-generalista-vs-especialista]] — excesso de vagas e contração; programador no pedestal
+
+## Vagas Escassas Como Ponto de Partida de Conselho de Carreira (2026-12-09)
+
+[[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] parte do mesmo diagnóstico: vagas mais escassas e concorridas, exigência técnica maior, vagas júnior com centenas de candidaturas, e plenos empregados com medo de recolocação. A resposta proposta é individual (visibilidade por conteúdo), não estrutural.
+
+## Key sources (adição 2026-12-09)
+
+- [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — diagnóstico de vagas escassas; resposta por visibilidade individual

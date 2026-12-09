@@ -3,8 +3,8 @@ type: concept
 title: "Branding pessoal"
 aliases: ["marca pessoal", "personal branding", "personal brand"]
 date_created: 2026-11-22
-date_updated: 2026-11-25
-source_count: 5
+date_updated: 2026-12-09
+source_count: 6
 tags: [carreira, freelance, branding, posicionamento, expertise]
 skill: tech-mentor-leadership
 status: stub
@@ -28,6 +28,10 @@ Na [[wiki/sources/frontpush-monetizacao-freelancer-como-construir-um-portfolio|a
 
 Em [[wiki/sources/networking-com-criacao-de-conteudo-galego]], [[wiki/entities/augusto-galego]] diz que é "redondamente mentira" que é preciso criar conteúdo para ter sucesso: ele fez carreira sênior internacional sem publicar nada antes de 2024. Não contradiz a FrontPUSH de frente, porque o freelancer precisa ser achado por clientes; quem busca emprego pode ser achado por currículo e LinkedIn ([[wiki/concepts/criacao-de-conteudo-tecnico]]).
 
+## LinkedIn Como Lugar do Branding Pessoal (Renato Augusto)
+
+Em [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]]: "vai pro LinkedIn porque é ali que tá o teu branding pessoal". Para ele, publicar com frequência constrói a reputação que faz "a percepção de valor" subir na entrevista. Fica do lado oposto ao contraponto de Galego acima ([[wiki/concepts/criacao-de-conteudo-tecnico]]).
+
 ## Key Sources
 
 - [[wiki/sources/frontpush-monetizacao-freelancer-profissional-t-shaped-autoconhecimento-vantagens]]: influência vem de vender uma expertise
@@ -35,3 +39,4 @@ Em [[wiki/sources/networking-com-criacao-de-conteudo-galego]], [[wiki/entities/a
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-construir-um-portfolio]]: site próprio e humanização
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-descobrir-o-nicho-ideal]]: "as pessoas querem uma marca para poder melhor representar elas" como demanda
 - [[wiki/sources/networking-com-criacao-de-conteudo-galego]] — criação de conteúdo como escolha, não requisito
+- [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — LinkedIn como lugar do branding pessoal; autoridade na entrevista

@@ -3,8 +3,8 @@ type: concept
 title: "Amazon S3"
 aliases: ["S3", "Simple Storage Service"]
 date_created: 2026-08-04
-date_updated: 2026-11-30
-source_count: 7
+date_updated: 2026-12-09
+source_count: 8
 tags: ["aws", "s3", "storage", "cdn", "infra", "cloud"]
 skill: tech-mentor-infra
 status: stub
@@ -60,3 +60,11 @@ PUT único: até 5 GB; AWS recomenda [[wiki/concepts/multipart-upload]] a partir
 - [[wiki/sources/upload-download-arquivos-gigantes-presigned-url-multipart-tier-s]] — presigned URL (PUT/GET), multipart até 50 TB, durabilidade, integração com SQS/CloudFront
 - [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-ecoleta]]: hospedagem de front estático
 - [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: index.html no S3 como front-end mínimo
+
+## Precisão: Durabilidade Não É de Cinco Noves (2026-12-09)
+
+[[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] mostra um post sobre "como a Amazon S3 alcança 99.999% de durabilidade" guardando metadados e arquivo separadamente. O número correto é 11 noves (99,999999999%), como esta página já registra. Cinco noves é ordem de grandeza de disponibilidade, não de durabilidade.
+
+## Key sources (adição 2026-12-09)
+
+- [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — post citado com durabilidade errada (cinco noves em vez de 11)

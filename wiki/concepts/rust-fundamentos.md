@@ -3,8 +3,8 @@ type: concept
 title: "Rust — Fundamentos, Tooling e Adoção"
 aliases: ["rust option result", "rust enum exaustivo", "cargo", "crates.io", "rust traits", "quando usar rust"]
 date_created: 2026-07-16
-date_updated: 2026-10-05
-source_count: 3
+date_updated: 2026-12-09
+source_count: 4
 tags: [rust, traits, option, result, pattern-matching, cargo, enum, adocao-de-linguagem]
 skill: lang-systems
 status: stable
@@ -102,9 +102,14 @@ Nenhum desses exemplos foi verificado contra fonte primária nesta ingestão —
 - [[wiki/concepts/toolchain]] — Cargo como camada acima do `rustc`
 - [[wiki/concepts/go-fundamentos]] — contraste de filosofia: Go busca poucas formas de fazer cada coisa; Rust oferece mais expressividade ao custo de mais decisões explícitas
 
+## Rust na Suíte ArtCraft
+
+O [[wiki/entities/artcraft]], suíte de alternativas à Adobe e ao Office feita com ajuda de IA, é escrito em Rust ([[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]], lendo o Canaltech). A fonte só comenta "grande Rust"; não discute por que a linguagem foi escolhida.
+
 ## Key Sources
 
 - [[wiki/sources/rust-por-que-tanto-hype-ownership-borrowing-lifetimes]]
+- [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] — ArtCraft escrito em Rust
 
 ## Rust na era da IA
 

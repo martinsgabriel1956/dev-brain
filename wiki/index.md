@@ -1,6 +1,6 @@
 ---
 type: index
-date_updated: 2026-12-07
+date_updated: 2026-12-09
 ---
 
 
@@ -26,6 +26,8 @@ date_updated: 2026-12-07
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] | [[wiki/entities/renato-augusto\|Renato Augusto]]: carreira "à prova de crises" começa por [[wiki/concepts/criacao-de-conteudo-tecnico\|criar conteúdo]] no LinkedIn mesmo sendo júnior; GitHub de CRUDs gerados por IA já não prova nada; post sobre fundamento + diagrama animado ([[wiki/entities/nikki-siapno]]); conteúdo básico tem público; não copiar nem virar [[wiki/concepts/conteudo-generico-gerado-por-ia\|spam de IA]]; desafio de 60 dias. Precisões: [[wiki/concepts/piramide-da-aprendizagem\|pirâmide da aprendizagem]] sem base, S3 tem 11 noves; contradiz o "opcional" de Galego |
+| [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] | Vídeo de opinião (autor "Wayne", não confirmado) sobre o [[wiki/entities/artcraft]], suíte aberta em Rust feita com Claude como alternativa à [[wiki/entities/adobe]] e ao Office: "não clonaram a Adobe", porque um software é código, docs, devs, processos, infra, suporte e marca ([[wiki/concepts/software-alem-do-codigo]]); na [[wiki/concepts/venda-corporativa-b2b\|venda corporativa]] se compra SLA, gerente de contas e continuidade, não funcionalidade; código vazado não quebra empresa; "uma coisa é rodar, outra é funcionar" |
 | [[wiki/sources/cs50-understanding-technology-hardware]] | [[wiki/entities/david-malan\|David Malan]] (CS50 Understanding Technology, 2017, traduzida): binário com lâmpadas, ASCII ("HI" = 72 73), Unicode, [[wiki/concepts/cpu\|CPU]], núcleos e [[wiki/concepts/hyper-threading\|hyper-threading]], RAM, HD, SSD, flash, a [[wiki/concepts/hierarquia-de-memoria\|hierarquia de memória]] como funil (loja de doces), USB, Bluetooth, [[wiki/concepts/sistema-operacional\|SO]] e drivers; laboratório desmontando computadores |
 | [[wiki/sources/curso-java-completo-cap-02-01-algoritmo-automacao-programa-de-computador]] | Cap. 02, aula 01 do [[wiki/entities/curso-java-completo-nelio-alves\|Curso Java COMPLETO]] ([[wiki/entities/nelio-alves\|Nelio Alves]]): algoritmo (lavar roupa), automação, hardware e software, programa = algoritmo executado pelo computador |
 | [[wiki/sources/curso-java-completo-cap-02-02-o-que-e-preciso-para-fazer-um-programa-de-computador]] | Aula 02: as quatro necessidades: linguagem, IDE, compilador, gerador de código ou máquina virtual |
@@ -1341,6 +1343,20 @@ date_updated: 2026-12-07
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Criar conteúdo técnico: carreira à prova de crises (2026-12-09)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/piramide-da-aprendizagem]] | "Retemos 90% do que ensinamos": porcentagens sem pesquisa por trás, coladas no Cone de Dale; não é de Glasser |
+| [[wiki/concepts/conteudo-generico-gerado-por-ia]] | "Spam de IA": posts de frase de efeito sem conteúdo; não se sustenta na entrevista técnica |
+
+### Não clonaram a Adobe: ArtCraft e software além do código (2026-12-09)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/software-alem-do-codigo]] | Software = código + docs + binário + devs + processos + infra + suporte + marca; clonar a funcionalidade não clona o produto |
+| [[wiki/concepts/venda-corporativa-b2b]] | Vender para corporação: diretores, SLA de resposta, gerente de contas, continuidade de 5-10 anos; preço pesa pouco |
 
 ### CS50 Understanding Technology, Hardware (2026-12-07)
 
@@ -5020,6 +5036,19 @@ date_updated: 2026-12-07
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### Criar conteúdo técnico: carreira à prova de crises (2026-12-09)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/nikki-siapno]] | Criadora de conteúdo do LinkedIn (Level Up Coding): texto sobre fundamento + diagrama animado |
+
+### Não clonaram a Adobe: ArtCraft e software além do código (2026-12-09)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/artcraft]] | Suíte gratuita e aberta (Rust, feita com Claude) de Brandon Thomas contra Adobe e Office; em alfa, clean-room |
+| [[wiki/entities/adobe]] | Photoshop, Premiere, Creative Cloud; o produto que um clone funcional não substitui |
 
 ### Curso Java COMPLETO, cap. 03 (2026-12-07)
 

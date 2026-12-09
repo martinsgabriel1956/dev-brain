@@ -3,11 +3,11 @@ type: concept
 title: "Criação de conteúdo técnico (para carreira)"
 aliases: ["criar conteúdo", "conteúdo técnico", "criação de conteúdo para networking", "publicar na íntegra"]
 date_created: 2026-11-25
-date_updated: 2026-11-25
-source_count: 1
+date_updated: 2026-12-09
+source_count: 2
 tags: [carreira, networking, criacao-de-conteudo, aprendizado, visibilidade, linkedin]
 skill: tech-mentor-leadership
-status: stub
+status: draft
 ---
 
 # Criação de conteúdo técnico (para carreira)
@@ -41,6 +41,20 @@ Contribuir para um projeto open source e postar sobre ele gera um ciclo: comunid
 - [[wiki/concepts/build-in-public]]: o mesmo impulso em formato de live.
 - `[skill: tech-mentor-leadership]` `references/engineering-brand.md` propõe para ICs posts no LinkedIn sobre "problemas reais + o que você aprendeu", com a meta de "ter 3 posts que você se orgulha de mostrar, não 10.000 seguidores". Converge com a ênfase do autor em rede, não em audiência.
 
+## Posição oposta: conteúdo como o primeiro passo (Renato Augusto)
+
+Em [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]], [[wiki/entities/renato-augusto]] trata criar conteúdo como "o primeiro passo" de uma carreira "à prova de crises", mesmo para júnior. Os motivos dele:
+
+- **O GitHub perdeu força como prova**, porque a IA gera CRUDs e APIs sem que o autor entenda o código. Um post explicando API REST e métodos HTTP mostra o raciocínio ([[wiki/concepts/curriculo-vs-portfolio]]).
+- **Inbound:** o post aparece no feed de tech leads e recrutadores, e a vaga chega por indicação ([[wiki/concepts/networking-de-carreira]]).
+- **Entrevista:** quem publica chega com o conhecimento "praticamente validado".
+- **Aprendizado:** ensinar ensina, mas a justificativa dele (a [[wiki/concepts/piramide-da-aprendizagem]]) não tem base.
+
+**Formato:** texto sobre um fundamento + diagrama animado, como faz a [[wiki/entities/nikki-siapno]]. Conteúdo básico tem público, porque "mesmo você sendo um iniciante, você já tá na frente de quem começou hoje". LinkedIn primeiro; YouTube só para quem se sente à vontade na câmera. **Regras:** não copiar e não virar [[wiki/concepts/conteudo-generico-gerado-por-ia|spam de IA]]. **Desafio de 60 dias:** um tema por semana, duas ou três publicações por tema, durante oito semanas.
+
+**Contradição registrada:** [[wiki/entities/augusto-galego]] diz que conteúdo é opcional; Renato diz que é o maior diferencial. Concordam no mecanismo (rede, aprendizado, visibilidade) e discordam sobre ser necessário. Contextos diferentes: carreira sênior internacional já feita × júnior e pleno num mercado em baixa, com um produto de carreira à venda.
+
 ## Key Sources
 
 - [[wiki/sources/networking-com-criacao-de-conteudo-galego]]: conteúdo é opcional; aprendizado e comunidade como motivos; publicar na íntegra; link nos comentários
+- [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — conteúdo como primeiro passo; formato texto + visual; desafio de 60 dias; contradiz o "opcional" de Galego

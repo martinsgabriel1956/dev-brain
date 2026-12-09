@@ -3,8 +3,8 @@ type: concept
 title: "SLA — Service Level Agreement"
 aliases: ["service level agreement", "sla"]
 date_created: 2026-04-22
-date_updated: 2026-09-30
-source_count: 3
+date_updated: 2026-12-09
+source_count: 4
 tags: [sre, contrato, confiabilidade]
 skill: tech-mentor-infra
 status: stable
@@ -34,8 +34,13 @@ O que separa um SLO de um SLA não é o número prometido nem a métrica usada �
 
 Isso também explica por que nem todo serviço tem SLA: um usuário final comprando num e-commerce não tem nenhum acordo formal com a loja — se o site cai, ele simplesmente compra em outro lugar. Já um lojista que contrata a mesma plataforma para vender seus produtos, e recebe a garantia formal de "99% do tempo disponível", tem um SLA de verdade, porque há uma consequência contratual pactuada.
 
+## SLA na Venda Corporativa
+
+[[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] põe o "SLA de resposta" entre as exigências de uma venda para corporação, com canais de suporte e gerente de contas dedicado. Aqui o SLA é de atendimento (tempo de resposta do suporte), não de disponibilidade do serviço. Ver [[wiki/concepts/venda-corporativa-b2b]].
+
 ## Key Sources
 
 - [[wiki/sources/sre-sli-slo-sla]]
 - [[wiki/sources/slo-sli-sla-exemplo-ecommerce]]
 - [[wiki/sources/openrouter-como-profissional-provedores-quantizacao-retencao-fallback-ronald-hulk]] — disponibilidade do provedor de LLM e fallback como mitigação
+- [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] — SLA de resposta do suporte como exigência da venda corporativa

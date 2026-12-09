@@ -3,8 +3,8 @@ type: concept
 title: "Concorrência"
 aliases: ["concurrency", "execução concorrente", "multitarefa"]
 date_created: 2026-06-26
-date_updated: 2026-11-19
-source_count: 8
+date_updated: 2026-12-09
+source_count: 9
 tags: [cs-fundamentals, concorrencia, paralelismo, race-condition, threads]
 skill: cs-fundamentals
 status: draft
@@ -95,6 +95,10 @@ Em [[wiki/sources/frontpush-javascript-assincrono-sincrono-vs-assincrono]], o Ja
 
 Em [[wiki/sources/frontpush-otimizacao-de-animacoes-pipeline-renderizacao-transform-opacity-compositor]], o processador "processa uma tarefa de cada vez" e parece multitarefa por ser rápido. Vale por núcleo (fatia de tempo, concorrência); com vários núcleos há execução simultânea de verdade ([[wiki/concepts/paralelismo]]).
 
+## Exemplo de Post de Fundamento
+
+[[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] usa um post de [[wiki/entities/nikki-siapno]] sobre concorrência ≠ paralelismo, com a frase de Rob Pike ("concorrência é lidar com muitas coisas ao mesmo tempo; paralelismo é fazer muitas coisas ao mesmo tempo"), como exemplo de conteúdo básico que engaja. A frase é da palestra *Concurrency is not Parallelism* (2012) `[external]`.
+
 ## Key sources
 
 - [[wiki/sources/como-um-banco-de-dados-funciona-por-dentro]] — MVCC como mecanismo de concorrência específico de bancos de dados, via exemplo de Pix concorrente
@@ -105,3 +109,4 @@ Em [[wiki/sources/frontpush-otimizacao-de-animacoes-pipeline-renderizacao-transf
 - [[wiki/sources/jstack-como-funciona-o-nodejs]]: single thread + non-blocking I/O como concorrência sem paralelismo de código
 - [[wiki/sources/frontpush-javascript-assincrono-sincrono-vs-assincrono]]: FrontPUSH, JavaScript aula 12: assíncrono do JS é concorrência
 - [[wiki/sources/frontpush-otimizacao-de-animacoes-pipeline-renderizacao-transform-opacity-compositor]]: FrontPUSH, otimização aula 07: time slicing como explicação de multitarefa
+- [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — concorrência ≠ paralelismo (Rob Pike) como exemplo de post de fundamento

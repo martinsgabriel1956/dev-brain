@@ -3,8 +3,8 @@ type: concept
 title: "Teoria do Programa (Peter Naur)"
 aliases: ["programming as theory building", "theory of programs", "programa como teoria", "teoria na cabeça do dev"]
 date_created: 2026-07-16
-date_updated: 2026-10-06
-source_count: 3
+date_updated: 2026-12-09
+source_count: 4
 tags: [peter-naur, teoria-do-programa, divida-cognitiva, entendimento-compartilhado, engenharia-de-software]
 skill: tech-mentor-leadership
 status: stable
@@ -43,8 +43,13 @@ Um time pode travar sem conseguir fazer mudanças simples e atribuir isso a "dí
 
 [[wiki/concepts/conhecimento-perdido-em-legado]] ilustra a tese (ligação inferência minha): o sistema roda, mas ninguém sabe mais por quê.
 
+## Os Desenvolvedores Fazem Parte do Software
+
+[[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] chega perto da tese de Naur sem citá-lo: "se todo mundo que desenvolvia o Windows sumiu, ou todo mundo que desenvolvia o Linux sumiu, ele é o mesmo?". Os desenvolvedores entram na lista do que compõe um software, ao lado de processos, infraestrutura, suporte e marca ([[wiki/concepts/software-alem-do-codigo]]).
+
 ## Key Sources
 
 - [[wiki/sources/cognitive-debt-margaret-storey]]
 - [[wiki/sources/cinco-escolas-programacao-com-ia]] — segunda fonte independente, aplicada ao debate de "escolas de programação com IA" em vez de dívida cognitiva de time
 - [[wiki/sources/dmv-california-ia-descoberta-regras-negocio-mainframe-cobol]] — legado do DMV: conhecimento perdido, só o código resta
+- [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] — desenvolvedores como parte do software, no debate sobre clonar a Adobe
