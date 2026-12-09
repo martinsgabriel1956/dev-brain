@@ -3,8 +3,8 @@ type: concept
 title: "Clean Architecture"
 aliases: ["arquitetura limpa", "clean arch"]
 date_created: 2026-07-24
-date_updated: 2026-12-02
-source_count: 21
+date_updated: 2026-12-09
+source_count: 22
 tags: [clean-architecture, uncle-bob, dependency-inversion, use-case, presenter, view-model, arquitetura, dci, bce]
 skill: tech-mentor-backend
 status: draft
@@ -117,6 +117,10 @@ A mesma fonte nomeia uma divergência deliberada frente ao fluxo Controller/Pres
 
 Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-0-motivando-a-arquitetura-limpa]], [[wiki/entities/otavio-lemos]] motiva o estilo pelo custo de mudança, não pelas camadas: fazer funcionar é fácil, mas software bem estruturado muda de forma "simples e rápida", com poucos bugs e pouca gente. O primeiro corte apresentado é regras de negócio do domínio (Entidades) vs. regras de negócio da aplicação (Casos de Uso). É a promessa do livro de Martin; o custo de seguir a promessa está em [[wiki/sources/clean-architecture-ia-custo-real]] e na seção acima.
 
+## Regra de dependência entre serviços (DOMA)
+
+A fonte primária da DOMA confirma a menção acima: layer design é a regra de dependência levada ao grafo de serviços (cada camada só depende das de baixo), e o gateway funciona como interface com implementação trocável ([[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]]).
+
 ## Key Sources
 
 - [[wiki/sources/architecture-fitness-functions]] — Fitness Functions são testes automatizados que validam restrições arquiteturais — conceito de *Building Evolutionary Architectures* (Ford, Parsons, Kua). Em vez de ADRs que ninguém lê, você escreve...
@@ -143,3 +147,4 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-0-motivando-a-arquitetura-
 - [[wiki/sources/introducao-arquitetura-de-software-conceitos-decisoes-kiper-academy]] — listada com hexagonal, Onion e MVC como decisão de design de código ([[wiki/concepts/dimensoes-de-decisao-arquitetural]]).
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]: os três paradigmas mapeados para os interesses da arquitetura
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: inversão de dependência via polimorfismo como mecanismo central
+- [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — fonte primária da DOMA; regra de dependência entre camadas de serviços

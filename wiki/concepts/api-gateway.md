@@ -3,8 +3,8 @@ type: concept
 title: "API Gateway"
 aliases: ["api gateway", "gateway de api", "ponto único de entrada de api"]
 date_created: 2026-07-23
-date_updated: 2026-10-08
-source_count: 12
+date_updated: 2026-12-09
+source_count: 13
 tags: [api-gateway, arquitetura-distribuida, gatekeeper, roteamento, edge-functions, single-point-of-failure]
 skill: tech-mentor-backend
 status: stable
@@ -94,6 +94,10 @@ Segundo [[wiki/sources/historia-e-evolucao-das-apis-bernardo-lobato]], o API Gat
 
 Gateway centraliza rate limit com políticas mais sofisticadas que LB (auth, identificação de cliente, roteamento): [[wiki/entities/spring-cloud-gateway]] (RequestRateLimiter + Redis, token bucket) e [[wiki/entities/kong]]. Ver [[wiki/concepts/rate-limit-camadas-de-posicionamento]].
 
+## Gateway por domínio (DOMA)
+
+A Uber usa o conceito dentro da malha, não só na borda: cada domínio tem um gateway que é a única porta de entrada e esconde serviços, tabelas e ETL ([[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]]). Funciona como interface OO; os serviços por trás podem ser reescritos sem migrar consumidores. Duas grandes reescritas de plataforma aconteceram assim. É um uso diferente do gateway de borda (Kong, AWS API Gateway): ver [[wiki/concepts/doma-domain-oriented-microservice-architecture|DOMA]].
+
 ## Key Sources
 
 - [[wiki/sources/api-gateway-bff]]
@@ -108,3 +112,4 @@ Gateway centraliza rate limit com políticas mais sofisticadas que LB (auth, ide
 - [[wiki/sources/rate-limit-arquitetura-onde-aplicar-estado-compartilhado-bernardo-lobato]] — rate limit centralizado no gateway (Spring Cloud Gateway, Kong)
 - [[wiki/sources/rate-limit-estrategias-fixed-sliding-token-leaky-bernardo-lobato]] — gateways oferecem fixed window e token bucket; cotas contratuais de API em SaaS/gateway
 - [[wiki/sources/arquitetura-orientada-a-eventos-luiz-gago-faria-otavio-santana-eduardo-macris]] — gestão de API (credenciais, quem consome qual dado) é reaproveitada ao buscar o dado completo após evento enxuto
+- [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — gateway como entrada única de cada domínio, não só da borda

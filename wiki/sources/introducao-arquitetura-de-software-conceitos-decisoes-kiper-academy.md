@@ -28,7 +28,7 @@ Vídeo introdutório da [[wiki/entities/kiper-academy]] (série sobre arquitetur
 1. **Arquitetura = divisão + comunicação + restrições + qualidades + dados.** Evidência: lista de papéis no vídeo. Fowler: "entendimento compartilhado dos desenvolvedores especialistas" ([[wiki/entities/martin-fowler]]).
 2. **Arquitetura influencia custo de mudança, custo de operação, desempenho, trabalho em equipe e complexidade** (e a influência é mútua com a organização das equipes). Evidência: bug como sintoma de causa espalhada em sistema complexo.
 3. **"Aplicação" não tem definição única:** dev (repositório), cliente (interface), negócio (verba única). Evidência: exemplos Globoplay e [[wiki/entities/mercado-livre]]. Alinha com [[wiki/sources/application-boundary-martin-fowler]].
-4. **Microsserviços em excesso viram caos:** a [[wiki/entities/uber]] (50+ microsserviços por equipe) introduziu o DOMA; a [[wiki/entities/shopify]] migrou de monolito para microsserviços. **Contradito** pela fonte primária (ver "Contradição registrada" abaixo). Evidência: artigos citados no vídeo (links não disponíveis; relato do áudio `[external, não verificado]`). Ver [[wiki/concepts/microsservicos]].
+4. **Microsserviços em excesso viram caos:** a [[wiki/entities/uber]] (50+ microsserviços por equipe) introduziu o DOMA; a [[wiki/entities/shopify]] migrou de monolito para microsserviços. **Ambos imprecisos** frente às fontes primárias (ver "Contradição registrada" abaixo). Evidência: artigos citados no vídeo (links não disponíveis; relato do áudio `[external, não verificado]`). Ver [[wiki/concepts/microsservicos]].
 5. **Stateless não é regra, mas habilita escala horizontal e substituição de instâncias;** stateful faz sentido em multiplayer em tempo real. Evidência: analogia do crachá.
 6. **Síncrono vs. assíncrono se decide pela pergunta "preciso do resultado agora?"** (ex.: verificação de CNH/CPF de até 30 min obriga assíncrono).
 7. **Acoplamento legítimo (regra de negócio) deve se limitar ao contrato (status), nunca a detalhes internos.** Evidência: exemplo matrícula × cobrança e mudança do campo de endereço. Ver [[wiki/concepts/acoplamento-de-negocio-vs-detalhe-interno]].
@@ -46,7 +46,7 @@ Vídeo introdutório da [[wiki/entities/kiper-academy]] (série sobre arquitetur
 ## Open questions
 
 - Nome do apresentador e links dos artigos Shopify/Uber não constam na transcrição.
-- O vídeo cita DOMA só de passagem; vale ingerir o artigo da Uber como fonte própria.
+- O vídeo cita DOMA só de passagem; vale ingerir o artigo da Uber como fonte própria. Feito em [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]].
 - "PICP" no ASR provavelmente é PicPay (incerto).
 
 ## Quotes
@@ -58,3 +58,5 @@ Vídeo introdutório da [[wiki/entities/kiper-academy]] (série sobre arquitetur
 ## Contradição registrada (2026-12-09)
 
 A afirmação de que a [[wiki/entities/shopify]] migrou de monolito para microsserviços contradiz a fonte primária [[wiki/sources/desconstruindo-o-monolito-shopify]]: a Shopify recusou microsserviços e adotou monolito modular. O artigo citado no vídeo não foi identificado.
+
+Sobre a Uber, a fonte primária [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] não fala em "50+ microsserviços por equipe": investigar a causa-raiz de **um problema** exigiu passar por cerca de 50 serviços de **12 times**, num total de ~2.200 serviços críticos.

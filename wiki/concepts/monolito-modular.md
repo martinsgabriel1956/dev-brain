@@ -4,7 +4,7 @@ title: "Monolito Modular"
 aliases: ["monolito modular", "modular monolith", "majestic monolith", "bounded modules"]
 date_created: 2026-08-10
 date_updated: 2026-12-09
-source_count: 11
+source_count: 12
 tags: [monolito-modular, monolito, arquitetura, ports-adapters, migracao, backend]
 skill: tech-mentor-backend
 status: draft
@@ -60,6 +60,10 @@ Contratos entre módulos garantem [[wiki/concepts/separation-of-concerns]] e [[w
 
 Em [[wiki/sources/desconstruindo-o-monolito-shopify]], a [[wiki/entities/shopify]], com mais de mil devs num codebase Rails, escolheu monolito modular em vez de microsserviços. Definição usada: uma aplicação com fronteiras **estritamente impostas** entre domínios. Três fases: reorganizar o código por domínio num único PR gerado por script; dar a cada componente API pública e posse exclusiva dos dados, medindo violações com o [[wiki/entities/wedge-shopify|Wedge]] (grafo de chamadas no CI); e impor as fronteiras em runtime (plano). O caso contradiz a heurística da skill de monolito modular só para times de 1 a 5 pessoas.
 
+## O equivalente distribuído: DOMA
+
+A [[wiki/concepts/doma-domain-oriented-microservice-architecture|DOMA]] da Uber é a regra do monolito modular (módulo só pela interface pública, dono dos dados) aplicada entre microsserviços: gateway = interface pública, extensão = ponto de variação explícito ([[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]]). Shopify e Uber atacaram o mesmo problema por lados opostos.
+
 ## Key sources
 
 - [[wiki/sources/monolith-first-martin-fowler]] — fonte primária de Monolith First: MicroservicePremium, YAGNI e dificuldade de bounded contexts como os dois argumentos que justificam o monolito modular como etapa inicial
@@ -73,3 +77,4 @@ Em [[wiki/sources/desconstruindo-o-monolito-shopify]], a [[wiki/entities/shopify
 - [[wiki/sources/bounded-context-contextos-delimitados-bernardo-lobato]] — bounded context como critério de modularização
 - [[wiki/sources/vertical-slice-organizar-codigo-por-funcionalidade-bernardo-lobato]] — slice como unidade de isolamento por funcionalidade dentro de um monólito, antes da extração
 - [[wiki/sources/desconstruindo-o-monolito-shopify]] — caso Shopify: Componentization, Wedge, fronteiras impostas com mais de mil devs
+- [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — DOMA como monolito modular aplicado a serviços

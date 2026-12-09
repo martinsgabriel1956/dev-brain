@@ -4,7 +4,7 @@ title: "Onboarding de Codebase"
 aliases: ["aprender nova codebase", "entrar em projeto existente", "ramp-up técnico"]
 date_created: 2026-06-20
 date_updated: 2026-12-09
-source_count: 3
+source_count: 4
 tags: [onboarding, aprendizado, codebase, carreira]
 skill: tech-mentor-leadership
 status: stable
@@ -39,8 +39,13 @@ Quando você usa o app e consegue visualizar mentalmente qual código está roda
 
 A 17.2 de [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] vê o problema do lado do projeto: novatos não conhecem as regras, violam convenções e criam outras conflitantes. As respostas: um documento de convenções que o novato lê ao entrar, um verificador automático que o treina, e a regra "Em Roma, faça como os romanos": olhar como o arquivo está estruturado antes de escrever e procurar no projeto uma decisão semelhante antes de tomar uma nova ([[wiki/concepts/consistencia-no-design-de-software]]).
 
+## Onboarding de feature na Uber
+
+Com gateways e extensões, menos pontos de contato por integração; a Uber relata queda de 25-50% no tempo de onboarding de feature nova ([[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]]). Número sem método divulgado.
+
 ## Key sources
 
 - [[wiki/sources/como-aprender-novas-codebases]]
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — 17.2: novatos e convenções; "Em Roma, faça como os romanos"
 - [[wiki/sources/desconstruindo-o-monolito-shopify]] — monolito acoplado obrigava o novato do time de frete a entender pedidos e pagamentos antes da primeira feature; fronteiras por domínio reduzem o contexto necessário
+- [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — onboarding de feature 25-50% menor com DOMA

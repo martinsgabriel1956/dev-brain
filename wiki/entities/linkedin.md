@@ -4,7 +4,7 @@ title: "LinkedIn"
 aliases: []
 date_created: 2026-08-24
 date_updated: 2026-12-09
-source_count: 17
+source_count: 18
 tags: [plataforma, contratacao, networking, carreira]
 skill: tech-mentor-leadership
 status: stub
@@ -85,3 +85,4 @@ No board de [[wiki/sources/acompanhando-as-applications-galego]], "LinkedIn" é 
 ## Key sources (adição 2026-12-09)
 
 - [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — LinkedIn como primeira plataforma; formato texto + visual; spam de IA
+- [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — Superblocks do LinkedIn citado como inspiração da DOMA (sem detalhes)

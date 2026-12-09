@@ -4,7 +4,7 @@ title: "Bounded Context"
 aliases: ["bounded context", "contexto delimitado"]
 date_created: 2026-08-18
 date_updated: 2026-12-09
-source_count: 8
+source_count: 9
 tags: [ddd, arquitetura, cqrs, microsservicos]
 skill: tech-mentor-backend
 status: stub
@@ -42,6 +42,10 @@ Fowler é explícito: aplicar CQRS como estilo arquitetural geral para um sistem
 
 [[wiki/sources/anti-corruption-layer-microsservicos-requisitos-arquiteturais]]: isolar subsistemas com responsabilidades claras é "quase como pensar em Bounded Contexts"; ver [[wiki/concepts/acl-nao-resolve-responsabilidade-dividida]].
 
+## Domínio da DOMA × bounded context
+
+O "domínio" da [[wiki/concepts/doma-domain-oriented-microservice-architecture|DOMA]] é uma coleção de serviços com papel lógico e porta única (gateway); não tem regra de tamanho e nem sempre segue o organograma (Uber Maps: 3 domínios, 80 serviços). É uma versão operacional do bounded context ([[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]]).
+
 ## Key Sources
 
 - [[wiki/sources/monolith-first-martin-fowler]] — fonte primária: dificuldade de acertar bounded contexts no início como segundo argumento contra começar com microsserviços
@@ -52,3 +56,4 @@ Fowler é explícito: aplicar CQRS como estilo arquitetural geral para um sistem
 - [[wiki/sources/vertical-slice-organizar-codigo-por-funcionalidade-bernardo-lobato]] — duas representações de Usuário por slice como a mesma lógica de fronteira semântica, em granularidade mais fina; ver [[wiki/concepts/dominio-centralizado-vs-modelo-por-slice]]
 - [[wiki/sources/anti-corruption-layer-microsservicos-requisitos-arquiteturais]] — Isolamento de responsabilidade na migração
 - [[wiki/sources/desconstruindo-o-monolito-shopify]] — Shopify organiza o monolito por domínio de negócio (pedidos, frete, estoque, cobrança), cada componente dono dos seus dados
+- [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — domínio da DOMA como bounded context operacional

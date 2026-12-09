@@ -18884,3 +18884,19 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 - **Também:** index.md e log.md.
 
 **Notas:** (1) **Contradição:** a Kiper Academy diz que a Shopify migrou de monolito para microsserviços; a fonte primária diz que recusou microsserviços e foi para monolito modular. Marcado em microsservicos, shopify e na source da Kiper. (2) **Contra a skill:** a tabela da referência põe monolito modular para times de 1 a 5 pessoas; aqui são mais de mil devs. Heurística, não regra. (3) **Sem métricas:** nenhum número de antes e depois (CI, onboarding); o único ganho concreto é a troca do motor de impostos. (4) **Datado (2019):** a imposição de fronteiras era plano; `[external, não verificado]` em 2020 a Shopify publicou "Under Deconstruction" e abriu o Packwerk, candidatos a próxima ingestão. (5) **Lacuna fechada:** a wiki não tinha a Design Stamina Hypothesis nem um caso real de fitness function de acoplamento medida em runtime.
+
+## [2026-12-09] ingest | Introducing Domain-Oriented Microservice Architecture: o DOMA da Uber (Adam Gluck)
+
+**Fonte:** post do blog de engenharia da Uber ([Adam Gluck](https://www.uber.com/us/en/blog/microservice-architecture/), 22 jul. 2020), lido inteiro pelo navegador embutido. Virou `raw/arquitetura-de-microsservicos-orientada-a-dominio-uber-doma.md` como **fichamento em português** que segue as seções do original, não tradução integral: o texto é protegido por direitos autorais e não foi reproduzido (mesmo critério da ingestão da Shopify). Para o texto exato, a página de source aponta a URL. A lista nominal de ~30 engenheiros agradecidos foi omitida.
+
+**Skill:** tech-mentor-backend (referência `architecture-foundations.md`: sinais de distributed monolith, tabela monolito modular × microsserviços, API Gateway × service mesh). Domínio secundário: system design, nas tags.
+
+**Criados:** [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]]; 1 concept: [[wiki/concepts/doma-domain-oriented-microservice-architecture]]; 2 entities: [[wiki/entities/adam-gluck]], [[wiki/entities/jaeger]].
+
+**Tocadas (19 existentes):**
+- **Concepts:** microsservicos, api-gateway, blast-radius, arquitetura-de-plugins, distributed-monolith, protobuf, distributed-tracing, platform-engineering, ddd, clean-architecture, bounded-context, carga-cognitiva, onboarding-de-codebase, soa-service-oriented-architecture, monolith-first, monolito-modular.
+- **Entities:** uber, linkedin.
+- **Sources:** introducao-arquitetura-de-software-conceitos-decisoes-kiper-academy (correção registrada).
+- **Também:** index.md e log.md.
+
+**Notas:** (1) **Correção:** a Kiper Academy fala em "50+ microsserviços por equipe"; o post diz ~50 serviços de 12 times para investigar **um** problema, num total de ~2.200. Corrigido em uber e na source da Kiper. (2) **Contraponto à Shopify:** mesmo problema (fronteiras fracas, carga cognitiva), lados opostos: Shopify impõe fronteiras sem distribuir; Uber impõe fronteiras acima dos serviços. (3) **Contra a skill:** a skill manda juntar serviços diante de sinais de distributed monolith; a Uber, com 2.200 serviços, pôs gateway e camadas em vez de juntar. Complementa, não contradiz. (4) **Sem método:** ganhos (ordem de grandeza no suporte, 25-50% no onboarding, 3 dias → 3 horas) são relatados sem linha de base. (5) **Lacuna:** o post não diz como a regra de camadas é imposta; o Superblocks do LinkedIn, citado como inspiração, fica sem fonte. (6) `[external]` Jaeger nasceu na Uber: dito na página da entidade, não no post.

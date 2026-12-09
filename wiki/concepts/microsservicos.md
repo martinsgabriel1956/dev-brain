@@ -4,7 +4,7 @@ title: "Microsserviços"
 aliases: ["microsservicos", "microservices", "arquitetura de microsserviços", "decomposição por domínio"]
 date_created: 2026-07-24
 date_updated: 2026-12-09
-source_count: 40
+source_count: 41
 tags: [microsservicos, arquitetura, bounded-context, distributed-monolith, circuit-breaker, resiliencia]
 skill: tech-mentor-backend
 status: draft
@@ -138,6 +138,10 @@ Para [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-loba
 
 Na demo de [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]], uma cadeia de três serviços com falhas e latência aleatórias só é diagnosticável com traces (onde falhou), métricas (quanto) e logs (o quê). Mais serviços significam mais necessidade de instrumentação padronizada ([[wiki/concepts/opentelemetry]]).
 
+## A resposta da Uber: DOMA em vez de voltar ao monolito
+
+Em [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]], a [[wiki/entities/uber]] descreve o outro lado da curva: com ~2.200 serviços críticos e milhares de engenheiros, investigar um problema atravessava ~50 serviços de 12 times e features simples exigiam 10 pontos de contato. Em vez de juntar serviços, a empresa pôs estrutura acima deles: [[wiki/concepts/doma-domain-oriented-microservice-architecture|DOMA]] (domínios, camadas, gateway por domínio, extensões). A tese é que microsserviço é uma biblioteca com custo de rede e o conjunto é um grande programa distribuído, então os princípios de organização de código continuam valendo. Também mediu a meia-vida de um microsserviço em 1,5 ano.
+
 ## Key Sources
 
 - [[wiki/sources/microsservicos-historia-soa-esb-bernardo-lobato]] — origem histórica (Peter Rogers 2005, SOA/ESB como contraponto, "Microservices — Java, the Unix Way" 2012), três requisitos práticos (standalone, deploy independente, funcionalidade útil), e o desafio de capacitação de time como diferença entre projetos que dão certo e os que fracassam
@@ -184,3 +188,4 @@ Na demo de [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fa
 - [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]] — microsserviços como ponto em que a POO ficou dentro do serviço
 - [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]]: cadeia de serviços só diagnosticável com os três sinais
 - [[wiki/sources/desconstruindo-o-monolito-shopify]] — a Shopify recusou microsserviços por custo (pipelines, rede, deploys coordenados) e foi para monolito modular; corrige a nota da Kiper Academy acima
+- [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — Uber: microsserviços em escala degeneram em monolito em rede; DOMA como resposta (2.200 serviços → 70 domínios)
