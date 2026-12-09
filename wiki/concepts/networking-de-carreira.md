@@ -3,8 +3,8 @@ type: concept
 title: "Networking de Carreira"
 aliases: ["networking", "mercado invisível de vagas", "mercado de indicações"]
 date_created: 2026-07-20
-date_updated: 2026-12-04
-source_count: 15
+date_updated: 2026-12-09
+source_count: 16
 tags: [carreira, networking, contratacao, senioridade]
 skill: tech-mentor-leadership
 status: stub
@@ -91,3 +91,11 @@ Na aula de [[wiki/entities/lucas-carrilho]], quase toda vaga veio de rede: o est
 [[wiki/sources/introducao-curriculo-e-cover-letter-galego]] inclui networking, com projetos e open source, no módulo Currículo e Cover Letter.
 
 - [[wiki/sources/introducao-curriculo-e-cover-letter-galego]]
+
+## Oportunidades que Chegam Até Você (2026-12-09)
+
+[[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] descreve o mesmo gatilho de rede em termos de inbound: depois de meses publicando, respondendo comentários e construindo relacionamentos, a vaga chega por um tech lead que te conhece pelas publicações, por um recrutador que achou um post ou por alguém da rede que te indica, "mesmo que você nem esteja procurando emprego". O autor diz que as chances são "extremamente altas", sem dado.
+
+## Key sources (adição 2026-12-09)
+
+- [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — inbound de vagas por quem conhece suas publicações

@@ -3,8 +3,8 @@ type: concept
 title: "Aprender Ensinando"
 aliases: ["learn by teaching", "feynman technique", "ensinar para aprender", "técnica feynman aplicada a código"]
 date_created: 2026-04-29
-date_updated: 2026-11-25
-source_count: 2
+date_updated: 2026-12-09
+source_count: 3
 tags: [aprendizado, mentoria, pair-programming, gaps, onboarding, metacognição]
 skill: tech-mentor-leadership
 status: stable
@@ -39,7 +39,12 @@ Ensinar é uma das impressões mais densas — obriga síntese ativa em vez de r
 
 Em [[wiki/sources/networking-com-criacao-de-conteudo-galego]], criar conteúdo é "uma forma de cristalizar aquilo que eu tava aprendendo" ("dizem que ao ensinar você aprende muito mais"); o autor começou assim, com LeetCode, durante uma fase de entrevistas ([[wiki/concepts/criacao-de-conteudo-tecnico]]).
 
+## Justificativa Errada, Técnica Certa
+
+[[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] usa "ensinar para aprender" como motivo para criar conteúdo, mas a justifica com a pirâmide da aprendizagem, "cientificamente comprovada" e atribuída a William Glasser. A pirâmide não tem base empírica ([[wiki/concepts/piramide-da-aprendizagem]]). A técnica desta página não depende dela.
+
 ## Key Sources
 
 - [[wiki/sources/como-aprender-novas-codebases]]
 - [[wiki/sources/networking-com-criacao-de-conteudo-galego]] — criar conteúdo para cristalizar o aprendizado
+- [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — ensinar como motivo para criar conteúdo; justificado pela pirâmide (sem base)

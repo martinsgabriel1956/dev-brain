@@ -3,8 +3,8 @@ type: entity
 title: "LinkedIn"
 aliases: []
 date_created: 2026-08-24
-date_updated: 2026-12-04
-source_count: 16
+date_updated: 2026-12-09
+source_count: 17
 tags: [plataforma, contratacao, networking, carreira]
 skill: tech-mentor-leadership
 status: stub
@@ -77,3 +77,11 @@ No board de [[wiki/sources/acompanhando-as-applications-galego]], "LinkedIn" é 
 [[wiki/sources/checklist-de-curriculo-galego]]: link para o LinkedIn no header, e o perfil "atualizado e consistente com o currículo".
 
 - [[wiki/sources/checklist-de-curriculo-galego]]
+
+## Formato de Post Técnico com Apoio Visual (2026-12-09)
+
+[[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] recomenda o LinkedIn como primeira plataforma de conteúdo para dev (antes do YouTube) e mostra o formato de criadores que publicam só lá: texto sobre um fundamento + diagrama animado ([[wiki/entities/nikki-siapno]]). Compara engajamento entre perfis com e sem visual, sem controle de variáveis. Critica o feed "infestado" de [[wiki/concepts/conteudo-generico-gerado-por-ia|posts genéricos gerados por IA]].
+
+## Key sources (adição 2026-12-09)
+
+- [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — LinkedIn como primeira plataforma; formato texto + visual; spam de IA

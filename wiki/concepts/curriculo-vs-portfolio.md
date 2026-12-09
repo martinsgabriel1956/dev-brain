@@ -3,8 +3,8 @@ type: concept
 title: "Currículo vs Portfólio"
 aliases: ["currículo vs portfólio", "promise vs proof", "promessa vs prova"]
 date_created: 2026-04-23
-date_updated: 2026-12-04
-source_count: 21
+date_updated: 2026-12-09
+source_count: 22
 tags: [carreira, contratação, portfólio, evidência]
 skill: tech-mentor-leadership
 status: stable
@@ -137,3 +137,11 @@ Em [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]], o projeto pesso
 [[wiki/sources/formato-de-um-bom-curriculo-galego]]: para quem tem pouca experiência, projetos ficam logo abaixo da experiência, com ano, número de usuários ou estrelas no GitHub (se houver), tecnologia e link para o site ou o repositório; se não puder linkar, descrição e tech stack. "Atualmente, pra conseguir um emprego", quem não tem experiência "provavelmente vai ter que trazer" projeto pessoal, open source, freela ou voluntariado. Com mais experiência, projetos encolhem para "um cantinho do currículo".
 
 - [[wiki/sources/formato-de-um-bom-curriculo-galego]]
+
+## Explicar em Vez de Só Mostrar (2026-12-09)
+
+[[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] parte da mesma tensão ("qualquer um consegue entupir o GitHub de projetinhos gerados por IA") e propõe uma saída: além do repositório, publicar a explicação. Um post sobre como funciona uma API REST mostra o raciocínio, coisa que o artefato sozinho já não prova. O autor não descarta o GitHub nem projetos próprios ([[wiki/concepts/projeto-impossivel]]), só diz que "a simples existência desses projetos" já não basta. Ver [[wiki/concepts/criacao-de-conteudo-tecnico]].
+
+## Key sources (adição 2026-12-09)
+
+- [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — GitHub cheio de projetos gerados por IA não prova nada; publicar a explicação

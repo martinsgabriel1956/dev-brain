@@ -3,8 +3,8 @@ type: concept
 title: "Projeto Impossível"
 aliases: ["impossible project", "projeto laboratório vitalício", "recriar o YouTube para aprender"]
 date_created: 2026-08-17
-date_updated: 2026-08-17
-source_count: 1
+date_updated: 2026-12-09
+source_count: 2
 tags: [aprendizado, projetos, carreira, pratica-deliberada, arquitetura]
 skill: tech-mentor-leadership
 status: draft
@@ -63,6 +63,11 @@ Três estratégias de projeto pessoal já documentadas na wiki respondem pergunt
 - [[wiki/concepts/necessidade-como-gatilho-de-aprendizado]] — o projeto impossível é a fonte permanente de necessidade: qualquer conceito novo estudado já nasce com um lugar concreto de aplicação
 - [[wiki/concepts/projetos-fundamentais-para-aprender-a-programar]] — projetos-alvo diferentes por fase: aqueles três projetos ensinam habilidades fundamentais isoladas (estado, modelagem, algoritmos); o projeto impossível é o destino de longo prazo, depois que as habilidades fundamentais já existem
 
+## Continua Valendo Num Mundo de Projetos Gerados por IA
+
+Em [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]], o autor retoma o projeto impossível como exceção: projetos próprios não perderam valor; o que perdeu foi o portfólio de CRUDs e clones que a IA gera sem esforço. Ver [[wiki/concepts/curriculo-vs-portfolio]].
+
 ## Key Sources
 
 - [[wiki/sources/como-nunca-mais-esquecer-o-que-voce-estuda-programacao]]
+- [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — projeto próprio ainda vale; o que perdeu valor foi o portfólio de CRUDs

@@ -3,8 +3,8 @@ type: entity
 title: "Renato Augusto"
 aliases: ["Renato Augusto"]
 date_created: 2026-06-05
-date_updated: 2026-09-14
-source_count: 15
+date_updated: 2026-12-09
+source_count: 16
 tags: [design-patterns, oop, arquitetura, criador-de-conteudo, youtube, carreira, soft-skills, system-design, pos-graduacao]
 skill: tech-mentor-backend
 status: stub
@@ -13,6 +13,10 @@ status: stub
 # Renato Augusto
 
 Desenvolvedor e criador de conteúdo brasileiro. Publica vídeos sobre padrões de projeto GoF e orientação a objetos, com foco em exemplos agnósticos de linguagem e framework aplicados a contextos web reais, além de conteúdo de carreira/soft skills e de system design (escalabilidade, load balancers) para programadores. Menciona o "Mapa do Arquiteto", seu produto de mentoria/roadmap de carreira para arquitetos de software.
+
+## Criação de Conteúdo e o Mapa do Arquiteto (2026-12-09)
+
+Em [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]], o autor é chamado de "Renato" e diz que o Mapa do Arquiteto tem "mais de 10.000 alunos". Primeira fonte dele sobre criar conteúdo: defende publicar no LinkedIn desde júnior, com o desafio de 60 dias, e sugere que alunos do Mapa reformulem o que estudam na trilha. Contradiz a posição de [[wiki/entities/augusto-galego]] de que conteúdo é opcional ([[wiki/concepts/criacao-de-conteudo-tecnico]]).
 
 ## Key Sources
 
@@ -31,3 +35,4 @@ Desenvolvedor e criador de conteúdo brasileiro. Publica vídeos sobre padrões 
 - [[wiki/sources/transactional-outbox-pattern-entrevista-cadastro-usuario]] — autoria inferida apenas pela menção ao "Mapa do Arquiteto" (apresentador não se identifica na transcrição); desafio de entrevista "cadastro de usuário + e-mail de boas-vindas" usado para ensinar o Dual Write Problem e o Transactional Outbox Pattern, com Outbox Consumer via polling e evolução para CDC/Debezium + Kafka Connect
 - [[wiki/sources/world-cup-system-design]] — slide deck (PDF exportado de board Miro) da mesma aula acima, mesma inferência de autoria; contratos de API, taxonomia de eventos, schemas JSON e SQL concretos que a transcrição não capturava, e um quinto gatilho de escala (atender todos os campeonatos do mundo)
 - [[wiki/sources/escalando-aplicacao-zero-a-um-milhao-usuarios-renato-augusto]] — reconstrução do capítulo "scale from zero to millions" de *System Design Interview* (Alex Xu), com autoria explícita (diferente da versão irmã de autoria inferida a Augusto Galego); exemplos concretos de read/write split no Laravel e cluster Amazon Aurora
+- [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — criar conteúdo no LinkedIn desde júnior; desafio de 60 dias

@@ -3,8 +3,8 @@ type: concept
 title: "Portfólio Backend Júnior"
 aliases: ["portfólio primeira vaga", "diferenciais backend junior", "primeira vaga backend"]
 date_created: 2026-04-25
-date_updated: 2026-11-22
-source_count: 9
+date_updated: 2026-12-09
+source_count: 10
 tags: [carreira, backend, junior, portfolio]
 skill: tech-mentor-leadership
 status: stable
@@ -79,6 +79,10 @@ Em [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-eco
 
 A [[wiki/sources/frontpush-monetizacao-freelancer-como-conseguir-a-primeira-vaga|aula 04 do módulo Monetização e Freelancer]] dá a versão de front: to-do list, requisição HTTP crua, página estática (Nubank) e um blog com CRUD, cada um com o porquê no README. Ver [[wiki/concepts/demonstrar-experiencia-na-primeira-vaga]].
 
+## Conteúdo Técnico Como Complemento ao Repositório
+
+[[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] recomenda ao júnior publicar no LinkedIn o que acabou de estudar (API REST, métodos HTTP, JWT, índices), porque o projeto de CRUD virou commodity com IA. Ver [[wiki/concepts/criacao-de-conteudo-tecnico]].
+
 ## Key sources
 
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-conseguir-a-primeira-vaga]]: equivalente de front: narrativa de projetos e README
@@ -90,3 +94,4 @@ A [[wiki/sources/frontpush-monetizacao-freelancer-como-conseguir-a-primeira-vaga
 - [[wiki/sources/5-cuidados-antes-de-comecar-a-programar]] — estratégia de implementar sozinho uma feature da empresa-alvo
 - [[wiki/sources/analise-curriculo-vaga-junior-desenvolvedor]] — comparação de três currículos reais: trajetória + projetos pessoais documentados venceu formatação de currículo na avaliação
 - [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-ecoleta]]: projeto da NLW no GitHub como portfólio
+- [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — publicar o que estudou como complemento ao portfólio de CRUDs
