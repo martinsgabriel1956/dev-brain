@@ -3,8 +3,8 @@ type: concept
 title: "Distributed Monolith"
 aliases: []
 date_created: 2026-09-22
-date_updated: 2026-10-07
-source_count: 5
+date_updated: 2026-12-09
+source_count: 6
 tags: [distributed-monolith]
 skill: tech-mentor-backend
 status: stub
@@ -25,6 +25,10 @@ Stub criado durante sweep de lint (links quebrados) a partir de referências em 
 
 Página não nasceu de um ingest próprio; TL;DR acima é reconstruído apenas a partir do texto das páginas que a citam. Precisa de fonte dedicada para virar `draft`/`stable`.
 
+## O caso Uber: "monolitos em rede"
+
+Em [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]], a Uber descreve o anti-padrão por dentro: times escrevendo código e mudando modelos de dados em serviços alheios, fazendo deploy pelo dono, e serviços aparentemente independentes que só podem ser implantados juntos. A saída escolhida não foi juntar serviços, e sim pôr fronteiras acima deles ([[wiki/concepts/doma-domain-oriented-microservice-architecture|DOMA]]).
+
 ## Key sources
 
 - [[wiki/concepts/microsservicos]]
@@ -34,3 +38,4 @@ Página não nasceu de um ingest próprio; TL;DR acima é reconstruído apenas a
 - [[wiki/sources/arquitetura-distribuida-introducao-historico-desafios-bernardo-lobato]] — contexto: distribuir sem os benefícios é o risco da adoção por motivo errado (hype)
 
 - [[wiki/sources/decisoes-de-arquitetura-tradeoffs-e-contexto-bernardo-lobato]] — complexidade de distribuição sem o ganho quando o gargalo (ex.: banco) não era resolvido pela divisão.
+- [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — "monolitos em rede" na Uber e a saída via DOMA

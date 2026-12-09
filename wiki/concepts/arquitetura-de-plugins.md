@@ -3,8 +3,8 @@ type: concept
 title: "Arquitetura de plugins"
 aliases: ["plugin architecture", "arquitetura de plug-ins", "plugar e desplugar", "detalhes como plugins"]
 date_created: 2026-12-02
-date_updated: 2026-12-02
-source_count: 1
+date_updated: 2026-12-09
+source_count: 2
 tags: [arquitetura-de-software, clean-architecture, polimorfismo, dependency-inversion, acoplamento, uncle-bob]
 skill: tech-mentor-backend
 status: stub
@@ -18,6 +18,11 @@ Exemplo de [[wiki/entities/uncle-bob]] (cap. 5 de *Clean Architecture*): o progr
 
 O mecanismo é o [[wiki/concepts/polimorfismo]] usado para a [[wiki/concepts/dependency-inversion-principle|inversão de dependência]]: o fluxo de controle vai do núcleo ao detalhe, mas a dependência de código-fonte vai do detalhe ao núcleo. Levado ao sistema inteiro, UI e banco viram plugins das regras de negócio, com desenvolvimento e deploy independentes. É a forma da [[wiki/concepts/clean-architecture]] e de [[wiki/concepts/ports-adapters]].
 
+## Extensões de lógica na Uber
+
+A [[wiki/concepts/doma-domain-oriented-microservice-architecture|DOMA]] usa uma variação de provider/plugin para que um time ponha regra no domínio de outro sem tocar no núcleo. Exemplo: o endpoint de "motorista fica online" define uma interface; segurança, compliance etc. registram extensões que devolvem um booleano, e o endpoint só agrega. Núcleo e extensões ficam isolados entre si, e observabilidade e feature flags se somam em volta ([[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]]).
+
 ## Key Sources
 
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: `copy`, STDIN/STDOUT e a inversão que torna UI e banco plugins
+- [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — extensões de lógica (provider/plugin) entre domínios de microsserviços

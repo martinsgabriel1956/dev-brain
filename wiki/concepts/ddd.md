@@ -3,8 +3,8 @@ type: concept
 title: "DDD — Domain-Driven Design"
 aliases: ["domain-driven design", "ddd", "domínio"]
 date_created: 2026-05-31
-date_updated: 2026-10-09
-source_count: 16
+date_updated: 2026-12-09
+source_count: 17
 tags: [ddd, arquitetura, bounded-context, aggregate, domain-events, hexagonal]
 skill: tech-mentor-backend
 status: draft
@@ -100,6 +100,10 @@ No DDD, o agregado é responsável por proteger suas próprias invariantes — r
 
 [[wiki/sources/bounded-context-contextos-delimitados-bernardo-lobato]] apresenta o bounded context como terceiro pilar do DDD, após domínio/subdomínio ([[wiki/concepts/subdominio]]) e [[wiki/concepts/ubiquitous-language]]. Ênfase: simples de entender, difícil de implementar; o ganho está em reduzir ambiguidade, modularizar (caminho para [[wiki/concepts/microsservicos]]) e reduzir acoplamento entre times. Detalhes em [[wiki/concepts/bounded-context]]; integração entre contextos em [[wiki/concepts/context-map]].
 
+## DDD no nível dos serviços (DOMA)
+
+A Uber declara a [[wiki/concepts/doma-domain-oriented-microservice-architecture|DOMA]] como derivada de DDD, Clean Architecture e SOA: o domínio vira coleção de microsserviços com gateway, e um domínio não deve conter lógica de outro ([[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]]).
+
 ## Key Sources
 
 - [[wiki/sources/monolith-first-martin-fowler]] — fonte primária do argumento de dificuldade de acertar bounded contexts no início de um projeto, base do princípio Monolith First que motiva adiar microsserviços até o domínio amadurecer
@@ -121,3 +125,4 @@ No DDD, o agregado é responsável por proteger suas próprias invariantes — r
 ## Key Sources (adição 2026-10-09)
 
 - [[wiki/sources/cqrs-quando-faz-sentido-cqs-bernardo-lobato]] — o write model carrega agregados e invariantes do domínio; o read model dispensa essa estrutura ([[wiki/concepts/assimetria-leitura-escrita]])
+- [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — DDD aplicado a coleções de microsserviços na Uber

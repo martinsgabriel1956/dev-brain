@@ -3,8 +3,8 @@ type: concept
 title: "Distributed Tracing"
 aliases: ["tracing distribuído", "opentelemetry", "spans", "trace context"]
 date_created: 2026-04-23
-date_updated: 2026-11-30
-source_count: 9
+date_updated: 2026-12-09
+source_count: 10
 tags: [distributed-tracing, observabilidade, opentelemetry, jaeger, spans, w3c-trace-context]
 skill: tech-mentor-infra
 status: draft
@@ -48,6 +48,10 @@ Segundo [[wiki/sources/comunicacao-assincrona-arquiteturas-distribuidas-bernardo
 
 Em [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]], três réplicas de um app Python se chamam em cadeia, com latência e erro simulados. No Jaeger aparecem as durações diferentes e o span com erro no serviço C. O vídeo não menciona a propagação de contexto (`traceparent`) que costura os spans num único trace.
 
+## Tracing como sintoma de escala (Uber)
+
+Em [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]], o grafo de microsserviços da Uber em 2018 aparece numa visualização do [[wiki/entities/jaeger]]. O post diz que, sem as ferramentas certas, não há visibilidade de chamadas com muitas camadas de profundidade, e um pico de latência numa dependência distante gera cascata acima. Tracing ajuda a diagnosticar; a [[wiki/concepts/doma-domain-oriented-microservice-architecture|DOMA]] tenta reduzir o problema na estrutura.
+
 ## Key Sources
 
 - [[wiki/sources/otel-sdk]] — OpenTelemetry: padrão unificado para traces, métricas e logs — vendor-agnostic. SDK TypeScript inicializa ANTES de qualquer import. Auto-instrumentation cobre HTTP, Express, Prisma, Redis...
@@ -60,3 +64,4 @@ Em [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-v
 - [[wiki/sources/decisoes-de-arquitetura-tradeoffs-e-contexto-bernardo-lobato]] — tracing (OpenTelemetry, Jaeger, Zipkin) como ferramenta de diagnóstico de gargalo antes de reestruturar o sistema.
 - [[wiki/sources/arquitetura-orientada-a-eventos-luiz-gago-faria-otavio-santana-eduardo-macris]] — rastrear origem/destino/falha de eventos é custo real de EDA; nem todo broker propaga trace sozinho ([[wiki/concepts/event-driven-architecture]])
 - [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]]: demo de trace A→B→C com erro e latência simulados
+- [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — grafo da Uber em 2018 no Jaeger; tracing como diagnóstico, DOMA como estrutura

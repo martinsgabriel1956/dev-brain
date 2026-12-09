@@ -4,7 +4,7 @@ title: "Monolith First"
 aliases: ["monolito primeiro", "monolith first", "martinfowler.com/bliki/monolithfirst"]
 date_created: 2026-08-18
 date_updated: 2026-12-09
-source_count: 8
+source_count: 9
 tags: [monolito, monolito-modular, microsservicos, martin-fowler, arquitetura, ddd, yagni, bounded-context]
 skill: tech-mentor-backend
 status: stable
@@ -53,6 +53,10 @@ Distinto mas complementar a [[wiki/sources/arquitetura-de-sacrificio]] (outro ar
 
 [[wiki/sources/desconstruindo-o-monolito-shopify]] cita este princípio e a [[wiki/concepts/design-stamina-hypothesis]] na conclusão: refatorar e rearquitetar o mais tarde possível, porque o conhecimento do domínio cresce; monolito, monolito modular e SOA como escala evolutiva separada por "períodos de dor". É um caso do caminho 1 de Fowler (monolito modular), mas chegando nele depois do monolito puro, não desde o início.
 
+## A Uber concorda para startups
+
+Mesmo sendo caso de microsserviços em escala, o post da Uber aconselha startups a considerar adiar microsserviços: o benefício operacional não compensa a complexidade com poucos engenheiros. Se adotar, os primeiros serviços serão os mais duradouros, porque descrevem o núcleo do negócio ([[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]]).
+
 ## Key Sources
 
 - [[wiki/sources/o-que-estudar-vale-a-pena-aprender-programar-com-ia]] — motivador novo (não presente nas fontes anteriores): monolito preferido atualmente em parte por dar mais contexto de repositório único a agentes de IA
@@ -64,3 +68,4 @@ Distinto mas complementar a [[wiki/sources/arquitetura-de-sacrificio]] (outro ar
 
 - [[wiki/sources/decisoes-de-arquitetura-tradeoffs-e-contexto-bernardo-lobato]] — decidir por contexto e diagnóstico, não por estilo "melhor"; migração pode ser fila, cache, índice ou reorganizar módulos.
 - [[wiki/sources/desconstruindo-o-monolito-shopify]] — Shopify cita Monolith First e Design Stamina na conclusão
+- [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — Uber: startups podem adiar microsserviços

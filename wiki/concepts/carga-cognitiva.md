@@ -4,7 +4,7 @@ title: "Carga Cognitiva"
 aliases: []
 date_created: 2026-09-22
 date_updated: 2026-12-09
-source_count: 19
+source_count: 20
 tags: [carga-cognitiva]
 skill: tech-mentor-leadership
 status: stub
@@ -90,6 +90,10 @@ Na 14.4 de [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nome
 
 A 21.4 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] põe a carga cognitiva no primeiro dos dois erros de [[wiki/concepts/decidir-o-que-importa]]: quando coisas demais são tratadas como importantes, o irrelevante polui o design (argumentos que quase ninguém usa, a distinção entre E/S com e sem buffer no Java). O remédio da 21.2 é fazer o mínimo de coisas importar.
 
+## Menos dependências por consumidor (Uber)
+
+A [[wiki/concepts/doma-domain-oriented-microservice-architecture|DOMA]] ataca a carga cognitiva pelo número de dependências: o time de produto chama um gateway em vez de vários serviços. Relato: onboarding de feature 25-50% menor ([[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]]).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-ganhar-dinheiro-erros-e-principais-pontos]]: reduzir carga cognitiva liga a patterns e a componentes reaproveitáveis
@@ -111,3 +115,4 @@ A 21.4 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-imp
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — cap. 17: consistência como alavancagem cognitiva; o limite da 17.3
 - [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.4: tratar coisas demais como importantes aumenta a carga cognitiva
 - [[wiki/sources/desconstruindo-o-monolito-shopify]] — contexto demais num monolito sem fronteiras como causa de curva de aprendizado íngreme (Shopify)
+- [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — Uber: um gateway em vez de N serviços; onboarding 25-50% menor

@@ -26,6 +26,7 @@ date_updated: 2026-12-09
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] | Post da [[wiki/entities/uber]] ([[wiki/entities/adam-gluck\|Adam Gluck]], 2020): de dois monolitos a ~2.200 microsserviços; em escala, debug por 50 serviços de 12 times e [[wiki/concepts/distributed-monolith\|monolitos em rede]]; resposta é a [[wiki/concepts/doma-domain-oriented-microservice-architecture\|DOMA]] (domínios, cinco camadas por [[wiki/concepts/blast-radius]], gateway por domínio, extensões de lógica e de dados via Protobuf `Any`); meia-vida de microsserviço de 1,5 ano; startups podem adiar microsserviços. Corrige a nota da Kiper Academy |
 | [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] | [[wiki/entities/renato-augusto\|Renato Augusto]]: carreira "à prova de crises" começa por [[wiki/concepts/criacao-de-conteudo-tecnico\|criar conteúdo]] no LinkedIn mesmo sendo júnior; GitHub de CRUDs gerados por IA já não prova nada; post sobre fundamento + diagrama animado ([[wiki/entities/nikki-siapno]]); conteúdo básico tem público; não copiar nem virar [[wiki/concepts/conteudo-generico-gerado-por-ia\|spam de IA]]; desafio de 60 dias. Precisões: [[wiki/concepts/piramide-da-aprendizagem\|pirâmide da aprendizagem]] sem base, S3 tem 11 noves; contradiz o "opcional" de Galego |
 | [[wiki/sources/desconstruindo-o-monolito-shopify]] | Post da [[wiki/entities/shopify]] ([[wiki/entities/kirsten-westeinde\|Kirsten Westeinde]], 2019): monolito Rails com mais de mil devs fica frágil e difícil de aprender em 2016; microsserviços recusados por custo; [[wiki/concepts/monolito-modular\|monolito modular]] com fronteiras impostas em três fases (organização por domínio num PR big bang, API pública e posse de dados medidas pelo [[wiki/entities/wedge-shopify\|Wedge]], imposição em runtime); [[wiki/concepts/design-stamina-hypothesis]] e [[wiki/concepts/monolith-first]] na conclusão. Contradiz a nota da Kiper Academy sobre microsserviços |
 | [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] | Vídeo de opinião (autor "Wayne", não confirmado) sobre o [[wiki/entities/artcraft]], suíte aberta em Rust feita com Claude como alternativa à [[wiki/entities/adobe]] e ao Office: "não clonaram a Adobe", porque um software é código, docs, devs, processos, infra, suporte e marca ([[wiki/concepts/software-alem-do-codigo]]); na [[wiki/concepts/venda-corporativa-b2b\|venda corporativa]] se compra SLA, gerente de contas e continuidade, não funcionalidade; código vazado não quebra empresa; "uma coisa é rodar, outra é funcionar" |
@@ -1344,6 +1345,12 @@ date_updated: 2026-12-09
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Introducing DOMA: Uber (2026-12-09)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/doma-domain-oriented-microservice-architecture]] | Uber: microsserviços agrupados em domínios e camadas, com gateway por domínio e extensões; DDD e Clean Architecture aplicados à malha de serviços |
 
 ### Desconstruindo o monolito: Shopify (2026-12-09)
 
@@ -5043,6 +5050,13 @@ date_updated: 2026-12-09
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### Introducing DOMA: Uber (2026-12-09)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/adam-gluck]] | Engenheiro da Uber, autor do post que apresentou a DOMA (2020) |
+| [[wiki/entities/jaeger]] | Sistema open source de distributed tracing criado na Uber; mostra o grafo de serviços de 2018 |
 
 ### Desconstruindo o monolito: Shopify (2026-12-09)
 
