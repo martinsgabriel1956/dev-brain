@@ -3,8 +3,8 @@ type: concept
 title: "Bounded Context"
 aliases: ["bounded context", "contexto delimitado"]
 date_created: 2026-08-18
-date_updated: 2026-10-06
-source_count: 7
+date_updated: 2026-12-09
+source_count: 8
 tags: [ddd, arquitetura, cqrs, microsservicos]
 skill: tech-mentor-backend
 status: stub
@@ -51,3 +51,4 @@ Fowler é explícito: aplicar CQRS como estilo arquitetural geral para um sistem
 - [[wiki/sources/bounded-context-contextos-delimitados-bernardo-lobato]] — fonte primária do bounded context como limite linguístico; duas classes "Produto" (Vendas/Suporte); ≠ subdomínio, ≠ linguagem ubíqua
 - [[wiki/sources/vertical-slice-organizar-codigo-por-funcionalidade-bernardo-lobato]] — duas representações de Usuário por slice como a mesma lógica de fronteira semântica, em granularidade mais fina; ver [[wiki/concepts/dominio-centralizado-vs-modelo-por-slice]]
 - [[wiki/sources/anti-corruption-layer-microsservicos-requisitos-arquiteturais]] — Isolamento de responsabilidade na migração
+- [[wiki/sources/desconstruindo-o-monolito-shopify]] — Shopify organiza o monolito por domínio de negócio (pedidos, frete, estoque, cobrança), cada componente dono dos seus dados

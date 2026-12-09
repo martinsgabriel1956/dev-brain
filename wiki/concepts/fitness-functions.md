@@ -3,8 +3,8 @@ type: concept
 title: "Fitness Functions"
 aliases: []
 date_created: 2026-09-22
-date_updated: 2026-09-29
-source_count: 4
+date_updated: 2026-12-09
+source_count: 5
 tags: [fitness-functions]
 skill: tech-mentor-backend
 status: stub
@@ -24,6 +24,10 @@ Stub criado durante sweep de lint (links quebrados) a partir de referências em 
 
 Página não nasceu de um ingest próprio; TL;DR acima é reconstruído apenas a partir do texto das páginas que a citam. Precisa de fonte dedicada para virar `draft`/`stable`.
 
+## Caso real: Wedge (Shopify)
+
+O [[wiki/entities/wedge-shopify|Wedge]] ([[wiki/sources/desconstruindo-o-monolito-shopify]]) é uma fitness function de acoplamento medida em runtime: grafo de chamadas capturado pelos tracepoints do Ruby no CI, mais associações ActiveRecord e herança. Associação entre componentes sempre viola; chamada só ao que é público. Em vez de quebrar o build, dá um score por componente para acompanhar o progresso.
+
 ## Key sources
 
 
@@ -31,3 +35,4 @@ Página não nasceu de um ingest próprio; TL;DR acima é reconstruído apenas a
 - [[wiki/sources/architecture-fitness-functions]]
 - [[wiki/sources/checklist-solutions-architect]]
 - [[wiki/sources/evolutionary-architecture]]
+- [[wiki/sources/desconstruindo-o-monolito-shopify]] — Wedge: fitness function de acoplamento com score por componente

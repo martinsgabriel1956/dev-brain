@@ -3,8 +3,8 @@ type: concept
 title: "Carga Cognitiva"
 aliases: []
 date_created: 2026-09-22
-date_updated: 2026-12-03
-source_count: 18
+date_updated: 2026-12-09
+source_count: 19
 tags: [carga-cognitiva]
 skill: tech-mentor-leadership
 status: stub
@@ -110,3 +110,4 @@ A 21.4 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-imp
 - [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes]] — 14.4: nome consistente como reutilização de conhecimento do leitor
 - [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] — cap. 17: consistência como alavancagem cognitiva; o limite da 17.3
 - [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.4: tratar coisas demais como importantes aumenta a carga cognitiva
+- [[wiki/sources/desconstruindo-o-monolito-shopify]] — contexto demais num monolito sem fronteiras como causa de curva de aprendizado íngreme (Shopify)

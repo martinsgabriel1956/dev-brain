@@ -3,8 +3,8 @@ type: concept
 title: "Monolito"
 aliases: ["monolito", "monolith", "monolito tradicional"]
 date_created: 2026-08-10
-date_updated: 2026-11-03
-source_count: 10
+date_updated: 2026-12-09
+source_count: 11
 tags: [monolito, arquitetura, deploy, mvp, backend]
 skill: tech-mentor-backend
 status: stub
@@ -50,6 +50,10 @@ Monolitos levam MVPs muito longe. Exemplo citado: produtos solo do Pieter Levels
 
 Quebrar em serviços sem remover dependências síncronas gera [[wiki/concepts/monolito-distribuido]]. [[wiki/sources/rabbitmq-como-funciona-producer-exchange-fila-consumer-simulador]]
 
+## Vantagens e gatilhos de saída, na visão da Shopify
+
+[[wiki/sources/desconstruindo-o-monolito-shopify]] lista as vantagens (um repo, uma pipeline, um banco, uma infra, chamada direta sem versionamento de API) e os dois gatilhos que a fizeram sair do monolito puro em 2016: testes frágeis em cascata por [[wiki/concepts/acoplamento]] entre domínios (impostos afetando frete) e onboarding que exigia entender o sistema inteiro. Sem arquitetura imposta, monolito é o resultado padrão, ainda mais em Rails.
+
 ## Key sources
 
 - [[wiki/sources/como-projetar-sistemas-encurtador-de-urls-passo-a-passo]] — analogia do canivete suíço (monolito) vs. caixa de ferramentas (microsserviços), aplicada à decisão prática de escalabilidade seletiva
@@ -63,3 +67,4 @@ Quebrar em serviços sem remover dependências síncronas gera [[wiki/concepts/m
 
 - [[wiki/sources/decisoes-de-arquitetura-tradeoffs-e-contexto-bernardo-lobato]] — monolito com ~20.000 acessos/dia e lentidão: antes de migrar, achar o gargalo ([[wiki/concepts/diagnostico-antes-de-reestruturar]]); monolito não é o problema por padrão.
 - [[wiki/sources/utilizar-ou-nao-kubernetes-fluxo-de-decisao-cloud]] — monolito roda em Docker; dizer o contrário é "balela" ([[wiki/concepts/conteinerizacao]])
+- [[wiki/sources/desconstruindo-o-monolito-shopify]] — vantagens, fragilidade e contexto demais como gatilhos (Shopify, 2016)
