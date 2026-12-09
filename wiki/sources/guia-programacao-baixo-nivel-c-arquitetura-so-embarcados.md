@@ -3,7 +3,7 @@ type: source
 title: "Guia para começar em programação de baixo nível (C, arquitetura, SO, embarcados)"
 aliases: ["guia baixo nível", "como começar em baixo nível", "roadmap C arquitetura sistemas operacionais embarcados"]
 date_created: 2026-08-27
-date_updated: 2026-08-27
+date_updated: 2026-12-09
 source_count: 0
 tags: [lang-systems, cs-fundamentals, linguagem-c, arquitetura-de-computadores, sistemas-operacionais, sistemas-embarcados, carreira, aprendizado]
 skill: lang-systems
@@ -98,6 +98,7 @@ Vídeo-guia dirigido a devs de alto nível (React/JS/Python) que querem migrar p
 - O exemplo de mercado (paper/servidor de 2013, contratação pela Google em 2014/2015) não foi identificado com segurança — vale revisitar se uma fonte futura citar o mesmo caso com mais precisão (possivelmente um servidor de renderização/simulação via [[wiki/concepts/paralelismo|LBM — Lattice Boltzmann Method]], mas não confirmado).
 - A afirmação de que side-channel attacks decorrem "em boa parte" de decisões de arquitetura é uma generalização sem exemplos técnicos no vídeo — vale cruzar no futuro com uma fonte dedicada a Spectre/Meltdown/branch prediction attacks.
 - Identidade real do autor/canal não confirmada — nome capturado na transcrição ("Way") soa como erro de transcrição automática de fala.
+- Provável mesmo autor de [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] (lá se apresenta como "Wayne", também canal de baixo nível com "guias", e diz trabalhar na indústria de CFD, o que casa com o LBM citado acima). Nome ainda não confirmado.
 
 ## Citações preservadas
 

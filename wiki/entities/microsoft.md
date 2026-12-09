@@ -3,8 +3,8 @@ type: entity
 title: "Microsoft"
 aliases: []
 date_created: 2026-07-16
-date_updated: 2026-12-07
-source_count: 17
+date_updated: 2026-12-09
+source_count: 18
 tags: [empresa, custo-ia, token-economics, demissao, capital-de-tokens]
 skill: tech-mentor-ai
 status: stub
@@ -96,3 +96,11 @@ Microsoft Visual Studio como a [[wiki/concepts/ide]] do C# e da plataforma .NET 
 
 - [[wiki/sources/curso-java-completo-cap-02-04-ide-ambiente-integrado-de-desenvolvimento]]: Visual Studio
 - [[wiki/sources/curso-java-completo-cap-02-05-compilacao-interpretacao-codigo-fonte-codigo-objeto-maquina-virtual]]: .NET Framework
+
+## Office como Alvo do ArtCraft (2026-12-09)
+
+Word, Excel e PowerPoint estão entre os programas que o [[wiki/entities/artcraft]] quer substituir. Em [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]], o Windows é o exemplo de software que não seria o mesmo se todos os seus desenvolvedores sumissem ([[wiki/concepts/software-alem-do-codigo]]).
+
+## Key sources (adição 2026-12-09)
+
+- [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] — Office como alvo do ArtCraft; Windows sem os devs

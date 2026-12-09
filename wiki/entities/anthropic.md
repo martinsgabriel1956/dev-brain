@@ -3,8 +3,8 @@ type: entity
 title: "Anthropic"
 aliases: ["Anthropic", "Antrópica"]
 date_created: 2026-06-02
-date_updated: 2026-11-30
-source_count: 40
+date_updated: 2026-12-09
+source_count: 41
 tags: [anthropic, claude, llm, harness, mcp, ia-para-devs, custo-de-ia, loop-engineering, claude-tag, slack, memory-layers, prompt-caching]
 skill: tech-mentor-ai
 status: stable
@@ -191,3 +191,11 @@ Citada em [[wiki/sources/5-modelos-economicos-para-vender-servicos-de-ia-ronald-
 
 - [[wiki/sources/anthropic-code-review-por-agentes-sete-camadas]] — pipeline interno de revisão: ~30 mil mudanças/dia em setembro, ~90% escritas e revisadas pelo Claude, sete camadas, `REVIEW.md`, classificador de risco e evals de incidentes (números do post lidos de segunda mão). Ver [[wiki/concepts/revisao-em-camadas-queijo-suico]].
 - [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]: Claude visto como seguro, bom em texto longo e documento grande
+
+## Claude no ArtCraft (2026-12-09)
+
+O [[wiki/entities/artcraft]], suíte de alternativas à Adobe e ao Office, foi feito com ajuda do Claude ([[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]]). O mesmo vídeo usa o Claude como piada sobre suporte: se o usuário tem uma dúvida, "hoje ele pode perguntar pro Claude", que "muitas vezes hoje tá sendo confundido com Deus".
+
+## Key sources (adição 2026-12-09)
+
+- [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] — Claude usado no ArtCraft; o Claude como canal de dúvida do usuário

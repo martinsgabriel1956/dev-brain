@@ -3,8 +3,8 @@ type: concept
 title: "CI/CD"
 aliases: ["CI/CD", "continuous integration", "continuous delivery", "continuous deployment", "pipeline de entrega", "deployment pipeline"]
 date_created: 2026-04-22
-date_updated: 2026-12-01
-source_count: 17
+date_updated: 2026-12-09
+source_count: 18
 tags: [devops, cicd, deploy, automação, qualidade, projetos-novos, dora, trunk-based-development]
 skill: tech-mentor-infra
 status: stable
@@ -139,6 +139,10 @@ Essa fonte também **contrasta** com o fluxo `feature → dev/staging → main` 
 
 [[wiki/sources/versionamento-de-prompts-reprodutibilidade-rollback-metadados-golden-dataset]] trata prompt como artefato com versão e rollback; o gate automático (regressão contra golden dataset) é o passo de CI correspondente ([[wiki/concepts/teste-de-regressao-de-prompt]]).
 
+## Processo Como Parte do Software
+
+Em [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]], CI/CD aparece não como técnica, mas como uma das peças que definem um software, ao lado de como funcionam as issues, regras de merge e priorização: "se eu mudo a cultura de processos de um software, bem possível isso vai mudar também o software" ([[wiki/concepts/software-alem-do-codigo]]).
+
 ## Key Sources
 
 - [[wiki/sources/deployment-pipeline-martin-fowler]] — fonte primária do termo "Deployment Pipeline": estágios progressivos por confiança, escopo além de testes (performance/segurança/usabilidade), colaboração e trilha de auditoria
@@ -159,3 +163,4 @@ Essa fonte também **contrasta** com o fluxo `feature → dev/staging → main` 
 - [[wiki/sources/versionamento-de-prompts-reprodutibilidade-rollback-metadados-golden-dataset]] — prompt versionado como artefato de entrega, com rollback
 - [[wiki/sources/migrations-flyway-spring-boot-versionamento-de-banco]] — ambientes (teste, produção) construídos pelos mesmos scripts de migration, sem DDL manual
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]] — viscosidade de ambiente: pipeline lento leva a menos push; regra dos três pipelines (cafezinho, almoço, noite inteira)
+- [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] — processo (CI/CD, issues, merge) como parte do que é o software

@@ -3,8 +3,8 @@ type: concept
 title: "Local-First"
 aliases: ["local first", "client como fonte de verdade", "carrinho sem storage", "posse do dado"]
 date_created: 2026-07-10
-date_updated: 2026-09-04
-source_count: 2
+date_updated: 2026-12-09
+source_count: 3
 tags: [local-first, offline-first, system-design, hmac, crdt, lww, arquitetura, escalabilidade]
 skill: tech-mentor-system-design
 status: draft
@@ -86,7 +86,12 @@ O esquema básico não tem timestamp nem nonce — um payload antigo (ex.: carri
 - [[wiki/concepts/webhook-signature-validation]] — mesmo mecanismo (HMAC em header), aplicado a um cenário diferente (validar payload de terceiros, não payload próprio devolvido pelo cliente)
 - [[wiki/concepts/idempotencia]] — tema adjacente de tratar dado vindo do cliente com desconfiança controlada, mas focado em evitar duplicação de efeito, não em integridade do conteúdo
 
+## Apps Instalados Contra a Assinatura em Nuvem
+
+O [[wiki/entities/artcraft]] critica o modelo de assinatura das grandes empresas e aposta em programas instalados localmente, offline e "com menos nuvens" ([[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]]). É local-first no sentido de posse e controle do usuário, não no sentido técnico de réplica com CRDT desta página.
+
 ## Key sources
 
 - [[wiki/sources/local-first-vs-offline-first]] — definição canônica (réplica primária, posse, LWW/CRDT)
 - [[wiki/sources/hmac-integridade-mensagem-local-first-entrevista]] — uso divergente (dado efêmero validado por HMAC)
+- [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] — ArtCraft: apps locais e offline contra assinatura em nuvem

@@ -3,8 +3,8 @@ type: concept
 title: "Linux"
 aliases: ["distro Linux", "GNU/Linux", "Linux kernel"]
 date_created: 2026-07-20
-date_updated: 2026-11-21
-source_count: 4
+date_updated: 2026-12-09
+source_count: 5
 tags: [sistema-operacional, linux, servidor, open-source, cs-fundamentals]
 skill: cs-fundamentals
 status: stub
@@ -49,3 +49,11 @@ Em [[wiki/sources/frontpush-hostgator-parte-2-cpanel-recursos-ftp-ssl-email]], "
 ## Key sources (adição 2026-10-14)
 - [[wiki/sources/historia-do-front-end-akita-ep4]] — ep. 4 reforça: estudar distros e subir um Nginx
 - [[wiki/sources/frontpush-hostgator-parte-2-cpanel-recursos-ftp-ssl-email]]: FrontPUSH, hospedagem aula 05: apt-get no servidor cru
+
+## Suporte a Linux: Rodar Não É Funcionar
+
+Em [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]], o DaVinci Resolve tem versão para Linux, mas "um pouco mais bugadinho": há quem não consiga editar por recursos que quebram. "Uma coisa é rodar, outra coisa é funcionar." É o mesmo problema que o [[wiki/entities/artcraft]] assume ao prometer Windows, macOS e Linux.
+
+## Key sources (adição 2026-12-09)
+
+- [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] — DaVinci Resolve no Linux: rodar não é funcionar
