@@ -3,7 +3,7 @@ type: concept
 title: "Mixin no Sass (@mixin, @include, @content)"
 aliases: ["mixin", "@mixin", "@include", "@content", "mixin de responsividade", "mixin de breakpoint"]
 date_created: 2026-11-16
-date_updated: 2026-11-19
+date_updated: 2026-12-10
 source_count: 8
 tags: [css, sass, scss, mixin, reuso, media-query, responsividade]
 skill: tech-mentor-frontend
@@ -71,6 +71,10 @@ Em [[wiki/sources/frontpush-grid-system-sass-parte-1]], o mixin do projeto Nuban
 ## Mixin `responsive` para imagens (FrontPUSH, otimização aula 04)
 
 Em [[wiki/sources/frontpush-otimizacao-de-imagens-mobile-desktop-classes-mixin]], o mixin `responsive` volta de dois jeitos: dentro das classes `.desktop`/`.mobile` (`@include` + `display: none`) e dentro da regra do elemento, com a imagem do desktop em cima e a do mobile no `@include responsive(S)`.
+
+## Homônimo em OOP
+
+Mixin em linguagens orientadas a objetos (módulos Ruby com `include`, traits) é outra coisa: injeta métodos numa classe e participa da cadeia de herança. Ver [[wiki/concepts/mixin-oop]].
 
 ## Key sources
 

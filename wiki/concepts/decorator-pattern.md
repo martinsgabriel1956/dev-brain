@@ -3,8 +3,8 @@ type: concept
 title: "Decorator Pattern"
 aliases: ["padrão decorator", "design pattern decorator"]
 date_created: 2026-05-01
-date_updated: 2026-11-27
-source_count: 9
+date_updated: 2026-12-10
+source_count: 10
 tags: [design-patterns, structural, decorator, oop]
 skill: tech-mentor-backend
 status: stub
@@ -62,6 +62,12 @@ Essa fonte traz dois ângulos que reforçam a definição:
 
 Tensão com a skill: a referência `design-patterns.md` descreve o Decorator como "alternativa a herança" para adicionar comportamento sem alterar a classe, sem custo [skill: tech-mentor-backend]. Ousterhout aceita o objetivo (separar extensão específica do núcleo geral) e contesta o meio quando a extensão é usada por quase todos.
 
+## Decoradores componíveis contra mixins (Yegor Bugayenko)
+
+[[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] usa o Decorator como alternativa a [[wiki/concepts/mixin-oop|mixins]]: `new AllCapsText(new TrimmedText(new PrintableText(new TextInFile(...))))` empilha comportamento como `include` empilha módulos, mas cada camada só conhece a interface da que embrulha, não o interior dela. Para [[wiki/entities/yegor-bugayenko]], isso deixa os objetos pequenos e coesos, enquanto o mixin incha a classe.
+
+Tensão com a seção acima: são quatro camadas para ler e formatar um texto, exatamente o empilhamento que Ousterhout chama de raso e de [[wiki/concepts/classite]]. O post não discute o custo. Os dois concordam que a extensão deve ficar fora do núcleo; divergem sobre se cada pequena variação merece uma classe.
+
 ## Key Sources
 
 - [[wiki/sources/decorator-xunitpatterns]]
@@ -73,3 +79,4 @@ Tensão com a skill: a referência `design-patterns.md` descreve o Decorator com
 - [[wiki/sources/clean-architecture-frontend-vue-diagrama-camadas-login]] — citação breve como pattern-exemplo de OCP (adicionar funcionalidade à instância de um objeto sem alterar a classe original), sem exemplo de código nesta fonte
 - [[wiki/sources/filosofia-do-design-de-software-cap-04-modulos-devem-ser-profundos]] — `java.io` como classite e a regra de tornar o caso comum simples (4.7)
 - [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]] — 7.3: decorators rasos, quatro alternativas, `java.io` deveria ser uma classe só
+- [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] — mixins quebram encapsulamento; decoradores componíveis como alternativa, sem discutir o custo

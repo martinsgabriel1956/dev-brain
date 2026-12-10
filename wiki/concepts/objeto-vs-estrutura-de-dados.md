@@ -4,7 +4,7 @@ title: "Objeto vs. Estrutura de Dados"
 aliases: ["object vs data structure", "objetos e estruturas de dados", "data structure antithesis"]
 date_created: 2026-07-24
 date_updated: 2026-12-10
-source_count: 5
+source_count: 6
 tags: [clean-architecture, uncle-bob, oop, encapsulamento, dto, orm, modelo-de-dominio-anemico, expression-problem, dependency-inversion]
 skill: tech-mentor-backend
 status: stable
@@ -78,6 +78,10 @@ Em [[wiki/sources/frontpush-objetos-javascript-atributos-metodos-this]], o objet
 
 Sete anos antes de "Classes vs. Data Structures", Martin já dizia que só estruturas de dados simples e isoladas devem atravessar fronteiras (structs, DTOs, argumentos, hashmap), nunca Entities nem linhas do banco (*RowStructure*). E que uma Entity pode ser objeto com métodos ou conjunto de estruturas de dados e funções ([[wiki/sources/the-clean-architecture-uncle-bob]]).
 
+## Yegor Bugayenko: DTOs e mixins desmontam o objeto
+
+[[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] lista DTOs entre os recursos que "desmontam" objetos, ao lado de getters, anotações e [[wiki/concepts/mixin-oop|mixins]]. Para Uncle Bob, a estrutura de dados é legítima, só oposta ao objeto; para [[wiki/entities/yegor-bugayenko]], ela não deveria estar num design OO. Divergência de tom, não de definição.
+
 ## Key Sources
 
 - [[wiki/sources/objetos-vs-estruturas-de-dados-clean-architecture]] — transcrição de vídeo sobre o post do blog de Uncle Bob, e as duas implicações práticas (ORM, diagrama de Clean Architecture web)
@@ -85,3 +89,4 @@ Sete anos antes de "Classes vs. Data Structures", Martin já dizia que só estru
 - [[wiki/sources/arquitetura-limpa-na-pratica]] — extensão da crítica ao ORM: por que Active Record aplicado a entidades de domínio viola a Regra de Dependência
 - [[wiki/sources/frontpush-objetos-javascript-atributos-metodos-this]]: FrontPUSH, JavaScript aula 05: objeto literal com atributos expostos
 - [[wiki/sources/the-clean-architecture-uncle-bob]] — só estruturas de dados simples cruzam fronteiras; Entity pode ser objeto ou estrutura de dados
+- [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] — DTOs como objetos desmontados, posição mais radical que a de Uncle Bob

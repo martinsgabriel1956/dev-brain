@@ -4,7 +4,7 @@ title: "Acoplamento"
 aliases: ["coupling", "baixo acoplamento", "alto acoplamento"]
 date_created: 2026-04-25
 date_updated: 2026-12-10
-source_count: 26
+source_count: 27
 tags: [acoplamento, software-design, clean-code, arquitetura, under-engineering]
 skill: tech-mentor-backend
 status: stable
@@ -138,6 +138,10 @@ Pôr `calculatePay`, `reportHours` e `save` na mesma classe acopla CFO, COO e CT
 
 Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-principle]]: depender de um módulo que contém mais do que você precisa acopla você a mudanças e falhas do que não usa: recompilações e redeploys no código, falhas transitivas na arquitetura (`S → F → D`). Ver [[wiki/concepts/interface-segregation-principle|ISP]].
 
+## Acoplamento com o interior privado: mixins (Yegor Bugayenko)
+
+Parente da *feature envy* acima: em [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]], o [[wiki/concepts/mixin-oop|mixin]] depende do nome e do formato de um atributo privado (`@title`) da classe que o inclui. Renomear o atributo quebra o módulo sem erro de compilação e sem import visível, a dependência escondida da seção acima. [[wiki/entities/yegor-bugayenko]] diz que esse acoplamento só produz código difícil de entender e manter.
+
 ## Key sources
 
 - [[wiki/sources/medindo-e-entendendo-acoplamento-matheus-castiglioni]] — taxonomia (6 tipos + 2 categorias) e as métricas de Uncle Bob (aferente/eferente, abstração A, instabilidade I, distância D, zonas de dor/inutilidade)
@@ -156,6 +160,7 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-p
 - [[wiki/sources/vertical-slice-organizar-codigo-por-funcionalidade-bernardo-lobato]] — autoacoplamento via domínio centralizado compartilhado e acoplamento entre slices; ver [[wiki/concepts/dominio-centralizado-vs-modelo-por-slice]] e [[wiki/concepts/acoplamento-entre-slices]]
 - [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]] — dependência como causa de complexidade; reduzir e tornar óbvia
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]] — rigidez, fragilidade e imobilidade como efeitos do acoplamento
+- [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] — mixin acoplado a atributo privado da classe hospedeira
 
 ## Key sources (adição 2026-10-05)
 

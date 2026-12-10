@@ -4,7 +4,7 @@ title: "Coesão"
 aliases: ["cohesion", "alta coesão", "baixa coesão"]
 date_created: 2026-04-25
 date_updated: 2026-12-10
-source_count: 9
+source_count: 10
 tags: [coesao, software-design, clean-code, arquitetura]
 skill: tech-mentor-backend
 status: stub
@@ -74,6 +74,10 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sist
 
 A aula liga o SRP à coesão, mas o critério do SRP não é "fazer uma coisa": é juntar o que responde ao mesmo ator e separar o que responde a atores diferentes ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]]).
 
+## Decorador mantém o objeto coeso (Yegor Bugayenko)
+
+[[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] contrasta dois jeitos de adicionar comportamento: o [[wiki/concepts/mixin-oop|mixin]] soma métodos à própria classe, que cresce e perde foco; o [[wiki/concepts/decorator-pattern|decorador]] põe a função nova em outro objeto, por cima, e o original continua pequeno e coeso.
+
 ## Key sources
 
 - [[wiki/sources/acoplamento-abstracao-estado]]
@@ -85,3 +89,4 @@ A aula liga o SRP à coesão, mas o critério do SRP não é "fazer uma coisa": 
 - [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — cap. 9: quatro indícios de que dois trechos pertencem juntos
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]] — feature concentrada vs. espalhada; coesão contra a rigidez
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]]: aula 12: coesão pelo critério do ator
+- [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] — mixin incha a classe; decorador preserva coesão

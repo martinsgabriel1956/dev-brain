@@ -3,8 +3,8 @@ type: concept
 title: "Programação Orientada a Objetos"
 aliases: ["POO", "OOP", "object-oriented programming", "orientação a objetos"]
 date_created: 2026-11-03
-date_updated: 2026-12-07
-source_count: 16
+date_updated: 2026-12-10
+source_count: 17
 tags: [poo, oop, paradigma, historia-do-software, encapsulamento, polimorfismo, heranca, java]
 skill: tech-mentor-backend
 status: draft
@@ -85,6 +85,10 @@ A 19.1 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-so
 
 Java foi revolução no mercado corporativo por ser "totalmente orientada a objetos"; a classe é "a unidade lógica básica de um programa orientado a objetos", e todo código fica dentro de classes ([[wiki/sources/curso-java-completo-cap-03-03-historico-e-edicoes-de-java]], [[wiki/sources/curso-java-completo-cap-03-05-estrutura-de-uma-aplicacao-java]]). Precisões: Java tem tipos primitivos e métodos `static`, por isso não é OO "pura" como Smalltalk; e desde o Java 25 um arquivo compacto dispensa a declaração de classe ([[wiki/concepts/metodo-main-java]]) `[external]`.
 
+## O que fica de fora da OOP, para Yegor Bugayenko
+
+[[wiki/entities/yegor-bugayenko]], apoiado em *Object Thinking* (David West), defende uma definição estrita: em [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]], traits e [[wiki/concepts/mixin-oop|mixins]] ficam de fora, junto com [[wiki/concepts/classe-utilitaria|classes utilitárias]], getters, DTOs e anotações. O critério é o objeto não ter seu interior lido nem seu comportamento espalhado. É uma posição minoritária e polêmica, útil como contraste à OOP de mercado.
+
 ## Key sources
 
 - [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]] — história do paradigma e tese de que ele mudou de lugar na arquitetura
@@ -103,3 +107,4 @@ Java foi revolução no mercado corporativo por ser "totalmente orientada a obje
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.1: POO ajuda mas não garante bom design; herança de implementação com cautela
 - [[wiki/sources/curso-java-completo-cap-03-03-historico-e-edicoes-de-java]]: Java "totalmente orientada a objetos" (precisão)
 - [[wiki/sources/curso-java-completo-cap-03-05-estrutura-de-uma-aplicacao-java]]: classe como unidade lógica básica
+- [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] — traits e mixins excluídos de uma definição estrita de OOP
