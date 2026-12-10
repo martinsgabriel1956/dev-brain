@@ -3,8 +3,8 @@ type: concept
 title: "Applicant Tracking System (ATS)"
 aliases: ["ats","application tracking system"]
 date_created: 2026-10-07
-date_updated: 2026-12-04
-source_count: 4
+date_updated: 2026-12-10
+source_count: 6
 tags: [carreira, contratacao, busca-de-vagas, ats]
 skill: tech-mentor-leadership
 status: stub
@@ -37,3 +37,15 @@ Em [[wiki/sources/buscadores-e-outsourcing-galego]], o [[wiki/entities/lever]] �
 [[wiki/sources/checklist-de-curriculo-galego]] manda conferir se o currículo "passa numa ferramenta de ATS"; "tem ferramentas que você vai checar se passa ou não". Nenhuma é nomeada. `[external]` Simuladores dão uma ideia da extração de texto, mas não reproduzem a configuração do ATS de cada empresa.
 
 - [[wiki/sources/checklist-de-curriculo-galego]]
+
+## A aula prometida (2026-12-10)
+
+[[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]] é a aula que o módulo anunciava. Do lado do candidato: o ATS parseia o currículo e dá uma pontuação de proximidade com a vaga, usada para ranquear quando há candidatos demais; em geral trabalha "em conjunto com uma pessoa recrutadora". Ele diz que ~95% das maiores empresas dos EUA usam um (`[external]` 97,8% da Fortune 500 em 2025, segundo a [[wiki/entities/jobscan]]). Os simuladores que a aula usa estão em [[wiki/concepts/simulador-de-ats]].
+
+- [[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]]
+
+## O "robô recrutador" na aula do Murillo (2026-12-10)
+
+[[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]] chama o ATS de "robô recrutador" das plataformas de vaga (LinkedIn Jobs e outras) e repete um número sem fonte: 70% dos currículos recusados. É a mesma família do "75%" da aula do Galego, que `[external]` vem de um pitch da Preptel sem dados.
+
+- [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]

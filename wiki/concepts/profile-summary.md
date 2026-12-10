@@ -3,8 +3,8 @@ type: concept
 title: "Profile summary (resumo no topo do currículo)"
 aliases: ["profile summary", "resumo do perfil", "resumo profissional", "sumário do currículo", "objetivo profissional"]
 date_created: 2026-12-04
-date_updated: 2026-12-04
-source_count: 2
+date_updated: 2026-12-10
+source_count: 4
 tags: [carreira, curriculo]
 skill: tech-mentor-leadership
 status: stub
@@ -36,3 +36,10 @@ Frase genérica ("profissional que adora colaborar e ama a tecnologia", "dedicad
 
 - [[wiki/sources/checklist-de-curriculo-galego]]: itens do header (conciso, com cargo, sem frase genérica)
 - [[wiki/sources/formato-de-um-bom-curriculo-galego]]: o que pôr, exemplo pessoal, "95% dos casos vai ser simplesmente ignorado"
+
+## Summary of Qualifications ou Personal Profile (2026-12-10)
+
+[[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]] não trata o summary como opcional: é a "carteirada" que o recrutador lê nos 7 segundos. Ele tem 3 a 5 linhas com cargo, área, tempo e impacto, e nada de futebol ou churrasco. O nome muda por país: "Personal Profile" no Reino Unido, "Summary of Qualifications" nos EUA e no Canadá (ele admite que "não tem muito ao certo se faz diferença"). Exemplo em [[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]: "Experienced Software Engineer specializing in Backend development with a focus on Java since March 2018 (7 years)…". Diverge do Galego, para quem o summary é opcional.
+
+- [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]
+- [[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]

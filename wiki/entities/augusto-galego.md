@@ -3,8 +3,8 @@ type: entity
 title: "Augusto Galego"
 aliases: ["Augusto Galego", "augustogalego.com"]
 date_created: 2026-07-20
-date_updated: 2026-12-04
-source_count: 34
+date_updated: 2026-12-10
+source_count: 36
 tags: [pessoa, programador, youtuber, brasil, devops, system-design, carreira, agentes-ia, code-review]
 skill: tech-mentor-infra
 status: stub
@@ -169,3 +169,15 @@ O curso de carreira inclui uma aula bônus dada por [[wiki/entities/lucas-carril
 [[wiki/sources/formato-de-um-bom-curriculo-galego]]: seções imprescindíveis e opcionais, tamanho, ferramentas e o preenchimento de um CV no Google Docs. Dados pessoais citados: "nove anos de experiência" no summary de exemplo, trabalhou para a Austrália, já conseguiu emprego com currículo de três páginas.
 
 - [[wiki/sources/formato-de-um-bom-curriculo-galego]] — formato e preenchimento de um currículo
+
+## Aula de ATS (2026-12-10)
+
+[[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]] (inferido): o que é o ATS, quando ele pesa, como passar e três simuladores testados num currículo antigo dele (Jobscan 42%, Enhancv 67/100). Na demonstração, ele se descreve como Senior Backend Software Engineer, com Django recorrente no CV e 9,08 anos de experiência segundo o Indeed.
+
+- [[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]]
+
+## Aula convidada de currículo para a gringa (2026-12-10)
+
+[[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]: [[wiki/entities/murillo-pezzuol]] dá a aula do módulo e cita o Galego ("o Galego gosta muito aqui do Excalidraw", "assistir uma aula do Galego sobre Docker, Kubernetes"). O Galego disponibiliza os templates ([[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]).
+
+- [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]

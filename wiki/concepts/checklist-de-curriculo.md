@@ -3,8 +3,8 @@ type: concept
 title: "Checklist de currículo"
 aliases: ["checklist de CV", "resume checklist", "revisão final do currículo"]
 date_created: 2026-12-04
-date_updated: 2026-12-04
-source_count: 2
+date_updated: 2026-12-10
+source_count: 4
 tags: [carreira, curriculo, checklist, ats]
 skill: tech-mentor-leadership
 status: draft
@@ -55,3 +55,15 @@ Lista de conferência para a revisão final do currículo, do curso de carreira 
 Em [[wiki/sources/formato-de-um-bom-curriculo-galego]], Galego preenche um currículo no Google Docs conferindo os itens: design simples, sem imagens nem tabelas, fonte preta, sem foto, summary conciso, endereço só com cidade, `mailto:`. Duas pequenas divergências: ele aceita **cor nos títulos** (o checklist pede fonte preta) e põe o corte de uma página em **~5 anos** de experiência.
 
 - [[wiki/sources/formato-de-um-bom-curriculo-galego]]
+
+## As ferramentas de ATS do item (2026-12-10)
+
+O item "passa numa ferramenta de ATS" não nomeava nenhuma. [[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]] nomeia três: [[wiki/entities/jobscan]] (contra a vaga), [[wiki/entities/indeed]] e Enhancv (sem vaga), mais o ChatGPT. Meta de ~70 pontos. Ver [[wiki/concepts/simulador-de-ats]].
+
+- [[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]]
+
+## Tabelas no template do curso (2026-12-10)
+
+O checklist pede CV sem imagens nem tabelas. Um dos templates da aula convidada ([[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]), o do amigo da Meta, é montado com tabelas em duas colunas. O próprio Murillo condena o layout vertical e mesmo assim diz que esse "passou do ATS".
+
+- [[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]
