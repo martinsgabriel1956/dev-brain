@@ -3,7 +3,7 @@ type: source
 title: "Introdução ao módulo Currículo e Cover Letter (curso de carreira, autoria inferida: Augusto Galego)"
 aliases: ["módulo currículo e cover letter", "introdução currículo e cover letter", "módulo de CV e cover letter"]
 date_created: 2026-12-04
-date_updated: 2026-12-04
+date_updated: 2026-12-10
 source_file: /home/nemomartins/Documentos/new/dev-study/raw/introducao-curriculo-e-cover-letter-galego.md
 source_url: ""
 author: "Augusto Galego (autoria inferida: pasta de transcrições 'galego'; o nome não é dito)"
@@ -62,3 +62,11 @@ A aula do método XYZ foi ingerida depois: [[wiki/sources/curriculo-google-metod
 A aula do STAR também foi ingerida e confirma o nome inferido na transcrição: [[wiki/sources/metodo-star-galego]].
 
 O checklist com template no Notion também foi ingerido: [[wiki/sources/checklist-de-curriculo-galego]] (consolidado em [[wiki/concepts/checklist-de-curriculo]]).
+
+## Aula de ATS ingerida (2026-12-10)
+
+A aula de ATS anunciada aqui é [[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]]. Ela responde em parte a pergunta dos múltiplos currículos: um por vaga, ao menos para o título ficar igual ao da vaga.
+
+## Quem é o Murilo (2026-12-10)
+
+O convidado é [[wiki/entities/murillo-pezzuol]]. A aula dele foi ingerida: [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]. A pergunta "Quem é o Murilo?" fica respondida; ele diz mais de 7 anos como programador e mais de 5 em Londres.

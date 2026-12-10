@@ -3,8 +3,8 @@ type: entity
 title: "Meta"
 aliases: ["Facebook", "Meta Platforms"]
 date_created: 2026-07-16
-date_updated: 2026-12-04
-source_count: 20
+date_updated: 2026-12-10
+source_count: 21
 tags: [empresa, demissao, ai-washing, era-agentica, graphql, api-design, ci-cd, deploy]
 skill: tech-mentor-ai
 status: stub
@@ -97,3 +97,10 @@ O create-react-app é "mantido basicamente pelo Facebook ou por uma comunidade e
 ### Key sources (adição 2026-12-04, módulo 03)
 
 - [[wiki/sources/react-the-complete-guide-modulo-03-03-usando-create-react-app]]
+
+## Template de um brasileiro da Meta em Londres (2026-12-10)
+
+[[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]] distribui o template de currículo de um amigo do convidado, brasileiro, que trabalhou na Microsoft e hoje está na Meta em Londres. É o exemplo 1 de [[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]: duas colunas, só bullets.
+
+- [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]
+- [[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]

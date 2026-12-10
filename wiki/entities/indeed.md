@@ -3,8 +3,8 @@ type: entity
 title: "Indeed"
 aliases: []
 date_created: 2026-11-16
-date_updated: 2026-11-16
-source_count: 3
+date_updated: 2026-12-10
+source_count: 4
 tags: [carreira, busca-de-vagas, job-board, vaga-internacional]
 skill: tech-mentor-leadership
 status: stub
@@ -17,3 +17,9 @@ Job board/agregador de vagas. Em [[wiki/sources/buscadores-e-outsourcing-galego]
 ## Key Sources
 
 - [[wiki/sources/buscadores-e-outsourcing-galego]]
+
+## Revisor de currículo e o número dos 75% (2026-12-10)
+
+[[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]] usa o Indeed como [[wiki/concepts/simulador-de-ats|revisor de currículo]] sem vaga: ortografia, capitalização (GitHub, node.js), tempo verbal, datas; extraiu 9,08 anos de experiência. "A mais fraca" das três ferramentas. A aula também atribui ao Indeed o número de 75% de candidatos descartados pelo ATS. `[external]` A origem mais citada desse número é a Preptel (2012), não o Indeed.
+
+- [[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]]

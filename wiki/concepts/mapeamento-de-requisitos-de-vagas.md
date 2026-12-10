@@ -3,8 +3,8 @@ type: concept
 title: "Mapeamento de requisitos de vagas"
 aliases: ["mapear requisitos", "gap analysis de currículo", "lacunas do currículo"]
 date_created: 2026-11-16
-date_updated: 2026-12-04
-source_count: 5
+date_updated: 2026-12-10
+source_count: 6
 tags: [carreira, busca-de-vagas, curriculo, plano-de-estudo]
 skill: tech-mentor-leadership
 status: draft
@@ -60,3 +60,9 @@ A aula irmã [[wiki/sources/acompanhando-as-applications-galego]] usa o mesmo ti
 [[wiki/sources/checklist-de-curriculo-galego]] inclui "o currículo está adaptado para a vaga/setor desejado?". O mapa de requisitos é o insumo dessa adaptação: diz o que pôr em evidência. Ver [[wiki/concepts/checklist-de-curriculo]].
 
 - [[wiki/sources/checklist-de-curriculo-galego]]
+
+## O mapa como insumo do ATS (2026-12-10)
+
+[[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]]: se você "fez o processo ali descrito", olhou o que as vagas pedem e orientou o currículo a isso, o seu ATS "vai ser bastante forte". O simulador mostra o mesmo por outro caminho: a lista do que falta na vaga.
+
+- [[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]]

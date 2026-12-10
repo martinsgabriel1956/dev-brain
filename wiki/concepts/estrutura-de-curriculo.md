@@ -3,8 +3,8 @@ type: concept
 title: "Estrutura de currículo"
 aliases: ["estrutura de CV", "CV preto no branco", "barra de habilidade no currículo", "porcentagem de habilidade"]
 date_created: 2026-11-23
-date_updated: 2026-12-04
-source_count: 5
+date_updated: 2026-12-10
+source_count: 8
 tags: [carreira, curriculo, cv, primeira-vaga, t-shaped]
 skill: tech-mentor-leadership
 status: stub
@@ -73,3 +73,16 @@ O checklist prometido saiu: [[wiki/sources/checklist-de-curriculo-galego]], cons
 **Tamanho, três versões no mesmo curso:** uma página até ~5 anos e duas acima (esta aula; ele já conseguiu emprego com três); uma página até 10 anos ([[wiki/sources/curriculo-google-metodo-xyz-galego|aula do XYZ]]); "uma página, no máximo duas" (checklist).
 
 - [[wiki/sources/formato-de-um-bom-curriculo-galego]] — seções imprescindíveis e opcionais, tamanho, ferramentas, preenchimento passo a passo
+
+## Formato para máquina (2026-12-10)
+
+[[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]]: formatação simples, sem imagens nem gráficos complexos, PDF com Ctrl F. O Enhancv parseou 86% do CV de demonstração; o resto, provavelmente, era a foto. O Jobscan reclamou da falta de endereço e do formato das datas.
+
+- [[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]]
+
+## A versão para a gringa (2026-12-10)
+
+[[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]: uma página até 5 anos de experiência e no máximo duas acima. Isso **reforça** a aula do formato (5 anos) contra a do XYZ (10 anos). O layout é de **uma coluna**, lida de cima para baixo: "fizeram uma pesquisa" (`[external]` a da Ladders aponta várias colunas como prejudiciais). Depois vêm headline enxuta, summary, skills opcional, experiência com Tech Stack e, para quem tem experiência, Education no fim. Contradição prática: o template do amigo da Meta ([[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]) tem duas colunas montadas com tabelas, e "passou do ATS". Regras próprias de fora do Brasil: [[wiki/concepts/curriculo-para-vaga-internacional]].
+
+- [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]
+- [[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]

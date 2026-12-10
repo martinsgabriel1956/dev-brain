@@ -3,8 +3,8 @@ type: entity
 title: "Google"
 aliases: ["Google DeepMind", "Gemini"]
 date_created: 2026-07-03
-date_updated: 2026-12-04
-source_count: 53
+date_updated: 2026-12-10
+source_count: 54
 tags: [google, gemini, llm, storage, organização]
 skill: tech-mentor-ai
 status: stub
@@ -219,3 +219,9 @@ Em [[wiki/sources/frontpush-propriedade-animation-parte-2-curvas-cubic-bezier-ed
 [[wiki/sources/curriculo-google-metodo-xyz-galego]]: o que o Google "valoriza nos currículos" (formatação simples, PDF, bullets concisos, [[wiki/concepts/metodo-xyz|fórmula XYZ]]) e o fato de raramente pedir [[wiki/concepts/cover-letter]]. Galego não sabe se são guidelines oficiais; `[external]` a fórmula XYZ foi divulgada por Laszlo Bock, então chefe de People Operations do Google.
 
 - [[wiki/sources/curriculo-google-metodo-xyz-galego]]
+
+## Guia de currículo do Life at Google (2026-12-10)
+
+[[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]] usa o guia oficial do Life at Google como referência. A headline leva nome, e-mail, endereço, GitHub e linguagens de programação. Recém-formado começa por educação, certificações e projetos; experiente, pela experiência.
+
+- [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]
