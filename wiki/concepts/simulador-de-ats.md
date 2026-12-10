@@ -4,7 +4,7 @@ title: "Simulador de ATS"
 aliases: ["ATS checker", "ATS score", "resume scanner", "match rate de currículo", "ferramenta de ATS"]
 date_created: 2026-12-10
 date_updated: 2026-12-10
-source_count: 1
+source_count: 2
 tags: [carreira, curriculo, ats, ferramentas]
 skill: tech-mentor-leadership
 status: stub
@@ -37,3 +37,9 @@ Um LLM (ChatGPT) também pode fazer o papel de ATS se receber o currículo e a v
 ## Key sources
 
 - [[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]]: Jobscan, Indeed, Enhancv e ChatGPT testados num currículo antigo
+
+## Nuvem de palavras como auditoria (2026-12-10)
+
+[[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]] usa uma ferramenta de nuvem de palavras, ou o ChatGPT, com o texto do CV e compara as palavras mais frequentes com o que a vaga pede ("auditoria de palavras"). É um simulador mais simples: mostra frequência, não match.
+
+- [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]

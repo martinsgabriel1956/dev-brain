@@ -4,7 +4,7 @@ title: "Método XYZ (fórmula de currículo do Google)"
 aliases: ["método XYZ", "fórmula XYZ", "XYZ formula", "Accomplished X as measured by Y by doing Z", "método XYZ do Google"]
 date_created: 2026-12-04
 date_updated: 2026-12-10
-source_count: 6
+source_count: 8
 tags: [carreira, curriculo, bullet-points]
 skill: tech-mentor-leadership
 status: draft
@@ -74,3 +74,10 @@ Na aula dedicada ao STAR ([[wiki/sources/metodo-star-galego]]), Galego repete a 
 Em [[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]], o Enhancv marca os bullets sem número (sobretudo os antigos) e dá exemplos "do XYZ do Google". Quantificar o impacto é a primeira melhoria que ele aponta.
 
 - [[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]]
+
+## O teste da descrição de vaga (2026-12-10)
+
+[[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]] dá um teste para o bullet: tire-o do currículo e ponha numa job description. Se ainda servir, é descrição, não impacto. Os números do CV dele ([[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]): 10.4m requests por game week, -50% no tempo de login, +30% de code coverage, 10 milhões de transações conciliadas por mês.
+
+- [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]
+- [[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]

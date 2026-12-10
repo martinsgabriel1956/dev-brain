@@ -66,3 +66,7 @@ O checklist com template no Notion também foi ingerido: [[wiki/sources/checklis
 ## Aula de ATS ingerida (2026-12-10)
 
 A aula de ATS anunciada aqui é [[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]]. Ela responde em parte a pergunta dos múltiplos currículos: um por vaga, ao menos para o título ficar igual ao da vaga.
+
+## Quem é o Murilo (2026-12-10)
+
+O convidado é [[wiki/entities/murillo-pezzuol]]. A aula dele foi ingerida: [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]. A pergunta "Quem é o Murilo?" fica respondida; ele diz mais de 7 anos como programador e mais de 5 em Londres.

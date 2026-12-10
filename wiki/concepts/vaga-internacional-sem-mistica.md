@@ -3,8 +3,8 @@ type: concept
 title: "Vaga Internacional sem Mística"
 aliases: ["empresa gringa não é especial", "perder o medo da vaga fora"]
 date_created: 2026-10-07
-date_updated: 2026-12-04
-source_count: 7
+date_updated: 2026-12-10
+source_count: 8
 tags: [carreira, vaga-internacional, mercado-global]
 skill: tech-mentor-leadership
 status: draft
@@ -62,3 +62,9 @@ Em [[wiki/sources/onde-encontrar-vagas-workshop-roadmap-emprego-galego]], [[wiki
 [[wiki/sources/introducao-curriculo-e-cover-letter-galego]] anuncia um aulão do convidado Murilo, dev em Londres há "uns seis anos, mais ou menos sete", sobre currículo para a gringa. A tese do autor: "um bom currículo é um bom currículo aqui e nos Estados Unidos", então as dicas valem também para o Brasil. `[external]` Isso apaga diferenças conhecidas entre mercados (foto, data de nascimento e extensão do CV, comuns no Brasil e evitadas nos EUA).
 
 - [[wiki/sources/introducao-curriculo-e-cover-letter-galego]]
+
+## A aula do Murilo (2026-12-10)
+
+A aula anunciada é [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]], de [[wiki/entities/murillo-pezzuol]]. O que muda no currículo para fora: [[wiki/concepts/curriculo-para-vaga-internacional]]. Ele fecha dizendo que "todas as outras dicas que você já tem sobre currículo… permanece", o que confirma a tese de que um bom currículo vale nos dois mercados.
+
+- [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]
