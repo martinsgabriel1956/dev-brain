@@ -3,8 +3,8 @@ type: concept
 title: "Separation of Concerns"
 aliases: ["separation of concerns", "soc", "separacao de responsabilidades"]
 date_created: 2026-08-10
-date_updated: 2026-11-17
-source_count: 6
+date_updated: 2026-12-10
+source_count: 7
 tags: [separation-of-concerns, encapsulamento, arquitetura, modularidade, backend]
 skill: tech-mentor-backend
 status: stub
@@ -20,6 +20,10 @@ Em [[wiki/sources/jstack-controller-de-usuarios-e-sistema-de-rotas]], a primeira
 
 Em [[wiki/sources/frontpush-modules-js-import-export-default]], o motivo dos módulos é separar assuntos: "em um mesmo arquivo eu estou tratando de funções que são respectivas ao retângulo, outra de string, então eu não consigo organizar da melhor forma o meu código".
 
+## Objetivo comum das arquiteturas em camadas
+
+Para Martin, Hexagonal, Onion, Screaming, DCI e BCE têm o mesmo objetivo, separação de responsabilidades, atingida dividindo o software em camadas: pelo menos uma de regras de negócio e outra de interfaces ([[wiki/sources/the-clean-architecture-uncle-bob]]).
+
 ## Key sources
 
 - [[wiki/sources/monolito-modular-transicao-mvp-empresa-madura]]
@@ -31,3 +35,4 @@ Em [[wiki/sources/frontpush-modules-js-import-export-default]], o motivo dos mó
 - [[wiki/sources/frontpush-modules-js-import-export-default]]: FrontPUSH, JavaScript aula 17: um arquivo por assunto
 - [[wiki/sources/frontpush-spa-metodos-tradicional-vs-spa-json-api-multiplos-clientes]]: FrontPUSH, React aula 04: back: autenticação, segurança, banco, regra de negócio; front: "mostrar isso na tela"
 - [[wiki/sources/frontpush-spa-componentes-estrutura-app-js-componentizacao]]: FrontPUSH, React aula 05: cada componente com seu JS, HTML e CSS: separação por componente, não por linguagem
+- [[wiki/sources/the-clean-architecture-uncle-bob]] — separação de responsabilidades como objetivo das cinco precursoras da Clean Architecture

@@ -4,7 +4,7 @@ title: "Clean Architecture"
 aliases: ["arquitetura limpa", "clean arch"]
 date_created: 2026-07-24
 date_updated: 2026-12-10
-source_count: 26
+source_count: 27
 tags: [clean-architecture, uncle-bob, dependency-inversion, use-case, presenter, view-model, arquitetura, dci, bce]
 skill: tech-mentor-backend
 status: draft
@@ -133,6 +133,10 @@ A aula 11 do curso de [[wiki/entities/otavio-lemos]] abre a Parte III: depois do
 
 A aula 13 do curso de [[wiki/entities/otavio-lemos]] mostra a forma inicial da regra de dependência: Controller, Interactor, Database, Presenters e Views, com as setas apontando para as regras de negócio ([[wiki/concepts/hierarquia-de-protecao]]; [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]]).
 
+## O post original de 2012 (fonte primária)
+
+[[wiki/sources/the-clean-architecture-uncle-bob]] é o post em que Martin apresenta o diagrama, cinco anos antes do livro. Pontos que a página ainda não tinha da fonte primária: (1) a lista de precursoras tem **cinco** arquiteturas, não três: Hexagonal, [[wiki/concepts/onion-architecture]], [[wiki/concepts/screaming-architecture]], DCI e BCE (tensão com a seção Genealogia acima); (2) a regra também proíbe que **formatos de dados** de fora entrem, não só nomes (ver [[wiki/concepts/dependency-rule]]); (3) os quatro círculos são esquemáticos, pode haver mais; (4) a interface de saída se chamava *Use Case Output Port*, termo mais próximo do Hexagonal que o *Output Boundary* do livro; (5) Entity pode ser objeto com métodos ou estruturas de dados com funções, desde que sirva a várias aplicações da empresa.
+
 ## Key Sources
 
 - [[wiki/sources/architecture-fitness-functions]] — Fitness Functions são testes automatizados que validam restrições arquiteturais — conceito de *Building Evolutionary Architectures* (Ford, Parsons, Kua). Em vez de ADRs que ninguém lê, você escreve...
@@ -164,3 +168,4 @@ A aula 13 do curso de [[wiki/entities/otavio-lemos]] mostra a forma inicial da r
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-11-solid]]: aula 11: Parte III, SOLID no nível médio
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]]: aula 13: hierarquia de proteção como forma inicial da regra de dependência
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-principle]]: aula 15: cap. 10, ISP
+- [[wiki/sources/the-clean-architecture-uncle-bob]] — post original de 2012: diagrama, Dependency Rule (nomes e formatos), cinco precursoras, Output Port, só estruturas simples nas fronteiras

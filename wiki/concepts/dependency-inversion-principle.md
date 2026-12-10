@@ -4,7 +4,7 @@ title: "Dependency Inversion Principle (DIP)"
 aliases: ["DIP", "dependency inversion", "inversão de dependência"]
 date_created: 2026-08-06
 date_updated: 2026-12-10
-source_count: 10
+source_count: 11
 tags: [solid, oop, architecture, dependency-injection, expression-problem, recompilacao]
 skill: tech-mentor-backend
 status: stub
@@ -70,6 +70,10 @@ No exemplo do relatório financeiro ([[wiki/sources/arquitetura-limpa-otavio-lem
 
 Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]: levar o DIP ao pé da letra é impossível (`String` no Java, `Either` no TypeScript são concretos). O que se evita é o concreto **volátil**, como o banco de dados. No exemplo, o caso de uso `CreateNote` depende das interfaces `NoteRepository` e `UserRepository`, e os adapters MongoDB ficam na camada `external`; o mesmo para criptografia. As peças se juntam no módulo main, "um módulo sujo, que conhece tudo", que injeta as implementações na criação do caso de uso ([[wiki/concepts/composition-root]]).
 
+## Cruzar fronteiras contra o fluxo de controle (post de 2012)
+
+No post original da Clean Architecture ([[wiki/sources/the-clean-architecture-uncle-bob]]), o DIP é o que resolve a "aparente contradição" entre fluxo de controle (Controller → Use Case → Presenter) e dependências de código (todas apontando para o Use Case): o use case chama uma interface do círculo interno (*Use Case Output Port*) e o presenter a implementa. A mesma técnica cruza todas as fronteiras. Ver [[wiki/concepts/dependency-rule]].
+
 ## Key Sources
 
 - [[wiki/sources/principios-solid-ilustrados]]
@@ -82,3 +86,4 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-pr
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]]: aula 13: DIP como meio do OCP no exemplo do relatório financeiro
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-principle]]: aula 15: ISP como interfaces pequenas do lado do cliente
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]: aula 16: estável vs. volátil, CreateNote, main
+- [[wiki/sources/the-clean-architecture-uncle-bob]] — DIP como mecanismo de cruzar fronteiras na Clean Architecture

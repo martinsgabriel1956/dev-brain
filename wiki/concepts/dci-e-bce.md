@@ -3,8 +3,8 @@ type: concept
 title: "DCI e BCE — Precursores da Clean Architecture"
 aliases: ["data context interaction", "boundary control entity", "dci", "bce"]
 date_created: 2026-08-03
-date_updated: 2026-08-03
-source_count: 1
+date_updated: 2026-12-10
+source_count: 2
 tags: [arquitetura, clean-architecture, dci, bce, uml, jacobson, reenskaug, coplien]
 skill: tech-mentor-backend
 status: stub
@@ -34,6 +34,11 @@ Desenvolvido por Ivar Jacobson (também um dos pioneiros da UML), a partir de su
 
 Ambas convergem para a mesma ideia central que a Clean Architecture formaliza: separar o modelo de domínio (Dados/Entidade), a comunicação com o mundo externo (Fronteira), e a orquestração de casos de uso (Interação/Controle) em responsabilidades distintas — a mesma separação de interesses que aparece, com nomes diferentes, em [[wiki/concepts/hexagonal-architecture]] e em [[wiki/concepts/clean-architecture]].
 
+## Cinco precursoras no post original, não três
+
+No post de 2012 ([[wiki/sources/the-clean-architecture-uncle-bob]]), Martin lista DCI e BCE junto com Hexagonal, [[wiki/concepts/onion-architecture]] e [[wiki/concepts/screaming-architecture]]: cinco, não as três desta página. Não verificado se o livro de 2017 reduziu a lista. Ele cita BCE pelo livro de Jacobson *Object Oriented Software Engineering: A Use-Case Driven Approach*.
+
 ## Key Sources
 
 - [[wiki/sources/arquitetura-limpa-na-pratica]] — resumo de DCI e BCE como parte da genealogia da Clean Architecture, no capítulo "A Arquitetura Limpa"
+- [[wiki/sources/the-clean-architecture-uncle-bob]] — lista original com cinco precursoras (inclui Onion e Screaming)
