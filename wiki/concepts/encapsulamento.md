@@ -3,8 +3,8 @@ type: concept
 title: "Encapsulamento"
 aliases: ["encapsulamento", "encapsulation", "information hiding"]
 date_created: 2026-08-10
-date_updated: 2026-12-03
-source_count: 12
+date_updated: 2026-12-10
+source_count: 13
 tags: [encapsulamento, separation-of-concerns, arquitetura, modularidade, backend, oop, invariante]
 skill: tech-mentor-backend
 status: draft
@@ -59,6 +59,10 @@ Em [[wiki/sources/javascript-ninja-module-pattern]] e [[wiki/sources/javascript-
 
 A 19.6 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] vai além da nota do cap. 5: se for expor variáveis, getter e setter são melhores que campo público, mas o certo é não expor. São métodos rasos que poluem a interface; o uso excessivo em Java vem de tratar o padrão como bom em si. Página própria: [[wiki/concepts/getters-e-setters]]. Bate com a seção "O objetivo real" acima: o que protege é o método de comando, não o acessor.
 
+## Mixins leem o interior da classe (Yegor Bugayenko)
+
+Em [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]], o mixin Ruby lê `@title`, atributo privado da classe que o inclui, e tem acesso a tudo nela. [[wiki/entities/yegor-bugayenko]] chama isso de violação de encapsulamento por suposição: o módulo assume a estrutura interna e assume que alguém vai lembrar disso quando ela mudar. `private` não protege nada aqui, porque o código do [[wiki/concepts/mixin-oop|mixin]] passa a fazer parte da classe. Mesmo diagnóstico das seções acima: o que conta é quem depende do estado interno, não o modificador de acesso.
+
 ## Key sources
 
 - [[wiki/sources/monolito-modular-transicao-mvp-empresa-madura]] — encapsulamento como isolamento de módulos via contratos
@@ -73,3 +77,4 @@ A 19.6 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-so
 - [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: função app como módulo com estado no próprio escopo
 - [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: revealing module pattern: só getMessage e replaceCEP públicos
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.6: getters e setters como métodos rasos; não expor estado
+- [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] — mixin Ruby acessa atributos privados da hospedeira; encapsulamento violado por suposição sobre a estrutura interna

@@ -4,7 +4,7 @@ title: "Herança vs. Composição"
 aliases: ["composição sobre herança", "acoplamento por herança"]
 date_created: 2026-10-05
 date_updated: 2026-12-10
-source_count: 6
+source_count: 7
 tags: [heranca, composicao, oop, acoplamento, testes]
 skill: tech-mentor-testing
 status: draft
@@ -36,6 +36,10 @@ A 19.1 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-so
 
 Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-principle]]: na matemática, um quadrado é um retângulo; em OO, `Square extends Rectangle` viola o [[wiki/concepts/liskov-substitution-principle|LSP]], porque altura e largura do retângulo mudam de forma independente e as do quadrado não. "É um" taxonômico não garante subtipo comportamental.
 
+## Mixin como herança disfarçada (Yegor Bugayenko)
+
+[[wiki/concepts/mixin-oop|Mixins]] parecem composição (montar a classe com módulos), mas o mecanismo é herança de implementação: o módulo entra na cadeia de ancestrais, sobrescreve métodos e chama `super`. [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] propõe trocar por [[wiki/concepts/decorator-pattern|decoradores]], composição de fato, em que cada objeto só usa a interface do outro. A leitura de que mixin é herança é desta wiki, não do post, que fala só em encapsulamento.
+
 ## Key sources
 
 - [[wiki/sources/tres-tipos-de-acoplamento-que-impedem-teste-unitario-andre-casciotti]]
@@ -44,3 +48,4 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-pri
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: herança em C por cast (NamedPoint superconjunto de Point), o mesmo truque do C++
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.1: herança de interface como alavanca, herança de implementação como vazamento, composição com classes auxiliares
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-principle]]: aula 14: quadrado e retângulo como herança que viola o LSP
+- [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] — mixins vs. decoradores componíveis

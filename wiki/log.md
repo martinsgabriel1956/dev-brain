@@ -19056,3 +19056,15 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 **Tocadas:** **Entities:** uncle-bob. **Concepts:** clean-architecture, hexagonal-architecture, dci-e-bce, dependency-inversion-principle, polimorfismo, separation-of-concerns, alto-nivel-vs-baixo-nivel, objeto-vs-estrutura-de-dados, framework-web, arquitetura-de-plugins, ports-adapters. **Também:** index.md e log.md.
 
 **Notas:** 1. **Contradição:** a wiki (via *Arquitetura Limpa na Prática*) fala em três precursoras (Hexagonal, DCI, BCE); o post original lista cinco, com Onion e Screaming. Registrado em clean-architecture e dci-e-bce. 2. **Vocabulário:** o post usa *Use Case Output Port*; a wiki, pelo livro, usa *Output Boundary*. 3. **Quatro círculos** são esquema no original, o que tensiona o "4 camadas" de [[wiki/sources/clean-architecture]]. 4. Os seis autores citados (Cockburn, Freeman, Pryce, Palermo, Coplien, Reenskaug, Jacobson) seguem sem página de entidade.
+
+## [2026-12-10] ingest | Traits and Mixins Are Not OOP (Yegor Bugayenko, 2017)
+
+**Fonte:** [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] — post em inglês de yegor256.com (07/03/2017), lido a partir do `.md` publicado pelo próprio site. **Não traduzido na íntegra:** a LICENSE.txt de github.com/yegor256/blog exclui os `.md` dos posts e proíbe copiá-los, modificá-los ou publicá-los. `raw/traits-e-mixins-nao-sao-oop-yegor-bugayenko.md` é uma versão em pt-BR reescrita, na ordem e com os argumentos do autor, com texto e exemplos de código próprios e link para o original.
+
+**Skill:** tech-mentor-backend (`references/design-patterns.md`, seção Decorator e o smell de herança → composição). Domínio secundário lang-dynamic (Ruby), nas tags. `[external]` na distinção trait × mixin (Wikipedia, Schärli et al.) e na verificação do `extend`.
+
+**Criados:** [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]]; concepts [[wiki/concepts/mixin-oop]] (draft), [[wiki/concepts/classe-utilitaria]] (stub); entity [[wiki/entities/yegor-bugayenko]] (stub).
+
+**Tocadas:** **Concepts:** decorator-pattern, encapsulamento, heranca-vs-composicao, getters-e-setters, metodo-estatico-e-testabilidade, programacao-orientada-a-objetos, acoplamento, coesao, objeto-vs-estrutura-de-dados, mixin-sass (nota de homônimo, sem bump de source_count). **Também:** index.md e log.md.
+
+**Notas:** 1. **Bug no original:** o exemplo com `extend TextModule` chama `caps` de um método de instância e dá `NoMethodError` (`extend` no corpo da classe cria método de classe). Testado com o Ruby do sistema; a cadeia de `include` funciona como descrita (`ancestors` = Book, AbbrMixin, CapsMixin, PlainMixin). 2. **Tensão:** decoradores componíveis apresentados sem custo contra a crítica de Ousterhout (cap. 7, classite) já em decorator-pattern. 3. **Motivos diferentes** contra helpers estáticos: testabilidade (Casciotti) × pureza OOP e legibilidade (Yegor). 4. Alias "mixin" fica em mixin-sass; a página OOP é mixin-oop. 5. David West (*Object Thinking*) segue sem página.

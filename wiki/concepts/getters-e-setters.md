@@ -3,8 +3,8 @@ type: concept
 title: "Getters e Setters (métodos de acesso)"
 aliases: ["getters e setters", "getFoo setFoo", "accessor methods", "métodos de acesso", "getters and setters", "métodos getter e setter"]
 date_created: 2026-12-03
-date_updated: 2026-12-03
-source_count: 1
+date_updated: 2026-12-10
+source_count: 2
 tags: [design, ousterhout, poo, java, encapsulamento, ocultamento-de-informacao, modulo-raso]
 skill: tech-mentor-backend
 status: draft
@@ -35,6 +35,11 @@ Eles permitem pôr lógica na leitura ou escrita (atualizar valores relacionados
 - Em linguagens com propriedades (C#, Kotlin, Python `@property`, JavaScript `get`/`set`), trocar um campo público por acessor não muda quem lê, e o argumento a favor perde força. O de Ousterhout (não expor estado) não depende da sintaxe. Leitura da wiki.
 - `[external]` Em código de fronteira (DTOs, serialização, ORMs), acessores costumam ser exigidos pela ferramenta; Java 16+ tem `record` para portadores de dados. O livro não trata esse caso.
 
+## Na mesma lista de Yegor Bugayenko
+
+[[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] põe getters ao lado de anotações, DTOs, classes utilitárias e [[wiki/concepts/mixin-oop|mixins]]: tudo isso, para [[wiki/entities/yegor-bugayenko]], desmonta o objeto e deixa funcionalidade onde ele não vê. Converge com a crítica de Ousterhout acima por outro caminho (pureza OOP em vez de profundidade de módulo).
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.6: getters e setters como métodos rasos e exposição de implementação
+- [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] — getters na mesma família de mixins, DTOs e anotações

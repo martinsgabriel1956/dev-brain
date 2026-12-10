@@ -26,6 +26,7 @@ date_updated: 2026-12-09
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] | Post "Traits and Mixins Are Not OOP" ([[wiki/entities/yegor-bugayenko\|Yegor Bugayenko]], 07/03/2017): [[wiki/concepts/mixin-oop\|mixins]] Ruby com `include` e `super` leem o interior da classe e quebram o encapsulamento; [[wiki/concepts/classe-utilitaria\|classe utilitária]] ao menos diz de onde vem o método; decoradores componíveis como alternativa. Exemplo com `extend` não roda (verificado). Raw reescrito por licença |
 | [[wiki/sources/the-clean-architecture-uncle-bob]] | Post original "The Clean Architecture" ([[wiki/entities/uncle-bob\|Uncle Bob]], 13/08/2012, fonte primária): diagrama de círculos que integra cinco arquiteturas (Hexagonal, [[wiki/concepts/onion-architecture\|Onion]], [[wiki/concepts/screaming-architecture\|Screaming]], DCI, BCE); [[wiki/concepts/dependency-rule\|Dependency Rule]] para nomes e formatos de dados; Entities, Use Cases, Interface Adapters, Frameworks & Drivers; quatro círculos só como esquema; Use Case Output Port via DIP; só estruturas simples nas fronteiras. Contradiz a lista de três precursoras |
 | [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] | Post da [[wiki/entities/uber]] ([[wiki/entities/adam-gluck\|Adam Gluck]], 2020): de dois monolitos a ~2.200 microsserviços; em escala, debug por 50 serviços de 12 times e [[wiki/concepts/distributed-monolith\|monolitos em rede]]; resposta é a [[wiki/concepts/doma-domain-oriented-microservice-architecture\|DOMA]] (domínios, cinco camadas por [[wiki/concepts/blast-radius]], gateway por domínio, extensões de lógica e de dados via Protobuf `Any`); meia-vida de microsserviço de 1,5 ano; startups podem adiar microsserviços. Corrige a nota da Kiper Academy |
 | [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] | [[wiki/entities/renato-augusto\|Renato Augusto]]: carreira "à prova de crises" começa por [[wiki/concepts/criacao-de-conteudo-tecnico\|criar conteúdo]] no LinkedIn mesmo sendo júnior; GitHub de CRUDs gerados por IA já não prova nada; post sobre fundamento + diagrama animado ([[wiki/entities/nikki-siapno]]); conteúdo básico tem público; não copiar nem virar [[wiki/concepts/conteudo-generico-gerado-por-ia\|spam de IA]]; desafio de 60 dias. Precisões: [[wiki/concepts/piramide-da-aprendizagem\|pirâmide da aprendizagem]] sem base, S3 tem 11 noves; contradiz o "opcional" de Galego |
@@ -1356,6 +1357,13 @@ date_updated: 2026-12-09
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Traits and Mixins Are Not OOP: Yegor Bugayenko (2026-12-10)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/mixin-oop]] | Módulo Ruby/trait que injeta métodos na classe e entra na cadeia de herança; crítica: lê atributos privados da hospedeira; trait vs. mixin |
+| [[wiki/concepts/classe-utilitaria]] | Classe só com métodos estáticos (`TextUtils`); rejeitada por Yegor, mas mais legível que o mixin (stub) |
 
 ### The Clean Architecture: Uncle Bob, post original (2026-12-10)
 
@@ -5096,6 +5104,12 @@ date_updated: 2026-12-09
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### Traits and Mixins Are Not OOP: Yegor Bugayenko (2026-12-10)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/yegor-bugayenko]] | Autor do blog yegor256.com e de *Elegant Objects*; OOP estrita contra utilitários, getters, DTOs, anotações e mixins |
 
 ### Introducing DOMA: Uber (2026-12-09)
 
