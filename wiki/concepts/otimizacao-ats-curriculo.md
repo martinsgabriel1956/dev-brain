@@ -3,8 +3,8 @@ type: concept
 title: "Otimização de Currículo para ATS"
 aliases: ["ATS", "applicant tracking system", "robô que lê currículo", "keyword matching currículo"]
 date_created: 2026-07-15
-date_updated: 2026-12-04
-source_count: 12
+date_updated: 2026-12-10
+source_count: 13
 tags: [carreira, contratação, ats, currículo]
 skill: tech-mentor-leadership
 status: draft
@@ -97,3 +97,9 @@ Em [[wiki/sources/acompanhando-as-applications-galego]], a aplicação seletiva 
 [[wiki/sources/formato-de-um-bom-curriculo-galego]]: como o CV "vai ser lido primeiro por máquinas e depois por pessoas", qualquer ferramenta serve, desde que "cuspa um PDF que tenha links" e permita "buscar por palavras". A tech stack por emprego põe as tecnologias com contexto e, segundo ele, dispensa a seção solta de skills.
 
 - [[wiki/sources/formato-de-um-bom-curriculo-galego]]
+
+## A aula de ATS do curso (2026-12-10)
+
+[[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]] junta as regras e acrescenta duas. (1) **Título igual ao da vaga:** o [[wiki/entities/jobscan]] não achou "Senior Backend Engineer" num CV com "Senior Backend Software Engineer"; por isso "a recomendação de mais de um currículo". (2) **Repetição por emprego:** "Java só uma vez" não é o currículo de quem tem 5 anos de Java; a tecnologia aparece em cada emprego em que foi usada, o que também responde à objeção da habilidade sem evidência. O peso do ATS depende do volume: com mil candidatos, "900 piores currículos" podem ir fora; com cem, todos são lidos. Diagnóstico: se você chega às entrevistas, o ATS não é o problema. Para medir, [[wiki/concepts/simulador-de-ats|simuladores]], com a ressalva de que o número não vale "ao pé da letra". `[external]` O "75% são descartados pelo ATS" que a aula cita (e de que desconfia) vem de um pitch de 2012 da Preptel, sem dados.
+
+- [[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]] — título por vaga, repetição por emprego, volume como fator, simuladores

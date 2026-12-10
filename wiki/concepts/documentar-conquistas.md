@@ -3,8 +3,8 @@ type: concept
 title: "Documentar Conquistas"
 aliases: ["keep notes about wins", "registro de vitórias", "bullet journal dev"]
 date_created: 2026-04-22
-date_updated: 2026-12-04
-source_count: 8
+date_updated: 2026-12-10
+source_count: 9
 tags: [carreira, habitos, produtividade, performance, liderança]
 skill: tech-mentor-leadership
 status: stub
@@ -66,3 +66,9 @@ Em [[wiki/sources/curriculo-google-metodo-xyz-galego]], Galego admite não lembr
 [[wiki/sources/checklist-de-curriculo-galego]] pede conquistas quantificadas, com um exemplo acadêmico: "Graduado como melhor da turma de 50 pessoas com nota 9,85 de 10".
 
 - [[wiki/sources/checklist-de-curriculo-galego]]
+
+## Bullets antigos sem número (2026-12-10)
+
+[[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]]: o Enhancv acusou descrições sem nenhum número, "principalmente as mais antigas", que o autor nunca revisou. Quem não guarda os números na hora não tem o que pôr depois.
+
+- [[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]]

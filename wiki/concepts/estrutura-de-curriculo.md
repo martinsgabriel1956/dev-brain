@@ -3,8 +3,8 @@ type: concept
 title: "Estrutura de currículo"
 aliases: ["estrutura de CV", "CV preto no branco", "barra de habilidade no currículo", "porcentagem de habilidade"]
 date_created: 2026-11-23
-date_updated: 2026-12-04
-source_count: 5
+date_updated: 2026-12-10
+source_count: 6
 tags: [carreira, curriculo, cv, primeira-vaga, t-shaped]
 skill: tech-mentor-leadership
 status: stub
@@ -73,3 +73,9 @@ O checklist prometido saiu: [[wiki/sources/checklist-de-curriculo-galego]], cons
 **Tamanho, três versões no mesmo curso:** uma página até ~5 anos e duas acima (esta aula; ele já conseguiu emprego com três); uma página até 10 anos ([[wiki/sources/curriculo-google-metodo-xyz-galego|aula do XYZ]]); "uma página, no máximo duas" (checklist).
 
 - [[wiki/sources/formato-de-um-bom-curriculo-galego]] — seções imprescindíveis e opcionais, tamanho, ferramentas, preenchimento passo a passo
+
+## Formato para máquina (2026-12-10)
+
+[[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]]: formatação simples, sem imagens nem gráficos complexos, PDF com Ctrl F. O Enhancv parseou 86% do CV de demonstração; o resto, provavelmente, era a foto. O Jobscan reclamou da falta de endereço e do formato das datas.
+
+- [[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]]

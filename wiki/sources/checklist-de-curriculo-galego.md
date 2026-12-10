@@ -3,7 +3,7 @@ type: source
 title: "Checklist de currículo (módulo Currículo e Cover Letter, autoria inferida: Augusto Galego)"
 aliases: ["checklist de currículo", "checklist de CV", "template Notion de currículo"]
 date_created: 2026-12-04
-date_updated: 2026-12-04
+date_updated: 2026-12-10
 source_file: /home/nemomartins/Documentos/new/dev-study/raw/checklist-de-curriculo-galego.md
 source_url: ""
 author: "Augusto Galego (autoria inferida: pasta de transcrições 'galego'; o nome não é dito)"
@@ -63,3 +63,7 @@ Vídeo curto (~2:15) do módulo Currículo e Cover Letter de [[wiki/entities/aug
 ## Notas de ingest
 
 Duas peças: a legenda SRT do vídeo, limpa com **text-cleaner** em `raw/checklist-de-curriculo-galego.md`, e a lista de itens da descrição (arquivo do usuário `~/Downloads/checklist-cv.txt`), copiada sem alterar o texto para `raw/checklist-de-curriculo-itens-galego.md`; só os títulos de seção viraram `##` e os `[ ]` viraram `- [ ]`. As duas em português, sem tradução.
+
+## Ferramentas nomeadas (2026-12-10)
+
+As ferramentas de ATS que este checklist não nomeia aparecem em [[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]]: Jobscan, Indeed, Enhancv e ChatGPT.
