@@ -3,8 +3,8 @@ type: concept
 title: "Programador Generalista"
 aliases: ["generalista", "dev generalista", "pau para toda obra", "multidisciplinar", "generalist engineer"]
 date_created: 2026-10-30
-date_updated: 2026-11-23
-source_count: 4
+date_updated: 2026-12-10
+source_count: 5
 tags: [carreira, mercado-de-trabalho, generalista, ia-para-devs, perfil-profissional]
 skill: tech-mentor-leadership
 status: draft
@@ -43,8 +43,13 @@ Na [[wiki/sources/frontpush-monetizacao-freelancer-profissional-t-shaped-autocon
 
 Na [[wiki/sources/frontpush-monetizacao-freelancer-como-cobrar-hora-ou-projeto|aula 08 do módulo Monetização e Freelancer]], o perfil "generalista" somado ao "expert" dá "uma noção maior do desenvolvimento de um produto digital como um todo" e deixa agregar valor "em outras áreas que não seja somente aquela que ele te contratou".
 
+## "Pau pra toda obra" no Pragmatic Programmer
+
+O prefácio de [[wiki/entities/the-pragmatic-programmer]] ([[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]]) lista o *jack of all trades* ("pau pra toda obra") como traço do [[wiki/concepts/programador-pragmatico]]: familiaridade com muitas tecnologias e ambientes e atualização constante. A ressalva é que o emprego atual pode exigir um especialista; a amplitude serve para migrar de área depois. Não é o generalista contra o especialista, é o especialista que não fica preso.
+
 ## Key Sources
 
+- [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] — "pau pra toda obra" que admite especialização no emprego
 - [[wiki/sources/frontpush-monetizacao-freelancer-profissional-t-shaped-autoconhecimento-vantagens]]: generalista raso = pato; mal pago
 - [[wiki/sources/frontpush-monetizacao-freelancer-introducao-tres-pilares-metodologia-prospeccao-monetizacao]]: aula "Generalista X Expertise" anunciada
 - [[wiki/sources/tendencia-vale-do-silicio-programador-generalista-vs-especialista]]

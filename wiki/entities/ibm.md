@@ -3,8 +3,8 @@ type: entity
 title: "IBM"
 aliases: ["IBM", "International Business Machines"]
 date_created: 2026-08-13
-date_updated: 2026-10-30
-source_count: 7
+date_updated: 2026-12-10
+source_count: 8
 tags: [ibm, hardware, storage, fita-magnetica, lto, organização]
 skill: tech-mentor-data
 status: stub
@@ -34,8 +34,13 @@ Participou da fase de discovery do DXP e estimou ~5 anos para análise manual; f
 
 [[wiki/sources/historia-do-computador-da-antikythera-ao-computador-quantico]]: construiu a Harvard Mark I com Harvard (proposta de Howard Aiken em 1937, pronta em 1944), lançou o IBM 1401 (~1959) e o RAMAC 305 (1956, primeiro disco rígido). A fonte chama Hollerith de fundador da IBM; `[external]` a empresa dele entrou na CTR (1911), que virou IBM em 1924.
 
+## THINK! como mantra do Programador Pragmático
+
+O prefácio de [[wiki/entities/the-pragmatic-programmer]] ([[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]]) toma o antigo lema corporativo da IBM, *THINK!*, como mantra da Dica 2, "Pense! Sobre o Seu Trabalho" ([[wiki/concepts/programador-pragmatico]]).
+
 ## Key Sources
 
+- [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] — lema THINK! como mantra da Dica 2
 - [[wiki/sources/mainframe-as-a-service-casas-bahia-sulamerica-kyndryl]] — LPAR/PR/SM e virtualização no mainframe (inferido)
 - [[wiki/sources/tipos-de-armazenamento-de-dados]] — IBM entre grandes usuárias de fita magnética
 - [[wiki/sources/historia-e-evolucao-das-apis-bernardo-lobato]] — IBM System/360 como pioneira em interface de programação local de mainframe, origem histórica do termo "API"

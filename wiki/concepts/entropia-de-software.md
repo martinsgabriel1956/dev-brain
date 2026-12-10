@@ -3,8 +3,8 @@ type: concept
 title: "Entropia de Software"
 aliases: ["software entropy", "software decay", "degradação de código"]
 date_created: 2026-07-27
-date_updated: 2026-11-25
-source_count: 5
+date_updated: 2026-12-10
+source_count: 6
 tags: [refactoring, tech-debt, craftsmanship, design-de-software, code-rot, big-ball-of-mud]
 skill: tech-mentor-backend
 status: draft
@@ -36,8 +36,13 @@ Essa é a mesma dinâmica descrita, com outro vocabulário, em [[wiki/concepts/g
 
 Ousterhout descreve o mesmo acúmulo sem a metáfora física: a complexidade vem de centenas ou milhares de pequenas dependências e obscuridades, cada uma aceita porque "não é nada demais" ([[wiki/concepts/complexidade-incremental]], [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]]). A entropia sugere uma degradação natural; Ousterhout fala em soma de escolhas, e a resposta dele é "tolerância zero" na hora de cada mudança. As duas leituras levam à manutenção contínua.
 
+## Duas jardinagens no Pragmatic Programmer
+
+O prefácio do livro ([[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]]) também usa um gramado, mas para o programador, não para o código: o jardineiro de Eton e o [[wiki/concepts/kaizen]] de pequenos cuidados diários. A analogia de jardinagem do código, citada acima via vídeo, é outra passagem do livro e segue sem conferência na fonte primária.
+
 ## Key Sources
 
+- [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] — gramado de Eton como kaizen do programador, distinto da jardinagem do código
 - [[wiki/sources/refatoracao-pragmatic-programmer-martin-fowler-2a-edicao]]
 - [[wiki/sources/por-que-code-bases-degradam-estrategias-code-rot]] — enumera as quatro forças da degradação (requisitos sobre arquitetura estática, perda de contexto entre equipes, hotfix sob pressão, casos não previstos) e propõe contramedidas majoritariamente organizacionais contra o code rot
 - [[wiki/sources/codigo-espaguete-wikipedia]] — entropia como uma das três forças que geram a Big Ball of Mud

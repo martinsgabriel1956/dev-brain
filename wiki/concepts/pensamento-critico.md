@@ -3,8 +3,8 @@ type: concept
 title: "Pensamento Crítico"
 aliases: ["critical thinking", "resolução de problemas", "raciocínio analítico"]
 date_created: 2026-05-19
-date_updated: 2026-10-30
-source_count: 4
+date_updated: 2026-12-10
+source_count: 5
 tags: [soft-skills, pensamento-critico, resolução-de-problemas, carreira]
 skill: tech-mentor-leadership
 status: stable
@@ -47,8 +47,13 @@ No uso de IA para gerar software ou arquitetura, pensamento crítico é exatamen
 
 [[wiki/sources/no-robots-in-the-gym-ia-tarefas-de-academia-ler-e-escrever]] (via [[wiki/entities/daniel-miessler]]) põe pensamento crítico, resolução de problemas e criar argumentos na lista de [[wiki/concepts/tarefa-de-academia-vs-trabalho|tarefas de academia]] — as que não se delega porque o objetivo é ficar melhor nelas. Cita o estudo da [[wiki/entities/microsoft]] sobre o impacto da IA generativa no pensamento crítico (autorrelato de menos esforço e menos confiança) e propõe ler e escrever como forma de proteger essa capacidade.
 
+## Pensador crítico e "Pense! Sobre o Seu Trabalho" (Pragmatic Programmer)
+
+No prefácio de [[wiki/entities/the-pragmatic-programmer]] ([[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]]), o pensador crítico é um dos cinco traços do [[wiki/concepts/programador-pragmatico]]: raramente toma algo como certo sem os fatos e, diante de "é assim que se faz" ou de um fornecedor que promete resolver tudo, "fareja um desafio". A Dica 2 estende isso ao próprio trabalho: avaliação crítica contínua de cada decisão, todo dia, nunca no piloto automático, com o *THINK!* da [[wiki/entities/ibm]] como mantra.
+
 ## Key Sources
 
+- [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] — pensador crítico como traço e Dica 2, "Pense! Sobre o Seu Trabalho"
 - [[wiki/sources/soft-skills-carreira-tecnologia-eduarda]]
 - [[wiki/sources/vibe-coding-limites-maturidade-profissional]] — pensamento crítico como o que separa uso saudável de IA de vibe coding irresponsável
 - [[wiki/sources/como-usar-ia-para-aprender-programacao-sem-atrofiar]] — pensamento crítico necessário para filtrar [[wiki/concepts/alucinacao-llm|informações falsas]] da IA; delegar demais o atrofia

@@ -3,8 +3,8 @@ type: concept
 title: "Apego a Ferramentas"
 aliases: ["lealdade a ferramentas", "tool loyalty", "martelo e chave de fenda"]
 date_created: 2026-07-03
-date_updated: 2026-11-23
-source_count: 5
+date_updated: 2026-12-10
+source_count: 6
 tags: [carreira, mentalidade, ferramentas, estagnacao-tecnica]
 skill: tech-mentor-leadership
 status: draft
@@ -54,8 +54,13 @@ Em [[wiki/sources/frontpush-introducao-sass-pre-processador-sass-vs-scss]], [[wi
 
 Em [[wiki/sources/frontpush-ia-como-eu-crio-imagens-e-videos-com-ia]], o risco é o inverso do apego, a troca compulsiva: "se a gente não adaptar o nosso fluxo e tentar estabelecer um mínimo método, a gente sempre vai estar contratando novas Inteligências Artificiais, gastando muito mais dinheiro". Ele admite que podem existir ferramentas melhores e mais baratas "a partir da data desse vídeo", e mesmo assim fica com as que já domina. O ponto é o mesmo desta página: o valor está no método ([[wiki/concepts/pipeline-de-midia-com-ia]]), não na ferramenta. Ele conta que viu, em dez anos de carreira, as ondas do Dreamweaver, do [[wiki/entities/webflow]] e do Framer.
 
+## "Não se case com nenhuma tecnologia" (Pragmatic Programmer)
+
+O prefácio de [[wiki/entities/the-pragmatic-programmer]] ([[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]]) define o pragmatismo pelo avesso do apego: não se casar com nenhuma tecnologia e ter bagagem (fundamentos de computação) e experiência (projetos variados) amplas o bastante para escolher a solução certa em cada situação. Ver [[wiki/concepts/programador-pragmatico]].
+
 ## Key Sources
 
+- [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] — pragmatismo como não se casar com tecnologia
 - [[wiki/sources/akita-oferta-procura-matematica-carreira]]
 - [[wiki/sources/engenheiro-vs-programador-mercado-ia]] — "engenheiro de software não coleciona ferramentas, coleciona modelos mentais"
 - [[wiki/sources/golang-mercado-trabalho-frontend-para-backend]]

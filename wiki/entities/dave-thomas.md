@@ -3,8 +3,8 @@ type: entity
 title: "Dave Thomas (Pragmatic Programmer)"
 aliases: ["dave thomas", "pragmatic dave"]
 date_created: 2026-09-18
-date_updated: 2026-11-25
-source_count: 3
+date_updated: 2026-12-10
+source_count: 4
 tags: [autor, agile, manifesto-agil, pragmatic-programmer]
 skill: tech-mentor-leadership
 status: stub
@@ -34,8 +34,13 @@ Esse post é o gatilho de [[wiki/sources/agile-a-verdade-por-tras-do-metodo-akit
 
 O post virou fonte própria: [[wiki/sources/agile-is-dead-long-live-agility-dave-thomas]]. Além do que está acima, registra que Thomas evitou eventos e consultoria ágil depois de Snowbird (só foi à Agile India 2014), e que ele mesmo se arrepende do título *Agile Web Development with Rails*. O ciclo de quatro passos ganhou página: [[wiki/concepts/ciclo-basico-da-agilidade]].
 
+## No prefácio de The Pragmatic Programmer
+
+Com [[wiki/entities/andy-hunt]], assina o prefácio de [[wiki/entities/the-pragmatic-programmer]] ([[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]]): cinco características do [[wiki/concepts/programador-pragmatico]], as Dicas 1 e 2 e a defesa do trabalho artesanal em equipes grandes ([[wiki/concepts/software-craftsmanship]]). A ênfase em ajuste contínuo e pequenos passos ([[wiki/concepts/kaizen]]) antecipa o [[wiki/concepts/ciclo-basico-da-agilidade]] do post de 2014.
+
 ## Key Sources
 
+- [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] — prefácio de The Pragmatic Programmer (com Andy Hunt), primeira mão
 - [[wiki/sources/agilidade-manifesto-agil-fabio-akita]] — relato de segunda mão da palestra GOTO 2015 e do blog post de 2014
 - [[wiki/sources/agile-a-verdade-por-tras-do-metodo-akita]] — post de Akita (2014) que parte da declaração de Thomas; o post original de Thomas foi lido nesta ingestão como conferência
 - [[wiki/sources/agile-is-dead-long-live-agility-dave-thomas]] — fonte primária: o post de 2014 "Agile is Dead (Long Live Agility)"

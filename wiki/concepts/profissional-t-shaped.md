@@ -3,8 +3,8 @@ type: concept
 title: "Profissional T-Shaped (Formação em T)"
 aliases: ["formacao em T", "T-shaped", "profissional em T", "especialista generalista"]
 date_created: 2026-08-13
-date_updated: 2026-11-23
-source_count: 12
+date_updated: 2026-12-10
+source_count: 13
 tags: [carreira, t-shaped, formacao-em-t, generalista, especialista, arquiteto-de-solucoes]
 skill: tech-mentor-leadership
 status: stub
@@ -74,8 +74,13 @@ Nas [[wiki/sources/frontpush-monetizacao-freelancer-como-descobrir-o-nicho-ideal
 
 Na [[wiki/sources/frontpush-monetizacao-freelancer-como-criar-boas-ofertas|aula 09 do módulo Monetização e Freelancer]], quem faz UI e dev sozinho corta "custos de uma outra pessoa" e pode cobrar menos que a agência; "o grande diferencial de um freelancer é ele investir em si mesmo [...] melhorando aquele formato T" ([[wiki/concepts/dumping-de-preco]]).
 
+## O T no Pragmatic Programmer (1999)
+
+O traço "pau pra toda obra" do [[wiki/concepts/programador-pragmatico]] ([[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]]) já tem a forma do T sem usar o nome: o emprego pode pedir um especialista (vertical), e a amplitude de tecnologias e ambientes (horizontal) é o que permite migrar para novas áreas. A leitura como T é desta wiki.
+
 ## Key Sources
 
+- [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] — amplitude com especialização no emprego, forma de T sem o nome
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-conseguir-a-primeira-vaga]]: primeiro passo da primeira vaga; tensão com a aula 03
 - [[wiki/sources/frontpush-monetizacao-freelancer-profissional-t-shaped-autoconhecimento-vantagens]]: exercício azul/laranja, história do pato, cinco vantagens
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-ganhar-dinheiro-erros-e-principais-pontos]]: generalista = saber identificar trabalho bem feito
