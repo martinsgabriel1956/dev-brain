@@ -3,8 +3,8 @@ type: concept
 title: "Test Doubles"
 aliases: ["dublê de teste", "mock stub fake spy", "xunit test patterns"]
 date_created: 2026-04-22
-date_updated: 2026-12-02
-source_count: 35
+date_updated: 2026-12-10
+source_count: 36
 tags: [testes, test-doubles, mock, stub, fake, spy, dummy]
 skill: tech-mentor-testing
 status: stable
@@ -120,6 +120,10 @@ Mockar um banco de dados permite verificar que `db.save` foi chamado, mas não c
 
 Em [[wiki/sources/jstack-criando-a-primeira-rota-da-api]], "mocks" nomeia a pasta de dados fake em memória (`src/mocks/users.js`). Pelo vocabulário desta página isso não é um mock (dublê que verifica interações), e sim dados de exemplo, mais perto de fixture ou seed. O nome é comum em projetos, mas vale saber que são coisas diferentes.
 
+## Interface do caso de uso para simular erro (aula 13 de Otávio Lemos)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]], um dos motivos para pôr uma interface entre Controller e caso de uso é poder substituí-la nos testes, por exemplo para simular um erro do caso de uso.
+
 ## Key Sources
 
 - [[wiki/sources/doc-xunitpatterns]] — verbete de glossário dedicado à definição formal de DOC, o que um Test Double substitui
@@ -160,3 +164,4 @@ Em [[wiki/sources/jstack-criando-a-primeira-rota-da-api]], "mocks" nomeia a past
 
 - [[wiki/sources/tres-tipos-de-acoplamento-que-impedem-teste-unitario-andre-casciotti]] — Exemplo do reflexo errado de mockar o detalhe interno (`IMongoCollection`) em vez de injetar a abstração do repositório ([[wiki/concepts/acoplamento-que-impede-teste-unitario]]); premissa em [[wiki/concepts/teste-unitario-sem-io]].
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-8-dubles-de-teste]]: curso de Otávio Lemos lê "Mocks Aren't Stubs": armazém de whisky, MailService; agrupa spy com os de estado
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]]: aula 13: interface do caso de uso como ponto de substituição em testes

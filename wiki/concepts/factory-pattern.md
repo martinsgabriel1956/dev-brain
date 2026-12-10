@@ -3,8 +3,8 @@ type: concept
 title: "Factory Pattern"
 aliases: ["factory", "factory method", "simple factory"]
 date_created: 2026-05-05
-date_updated: 2026-11-25
-source_count: 5
+date_updated: 2026-12-10
+source_count: 6
 tags: [design-patterns, creational, factory, gof]
 skill: tech-mentor-backend
 status: stable
@@ -70,3 +70,4 @@ Em [[wiki/sources/javascript-ninja-introducao-a-programacao-funcional]], uma fun
 - [[wiki/sources/seis-design-patterns-mais-usados-na-pratica]] — analogia do pedido numa pizzaria; exemplo de sistema de pagamentos (Pix/cartão/boleto) e `document.createElement` como factory nativa do browser
 - [[wiki/sources/clean-architecture-frontend-vue-diagrama-camadas-login]] — Factory como mecanismo concreto de composition root (`LoginFactory`) numa tela Vue.js
 - [[wiki/sources/javascript-ninja-introducao-a-programacao-funcional]]: JavaScript Ninja, semana 8, vídeo 02: função que retorna objeto literal, uma factory function sem o nome
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]: aula 16: factory que gera o caso de uso com as implementações concretas

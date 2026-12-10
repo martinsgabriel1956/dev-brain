@@ -1,0 +1,29 @@
+# Aula 11 – SOLID
+
+E aí, galera, beleza, né? Sala a gente vai começar a falar sobre os princípios SOLID, né? SOLID é um acrônimo: slide1 slide1, o open closed principle, é o Liskov substitution principle, we will interface segregation principle, principal.
+
+## Tijolos bem feitos e bagunça
+
+E, por um lado, não é possível construir um prédio com os malfeitos, né, tijolos, entendendo na nossa arquitetura de software como sendo os paradigmas que vimos nas últimas aulas. É possível também você fazer uma bagunça mesmo com tijolos bem feitos. E aí que entram os princípios SOLID. Os princípios SOLID nos dizem como organizar estruturas de dados e funções em classes e como essas classes [devem] se comunicar.
+
+Quando a gente usa a palavra classe aqui, você pode ficar imaginando que ele só tá falando de sistemas orientados a objetos, mas o que a gente quer dizer com classe é o agrupamento de dados e funções. Tem outros paradigmas em que você tem dados agrupados [com] as funções. Então, os princípios SOLID são aplicáveis a quaisquer sistemas que possuam esse agrupamento de dados e funções, não só para os objetos.
+
+Então, os objetivos desses princípios são três: tolerar alterações. Então, os princípios fazem com que os módulos, né? Porque as classes tolerem alterações; facilitar o entendimento dessas classes; e possibilitar a criação de classes que a gente pode chamar de módulos de nível médio, ou seja, que são um pouco acima do código, ainda não são componentes, que serão o conjunto de classes, que seria construir classes que formam a base desses componentes, que vão poder ser usados em vários sistemas de software na mesma.
+
+É possível você fazer uma bagunça com tijolos bem feitos, como a gente disse anteriormente. É possível você fazer um sistema, uma bagunça, com esses componentes [de] nível médio, que eu falei, com classe que sejam bem projetado. Ou seja, você pode aplicar os princípios SOLID para criar classes bem projetadas, mas mesmo assim tem uma bagunça de classe. A gente precisa também de princípios a nível de componentes, que a gente vai ver mais para frente, e depois a gente precisa de princípios a nível de arquitetura mesmo, que a gente vai ver mais para frente ainda.
+
+## A história dos princípios
+
+Então, [a] história [dos] princípios, ela é bem antiga. O Robert Martin disse que ele começou a discutir essas ideias nos anos 80 na USENET, que consiste o Facebook lá da época, um grupo de discussão de qual o pessoal discutir coisas relacionadas com o desenvolvimento de software. E aí alguns princípios entraram, outros saíram. Nos anos 2000 eles ficaram mais estáveis, e por volta de 2004 o Michael Feathers [mandou um] e-mail para o Robert Martin falando que, que ele... hum, já se os princípios, eles teriam... Então, esse acrônimo SOLID é bem conveniente, né, para [a] ideia dos princípios.
+
+## Os cinco princípios
+
+É um sol lindo cada um dos princípios, né? O SRP, single responsibility principle, princípio da responsabilidade única, quer dizer que cada módulo tem que ter uma única responsabilidade. Isso tem a ver com a lei de Conway. Aí, então, a lei de Conway diz que a estruturação do sistema, ela tende a seguir a estruturação das equipes que desenvolvem o sistema. Então, com isso, é bom que cada módulo responda [a] apenas uma das equipes, por assim dizer. Então, que ele tenha uma razão, e apenas uma razão, para mudar.
+
+Então, o open closed principle, né, o princípio aberto-fechado, e foi desenvolvido lá pelo Bertrand Meyer nos anos 80. A ideia principal do open closed principle é o seguinte: você vai alterar o sistema, de maneira geral é interessante que essa alteração seja código novo e não alteração de código que já existia. Então, você tem que projetar os módulos de maneira que uma alteração do sistema sempre equivale a escrita de novo código, e não alteração de código que já existia. Então, é isso: open closed principle. Tem um módulo aberto para extensão e fechado para modificação.
+
+O Liskov substitution principle, LSP, o princípio da substituição de Liskov, é baseado na definição de subtipo de 1988 da Barbara Liskov, que é uma professora lá do MIT. De maneira geral, a ideia é a seguinte: o sistema, ele é construído com partes intercambiáveis, é um módulo intercambiáveis. Então, é bom que você o desenvolva, é o projeto, utilizando contrato, de maneira que os objetos que obedeçam esses contratos possam ser substituídos um super. Então, se um objeto obedece um contrato e o outro também obedece esse mesmo contrato, a gente tem que poder substituir um pelo outro. Isso não acontece, então esses módulos fere o princípio da substituição de Liskov.
+
+Interface segregation principle, o princípio da segregação da interface, mostra que em geral não é bom que o módulo dependa [do] que ele não use. Só se você tem uma interface gorda, com um monte de métodos, e aí vários módulos dependendo dessa interface, mas alguns usam uma parte da interface, outro outra parte da interface. O ideal é você segregar essas interfaces: você ter interface com poucos métodos, certo, que são utilizadas por esses módulos, interface com poucos métodos são usados por esses módulos. E se algum módulo novo vai precisar dessa interface, mas precisa de outra coisa, que der você criar uma interface nova. Não é seu princípio da segregação da interface: você segrega suas interfaces. De maneira geral, as interfaces vão ser mais enxutas, que não quer ter interfaces muito gordas, muito inchadas.
+
+Poderei te dependency inversion principle declara que o módulo que implementa uma política de alto nível não pode depender de um módulo que implementa um detalhe de implementação. Ao contrário: detalhes é que devem depender de política, ou regras de negócio. É o resumo, né, dos princípios SOLID, e nas próximas aulas, então, a gente vai entrar em detalhes em cada um desses princípios. Te vejo no próximo.

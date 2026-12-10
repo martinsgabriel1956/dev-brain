@@ -3,8 +3,8 @@ type: entity
 title: "Uncle Bob (Robert C. Martin)"
 aliases: ["uncle bob", "robert c. martin", "robert cecil martin"]
 date_created: 2026-07-03
-date_updated: 2026-12-04
-source_count: 30
+date_updated: 2026-12-10
+source_count: 37
 tags: [clean-code, clean-architecture, solid, autor, quality-gate]
 skill: tech-mentor-backend
 status: stub
@@ -100,6 +100,34 @@ No cap. 5 de *A Philosophy of Software Design*, Ousterhout diz que o ocultamento
 
 Em [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]], *Clean Code* (o autor não é nomeado) é o primeiro livro da lista de [[wiki/entities/fernando-daciuk|Fernando Daciuk]]: "todo programador deveria ler esse livro", de preferência em inglês, mesmo com exemplos em Java, por ensinar nomes, funções e espaço em branco.
 
+## Programação funcional e segregação de mutabilidade (aula 10 de Otávio Lemos)
+
+O cap. 6 de *Clean Architecture* chega ao curso de [[wiki/entities/otavio-lemos]]: todos os problemas de concorrência vêm de variáveis mutáveis, e a recomendação é separar componentes imutáveis dos mutáveis e proteger estes com transactional memory ([[wiki/concepts/segregacao-de-mutabilidade]]). O fecho da Parte II: o software continua sendo sequência, seleção, iteração e indireção ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-10-programacao-funcional]]).
+
+## SOLID no curso de Otávio Lemos (aula 11)
+
+Panorama da Parte III de *Clean Architecture*: os princípios nasceram em discussões de Martin na USENET nos anos 1980, e o acrônimo veio de Michael Feathers por volta de 2004. Valem para qualquer agrupamento de dados e funções e miram o nível médio, abaixo dos componentes ([[wiki/concepts/solid]]; [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-11-solid]]).
+
+## SRP: do "uma razão para mudar" ao ator (aula 12 de Otávio Lemos)
+
+O cap. 7 no curso: "fazer uma coisa só" é regra de função; o SRP evolui de "uma razão para mudar" para "responsável por um, e somente um, ator". O exemplo `Employee` (CFO, COO, CTO) mostra os dois sintomas, [[wiki/concepts/duplicacao-acidental]] e merges, e a solução usa um `EmployeeFacade` que só instancia e delega ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]]).
+
+## OCP como hierarquia de componentes (aula 13 de Otávio Lemos)
+
+O cap. 8 no curso: o relatório financeiro web e impresso, as classes em componentes (Controller, Interactor, Database, Presenters, Views), fronteiras cruzadas num só sentido e as setas apontando para o que se protege ([[wiki/concepts/hierarquia-de-protecao]]; [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]]).
+
+## LSP da herança à arquitetura (aula 14 de Otávio Lemos)
+
+O cap. 9 no curso: o LSP começa em hierarquias de herança (licenças, quadrado e retângulo) e se generaliza para qualquer interface, inclusive REST. No agregador de táxis, uma empresa que quebra o formato da URI força um mecanismo de configuração no sistema inteiro ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-principle]]).
+
+## ISP da recompilação à arquitetura (aula 15 de Otávio Lemos)
+
+O cap. 10 no curso: depender de uma classe com operações que não se usa força recompilação e redeploy em linguagens compiladas; na arquitetura, depender de um framework que arrasta um banco com features desnecessárias traz redeploys e falhas inesperadas ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-principle]]).
+
+## DIP: estável vs. volátil (aula 16 de Otávio Lemos)
+
+O cap. 11 no curso: dependências de código-fonte devem apontar para abstrações, mas a regra só vale para o concreto volátil; `String` é concreto e estável, e tolerado. O main, "sujo", é onde as implementações concretas são injetadas ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]).
+
 ## Key Sources
 
 
@@ -133,3 +161,10 @@ Em [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]], 
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-7-programacao-estruturada]]: aula 7: cap. 4, programação estruturada e falseabilidade
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: aula 9: cap. 5, OO como inversão de dependência e arquitetura de plugins
 - [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]]: JavaScript Ninja, aula bônus, vídeo 06: Clean Code recomendado no encerramento do curso
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-10-programacao-funcional]]: aula 10: cap. 6, programação funcional e segregação de mutabilidade
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-11-solid]]: aula 11: Parte III, panorama dos princípios SOLID
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]]: aula 12: cap. 7, SRP com atores e o exemplo Employee
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]]: aula 13: cap. 8, OCP no nível de arquitetura
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-principle]]: aula 14: cap. 9, LSP em herança e em interfaces REST
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-principle]]: aula 15: cap. 10, ISP em classes e na arquitetura
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]: aula 16: cap. 11, DIP

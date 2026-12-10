@@ -3,8 +3,8 @@ type: concept
 title: "Ports Adapters"
 aliases: []
 date_created: 2026-09-22
-date_updated: 2026-12-02
-source_count: 5
+date_updated: 2026-12-10
+source_count: 6
 tags: [ports-adapters]
 skill: tech-mentor-backend
 status: stub
@@ -23,6 +23,10 @@ Stub criado durante sweep de lint (links quebrados) a partir de referências em 
 
 Página não nasceu de um ingest próprio; TL;DR acima é reconstruído apenas a partir do texto das páginas que a citam. Precisa de fonte dedicada para virar `draft`/`stable`.
 
+## Ports em UseCases, adapters em external (aula 16 de Otávio Lemos)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]], a interface `UserRepository` fica no diretório `Ports` de `UseCases`, e `MongoDB UserRepository` e `MongoDB NoteRepository` são adapters na camada `external` que a implementam.
+
 ## Key sources
 
 - [[wiki/sources/clean-architecture]]
@@ -36,3 +40,4 @@ Página não nasceu de um ingest próprio; TL;DR acima é reconstruído apenas a
 
 - [[wiki/sources/introducao-arquitetura-de-software-conceitos-decisoes-kiper-academy]] — interface de pagamento implementada por adapters (PicPay/Itaú) para a cobrança não depender do provedor.
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: UI e banco como plugins das regras de negócio, pela inversão de dependência
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]: aula 16: ports e adapters no projeto DeWisePad

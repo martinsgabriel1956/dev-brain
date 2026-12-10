@@ -3,8 +3,8 @@ type: concept
 title: "Arquitetura de plugins"
 aliases: ["plugin architecture", "arquitetura de plug-ins", "plugar e desplugar", "detalhes como plugins"]
 date_created: 2026-12-02
-date_updated: 2026-12-09
-source_count: 2
+date_updated: 2026-12-10
+source_count: 3
 tags: [arquitetura-de-software, clean-architecture, polimorfismo, dependency-inversion, acoplamento, uncle-bob]
 skill: tech-mentor-backend
 status: stub
@@ -22,7 +22,12 @@ O mecanismo é o [[wiki/concepts/polimorfismo]] usado para a [[wiki/concepts/dep
 
 A [[wiki/concepts/doma-domain-oriented-microservice-architecture|DOMA]] usa uma variação de provider/plugin para que um time ponha regra no domínio de outro sem tocar no núcleo. Exemplo: o endpoint de "motorista fica online" define uma interface; segurança, compliance etc. registram extensões que devolvem um booleano, e o endpoint só agrega. Núcleo e extensões ficam isolados entre si, e observabilidade e feature flags se somam em volta ([[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]]).
 
+## Banco e apresentação como plugins do Interactor (cap. 8)
+
+No relatório financeiro de [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]], Database, Presenters e Views dependem do Interactor por meio de interfaces (`FinancialDataGateway`, `FinancialReportPresenter`); trocar ou acrescentar uma saída (impressa) não muda o caso de uso ([[wiki/concepts/hierarquia-de-protecao]]).
+
 ## Key Sources
 
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: `copy`, STDIN/STDOUT e a inversão que torna UI e banco plugins
 - [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — extensões de lógica (provider/plugin) entre domínios de microsserviços
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]]: aula 13: Database, Presenters e Views como plugins do Interactor

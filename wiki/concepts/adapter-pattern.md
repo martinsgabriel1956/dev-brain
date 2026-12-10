@@ -3,8 +3,8 @@ type: concept
 title: "Adapter Pattern"
 aliases: ["padrão adapter", "design pattern adapter", "adaptador"]
 date_created: 2026-05-01
-date_updated: 2026-11-27
-source_count: 14
+date_updated: 2026-12-10
+source_count: 15
 tags: [design-patterns, structural, adapter, oop, integracao]
 skill: tech-mentor-backend
 status: stable
@@ -93,6 +93,10 @@ As interfaces `Input Boundary`, `Output Boundary` e `Data Access` descritas em [
 
 [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]] (7.3) aceita o wrapper num caso: uma classe externa cuja interface não pode mudar precisa obedecer a outra interface na aplicação. É o Adapter, embora o livro não use o nome (leitura da wiki). O autor considera o caso raro e diz que "geralmente há uma alternativa melhor". Não é método de repasse porque a tradução é a função que o wrapper agrega ([[wiki/concepts/metodo-de-repasse]]).
 
+## Adapter de repositório e de criptografia (aula 16 de Otávio Lemos)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]], cada implementação concreta (repositório MongoDB, criptografia) é um adapter que implementa uma interface do caso de uso; trocar a tecnologia é escrever outro adapter.
+
 ## Key Sources
 
 - [[wiki/sources/design-pattern-proxy]]
@@ -112,3 +116,4 @@ As interfaces `Input Boundary`, `Output Boundary` e `Data Access` descritas em [
 - [[wiki/sources/introducao-arquitetura-de-software-conceitos-decisoes-kiper-academy]] — adapter do provedor de pagamento como "carinha do meio" que desacopla.
 - [[wiki/sources/cinco-design-patterns-strategy-observer-adapter-state-machine-retry-circuit-breaker]] — `charge` traduzido para `PayPal.pay`; SDK só no último momento possível; uso conjunto com Strategy
 - [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]] — wrapper que traduz interface externa imutável como caso legítimo e raro (7.3)
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]: aula 16: adapters como implementações concretas do DIP

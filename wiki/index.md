@@ -708,6 +708,13 @@ date_updated: 2026-12-09
 | [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-7-programacao-estruturada]] | Aula 7 do curso de [[wiki/entities/otavio-lemos\|Otávio Lemos]] (cap. 4): Dijkstra quer provar programas, o goto atrapalha; Böhm-Jacopini, "Go To Statement Considered Harmful" (1968), decomposição funcional; testes como falsificação |
 | [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-8-dubles-de-teste]] | Aula 8 (extra) do curso de [[wiki/entities/otavio-lemos\|Otávio Lemos]]: "Mocks Aren't Stubs" de Fowler lido em aula; armazém de whisky e MailService; dummy, fake, stub, spy, mock; mock como único dublê de comportamento |
 | [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]] | Aula 9 do curso de [[wiki/entities/otavio-lemos\|Otávio Lemos]] (cap. 5): três definições de OO descartadas; encapsulamento (point.h), herança (NamedPoint) e polimorfismo (STDIN) já existiam em C; o trunfo da OO é a inversão de dependência e a [[wiki/concepts/arquitetura-de-plugins\|arquitetura de plugins]] |
+| [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-10-programacao-funcional]] | Aula 10 do curso de [[wiki/entities/otavio-lemos\|Otávio Lemos]] (cap. 6): quadrados dos 25 primeiros inteiros em Java (laço que muda `i`) e em Clojure (funções sobre lista infinita); imutabilidade contra race conditions e deadlocks; [[wiki/concepts/segregacao-de-mutabilidade\|segregação de mutabilidade]]; sequência, seleção, iteração e indireção desde Turing |
+| [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-11-solid]] | Aula 11 do curso de [[wiki/entities/otavio-lemos\|Otávio Lemos]] (Parte III): panorama do [[wiki/concepts/solid\|SOLID]]; tijolos bem feitos ainda fazem bagunça; "classe" = dados + funções em qualquer paradigma; três objetivos; USENET e o acrônimo de Feathers (2004); SRP pela [[wiki/concepts/lei-de-conway\|lei de Conway]] |
+| [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]] | Aula 12 do curso de [[wiki/entities/otavio-lemos\|Otávio Lemos]] (cap. 7): "fazer uma coisa" é regra de função; SRP = responsável por um só ator; `Employee` com CFO/COO/CTO, o bug do `regularHours` ([[wiki/concepts/duplicacao-acidental\|duplicação acidental]]) e merges; classes sobre `EmployeeData` + [[wiki/concepts/facade-pattern\|Facade]]; 3 slides em `raw/attachments/` |
+| [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]] | Aula 13 do curso de [[wiki/entities/otavio-lemos\|Otávio Lemos]] (cap. 8): OCP no nível de arquitetura; relatório financeiro web que ganha versão impressa; SRP separa, DIP orienta as setas; Controller/Interactor/Database/Presenters/Views e a [[wiki/concepts/hierarquia-de-protecao\|hierarquia de proteção]]; 3 slides em `raw/attachments/` |
+| [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-principle]] | Aula 14 do curso de [[wiki/entities/otavio-lemos\|Otávio Lemos]] (cap. 9): definição de subtipo de [[wiki/entities/barbara-liskov\|Liskov]] (1988); Billing/License respeita, Square/Rectangle viola (`assert(r.area() == 10)`); LSP em interface REST: agregador de táxis e o `dest` da Acme; 5 slides em `raw/attachments/` |
+| [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-principle]] | Aula 15 do curso de [[wiki/entities/otavio-lemos\|Otávio Lemos]] (cap. 10): User1/2/3 → OPS vs. U1Ops/U2Ops/U3Ops; recompilação e redeploy desnecessários; pragmatismo com repositórios; System S → Framework F → Database D; 3 slides em `raw/attachments/` |
+| [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]] | Aula 16 do curso de [[wiki/entities/otavio-lemos\|Otávio Lemos]] (cap. 11): depender de abstrações; tolerar concreto estável (String, Either), evitar o volátil; CreateNote → NoteRepository/UserRepository, adapters MongoDB, módulo main que injeta tudo |
 | [[wiki/sources/delay-tv-aberta-vs-youtube-live-latencia-streaming]] | Por que uma live de futebol no YouTube chega atrasada em relação à TV aberta — buffer de leitura antecipada como principal causador de latência (segundo doc. do YouTube), radiodifusão sem sessão individual por espectador na TV aberta, modos de latência do YouTube (normal/baixa <10s/ultra baixa <5s) |
 | [[wiki/sources/email-address]] | Endereço de e-mail via RFC 5322/5321: `local-part@domain`, parte local case-sensitive na spec mas case-insensitive na prática, sub-addressing (`+tag`) formal via RFC 5233, domínio via regras LDH e resolução por registros MX; internacionalização (EAI/SMTPUTF8) permite UTF-8 completo; sintaxe válida não prova que a caixa existe |
 | [[wiki/sources/14-habitos-desenvolvedores-altamente-produtivos]] | Zeno Rocha: 14 hábitos de dev produtivo em 5 categorias — JOMO contra FOMO tecnológico, ensinar como forma de aprender, consistência (jogo infinito) > intensidade, código para o "eu futuro", visão de negócio (problema XY), triagem de side project em 6 perguntas, Mario vs. Sonic (tempo de casa), ouvir para entender, 5 razões para subestimar tarefas, especialista vs. generalista, e a dicotomia estoica do controle |
@@ -1348,6 +1355,31 @@ date_updated: 2026-12-09
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Curso de Arquitetura Limpa de Otávio Lemos, aula 13 (2026-12-10)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/hierarquia-de-protecao]] | Setas apontam para o que se protege: Interactor no topo, Views na base; se A deve ser protegido de B, B depende de A (Martin, cap. 8) |
+
+### Curso de Arquitetura Limpa de Otávio Lemos, aula 12 (2026-12-10)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/duplicacao-acidental]] | Código igual para atores diferentes: unificar em nome do DRY acopla CFO e COO (`regularHours`); primeiro sintoma de violação do SRP |
+
+### Curso de Arquitetura Limpa de Otávio Lemos, aula 11 (2026-12-10)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/solid]] | Os cinco princípios de design de Martin numa tabela: nível médio, três objetivos, história; leitura de serviço `[skill]` |
+| [[wiki/concepts/lei-de-conway]] | Conway (1968): o desenho copia a estrutura de comunicação; base do SRP na aula; quem desenvolve vs. quem usa |
+
+### Curso de Arquitetura Limpa de Otávio Lemos, aula 10 (2026-12-10)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/segregacao-de-mutabilidade]] | Martin, cap. 6: componentes imutáveis separados dos mutáveis, estes protegidos por transactional memory; átomo do Clojure ≠ STM (`ref`/`dosync`) |
 
 ### Introducing DOMA: Uber (2026-12-09)
 
@@ -5486,6 +5518,7 @@ date_updated: 2026-12-09
 | [[wiki/entities/theodor]] | Dev/criador de conteúdo construindo jogo indie do zero sem engine — identidade exata não confirmada na fonte |
 | [[wiki/entities/oracle]] | Empresa de software corporativo (~400bi de market cap) — demitiu 20-30 mil pessoas via e-mail automático, motivo alegado é substituição de DBAs por agente de IA piloto há 8+ meses |
 | [[wiki/entities/otavio-lemos]] | Professor (UNIFESP/USP/UCI) e criador de conteúdo — autor de *Arquitetura Limpa na Prática*, tutorial de Clean Architecture com estudo de caso completo em TypeScript |
+| [[wiki/entities/barbara-liskov]] | Professora do MIT; definição de subtipo (1988) que fundamenta o LSP |
 | [[wiki/entities/matheus-castiglioni]] | Software Engineer e autor de blog técnico em português — post que taxonomiza tipos/categorias de acoplamento e apresenta as métricas de Uncle Bob (abstração, instabilidade, distância da sequência principal) de forma acessível |
 | [[wiki/entities/knight-capital]] | Trading de alta frequência: código morto reativado por engano num deploy (2012) causou perda de ~$440-460 milhões em 45 minutos — caso extremo de custo de não seguir a Boy Scout Rule |
 | [[wiki/entities/edgar-codd]] | IBM, 1970: paper do modelo relacional e independência de dados — fundamento de tudo que veio depois |

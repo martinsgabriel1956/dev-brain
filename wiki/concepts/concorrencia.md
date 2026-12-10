@@ -3,8 +3,8 @@ type: concept
 title: "Concorrência"
 aliases: ["concurrency", "execução concorrente", "multitarefa"]
 date_created: 2026-06-26
-date_updated: 2026-12-09
-source_count: 9
+date_updated: 2026-12-10
+source_count: 10
 tags: [cs-fundamentals, concorrencia, paralelismo, race-condition, threads]
 skill: cs-fundamentals
 status: draft
@@ -75,6 +75,10 @@ Ao projetar uma linguagem do zero, o modelo de concorrência do runtime (threads
 
 Bancos de dados relacionais resolvem uma instância específica desse problema com [[wiki/concepts/mvcc]]: em vez de travar leitura enquanto há escrita pendente, o banco mantém múltiplas versões da mesma linha — leituras que já começaram continuam vendo a versão antiga, escritas seguem criando a versão nova. Locks continuam necessários entre duas escritas concorrentes sobre o mesmo dado, mas deixam de ser necessários entre leitura e escrita. Ver [[wiki/sources/como-um-banco-de-dados-funciona-por-dentro]].
 
+## Imutabilidade como estratégia de arquitetura (Martin)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-10-programacao-funcional]], a programação funcional entra na arquitetura por causa da concorrência: race conditions, deadlocks e sincronização vêm de variáveis mutáveis. A recomendação é separar componentes imutáveis dos mutáveis e proteger estes com transações ([[wiki/concepts/segregacao-de-mutabilidade]]).
+
 ## Relação com outros conceitos
 
 - [[wiki/concepts/mvcc]] — estratégia de controle de concorrência específica de bancos de dados, alternativa a lock puro entre leitura e escrita
@@ -110,3 +114,4 @@ Em [[wiki/sources/frontpush-otimizacao-de-animacoes-pipeline-renderizacao-transf
 - [[wiki/sources/frontpush-javascript-assincrono-sincrono-vs-assincrono]]: FrontPUSH, JavaScript aula 12: assíncrono do JS é concorrência
 - [[wiki/sources/frontpush-otimizacao-de-animacoes-pipeline-renderizacao-transform-opacity-compositor]]: FrontPUSH, otimização aula 07: time slicing como explicação de multitarefa
 - [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — concorrência ≠ paralelismo (Rob Pike) como exemplo de post de fundamento
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-10-programacao-funcional]]: aula 10: imutabilidade e segregação de mutabilidade contra problemas de concorrência

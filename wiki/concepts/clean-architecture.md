@@ -3,8 +3,8 @@ type: concept
 title: "Clean Architecture"
 aliases: ["arquitetura limpa", "clean arch"]
 date_created: 2026-07-24
-date_updated: 2026-12-09
-source_count: 22
+date_updated: 2026-12-10
+source_count: 26
 tags: [clean-architecture, uncle-bob, dependency-inversion, use-case, presenter, view-model, arquitetura, dci, bce]
 skill: tech-mentor-backend
 status: draft
@@ -121,6 +121,18 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-0-motivando-a-arquitetura-
 
 A fonte primária da DOMA confirma a menção acima: layer design é a regra de dependência levada ao grafo de serviços (cada camada só depende das de baixo), e o gateway funciona como interface com implementação trocável ([[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]]).
 
+## O máximo imutável possível
+
+A aula 10 do curso de [[wiki/entities/otavio-lemos]] (cap. 6) recomenda, para ter arquitetura limpa, deixar o sistema "o máximo imutável possível" e isolar a parte mutável ([[wiki/concepts/segregacao-de-mutabilidade]]) ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-10-programacao-funcional]]).
+
+## Parte III: princípios de design (SOLID)
+
+A aula 11 do curso de [[wiki/entities/otavio-lemos]] abre a Parte III: depois dos paradigmas (tijolos), o [[wiki/concepts/solid]] organiza classes no nível médio; princípios de componente e de arquitetura vêm depois ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-11-solid]]).
+
+## Hierarquia de proteção (cap. 8)
+
+A aula 13 do curso de [[wiki/entities/otavio-lemos]] mostra a forma inicial da regra de dependência: Controller, Interactor, Database, Presenters e Views, com as setas apontando para as regras de negócio ([[wiki/concepts/hierarquia-de-protecao]]; [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]]).
+
 ## Key Sources
 
 - [[wiki/sources/architecture-fitness-functions]] — Fitness Functions são testes automatizados que validam restrições arquiteturais — conceito de *Building Evolutionary Architectures* (Ford, Parsons, Kua). Em vez de ADRs que ninguém lê, você escreve...
@@ -148,3 +160,7 @@ A fonte primária da DOMA confirma a menção acima: layer design é a regra de 
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]: os três paradigmas mapeados para os interesses da arquitetura
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: inversão de dependência via polimorfismo como mecanismo central
 - [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — fonte primária da DOMA; regra de dependência entre camadas de serviços
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-10-programacao-funcional]]: aula 10: o máximo imutável possível; segregação de mutabilidade
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-11-solid]]: aula 11: Parte III, SOLID no nível médio
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]]: aula 13: hierarquia de proteção como forma inicial da regra de dependência
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-principle]]: aula 15: cap. 10, ISP

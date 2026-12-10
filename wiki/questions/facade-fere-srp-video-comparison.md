@@ -3,8 +3,8 @@ type: question
 title: "O Facade fere o SRP? Duas fontes discordam"
 aliases: ["facade quebra srp", "facade srp contradiction"]
 date_created: 2026-08-18
-date_updated: 2026-08-18
-source_count: 2
+date_updated: 2026-12-10
+source_count: 3
 tags: [design-patterns, facade, solid, srp, contradiction]
 skill: tech-mentor-backend
 status: draft
@@ -35,7 +35,12 @@ Isso é consistente com o próprio texto de [[wiki/concepts/single-responsibilit
 
 Sem resolução — ambos são autores de conteúdo educacional sem citação de fonte primária do GoF para a questão específica de Facade vs. SRP. Tratar como debate legítimo e não resolvido dentro da comunidade de padrões de projeto, não como erro de uma das fontes.
 
+## Terceira fonte: o próprio Martin
+
+[[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]] traz o cap. 7 de *Clean Architecture*: o `EmployeeFacade`, que só instancia e delega para classes separadas por ator, é a solução para o SRP, não uma violação. Isso pende para a posição A, com uma condição: o Facade não pode ter regra própria. O `removeConta()` da posição B orquestra serviços de vários subsistemas, e a pergunta passa a ser se esses serviços respondem a atores diferentes.
+
 ## Key Sources
 
 - [[wiki/sources/design-pattern-facade-renato-augusto]]
 - [[wiki/sources/design-pattern-facade-codigo-fonte-tv]]
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]]: aula 12: o Facade de Martin como solução de SRP (pende para a posição A)

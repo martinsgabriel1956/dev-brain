@@ -3,8 +3,8 @@ type: concept
 title: "Criptografia"
 aliases: ["cryptography", "encryption", "hashing", "criptografia assimétrica", "criptografia simétrica"]
 date_created: 2026-06-26
-date_updated: 2026-11-16
-source_count: 8
+date_updated: 2026-12-10
+source_count: 9
 tags: [cs-fundamentals, criptografia, seguranca, hashing, tls, https, hmac]
 skill: cs-fundamentals
 status: draft
@@ -127,3 +127,4 @@ Em [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-eco
 - [[wiki/sources/anatomia-de-um-token-1-opaco-vs-autocontido-bernardo-lobato]] — CSPRNG como mecanismo de geração de token opaco seguro, com exemplos por linguagem (Node.js/Java/Python)
 - [[wiki/sources/vpn-conceito-tunelamento-acesso-remoto]] — VPN como aplicação de criptografia sobre tráfego de rede tunelado
 - [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-ecoleta]]: randomBytes para nomes únicos
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]: aula 16: interface de criptografar/descriptografar senha atrás de um adapter (para senha, o usual é hash)

@@ -3,8 +3,8 @@ type: concept
 title: "Métricas de Acoplamento (Aferente/Eferente, Abstração, Instabilidade, Sequência Principal)"
 aliases: ["metricas de acoplamento", "afferent coupling", "efferent coupling", "acoplamento aferente", "acoplamento eferente", "abstractness", "instability", "main sequence", "sequencia principal", "zone of pain", "zone of uselessness", "zona de dor", "zona de inutilidade"]
 date_created: 2026-08-12
-date_updated: 2026-08-12
-source_count: 1
+date_updated: 2026-12-10
+source_count: 2
 tags: [acoplamento, metricas, arquitetura, clean-architecture, abstracao, instabilidade, sequencia-principal, software-design]
 skill: tech-mentor-backend
 status: draft
@@ -71,6 +71,11 @@ Compare com [[wiki/concepts/dumb-zone]] se aplicável ao seu vocabulário local.
 - Complementa [[wiki/sources/quatro-tecnicas-ci-cd-gate-qualidade-codigo-ia-uncle-bob]], que trata de **automatizar** a detecção de acoplamento indevido no CI (import circular, camadas invertidas) — a análise de estrutura de dependências ali é a versão executável destas métricas.
 - [[wiki/concepts/abstracao]] e [[wiki/concepts/coesao]] são os conceitos irmãos: alta coesão + baixo acoplamento eferente + abstração no lugar certo é o alvo.
 
+## Concreto estável é tolerado (aula 16 de Otávio Lemos)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]: `String` e `Either` são concretos mas estáveis, então depender deles é aceitável; o [[wiki/concepts/dependency-inversion-principle|DIP]] mira o concreto **volátil**. É a exceção que Martin abre para a zona de dor quando o componente quase não muda.
+
 ## Key sources
 
 - [[wiki/sources/medindo-e-entendendo-acoplamento-matheus-castiglioni]] — fórmulas de A, I, D, aferente/eferente e as duas zonas, em português
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]: aula 16: estável vs. volátil no DIP

@@ -3,8 +3,8 @@ type: entity
 title: "Clojure"
 aliases: ["clj", "clojurescript", "cljs"]
 date_created: 2026-05-31
-date_updated: 2026-11-25
-source_count: 4
+date_updated: 2026-12-10
+source_count: 5
 tags: [clojure, lisp, jvm, programacao-funcional, imutabilidade]
 skill: tech-mentor-backend
 status: draft
@@ -41,9 +41,14 @@ A JVM oferece bibliotecas para criptografia, networking, serialização, logging
 
 Na contagem de [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]], Clojure aparece só na vaga do [[wiki/entities/nubank]] ("nenhuma outra empresa vai pedir"), mas entra com prioridade alta para quem mira o Nubank; Java, pela interoperabilidade, conta nas duas vagas de fintech da demo.
 
+## Exemplo do cap. 6 de *Clean Architecture*
+
+No curso de [[wiki/entities/otavio-lemos]], Clojure é a linguagem funcional do exemplo de Martin: `(println (take 25 (map (fn [x] (* x x)) (range))))` imprime os quadrados dos 25 primeiros inteiros sem variável que mude. Os átomos aparecem como forma de proteger a parte mutável ([[wiki/concepts/segregacao-de-mutabilidade]]). `[external]` Átomo é atualização atômica de uma referência; a STM da linguagem são as `ref` com `dosync` ([clojure.org/reference/atoms](https://clojure.org/reference/atoms), [clojure.org/reference/refs](https://clojure.org/reference/refs)) ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-10-programacao-funcional]]).
+
 ## Key Sources
 
 - [[wiki/sources/nubank-clojure-datomic-event-sourcing]]
 - [[wiki/sources/nubank-arquitetura-escala-122-milhoes-clientes]] — reforço da tese de imutabilidade (dados que não mudam eliminam classes inteiras de bugs em sistemas concorrentes), sem detalhe técnico novo sobre a linguagem em si
 - [[wiki/sources/design-by-contract-video]] — Clojure citada como linguagem com suporte nativo a pré/pós-condições (exemplo `deposito`)
 - [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]] — Clojure como requisito exclusivo do Nubank numa amostra de vagas
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-10-programacao-funcional]]: aula 10: o exemplo dos quadrados do cap. 6; átomos como proteção da parte mutável

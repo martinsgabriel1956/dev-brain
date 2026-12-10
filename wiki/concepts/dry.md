@@ -3,8 +3,8 @@ type: concept
 title: "DRY (Don't Repeat Yourself)"
 aliases: ["dry principle", "não se repita", "duplicação de código"]
 date_created: 2026-08-18
-date_updated: 2026-12-02
-source_count: 11
+date_updated: 2026-12-10
+source_count: 12
 tags: [dry, code-smells, duplicacao, abstracao, under-engineering, yagni]
 skill: tech-mentor-backend
 status: stub
@@ -73,6 +73,10 @@ Em [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]], três `document
 
 A 16.4 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] aplica a ideia aos comentários: documente cada decisão de design exatamente uma vez, no lugar mais óbvio, e ponha referências curtas nos outros pontos. Não repita num módulo o que está documentado em outro (nada de comentário antes de uma chamada explicando o método chamado) nem o que está documentado fora do programa (a especificação HTTP, o manual do usuário): referencie. O motivo é de manutenção: cópia desatualizada não avisa ninguém.
 
+## DRY no lugar errado: duplicação acidental (Martin, cap. 7)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]], os desenvolvedores extraem `regularHours` "com cuidado para não duplicar o código", e com isso acoplam o cálculo do CFO ao relatório do COO. Código igual que atende a atores diferentes não é conhecimento duplicado ([[wiki/concepts/duplicacao-acidental]]).
+
 ## Key Sources
 
 - [[wiki/sources/9-code-smells-como-identificar-codigo-ruim]]
@@ -86,3 +90,4 @@ A 16.4 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codi
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]] — imobilidade: não dá para reusar o que não dá para extrair; exemplo da validação de e-mail
 - [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: JavaScript Ninja, semana 25, vídeo 02: a função on abstrai o addEventListener repetido
 - [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — 16.4: cada decisão de design documentada uma vez; referências em vez de cópias
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]]: aula 12: regularHours como DRY aplicado a duplicação acidental

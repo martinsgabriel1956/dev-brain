@@ -3,8 +3,8 @@ type: concept
 title: "Facade Pattern"
 aliases: ["padrão facade", "design pattern facade", "fachada"]
 date_created: 2026-05-01
-date_updated: 2026-10-07
-source_count: 8
+date_updated: 2026-12-10
+source_count: 9
 tags: [design-patterns, structural, facade, oop, encapsulamento]
 skill: tech-mentor-backend
 status: stable
@@ -96,6 +96,10 @@ Quando a Facade orquestra **múltiplas** chamadas a um sistema legado para produ
 
 [[wiki/sources/anti-corruption-layer-microsservicos-requisitos-arquiteturais]]: no lado do legado a Facade oferece interface comum e "praticamente imutável", escondendo adaptações (ex.: mainframe sem chamada direta a microsserviço). Critério por lado vs. por chamadas: [[wiki/questions/acl-facade-vs-adapter-criterio-por-lado-ou-por-chamadas]].
 
+## Facade como solução de SRP (Martin, cap. 7)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]], depois de separar `Employee` em `PayCalculator`, `HourReporter` e `EmployeeSaver` sobre `EmployeeData`, sobram três classes para instanciar e gerenciar. A resposta do livro é um `EmployeeFacade` com pouco código, que só instancia e delega. A variante deixa `calculatePay` em `Employee` e usa a própria classe como fachada para as funções menores. Ver [[wiki/questions/facade-fere-srp-video-comparison]].
+
 ## Key Sources
 
 - [[wiki/sources/design-pattern-proxy]]
@@ -110,3 +114,4 @@ Quando a Facade orquestra **múltiplas** chamadas a um sistema legado para produ
 ## Key sources (adição 2026-10-07)
 
 - [[wiki/sources/desafio-sistema-notificacao-system-design-reprova-senior-ana]] — channel router pode ser um facade que decide prioridade + preferência + custo.
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]]: aula 12: EmployeeFacade como solução de SRP no cap. 7 de Clean Architecture

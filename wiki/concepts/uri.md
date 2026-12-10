@@ -3,8 +3,8 @@ type: concept
 title: "URI — Uniform Resource Identifier"
 aliases: ["uri", "uniform resource identifier", "identificador de recurso"]
 date_created: 2026-10-09
-date_updated: 2026-10-09
-source_count: 1
+date_updated: 2026-12-10
+source_count: 2
 tags: [uri, url, http, redes, networking]
 skill: tech-mentor-networking
 status: draft
@@ -37,5 +37,10 @@ Nome identifica a pessoa; endereço diz onde encontrá-la. URI = identidade; URL
 - [external] RFC 3986 (IETF, 2005) define a sintaxe genérica: `scheme:[//authority]path[?query][#fragment]`; ver [[wiki/concepts/fragment-identifier-url]] e [[wiki/entities/ietf]]. https://www.rfc-editor.org/rfc/rfc3986
 - [external] A própria RFC 3986 trata "URL" e "URN" como classificações informais; hoje o WHATWG URL Standard usa só "URL" para tudo. Isso explica o uso cotidiano frouxo. https://url.spec.whatwg.org/
 
+## URI do motorista no banco (aula 14 de Otávio Lemos)
+
+No agregador de táxis de [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-principle]], a URI de cada motorista (`purplecab.com/driver/Bob`) fica no banco, e o sistema concatena os parâmetros do despacho a ela. Quando uma empresa muda o nome de um segmento (`dest`), a URI deixa de ser intercambiável ([[wiki/concepts/liskov-substitution-principle|LSP]]).
+
 ## Key sources
 - [[wiki/sources/url-vs-uri-diferenca-urn-identificacao-localizacao]] — definição, relação URI ⊃ URL/URN, analogia nome/endereço
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-principle]]: aula 14: URI de despacho como contrato entre empresas

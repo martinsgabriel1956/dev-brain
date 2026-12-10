@@ -3,8 +3,8 @@ type: concept
 title: "Acoplamento"
 aliases: ["coupling", "baixo acoplamento", "alto acoplamento"]
 date_created: 2026-04-25
-date_updated: 2026-12-09
-source_count: 24
+date_updated: 2026-12-10
+source_count: 26
 tags: [acoplamento, software-design, clean-code, arquitetura, under-engineering]
 skill: tech-mentor-backend
 status: stable
@@ -130,6 +130,14 @@ Ver [[wiki/concepts/monolito-distribuido]]: dependências externas síncronas ac
 
 Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]], rigidez, fragilidade e imobilidade são apresentadas como efeitos do acoplamento alto: a mudança se propaga em cascata, quebra módulos distantes e impede extrair uma parte para reusar. Ver [[wiki/concepts/sintomas-de-design-podre]].
 
+## Atores acoplados num arquivo (Martin, cap. 7)
+
+Pôr `calculatePay`, `reportHours` e `save` na mesma classe acopla CFO, COO e CTO: a mudança de um quebra o outro ([[wiki/concepts/duplicacao-acidental]]), e equipes diferentes geram merges no mesmo arquivo ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]]).
+
+## Depender de mais do que se usa (aula 15 de Otávio Lemos)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-principle]]: depender de um módulo que contém mais do que você precisa acopla você a mudanças e falhas do que não usa: recompilações e redeploys no código, falhas transitivas na arquitetura (`S → F → D`). Ver [[wiki/concepts/interface-segregation-principle|ISP]].
+
 ## Key sources
 
 - [[wiki/sources/medindo-e-entendendo-acoplamento-matheus-castiglioni]] — taxonomia (6 tipos + 2 categorias) e as métricas de Uncle Bob (aferente/eferente, abstração A, instabilidade I, distância D, zonas de dor/inutilidade)
@@ -162,3 +170,5 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sist
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] — API especializada amarra UI e classe de texto; *callbacks* do desfazer
 - [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]] — repasse e variável de passagem como dependência sem ganho
 - [[wiki/sources/desconstruindo-o-monolito-shopify]] — caso Shopify: impostos afetando frete, testes em cascata; associação entre componentes como violação
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]]: aula 12: acoplamento entre atores numa classe
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-principle]]: aula 15: acoplamento a operações e features não usadas

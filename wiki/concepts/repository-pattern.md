@@ -3,8 +3,8 @@ type: concept
 title: "Repository Pattern"
 aliases: ["padrão repositório", "repository"]
 date_created: 2026-05-01
-date_updated: 2026-11-17
-source_count: 9
+date_updated: 2026-12-10
+source_count: 11
 tags: [design-patterns, data-access, repository, infrastructure]
 skill: tech-mentor-backend
 status: stub
@@ -37,6 +37,14 @@ Na prática de um repositório Data Mapper, a conversão campo-a-campo entre ent
 
 Em [[wiki/sources/nlw-1-diego-fernandes-dia-2-back-end-express-knex-sqlite-ecoleta]], Diego cita "repository pattern, que a gente chama também de data mapper" e deixa para depois. Pelo catálogo de Fowler, o Repository fica sobre a camada de mapeamento, não é sinônimo dela.
 
+## Uma interface de repositório por caso de uso? (aula 15 de Otávio Lemos)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-principle]], o professor diz que, num repositório com três ou quatro operações, não cria uma interface por caso de uso, mesmo que cada caso use só parte delas. Segregar ([[wiki/concepts/interface-segregation-principle|ISP]]) vale quando o sistema cresce e o repositório incha.
+
+## NoteRepository e UserRepository (aula 16 de Otávio Lemos)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]], o caso de uso `CreateNote` depende das interfaces `NoteRepository` e `UserRepository` (listar todos, `findByEmail`, adicionar), "uma coisa bem estável", em vez de MongoDB ou Postgres.
+
 ## Key Sources
 
 - [[wiki/sources/design-pattern-proxy]]
@@ -48,3 +56,5 @@ Em [[wiki/sources/nlw-1-diego-fernandes-dia-2-back-end-express-knex-sqlite-ecole
 - [[wiki/sources/unit-of-work-martin-fowler]] — fonte primária de Unit of Work: definição formal do padrão como alternativa a repositórios simples para coordenar escritas e concorrência
 - [[wiki/sources/nlw-1-diego-fernandes-dia-2-back-end-express-knex-sqlite-ecoleta]]: citado como sinônimo de Data Mapper (impreciso)
 - [[wiki/sources/frontpush-spa-metodos-tradicional-vs-spa-json-api-multiplos-clientes]]: FrontPUSH, React aula 04: ProdutoDAO em PHP (Data Access Object, "Database Access Object" na fala)
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-principle]]: aula 15: quando segregar a interface do repositório
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]: aula 16: repositórios como abstração estável sobre o banco volátil
