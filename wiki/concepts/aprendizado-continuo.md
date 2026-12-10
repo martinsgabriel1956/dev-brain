@@ -3,8 +3,8 @@ type: concept
 title: "Aprendizado Contínuo"
 aliases: ["lifelong learning", "continuous learning", "aprendizado permanente"]
 date_created: 2026-05-19
-date_updated: 2026-11-23
-source_count: 4
+date_updated: 2026-12-10
+source_count: 5
 tags: [soft-skills, aprendizado, carreira, mentalidade]
 skill: tech-mentor-leadership
 status: stable
@@ -55,8 +55,13 @@ Na [[wiki/sources/frontpush-monetizacao-freelancer-como-construir-um-portfolio|a
 
 Na [[wiki/sources/frontpush-monetizacao-freelancer-como-criar-boas-ofertas|aula 09 do módulo Monetização e Freelancer]], [[wiki/entities/nasser|Násser]] fecha com "o maior ativo é você": com pouco dinheiro, investir em capacitação, negócios e livros rende mais que renda fixa ou bolsa. `[external]` Não substitui reserva de emergência, mais necessária com renda irregular.
 
+## Kaizen pessoal (Pragmatic Programmer)
+
+O prefácio de [[wiki/entities/the-pragmatic-programmer]] ([[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]]) põe o aprendizado contínuo em dois traços do [[wiki/concepts/programador-pragmatico]]: o **curioso**, "acumulador" de pequenos fatos que podem pesar numa decisão anos depois, e o **"pau pra toda obra"**, que se mantém atualizado. O fecho do prefácio dá o ritmo: [[wiki/concepts/kaizen]], pequenas melhorias todo dia, refinando o que já sabe e somando ferramentas, como o jardineiro de Eton que cuida do gramado todos os dias.
+
 ## Key Sources
 
+- [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] — prefácio do Pragmatic Programmer: curiosidade e kaizen individual
 - [[wiki/sources/soft-skills-carreira-tecnologia-eduarda]]
 - [[wiki/sources/profissional-do-futuro-ia-identidade-aprendizado]]
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-construir-um-portfolio]]: argumento contra porcentagem no CV

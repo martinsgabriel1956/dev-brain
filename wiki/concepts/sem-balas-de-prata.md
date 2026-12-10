@@ -3,8 +3,8 @@ type: concept
 title: "Sem Balas de Prata"
 aliases: ["no silver bullets", "não existe solução universal", "pragmatismo técnico"]
 date_created: 2026-04-22
-date_updated: 2026-11-10
-source_count: 5
+date_updated: 2026-12-10
+source_count: 6
 tags: [carreira, habitos, arquitetura, pragmatismo, liderança]
 skill: tech-mentor-leadership
 status: stable
@@ -38,8 +38,13 @@ O mesmo princípio tem uma face menos óbvia: acreditar que existe "a melhor tec
 
 [[wiki/concepts/flexibilidade-tecnica]] — aceitar múltiplas soluções válidas, mesma ideia pelo ângulo da liderança.
 
+## Sem melhor ferramenta (Pragmatic Programmer)
+
+O prefácio de [[wiki/entities/the-pragmatic-programmer]] ([[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]]) aplica a ideia à escolha de ferramentas: fornecedores, gurus de metodologia e defensores de linguagem prometem milagres, mas não há resposta fácil nem melhor ferramenta, linguagem ou SO, só sistemas mais adequados a um conjunto de circunstâncias. A resposta pragmática é bagagem e experiência amplas para escolher caso a caso ([[wiki/concepts/programador-pragmatico]]).
+
 ## Key Sources
 
+- [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] — não há melhor ferramenta, linguagem ou SO
 - [[wiki/sources/9-habitos-programador-junior]]
 - [[wiki/sources/tres-mentiras-que-te-reprovam-em-entrevistas-de-arquitetura-de-sistemas]] — aplicação à entrevista de arquitetura: a crença na "tecnologia perfeita" paralisa candidatos antes de começarem; a melhor alternativa é derivada do caso de uso, não conhecida de antemão
 - [[wiki/sources/arquitetura-distribuida-introducao-historico-desafios-bernardo-lobato]] — fecho do vídeo: arquitetura distribuída não é moda, mas não existe bala de prata; decidir com embasamento

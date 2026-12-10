@@ -19068,3 +19068,15 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 **Tocadas:** **Concepts:** decorator-pattern, encapsulamento, heranca-vs-composicao, getters-e-setters, metodo-estatico-e-testabilidade, programacao-orientada-a-objetos, acoplamento, coesao, objeto-vs-estrutura-de-dados, mixin-sass (nota de homônimo, sem bump de source_count). **Também:** index.md e log.md.
 
 **Notas:** 1. **Bug no original:** o exemplo com `extend TextModule` chama `caps` de um método de instância e dá `NoMethodError` (`extend` no corpo da classe cria método de classe). Testado com o Ruby do sistema; a cadeia de `include` funciona como descrita (`ancestors` = Book, AbbrMixin, CapsMixin, PlainMixin). 2. **Tensão:** decoradores componíveis apresentados sem custo contra a crítica de Ousterhout (cap. 7, classite) já em decorator-pattern. 3. **Motivos diferentes** contra helpers estáticos: testabilidade (Casciotti) × pureza OOP e legibilidade (Yegor). 4. Alias "mixin" fica em mixin-sass; a página OOP é mixin-oop. 5. David West (*Object Thinking*) segue sem página.
+
+## [2026-12-10] ingest | O Programador Pragmático: prefácio da primeira edição (tradução do usuário)
+
+**Fonte:** [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] — cinco arquivos de `~/Downloads/tmp/` com a tradução do usuário do trecho "Do Prefácio da Primeira Edição" de *The Pragmatic Programmer* (Hunt e Thomas). Já estavam em pt-BR, então não houve tradução. Copiados sem mudança de texto para `raw/programador-pragmatico-prefacio-01-...` a `-05-...`, só com renome para kebab-case e prefixo comum. Uma página de fonte para as cinco partes, porque juntas formam o prefácio.
+
+**Skill:** tech-mentor-leadership. O `references/software-craftsmanship.md` não cobre o Pragmatic Programmer; dados do livro (anos das edições, editora, Pragmatic Bookshelf, Manifesto Ágil, *Quarry worker's creed*, *fast adapter*) marcados `[external]`.
+
+**Criados:** [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]]; concepts [[wiki/concepts/programador-pragmatico]] (draft), [[wiki/concepts/kaizen]] (stub), [[wiki/concepts/software-craftsmanship]] (stub); entities [[wiki/entities/the-pragmatic-programmer]] (stub), [[wiki/entities/andy-hunt]] (stub).
+
+**Tocadas:** **Entities:** dave-thomas, ibm. **Concepts:** sem-balas-de-prata, apego-a-ferramentas, adaptabilidade, pensamento-critico, programador-generalista, profissional-t-shaped, aprendizado-continuo, ciclo-pdca-deming, entropia-de-software, livros-recomendados-programador. **Também:** index.md e log.md.
+
+**Notas:** 1. **Primeira fonte primária** do livro na wiki; as duas anteriores (refatoração e segurança) são de segunda mão. 2. **Kaizen ganha sentido individual:** antes só aparecia como melhoria de processo (PDCA, Toyota). 3. **Duas jardinagens:** o gramado de Eton (kaizen do programador) é passagem diferente da jardinagem do código citada via vídeo em entropia-de-software. 4. **"Pau pra toda obra" admite especialista no emprego**, o que aproxima o traço do modelo T. 5. **Tradução:** perde o jogo *adopter/adapter* e não atribui a frase das catedrais; sem erro de sentido encontrado.

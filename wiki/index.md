@@ -1,6 +1,6 @@
 ---
 type: index
-date_updated: 2026-12-09
+date_updated: 2026-12-10
 ---
 
 
@@ -26,6 +26,7 @@ date_updated: 2026-12-09
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] | Prefácio de [[wiki/entities/the-pragmatic-programmer\|The Pragmatic Programmer]] ([[wiki/entities/andy-hunt\|Hunt]] e [[wiki/entities/dave-thomas\|Thomas]]), tradução do usuário em cinco partes: livro prático e para o indivíduo; não há melhor ferramenta, linguagem ou SO; cinco traços do [[wiki/concepts/programador-pragmatico\|programador pragmático]]; Dica 1 "Importe-se com o Seu Ofício" e Dica 2 "Pense! Sobre o Seu Trabalho" (*THINK!* da IBM); catedrais e [[wiki/concepts/software-craftsmanship\|ofício]] em equipes grandes; gramado de Eton e [[wiki/concepts/kaizen]] |
 | [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] | Post "Traits and Mixins Are Not OOP" ([[wiki/entities/yegor-bugayenko\|Yegor Bugayenko]], 07/03/2017): [[wiki/concepts/mixin-oop\|mixins]] Ruby com `include` e `super` leem o interior da classe e quebram o encapsulamento; [[wiki/concepts/classe-utilitaria\|classe utilitária]] ao menos diz de onde vem o método; decoradores componíveis como alternativa. Exemplo com `extend` não roda (verificado). Raw reescrito por licença |
 | [[wiki/sources/the-clean-architecture-uncle-bob]] | Post original "The Clean Architecture" ([[wiki/entities/uncle-bob\|Uncle Bob]], 13/08/2012, fonte primária): diagrama de círculos que integra cinco arquiteturas (Hexagonal, [[wiki/concepts/onion-architecture\|Onion]], [[wiki/concepts/screaming-architecture\|Screaming]], DCI, BCE); [[wiki/concepts/dependency-rule\|Dependency Rule]] para nomes e formatos de dados; Entities, Use Cases, Interface Adapters, Frameworks & Drivers; quatro círculos só como esquema; Use Case Output Port via DIP; só estruturas simples nas fronteiras. Contradiz a lista de três precursoras |
 | [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] | Post da [[wiki/entities/uber]] ([[wiki/entities/adam-gluck\|Adam Gluck]], 2020): de dois monolitos a ~2.200 microsserviços; em escala, debug por 50 serviços de 12 times e [[wiki/concepts/distributed-monolith\|monolitos em rede]]; resposta é a [[wiki/concepts/doma-domain-oriented-microservice-architecture\|DOMA]] (domínios, cinco camadas por [[wiki/concepts/blast-radius]], gateway por domínio, extensões de lógica e de dados via Protobuf `Any`); meia-vida de microsserviço de 1,5 ano; startups podem adiar microsserviços. Corrige a nota da Kiper Academy |
@@ -1357,6 +1358,14 @@ date_updated: 2026-12-09
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### O Programador Pragmático: prefácio da primeira edição (2026-12-10)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/programador-pragmatico]] | Cinco traços (early adopter, curioso, pensador crítico, realista, "pau pra toda obra") e as Dicas 1 e 2 do prefácio |
+| [[wiki/concepts/kaizen]] | Pequenas melhorias contínuas; do Modelo Toyota ao hábito diário do programador (stub) |
+| [[wiki/concepts/software-craftsmanship]] | Programar como ofício; catedrais medievais: engenharia e trabalho artesanal convivem (stub) |
 
 ### Traits and Mixins Are Not OOP: Yegor Bugayenko (2026-12-10)
 
@@ -5104,6 +5113,13 @@ date_updated: 2026-12-09
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### O Programador Pragmático: prefácio da primeira edição (2026-12-10)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/the-pragmatic-programmer]] | Livro de Hunt e Thomas (1999; 2ª ed. 2019); hub das três fontes que o citam (stub) |
+| [[wiki/entities/andy-hunt]] | Coautor de The Pragmatic Programmer com Dave Thomas (stub) |
 
 ### Traits and Mixins Are Not OOP: Yegor Bugayenko (2026-12-10)
 

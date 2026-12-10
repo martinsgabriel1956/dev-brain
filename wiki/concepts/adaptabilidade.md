@@ -3,8 +3,8 @@ type: concept
 title: "Adaptabilidade"
 aliases: ["adaptability", "flexibilidade profissional", "resiliência a mudança"]
 date_created: 2026-05-19
-date_updated: 2026-08-13
-source_count: 4
+date_updated: 2026-12-10
+source_count: 5
 tags: [soft-skills, adaptabilidade, carreira, resiliência, profissional-do-futuro]
 skill: tech-mentor-leadership
 status: stable
@@ -59,8 +59,13 @@ Na era da IA, a velocidade de mudança eliminou a possibilidade de roadmaps de 3
 
 [[crenca-de-alta-eficacia]] é o preditor psicológico da adaptabilidade: quem acredita na própria capacidade de mudar, muda.
 
+## Ajustar a abordagem às circunstâncias (Pragmatic Programmer)
+
+No prefácio de [[wiki/entities/the-pragmatic-programmer]] ([[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]]), o programador pragmático ajusta a abordagem às circunstâncias e ao ambiente atuais, pesa os fatores do projeto e refaz isso continuamente enquanto o trabalho avança. O traço **early adopter / adaptador rápido** é a versão individual: entender rápido o novo e integrá-lo ao que já sabe. Ver [[wiki/concepts/programador-pragmatico]].
+
 ## Key Sources
 
+- [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] — ajustar a abordagem continuamente; early adopter / adaptador rápido
 - [[wiki/sources/soft-skills-carreira-tecnologia-eduarda]]
 - [[wiki/sources/profissional-do-futuro-ia-identidade-aprendizado]]
 - [[wiki/sources/papinho-tech-solo-adaptabilidade]] — vestimenta/comunicação como adaptação estratégica sem perda de essência; comunicação por nível hierárquico

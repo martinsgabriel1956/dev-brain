@@ -3,8 +3,8 @@ type: concept
 title: "Livros Recomendados Para Programador"
 aliases: ["livros de programação", "biblioteca do dev", "clean code vs refactoring"]
 date_created: 2026-07-10
-date_updated: 2026-12-04
-source_count: 9
+date_updated: 2026-12-10
+source_count: 10
 tags: [carreira, aprendizado, recursos, livros]
 skill: tech-mentor-leadership
 status: stub
@@ -54,8 +54,13 @@ Em [[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]], [[wiki/ent
 
 Em [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]], [[wiki/entities/fernando-daciuk|Fernando Daciuk]] encerra o curso com quatro livros: *Clean Code* ([[wiki/entities/uncle-bob]]), "todo programador deveria ler", sem a ressalva que a seleção acima faz; *JavaScript: O Guia Definitivo* (citado na 6ª edição; a atual é a 7ª, de 2020); *JavaScript de Alto Desempenho* (Nicholas Zakas, 2010, técnicas em parte superadas pelos motores atuais) e *Segredos do Ninja JavaScript* ([[wiki/entities/john-resig]], 2ª edição em 2016) `[external]`. A recomendação sem reservas de *Clean Code* contrasta com a opinião registrada acima ("metade bom, metade duvidoso").
 
+## The Pragmatic Programmer em primeira mão
+
+O prefácio de *The Pragmatic Programmer* entrou na wiki na tradução do usuário ([[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]]); o livro tem agora página própria, [[wiki/entities/the-pragmatic-programmer]]. O prefácio confirma o rótulo de "filosofia de software": promete ser prático, não teórico, e trata de atitude (cuidar do ofício, pensar sobre o trabalho, melhorar todo dia) mais do que de tecnologia.
+
 ## Key sources
 
+- [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] — prefácio de The Pragmatic Programmer, primeira mão
 - [[wiki/sources/o-que-estudar-vale-a-pena-aprender-programar-com-ia]] — segunda fonte independente endossando *Designing Data-Intensive Applications*; recomenda também o blog de Martin Fowler e o Serverless Land (AWS) como hábito contínuo de estudo
 - [[wiki/sources/ai-engineer-forward-deployed-engineer-mercado-vagas-2026]] — *AI Engineering* como guia de entrevista para AI/Forward Deployed Engineer, com ressalva de desatualização
 - [[wiki/sources/formar-para-pleno-nao-junior-mercado-fundamentos-livros-algoritmos]] — contraste Entendendo Algoritmos (intuição, ponto de partida) vs. CLRS/Cormen (denso, exige matemática); recomendação de segunda mão, não testada pelo próprio autor

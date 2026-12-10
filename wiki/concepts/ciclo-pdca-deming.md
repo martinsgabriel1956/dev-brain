@@ -3,8 +3,8 @@ type: concept
 title: "Ciclo PDCA (Deming)"
 aliases: ["PDCA", "plan do check act", "planejar fazer checar agir", "14 pontos de deming"]
 date_created: 2026-09-18
-date_updated: 2026-09-18
-source_count: 1
+date_updated: 2026-12-10
+source_count: 2
 tags: [pdca, deming, melhoria-continua, kaizen, qualidade, engineering-management]
 skill: tech-mentor-leadership
 status: stub
@@ -36,6 +36,11 @@ Citados na fonte sem lista completa, apenas como referência — dois exemplos m
 - [[wiki/concepts/six-sigma-dmaic]] — variante posterior, mais rígida estatisticamente, do mesmo ciclo
 - [[wiki/concepts/scrum-master]] — Sprint/review/retrospectiva do Scrum como instância moderna do mesmo ciclo
 
+## Kaizen individual
+
+O kaizen ganhou página própria, [[wiki/concepts/kaizen]]. O prefácio de *The Pragmatic Programmer* ([[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]]) o aplica ao indivíduo, como pequenas melhorias diárias de habilidade, enquanto esta página o trata como ciclo de melhoria de processo.
+
 ## Key Sources
 
+- [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] — kaizen aplicado ao indivíduo
 - [[wiki/sources/aprendizado-gestao-e-beira-do-caos-fabio-akita]] — fonte primária e única desta ingestão; os 14 pontos de Deming não foram detalhados na fonte, apenas citados como referência
