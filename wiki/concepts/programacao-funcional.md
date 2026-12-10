@@ -3,8 +3,8 @@ type: concept
 title: "Programação Funcional"
 aliases: ["functional programming", "FP", "paradigma funcional"]
 date_created: 2026-05-31
-date_updated: 2026-12-04
-source_count: 16
+date_updated: 2026-12-10
+source_count: 17
 tags: [programacao-funcional, imutabilidade, efeitos-colaterais, clojure, scala, paradigma]
 skill: tech-mentor-backend
 status: stable
@@ -122,6 +122,10 @@ Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]], `reduce` fecha
 
 Para [[wiki/entities/uncle-bob]], a funcional é o paradigma que tira a atribuição: o valor de um símbolo não muda ([[wiki/concepts/imutabilidade]]). Na arquitetura, ela disciplina onde ficam os dados e como são acessados ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]; [[wiki/concepts/paradigmas-de-programacao]]).
 
+## Os quadrados em Java e em Clojure (aula 10 de Otávio Lemos)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-10-programacao-funcional]], o exemplo do cap. 6 de Martin: em Java, um laço muda a variável `i`; em [[wiki/entities/clojure]], `println`, `take`, `map` e `range` aplicados à lista infinita de inteiros, lidos de trás para frente, sem variável que mude. O argumento arquitetural é a [[wiki/concepts/concorrencia]]: sem variável mutável não há [[wiki/concepts/race-condition]] nem [[wiki/concepts/deadlock]]. Daí a [[wiki/concepts/segregacao-de-mutabilidade]].
+
 ## No JavaScript Ninja, aula bônus (Fernando Daciuk)
 
 Em [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]], programação funcional como próximo passo depois do curso: "uma forma de você pensar", que o JavaScript permite por ter [[wiki/concepts/funcoes-de-primeira-classe|funções de primeira classe]], [[wiki/concepts/funcao-de-ordem-superior|alta ordem]] e composição, numa linguagem multiparadigma.
@@ -143,3 +147,4 @@ Em [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]], 
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-5-breve-historia-da-computacao]]: cálculo lambda (1936) e Lisp (1958): o primeiro paradigma a nascer, o último a ser adotado
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]: disciplina sobre a atribuição; gerencia onde ficam e como se acessam os dados
 - [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]]: JavaScript Ninja, aula bônus, vídeo 06: programação funcional como próximo passo
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-10-programacao-funcional]]: aula 10: quadrados em Java e Clojure; imutabilidade contra problemas de concorrência

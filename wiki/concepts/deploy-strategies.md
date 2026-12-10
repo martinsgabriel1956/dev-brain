@@ -3,8 +3,8 @@ type: concept
 title: "Deploy Strategies"
 aliases: ["estratégias de deploy", "deployment strategies"]
 date_created: 2026-04-22
-date_updated: 2026-11-16
-source_count: 5
+date_updated: 2026-12-10
+source_count: 6
 tags: [devops, deploy, cicd, infra, system-design]
 skill: tech-mentor-infra
 status: stable
@@ -56,6 +56,10 @@ Termo usado em SRE para nomear a disciplina de entrega de novas versões como um
 
 Em [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-ecoleta]], o mapa de onde hospedar por fase: Heroku (teste) → DigitalOcean (pequeno) → AWS/GCP/Azure com SRE; Netlify/Vercel → S3/GCS para o front.
 
+## Redeploy forçado por dependência inchada (aula 15 de Otávio Lemos)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-principle]]: numa linguagem compilada, mudar uma operação de uma classe obriga a recompilar e reimplantar todo cliente dela, mesmo quem não usa a operação. Segregar interfaces ([[wiki/concepts/interface-segregation-principle|ISP]]) reduz o raio de redeploy.
+
 ## Key Sources
 
 - [[wiki/sources/blue-green-canary-rolling]]
@@ -63,3 +67,4 @@ Em [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-eco
 - [[wiki/sources/deploy-blue-green-na-pratica-vps-nginx]] — implementação prática de [[wiki/concepts/blue-green-deploy]] num host único, via [[wiki/concepts/reverse-proxy]] e scripts manuais
 - [[wiki/sources/sre-capacidade-observabilidade-confiabilidade-custo]] — nomeia e define Release Engineering como a disciplina que escolhe entre essas estratégias para minimizar impacto
 - [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-ecoleta]]: onde hospedar por fase do produto
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-principle]]: aula 15: redeploys desnecessários por violação do ISP

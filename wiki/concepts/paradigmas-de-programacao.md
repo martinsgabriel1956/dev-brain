@@ -3,8 +3,8 @@ type: concept
 title: "Paradigmas de Programação (como restrições)"
 aliases: ["paradigmas de programação", "paradigma de programação", "programming paradigms", "paradigm overview", "três paradigmas"]
 date_created: 2026-12-02
-date_updated: 2026-12-02
-source_count: 2
+date_updated: 2026-12-10
+source_count: 4
 tags: [paradigma, programacao-estruturada, programacao-orientada-a-objetos, programacao-funcional, clean-architecture, uncle-bob]
 skill: tech-mentor-backend
 status: draft
@@ -32,7 +32,17 @@ Os três apareceram num intervalo de uns 15 anos e nenhum paradigma formal novo 
 
 As páginas de cada paradigma os descrevem pelo que oferecem (funções puras, objetos com dados e comportamento). A leitura de Martin é pelo que proíbem, e é a que serve à arquitetura. [[wiki/concepts/programacao-procedural]] junta procedural e estruturada; Martin conta só a estruturada.
 
+## O fecho: nada mais, nada menos
+
+A aula 10 resume os três paradigmas pela tabela acima e fecha com a Parte II do livro: desde [[wiki/entities/alan-turing]], os programas continuam feitos de sequência, seleção, iteração e indireção ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-10-programacao-funcional]]). Na funcional, o interesse de arquitetura que a aula destaca é a concorrência, e a saída é a [[wiki/concepts/segregacao-de-mutabilidade]].
+
+## Depois dos tijolos
+
+Na metáfora de Martin, os paradigmas são os tijolos; dá para fazer bagunça mesmo com tijolos bem feitos, e o [[wiki/concepts/solid]] é o passo seguinte ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-11-solid]]).
+
 ## Key Sources
 
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-5-breve-historia-da-computacao]]: a ordem de descoberta, de Hilbert ao Smalltalk
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]: paradigmas como restrições e o mapeamento para a arquitetura
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-10-programacao-funcional]]: aula 10: o resumo dos três paradigmas e o fecho da Parte II
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-11-solid]]: aula 11: os paradigmas como tijolos, o SOLID como passo seguinte

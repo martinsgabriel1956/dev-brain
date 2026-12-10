@@ -3,8 +3,8 @@ type: concept
 title: "Imutabilidade"
 aliases: ["immutability", "dados imutáveis", "readonly"]
 date_created: 2026-04-25
-date_updated: 2026-12-04
-source_count: 27
+date_updated: 2026-12-10
+source_count: 28
 tags: [imutabilidade, software-design, estado, clean-code, programacao-funcional, datomic, event-sourcing, strings, encoding]
 skill: tech-mentor-backend
 status: stable
@@ -169,6 +169,10 @@ Em [[wiki/sources/javascript-ninja-arrays-reduce-e-reduceright]]: "ele também n
 - [[wiki/sources/javascript-ninja-objeto-string-parte-2]]: JavaScript Ninja, semana 16, vídeo 05: atribuir de volta o resultado de métodos de string
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]: imutabilidade como a restrição que define a programação funcional (disciplina sobre atribuição)
 
+## Imutabilidade e concorrência na arquitetura (aula 10 de Otávio Lemos)
+
+"As variáveis não variam": para Martin, race conditions, deadlocks e atualizações concorrentes só existem porque há variáveis mutáveis. A recomendação é deixar a arquitetura "o máximo imutável possível" e isolar o que precisa mudar ([[wiki/concepts/segregacao-de-mutabilidade]]). Em linguagem não funcional, a imutabilidade não será perfeita, mas a maior parte do sistema pode ser ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-10-programacao-funcional]]).
+
 ## No React: The Complete Guide, módulo 02 (Maximilian Schwarzmüller)
 
 Em [[wiki/sources/react-the-complete-guide-modulo-02-09-tipos-primitivos-e-de-referencia]], copiar "de forma imutável" é criar um objeto novo com spread em vez de reatribuir a referência; na aula 07 ([[wiki/sources/react-the-complete-guide-modulo-02-07-operadores-spread-e-rest]]), spread para "copiar com segurança". As duas omitem que a cópia é rasa, ressalva que só o PDF faz ([[wiki/concepts/spread-e-rest-javascript]]).
@@ -189,3 +193,4 @@ Em [[wiki/sources/react-the-complete-guide-modulo-02-09-tipos-primitivos-e-de-re
 ## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
 
 `const style` e `style.backgroundColor = 'red'`: "não atribuímos um novo valor, então ele ainda é uma constante". `const` não congela o objeto ([[wiki/sources/react-the-complete-guide-modulo-05-03-definindo-estilos-dinamicamente]]).
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-10-programacao-funcional]]: aula 10: imutabilidade como resposta de arquitetura à concorrência

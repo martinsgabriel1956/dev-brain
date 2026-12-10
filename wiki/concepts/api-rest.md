@@ -3,8 +3,8 @@ type: concept
 title: "API REST (RESTful)"
 aliases: ["REST", "RESTful", "API RESTful", "REST API"]
 date_created: 2026-11-16
-date_updated: 2026-12-03
-source_count: 13
+date_updated: 2026-12-10
+source_count: 14
 tags: [api, rest, http, json, backend, arquitetura]
 skill: lang-dynamic
 status: stub
@@ -52,6 +52,10 @@ Em [[wiki/sources/frontpush-api-e-protocolo-http-metodos-get-post-put-delete]], 
 
 Em [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]], a API REST "responde através de URLs e através de verbos HTTP": a mesma URL com GET e com POST pode responder diferente; o exemplo é o CEP que devolve o endereço. Em [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]], `/user/:username` devolve o usuário em JSON, e 404 quando não existe. Em [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]], "uma das premissas [...] do REST [...] ele sempre vai retornar um JSON", o que é convenção, não regra do estilo. Em [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]], a vantagem: se o back-end mantiver rotas e JSON, trocar PHP por Python não muda o front ([[wiki/concepts/contrato-de-api]]).
 
+## A interface REST como contrato do LSP (Martin, cap. 9)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-principle]], um agregador de táxis despacha por PUT para `purplecab.com/driver/Bob/pickupAddress/.../pickupTime/.../destination/...`. A forma da URI é uma interface que todas as empresas devem cumprir; a Acme abrevia `destination` para `dest`, e o agregador precisa de código especial. É o [[wiki/concepts/liskov-substitution-principle|LSP]] aplicado a serviços.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-diego-fernandes-dia-1-ecoleta-api-rest-typescript-react-native]]: MVC com template engine x API REST com JSON; um back-end para web e mobile
@@ -67,3 +71,4 @@ Em [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]], a API
 - [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]]: JavaScript Ninja, semana 32, vídeo 05: app.post, body-parser e some/filter
 - [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]]: JavaScript Ninja, semana 32, vídeo 06: users.push em memória, cadastro duplicado e desafio 32
 - [[wiki/sources/javascript-ninja-testes-introducao-ao-tdd]]: JavaScript Ninja, semana 33, vídeo 01: fecho da semana 32 (PUT e DELETE como próximos passos)
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-principle]]: aula 14: forma da URI REST como interface substituível

@@ -3,8 +3,8 @@ type: concept
 title: "Dependency Inversion Principle (DIP)"
 aliases: ["DIP", "dependency inversion", "inversão de dependência"]
 date_created: 2026-08-06
-date_updated: 2026-12-03
-source_count: 6
+date_updated: 2026-12-10
+source_count: 10
 tags: [solid, oop, architecture, dependency-injection, expression-problem, recompilacao]
 skill: tech-mentor-backend
 status: stub
@@ -58,6 +58,18 @@ Sem polimorfismo, a dependência de código-fonte segue o fluxo de controle: `ma
 
 A 18.2 de [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] pede alinhar declaração e alocação: `private List<Message> x = new ArrayList<Message>()` engana quem vê só a declaração, porque `ArrayList` tem desempenho e segurança de threads próprios. Vai contra o hábito de declarar pela abstração que esta página e `[external]` *Effective Java* (Item 64) recomendam. Conciliação da wiki: o exemplo é um campo privado, onde ninguém de fora troca a implementação; nas fronteiras (parâmetros, retornos, interfaces públicas), a abstração continua valendo ([[wiki/concepts/codigo-obvio]]).
 
+## No panorama do SOLID (aula 11 de Otávio Lemos)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-11-solid]]: o módulo de política de alto nível não pode depender do módulo de detalhe; detalhes dependem de política, ou seja, de regras de negócio. É o mecanismo que a aula 9 mostrou como o poder da OO.
+
+## Interfaces que viram as setas (aula 13 de Otávio Lemos)
+
+No exemplo do relatório financeiro ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]]), `FinancialDataGateway` fica no Interactor e é implementada pelo `FinancialDataMapper`, então a regra de negócio não depende do banco; `FinancialReportPresenter` faz o mesmo entre Controller e apresentação. O DIP é o meio, e o OCP no nível de arquitetura é o resultado ([[wiki/concepts/hierarquia-de-protecao]]).
+
+## Estável vs. volátil e o módulo main (aula 16 de Otávio Lemos)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]: levar o DIP ao pé da letra é impossível (`String` no Java, `Either` no TypeScript são concretos). O que se evita é o concreto **volátil**, como o banco de dados. No exemplo, o caso de uso `CreateNote` depende das interfaces `NoteRepository` e `UserRepository`, e os adapters MongoDB ficam na camada `external`; o mesmo para criptografia. As peças se juntam no módulo main, "um módulo sujo, que conhece tudo", que injeta as implementações na criação do caso de uso ([[wiki/concepts/composition-root]]).
+
 ## Key Sources
 
 - [[wiki/sources/principios-solid-ilustrados]]
@@ -66,3 +78,7 @@ A 18.2 de [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-
 - [[wiki/sources/clean-architecture-frontend-vue-diagrama-camadas-login]] — interface de fronteira (`Validation`, `HttpPostClient`) criada no lado do consumidor, não da implementação, num exemplo de tela Vue.js
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: polimorfismo inverte a dependência de código-fonte contra o fluxo de controle; UI e banco dependem das regras
 - [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — 18.2: alinhar declaração e alocação em campo privado; tensão com declarar pela interface
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-11-solid]]: aula 11: DIP no panorama do SOLID
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]]: aula 13: DIP como meio do OCP no exemplo do relatório financeiro
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-principle]]: aula 15: ISP como interfaces pequenas do lado do cliente
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]: aula 16: estável vs. volátil, CreateNote, main

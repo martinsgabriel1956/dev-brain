@@ -3,8 +3,8 @@ type: concept
 title: "Design by Contract"
 aliases: ["DbC", "projeto por contrato", "programação por contrato"]
 date_created: 2026-09-23
-date_updated: 2026-09-23
-source_count: 1
+date_updated: 2026-12-10
+source_count: 2
 tags: [design-by-contract, oop, corretude, bertrand-meyer, eiffel, contratos]
 skill: tech-mentor-backend
 status: draft
@@ -33,6 +33,11 @@ Analogia com contrato humano (ex.: contrato de trabalho): direitos e responsabil
 
 [external] Na teoria de Meyer, a substituição de subclasses (ver [[wiki/concepts/liskov-substitution-principle]]) é formulada em termos de contrato: subtipo não pode **fortalecer** pré-condições nem **enfraquecer** pós-condições. A fonte ingerida só menciona que Meyer criou o [[wiki/concepts/open-closed-principle]]; esta conexão com LSP vem de conhecimento geral (Meyer, *Object-Oriented Software Construction*) e não foi verificada em fonte primária nesta ingestão.
 
+## Substituibilidade por contrato (aula 14 de Otávio Lemos)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-principle]], o LSP se aplica a qualquer contrato, inclusive a forma de uma URI REST: todas as empresas de táxi têm de tratar `pickupAddress`, `pickupTime` e `destination` de forma idêntica; quem quebra o contrato (`dest`) deixa de ser substituível.
+
 ## Key Sources
 
 - [[wiki/sources/design-by-contract-video]]
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-principle]]: aula 14: contrato REST e substituibilidade

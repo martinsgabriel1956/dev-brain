@@ -3,8 +3,8 @@ type: concept
 title: "Deadlock"
 aliases: ["deadlock", "impasse", "bloqueio mútuo", "abraço mortal"]
 date_created: 2026-04-22
-date_updated: 2026-07-30
-source_count: 5
+date_updated: 2026-12-10
+source_count: 6
 tags: [sistema-operacional, concorrência, sincronização, cs-fundamentals, mysql, gap-locking]
 skill: cs-fundamentals
 status: stable
@@ -56,6 +56,10 @@ Além de gap locking, existe uma causa mais estrutural de deadlock em sistemas d
 
 Deadlock não é só de threads em memória — bancos relacionais também sofrem. O InnoDB (MySQL) trava, por padrão, não só a linha lida mas também os espaços vazios ("gaps") ao redor dela, para prevenir phantom reads em `REPEATABLE READ`. Isso amplia o escopo de bloqueio muito além do necessário e pode gerar deadlock sob alta concorrência de inserts/deletes na mesma faixa de índice — mesmo quando as transações, à primeira vista, não deveriam competir pelo mesmo recurso. Ver [[wiki/concepts/mysql]] e o caso da [[wiki/entities/shopify]] em [[wiki/sources/shopify-redis-para-mysql-skip-locked-black-friday]], que precisou corrigir gap locking (além de PK mal desenhada e ordem de execução divergente) antes de escalar reserva de estoque via [[wiki/concepts/skip-locked]].
 
+## Imutabilidade como prevenção (Martin)
+
+Para [[wiki/entities/uncle-bob]], deadlocks, semáforos e locks são a teoria que existe para administrar variáveis mutáveis compartilhadas. Componentes imutáveis não precisam de lock, então a [[wiki/concepts/segregacao-de-mutabilidade]] diminui a superfície onde deadlock pode acontecer ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-10-programacao-funcional]]). Não elimina os deadlocks de banco descritos acima.
+
 ## Ver também
 
 - [[wiki/concepts/mutex]] — mecanismo que, se mal usado, causa deadlock
@@ -69,3 +73,4 @@ Deadlock não é só de threads em memória — bancos relacionais também sofre
 - [[wiki/sources/10-conceitos-fundamentais-computacao]]
 - [[wiki/sources/shopify-redis-para-mysql-skip-locked-black-friday]] — gap locking do MySQL como causa de deadlock em reserva de estoque de alta concorrência
 - [[wiki/sources/microsservicos-do-zero-deadlock-2pc-saga-cqrs]] — deadlock por banco de dados compartilhado entre microsserviços, resolvido isolando um banco por serviço
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-10-programacao-funcional]]: aula 10: deadlock e locks como custo da mutabilidade

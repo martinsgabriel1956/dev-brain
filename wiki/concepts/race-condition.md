@@ -3,8 +3,8 @@ type: concept
 title: "Race Condition"
 aliases: ["condição de corrida", "race condition fetch React", "request fora de ordem"]
 date_created: 2026-04-22
-date_updated: 2026-11-16
-source_count: 6
+date_updated: 2026-12-10
+source_count: 7
 tags: [react, bug, fetch, async, useEffect, race-condition]
 skill: tech-mentor-frontend
 status: stable
@@ -91,6 +91,10 @@ A race condition acima é específica de frontend (ordem de respostas de rede so
 
 [[wiki/sources/race-condition-locking-pessimista-otimista-reservations-tier-s]] reforça a variante de backend com dois exemplos didáticos (cadeira de cinema dupla-vendida, estoque de e-commerce sobrescrito) e percorre três estratégias de correção em ordem de sofisticação de UX: [[wiki/concepts/pessimistic-locking]] (`SELECT FOR UPDATE`), [[wiki/concepts/optimistic-concurrency-control]] (coluna `version`) e [[wiki/concepts/reservation-pattern]] (reserva com TTL, separando o momento do conflito do momento do pagamento).
 
+## A causa na leitura de Martin: variáveis mutáveis
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-10-programacao-funcional]], race condition é o caso em que uma parte do sistema altera uma variável que outra está usando. Sem variáveis mutáveis o problema some, daí a [[wiki/concepts/segregacao-de-mutabilidade]]. A aula diz que com imutabilidade dá para ter concorrência "sem problema". Isso vale para o código; os casos de rede e de banco desta página continuam valendo, porque ali o estado compartilhado está fora da linguagem.
+
 ## Ver também
 
 - [[useEffect]] — onde race condition aparece
@@ -113,3 +117,4 @@ Em [[wiki/sources/nlw-1-diego-fernandes-dia-4-mobile-react-native-expo-ecoleta]]
 - [[wiki/sources/estado-global-stateless-side-effects-reprodutibilidade-galego]] — outra origem, no backend: dois requests em paralelo alterando o mesmo [[wiki/concepts/estado-global-em-servidor]] (o artigo acima trata de race no front, com fetch fora de ordem).
 - [[wiki/sources/nlw-1-diego-fernandes-dia-3-front-end-react-typescript-leaflet-ecoleta]]: respostas fora de ordem no useEffect UF→cidades
 - [[wiki/sources/nlw-1-diego-fernandes-dia-4-mobile-react-native-expo-ecoleta]]: buscas de pontos sem cancelamento
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-10-programacao-funcional]]: aula 10: race condition como consequência de variáveis mutáveis

@@ -3,8 +3,8 @@ type: concept
 title: "Ocultamento de Informação (Information Hiding)"
 aliases: ["information hiding", "ocultação de informação", "information leakage", "vazamento de informação", "back-door leakage", "vazamento pela porta dos fundos"]
 date_created: 2026-07-29
-date_updated: 2026-12-03
-source_count: 11
+date_updated: 2026-12-10
+source_count: 12
 tags: [arquitetura, complexidade, design, ousterhout, information-hiding, parnas]
 skill: tech-mentor-backend
 status: stable
@@ -102,6 +102,10 @@ A 21.2 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-imp
 
 [[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] põe o vazamento de informações como o primeiro exemplo de sinal de alerta do livro. A conclusão não cita o ocultamento entre as "ideias gerais"; ele entra implícito em "classes profundas" ([[wiki/concepts/modulo-profundo]]).
 
+## Interface para esconder o caso de uso (Martin, cap. 8)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]], o `FinancialReportRequester` fica entre o Controller e o Interactor por information hiding: sem ele, o Controller dependeria do Interactor e, transitivamente, das entidades. As regras de negócio ficam escondidas dos módulos que as usam.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-livro-completo]] — Cap. 5, exemplos de servidor HTTP (leitura+parsing, parâmetros, defaults em respostas)
@@ -116,3 +120,4 @@ A 21.2 de [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-imp
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.1 e 19.6: vazamento na hierarquia de herança; getters e setters como exposição
 - [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.2 e 21.4: informação oculta não importa fora do módulo; esconder o que importa é erro
 - [[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] — cap. 22: vazamento de informações como primeiro exemplo de sinal de alerta
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]]: aula 13: FinancialReportRequester como information hiding entre controller e caso de uso

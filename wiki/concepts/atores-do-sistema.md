@@ -3,8 +3,8 @@ type: concept
 title: "Atores do sistema"
 aliases: ["ator do sistema", "atores", "actors", "papéis de usuário"]
 date_created: 2026-11-24
-date_updated: 2026-11-24
-source_count: 2
+date_updated: 2026-12-10
+source_count: 3
 tags: [levantamento-de-requisitos, atores, rbac, modelagem, dashboard, casos-de-uso]
 skill: ux-ui-mentor
 status: stub
@@ -29,7 +29,12 @@ Relacionado: [[wiki/concepts/requisitos-funcionais-e-nao-funcionais]], [[wiki/co
 
 Na [[wiki/sources/frontpush-dashboards-levantamento-de-requisitos-dashclass|aula 06 do módulo de dashboards]]: aluno (assiste, interage, dá feedback, compra), funcionário e administrador (acesso "mais administrativo", "restrito a determinadas telas"). Dois fluxos: aluno e administrativo. "Cada ator que tem no sistema aumenta drasticamente a quantidade de telas." O instrutor aparece como atributo de curso, não como ator.
 
+## Ator no SRP (Martin)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]], "ator" é um grupo de usuários ou stakeholders com o mesmo interesse no sistema e a mesma fonte de pedidos de mudança (CFO, COO, CTO). É o critério do [[wiki/concepts/single-responsibility-principle|SRP]]: um módulo responde a um ator só. É o mesmo sentido de ator de casos de uso, aplicado ao desenho de módulos.
+
 ## Key Sources
 
 - [[wiki/sources/frontpush-dashboards-principios-parte-2]]: atores em hierarquia; todos são usuários
 - [[wiki/sources/frontpush-dashboards-levantamento-de-requisitos-dashclass]]: FrontPUSH, dashboards aula 06: aluno, funcionário, administrador
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]]: aula 12: ator como critério do SRP

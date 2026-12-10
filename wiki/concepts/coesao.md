@@ -3,8 +3,8 @@ type: concept
 title: "Coesão"
 aliases: ["cohesion", "alta coesão", "baixa coesão"]
 date_created: 2026-04-25
-date_updated: 2026-12-01
-source_count: 8
+date_updated: 2026-12-10
+source_count: 9
 tags: [coesao, software-design, clean-code, arquitetura]
 skill: tech-mentor-backend
 status: stub
@@ -70,6 +70,10 @@ Em [[wiki/sources/frontpush-modules-js-import-export-default]], `retângulo.js` 
 
 Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]], a coesão define onde a feature mora: num sistema coeso, ela fica em um ou dois módulos e a mudança é local; num sistema pouco coeso, está espalhada e cada alteração toca vários módulos (rigidez). Ver [[wiki/concepts/sintomas-de-design-podre]].
 
+## Coesão por ator (aula 12 de Otávio Lemos)
+
+A aula liga o SRP à coesão, mas o critério do SRP não é "fazer uma coisa": é juntar o que responde ao mesmo ator e separar o que responde a atores diferentes ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]]).
+
 ## Key sources
 
 - [[wiki/sources/acoplamento-abstracao-estado]]
@@ -80,3 +84,4 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sist
 - [[wiki/sources/frontpush-modules-js-import-export-default]]: FrontPUSH, JavaScript aula 17: módulos coesos por assunto
 - [[wiki/sources/filosofia-do-design-de-software-cap-09-melhor-juntos-ou-melhor-separados]] — cap. 9: quatro indícios de que dois trechos pertencem juntos
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-1-os-4-sintomas-de-um-sistema-podre]] — feature concentrada vs. espalhada; coesão contra a rigidez
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]]: aula 12: coesão pelo critério do ator

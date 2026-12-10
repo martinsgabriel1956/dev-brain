@@ -3,8 +3,8 @@ type: concept
 title: "Polimorfismo"
 aliases: ["polymorphism", "polimorfismo dinâmico", "dynamic dispatch"]
 date_created: 2026-08-23
-date_updated: 2026-12-02
-source_count: 5
+date_updated: 2026-12-10
+source_count: 6
 tags: [oop, polimorfismo, dynamic-dispatch, expression-problem]
 skill: tech-mentor-backend
 status: stub
@@ -30,6 +30,10 @@ Mecanismo pelo qual chamar a mesma operação nomeada (ex.: `area()`) sobre obje
 
 Antes da OO, o mesmo efeito vinha de ponteiros para função atribuídos à mão, como a struct `FILE` do UNIX, que todo driver preenche com `open`, `close`, `read`, `write` e `seek`. Funcionava, mas dependia de convenção e gerava bugs difíceis. A OO amarrou a escolha ao nome do método e ao tipo do objeto ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]], [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]). O ganho arquitetural é a [[wiki/concepts/dependency-inversion-principle|inversão de dependência]].
 
+## Billing e License (aula 14 de Otávio Lemos)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-principle]], `Billing` chama `calcFee()` da interface `License` sem saber se é `PersonalLicense` ou `BusinessLicense`. O polimorfismo só é seguro porque os subtipos respeitam o [[wiki/concepts/liskov-substitution-principle|LSP]].
+
 ## Key Sources
 
 - [[wiki/sources/classes-vs-estruturas-de-dados-uncle-bob]] — exemplo Square/Circle/Triangle contrastando polimorfismo dinâmico com switch sobre união discriminada
@@ -37,3 +41,4 @@ Antes da OO, o mesmo efeito vinha de ponteiros para função atribuídos à mão
 - [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]] — polimorfismo como mecanismo de desacoplamento na história da POO
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]: exemplo Veículo.frear (avião, carro, cavalo): quem chama não sabe qual implementação roda
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: polimorfismo como ponteiros para função com disciplina; STDIN->read no UNIX; base da inversão de dependência
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-principle]]: aula 14: Billing/License como polimorfismo que respeita o LSP

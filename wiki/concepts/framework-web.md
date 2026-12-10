@@ -3,8 +3,8 @@ type: concept
 title: "Framework Web"
 aliases: ['web framework', 'framework server-side']
 date_created: 2026-10-14
-date_updated: 2026-11-17
-source_count: 9
+date_updated: 2026-12-10
+source_count: 10
 tags: [framework, backend, rails, historia]
 skill: tech-mentor-frontend
 status: draft
@@ -26,6 +26,10 @@ Em [[wiki/sources/frontpush-modules-js-import-export-default]], `import`/`export
 
 Em [[wiki/sources/frontpush-desestruturacao-objetos-arrays-mousemove]], a desestruturação é ensinada porque é "muitíssimo utilizad[a] quando a gente parte para frameworks como React ou Vue": props, `useState` e imports.
 
+## Framework que arrasta o banco (Martin, cap. 10)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-principle]]: se o sistema S depende do framework F, e F depende do banco D, S depende de D. Features de D que S não usa podem forçar redeploys e causar falhas que sobem até S. É o [[wiki/concepts/interface-segregation-principle|ISP]] na escala da arquitetura.
+
 ## Key sources
 
 - [[wiki/sources/historia-do-front-end-akita-ep4]]
@@ -37,3 +41,4 @@ Em [[wiki/sources/frontpush-desestruturacao-objetos-arrays-mousemove]], a desest
 - [[wiki/sources/frontpush-intro-modulo-reactjs]]: FrontPUSH, React aula 01: "módulo de biblioteca JavaScript"
 - [[wiki/sources/frontpush-o-que-preciso-saber-de-javascript-antes-do-react]]: FrontPUSH, React aula 02: framework "não faz nada além do que aquela linguagem faz"; ver [[wiki/concepts/fundamentos-antes-do-framework]]
 - [[wiki/sources/frontpush-conceitos-gerais-react-interface-dinamica-spa-virtual-dom-jsx]]: FrontPUSH, React aula 03: React.js biblioteca, ecossistema React framework
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-principle]]: aula 15: S → F → D, dependência transitiva de framework

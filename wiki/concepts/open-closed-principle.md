@@ -3,8 +3,8 @@ type: concept
 title: "Open/Closed Principle (OCP)"
 aliases: ["OCP", "open closed principle", "aberto fechado", "open-closed"]
 date_created: 2026-05-01
-date_updated: 2026-09-30
-source_count: 9
+date_updated: 2026-12-10
+source_count: 11
 tags: [solid, oop, architecture, design-patterns]
 skill: tech-mentor-backend
 status: stable
@@ -58,6 +58,14 @@ Via [[wiki/sources/principios-solid-ilustrados]]: um `processarPagamento` que va
 
 Via [[wiki/sources/solid-principles-in-pictures-ugonna-thelma]]: "classes devem estar abertas para extensão, mas fechadas para modificação" — modificar o comportamento de uma classe já existente impacta todo sistema que depende dela; estender com métodos novos evita quebrar quem já a usa.
 
+## Mudança é código novo (aula 11 de Otávio Lemos)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-11-solid]]: projetar os módulos para que toda alteração do sistema seja escrita de código novo, e não mudança de código existente. Atribuído a [[wiki/entities/bertrand-meyer]], anos 80.
+
+## No nível de arquitetura (aula 13 de Otávio Lemos)
+
+Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]], o OCP deixa de ser um padrão de classe e vira propriedade do grafo de componentes. Um relatório financeiro web ganha versão impressa; com o SRP separando cálculo e apresentação e o DIP orientando as setas, o código antigo idealmente não muda. Regra: se A deve ser protegido de mudanças em B, B depende de A. O resultado é a [[wiki/concepts/hierarquia-de-protecao]], com as regras de negócio no topo. Se toda mudança de requisito causa mudança massiva, "a gente tá falhando como arquiteto de software".
+
 ## Key Sources
 
 - [[wiki/sources/design-pattern-proxy]]
@@ -69,3 +77,5 @@ Via [[wiki/sources/solid-principles-in-pictures-ugonna-thelma]]: "classes devem 
 - [[wiki/sources/design-pattern-facade-codigo-fonte-tv]] — exemplo negativo: Facade acoplada a implementações concretas quebra OCP ao adicionar um canal novo (SMS)
 - [[wiki/sources/design-by-contract-video]] — OCP atribuído a [[wiki/entities/bertrand-meyer]], o mesmo autor do [[wiki/concepts/design-by-contract]]
 - [[wiki/sources/o-que-diferencia-pleno-de-junior-decisoes-legibilidade-modelagem]] — `calcularDesconto` com `if (isVip)` vira cascata de `else` com ouro/prata/sazonalidade; ver [[wiki/concepts/antecipar-variacao-de-regra]]
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-11-solid]]: aula 11: OCP como mudança por código novo
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]]: aula 13: OCP como hierarquia de componentes; relatório web e impresso

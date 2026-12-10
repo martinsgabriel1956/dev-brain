@@ -3,8 +3,8 @@ type: concept
 title: "Single Responsibility Principle"
 aliases: ["SRP", "princípio da responsabilidade única", "single responsibility"]
 date_created: 2026-04-25
-date_updated: 2026-08-06
-source_count: 4
+date_updated: 2026-12-10
+source_count: 6
 tags: [single-responsibility, solid, software-design, clean-code]
 skill: tech-mentor-backend
 status: stub
@@ -45,9 +45,19 @@ Uma função pode orquestrar múltiplas operações e ainda ter responsabilidade
 
 [[wiki/sources/uncle-bob-direito-de-nao-ler-codigo-agentes-ia]] aplica o mesmo critério ("uma razão para mudar") um nível acima da função — ao arquivo inteiro — sob a ótica de quem lê por tool call em vez de sequencialmente: um arquivo de 1000 linhas com um assunto só é uma leitura completa e aproveitável; o mesmo assunto picado em vários arquivos multiplica saltos (cada um uma chance de o agente perder o fio); e um arquivo de 1000 linhas com múltiplos assuntos desperdiça a maior parte da leitura em conteúdo irrelevante à tarefa. Ver [[wiki/concepts/codebase-legibilidade-ia]] para o teto prático de linhas por arquivo ligado ao limite de leitura por tool call.
 
+## Na aula 11 de Otávio Lemos
+
+O panorama do [[wiki/concepts/solid]] em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-11-solid]] junta as duas leituras: abre com "uma única responsabilidade" e fecha com "responda a apenas uma das equipes", pela [[wiki/concepts/lei-de-conway]]. Esta página e [[wiki/concepts/single-responsibility-principle]] cobrem o mesmo princípio e são candidatas a fusão.
+
+## A forma final: um ator (aula 12 de Otávio Lemos)
+
+[[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]] confirma a seção "SRP não é fazer apenas uma coisa": "fazer uma coisa" é regra de função, e o SRP é "responsável por um, e somente um, ator". O exemplo é `Employee` com CFO, COO e CTO; ver [[wiki/concepts/single-responsibility-principle]] e [[wiki/concepts/duplicacao-acidental]].
+
 ## Key sources
 
 - [[wiki/sources/acoplamento-abstracao-estado]]
 - [[wiki/sources/design-pattern-adapter]] — classe que gera PDF via `new DomPdf()` direto tem duas razões para mudar (regra de negócio e API da lib externa); resolvido extraindo o [[wiki/concepts/adapter-pattern|Adapter]]
 - [[wiki/sources/uncle-bob-direito-de-nao-ler-codigo-agentes-ia]] — SRP aplicado a nível de arquivo, sob a ótica de leitura por tool call em vez de leitura sequencial humana
 - [[wiki/sources/principios-solid-ilustrados]] — analogia da máquina de lavar e dica de nomear a função com tudo que ela faz para achar o limite da responsabilidade
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-11-solid]]: aula 11: SRP no panorama do SOLID; duplicidade com single-responsibility-principle
+- [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]]: aula 12: SRP como um ator; confirma a distinção com 'fazer uma coisa'
