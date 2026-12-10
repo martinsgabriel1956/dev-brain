@@ -4,7 +4,7 @@ title: "Polimorfismo"
 aliases: ["polymorphism", "polimorfismo dinâmico", "dynamic dispatch"]
 date_created: 2026-08-23
 date_updated: 2026-12-10
-source_count: 6
+source_count: 7
 tags: [oop, polimorfismo, dynamic-dispatch, expression-problem]
 skill: tech-mentor-backend
 status: stub
@@ -34,6 +34,10 @@ Antes da OO, o mesmo efeito vinha de ponteiros para função atribuídos à mão
 
 Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-principle]], `Billing` chama `calcFee()` da interface `License` sem saber se é `PersonalLicense` ou `BusinessLicense`. O polimorfismo só é seguro porque os subtipos respeitam o [[wiki/concepts/liskov-substitution-principle|LSP]].
 
+## Polimorfismo dinâmico nas fronteiras da Clean Architecture
+
+Martin usa polimorfismo dinâmico para criar dependências de código opostas ao fluxo de controle, obedecendo à [[wiki/concepts/dependency-rule]] em qualquer direção de chamada ([[wiki/sources/the-clean-architecture-uncle-bob]]).
+
 ## Key Sources
 
 - [[wiki/sources/classes-vs-estruturas-de-dados-uncle-bob]] — exemplo Square/Circle/Triangle contrastando polimorfismo dinâmico com switch sobre união discriminada
@@ -42,3 +46,4 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-pri
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-6-overview-dos-paradigmas-de-programacao]]: exemplo Veículo.frear (avião, carro, cavalo): quem chama não sabe qual implementação roda
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: polimorfismo como ponteiros para função com disciplina; STDIN->read no UNIX; base da inversão de dependência
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-principle]]: aula 14: Billing/License como polimorfismo que respeita o LSP
+- [[wiki/sources/the-clean-architecture-uncle-bob]] — polimorfismo dinâmico como meio de cruzar fronteiras

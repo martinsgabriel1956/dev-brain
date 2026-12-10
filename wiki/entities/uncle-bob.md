@@ -4,7 +4,7 @@ title: "Uncle Bob (Robert C. Martin)"
 aliases: ["uncle bob", "robert c. martin", "robert cecil martin"]
 date_created: 2026-07-03
 date_updated: 2026-12-10
-source_count: 37
+source_count: 38
 tags: [clean-code, clean-architecture, solid, autor, quality-gate]
 skill: tech-mentor-backend
 status: stub
@@ -128,6 +128,10 @@ O cap. 10 no curso: depender de uma classe com operações que não se usa forç
 
 O cap. 11 no curso: dependências de código-fonte devem apontar para abstrações, mas a regra só vale para o concreto volátil; `String` é concreto e estável, e tolerado. O main, "sujo", é onde as implementações concretas são injetadas ([[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]).
 
+## Post original "The Clean Architecture" (2012)
+
+Post de 13/08/2012 no blog Clean Coder que apresenta o diagrama de círculos concêntricos e a [[wiki/concepts/dependency-rule]], integrando cinco arquiteturas anteriores, entre elas o próprio post dele de 2011 sobre [[wiki/concepts/screaming-architecture]] ([[wiki/sources/the-clean-architecture-uncle-bob]]).
+
 ## Key Sources
 
 
@@ -168,3 +172,4 @@ O cap. 11 no curso: dependências de código-fonte devem apontar para abstraçõ
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-principle]]: aula 14: cap. 9, LSP em herança e em interfaces REST
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-principle]]: aula 15: cap. 10, ISP em classes e na arquitetura
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]: aula 16: cap. 11, DIP
+- [[wiki/sources/the-clean-architecture-uncle-bob]] — post original de 2012 que apresenta a Clean Architecture

@@ -4,7 +4,7 @@ title: "Alto Nível vs. Baixo Nível"
 aliases: ["high level vs low level", "C é alto nível?", "nível de abstração"]
 date_created: 2026-10-14
 date_updated: 2026-12-10
-source_count: 4
+source_count: 5
 tags: [lang-systems, baixo-nivel, alto-nivel, abstracao, hardware]
 skill: lang-systems
 status: draft
@@ -36,9 +36,14 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]]
 
 Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]: o caso de uso é "alto nível" por ser regra de negócio, e não pode depender de detalhe de baixo nível como o banco; "coisas de política não dependam de coisas de detalhes". Mesmo sentido de nível da aula 13.
 
+## Mecanismos fora, políticas dentro
+
+No diagrama da Clean Architecture, quanto mais para dentro, mais alto nível: os círculos externos são mecanismos, os internos são políticas; o mais externo é detalhe concreto de baixo nível e o mais interno é o mais geral ([[wiki/sources/the-clean-architecture-uncle-bob]]).
+
 ## Key sources
 
 - [[wiki/sources/por-que-c-e-alto-nivel-abstracao-portabilidade-hardware]]
 - [[wiki/sources/axlepush-por-que-usar-o-spline-webgl-threejs]]: AxlePUSH: Spline → Three.js → WebGL → GPU como pilha de abstrações
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]]: aula 13: nível como distância da política, não do hardware
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]: aula 16: política vs. detalhe no DIP
+- [[wiki/sources/the-clean-architecture-uncle-bob]] — círculos externos como mecanismo, internos como política

@@ -4,7 +4,7 @@ title: "Ports Adapters"
 aliases: []
 date_created: 2026-09-22
 date_updated: 2026-12-10
-source_count: 6
+source_count: 7
 tags: [ports-adapters]
 skill: tech-mentor-backend
 status: stub
@@ -27,6 +27,10 @@ Página não nasceu de um ingest próprio; TL;DR acima é reconstruído apenas a
 
 Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]], a interface `UserRepository` fica no diretório `Ports` de `UseCases`, e `MongoDB UserRepository` e `MongoDB NoteRepository` são adapters na camada `external` que a implementam.
 
+## Use Case Output Port (Martin, 2012)
+
+O post original da Clean Architecture usa o termo *Use Case Output Port* para a interface que o use case chama e o presenter implementa ([[wiki/sources/the-clean-architecture-uncle-bob]]).
+
 ## Key sources
 
 - [[wiki/sources/clean-architecture]]
@@ -41,3 +45,4 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-pr
 - [[wiki/sources/introducao-arquitetura-de-software-conceitos-decisoes-kiper-academy]] — interface de pagamento implementada por adapters (PicPay/Itaú) para a cobrança não depender do provedor.
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: UI e banco como plugins das regras de negócio, pela inversão de dependência
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]: aula 16: ports e adapters no projeto DeWisePad
+- [[wiki/sources/the-clean-architecture-uncle-bob]] — Use Case Output Port no post original

@@ -4,7 +4,7 @@ title: "Arquitetura de plugins"
 aliases: ["plugin architecture", "arquitetura de plug-ins", "plugar e desplugar", "detalhes como plugins"]
 date_created: 2026-12-02
 date_updated: 2026-12-10
-source_count: 3
+source_count: 4
 tags: [arquitetura-de-software, clean-architecture, polimorfismo, dependency-inversion, acoplamento, uncle-bob]
 skill: tech-mentor-backend
 status: stub
@@ -26,8 +26,13 @@ A [[wiki/concepts/doma-domain-oriented-microservice-architecture|DOMA]] usa uma 
 
 No relatório financeiro de [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]], Database, Presenters e Views dependem do Interactor por meio de interfaces (`FinancialDataGateway`, `FinancialReportPresenter`); trocar ou acrescentar uma saída (impressa) não muda o caso de uso ([[wiki/concepts/hierarquia-de-protecao]]).
 
+## Detalhes trocáveis no círculo externo
+
+O post original promete trocar UI web por console, ou Oracle por Mongo, sem mudar regra de negócio; quando banco ou framework ficam obsoletos, a troca sai "com um mínimo de complicação" ([[wiki/sources/the-clean-architecture-uncle-bob]]).
+
 ## Key Sources
 
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-9-programacao-orientada-a-objetos]]: `copy`, STDIN/STDOUT e a inversão que torna UI e banco plugins
 - [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — extensões de lógica (provider/plugin) entre domínios de microsserviços
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]]: aula 13: Database, Presenters e Views como plugins do Interactor
+- [[wiki/sources/the-clean-architecture-uncle-bob]] — UI, banco e framework como peças trocáveis

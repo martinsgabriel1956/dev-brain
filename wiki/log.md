@@ -19044,3 +19044,15 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 **Ambíguos (literais no raw):** "lá no Java você não tem a classe String" (o sentido pede "você tem a classe String", que é concreta); "DeWisePad" (nome do projeto do professor como a legenda grafou, não confirmado); "O que a gente tem que evitar, o dependency inversion principle," (provável "segundo o"); "Postgre" mantido.
 
 **Notas:** 1. **Fecha o bloco SOLID** do curso (aulas 11 a 16). 2. **Ligação nova:** estável vs. volátil conecta o DIP às métricas de Martin em metricas-de-acoplamento. 3. **Tensão:** a interface de criptografar/descriptografar senha contraria a prática de hash; registrado na fonte como `[external]`. 4. **Pasta de transcrições** vai agora até a aula 16.
+
+## [2026-12-10] ingest | The Clean Architecture (Uncle Bob, post original de 2012)
+
+**Fonte:** [[wiki/sources/the-clean-architecture-uncle-bob]] — post em inglês buscado via `curl` (HTML bruto de `blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html`) e traduzido na íntegra para pt-BR em `raw/the-clean-architecture-uncle-bob.md`, com o diagrama em `raw/attachments/the-clean-architecture-uncle-bob-diagrama.jpg`. Erros de digitação do original ("in the an inner circle", "are generate by") corrigidos na tradução.
+
+**Skill:** tech-mentor-backend (`references/architecture-foundations.md`, seções Clean Architecture e Hexagonal). `[external]` só na tese da Screaming Architecture, não verificada contra o post de 2011.
+
+**Criados:** [[wiki/sources/the-clean-architecture-uncle-bob]]; concepts [[wiki/concepts/dependency-rule]] (draft), [[wiki/concepts/onion-architecture]] (stub), [[wiki/concepts/screaming-architecture]] (stub).
+
+**Tocadas:** **Entities:** uncle-bob. **Concepts:** clean-architecture, hexagonal-architecture, dci-e-bce, dependency-inversion-principle, polimorfismo, separation-of-concerns, alto-nivel-vs-baixo-nivel, objeto-vs-estrutura-de-dados, framework-web, arquitetura-de-plugins, ports-adapters. **Também:** index.md e log.md.
+
+**Notas:** 1. **Contradição:** a wiki (via *Arquitetura Limpa na Prática*) fala em três precursoras (Hexagonal, DCI, BCE); o post original lista cinco, com Onion e Screaming. Registrado em clean-architecture e dci-e-bce. 2. **Vocabulário:** o post usa *Use Case Output Port*; a wiki, pelo livro, usa *Output Boundary*. 3. **Quatro círculos** são esquema no original, o que tensiona o "4 camadas" de [[wiki/sources/clean-architecture]]. 4. Os seis autores citados (Cockburn, Freeman, Pryce, Palermo, Coplien, Reenskaug, Jacobson) seguem sem página de entidade.
