@@ -3,8 +3,8 @@ type: concept
 title: "Quadrante de Fowler (Tech Debt)"
 aliases: ["quadrante fowler", "fowler tech debt quadrant", "tech debt quadrant"]
 date_created: 2026-06-02
-date_updated: 2026-09-15
-source_count: 3
+date_updated: 2026-12-11
+source_count: 4
 tags: [tech-debt, fowler, planejamento, engenharia, decisao]
 skill: tech-mentor-leadership
 status: stable
@@ -56,8 +56,13 @@ O quadrante decide *se* tomar dívida conscientemente, mas não diz quanto tempo
 
 [[wiki/sources/fatores-nao-tecnicos-codigo-ruim-bons-desenvolvedores-bernardo-lobato]] chega ao mesmo raciocínio central por outra porta, sem citar Fowler nominalmente: pressão de prazo pode levar a um atalho racional, mas "a solução ideal deveria virar dívida técnica e ser tratada posteriormente com o devido rigor" — exatamente a definição de debt Prudente+Deliberado. A fonte adiciona uma ressalva importante do lado oposto: não normalizar qualquer atalho como "culpa do contexto" é tão importante quanto reconhecer o contexto real — ver [[wiki/concepts/fatores-nao-tecnicos-qualidade-de-codigo]].
 
+## Condição Extra: Abaixo da Design Payoff Line
+
+[[wiki/sources/design-stamina-hypothesis-martin-fowler]] (2007) acrescenta uma condição ao Prudente + Deliberado: mesmo consciente e com plano de pagamento, a dívida só compensa se a entrega estiver abaixo da [[wiki/concepts/design-stamina-hypothesis|design payoff line]]. Acima dela, cortar design sempre atrasa a entrega. Fowler põe essa linha em semanas, não meses. A frase-modelo do quadrante Imprudente + Deliberado ("não temos tempo para design") é o discurso que o artigo rebate.
+
 ## Key Sources
 
 - [[wiki/sources/5-principles-that-changed-me-as-a-programmer]]
 - [[wiki/sources/tech-debt-guia-completo-gestao-metricas]] — modelos de alocação de tempo e mensuração formal, camada complementar ao quadrante
 - [[wiki/sources/fatores-nao-tecnicos-codigo-ruim-bons-desenvolvedores-bernardo-lobato]] — mesma lógica Prudente+Deliberado reformulada sem citar Fowler, com ressalva contra normalizar atalho como desculpa
+- [[wiki/sources/design-stamina-hypothesis-martin-fowler]] — condição extra para o Prudente + Deliberado: entrega abaixo da payoff line (semanas, não meses)

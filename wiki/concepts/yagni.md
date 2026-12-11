@@ -3,8 +3,8 @@ type: concept
 title: "YAGNI — You Ain't Gonna Need It"
 aliases: ["yagni", "you ain't gonna need it", "não vou precisar disso"]
 date_created: 2026-04-23
-date_updated: 2026-12-03
-source_count: 16
+date_updated: 2026-12-11
+source_count: 17
 tags: [arquitetura, principios, pragmatismo, over-engineering, xp]
 skill: tech-mentor-backend
 status: stable
@@ -94,6 +94,10 @@ Aplicação a dados: [[wiki/concepts/comecar-simples-adicionar-peca-quando-doer]
 
 A 19.2 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] cita o argumento do YAGNI sem o nome ("implemente um mecanismo mínimo de uso específico e refatore para algo mais genérico mais tarde") e diz que, embora faça sentido até certo ponto, ele vai contra a abordagem de investimento. A régua dele: adiar a abstração até uma funcionalidade exigi-la é aceitável; quando exigir, projetá-la limpa e um tanto geral ([[wiki/concepts/incrementos-como-abstracoes]]). Mesma tensão da seção anterior, agora no contexto de processo.
 
+## YAGNI Não É Licença Para Cortar Design
+
+*(inferência)* [[wiki/sources/design-stamina-hypothesis-martin-fowler]] trata como ilusória a troca de design por velocidade acima da payoff line. YAGNI corta funcionalidade especulativa; a [[wiki/concepts/design-stamina-hypothesis]] alerta contra cortar o design do que de fato se constrói. As duas ideias são compatíveis e vêm do mesmo autor, mas a leitura "YAGNI, então pouco design" mistura as duas.
+
 ## Key Sources
 
 
@@ -113,3 +117,4 @@ A 19.2 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-so
 - [[wiki/sources/agile-is-dead-long-live-agility-dave-thomas]] — desempate pela facilidade de mudança, compatível com YAGNI
 - [[wiki/sources/filosofia-do-design-de-software-cap-06-modulos-de-proposito-geral-sao-mais-profundos]] — Ousterhout: funcionalidade de hoje, interface um tanto geral desde o primeiro uso
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.2: YAGNI citado sem o nome como risco tático do ágil
+- [[wiki/sources/design-stamina-hypothesis-martin-fowler]] — YAGNI corta features especulativas; a hipótese alerta contra cortar design do que se constrói

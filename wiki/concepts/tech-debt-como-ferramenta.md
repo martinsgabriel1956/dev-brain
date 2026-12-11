@@ -3,8 +3,8 @@ type: concept
 title: "Tech Debt como Ferramenta"
 aliases: ["tech debt deliberado", "dívida técnica estratégica", "ship with debt"]
 date_created: 2026-04-26
-date_updated: 2026-12-02
-source_count: 21
+date_updated: 2026-12-11
+source_count: 22
 tags: [tech-debt, carreira, craftsmanship, estrategia, velocidade, under-engineering, alocacao-de-tempo, medicao]
 skill: tech-mentor-leadership
 status: draft
@@ -144,6 +144,10 @@ O cap. 2.4 dá o argumento que o cap. 3 usa: a complexidade se acumula em pequen
 
 A 16.1 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] dá os dois casos em que o autor aceita a solução rápida e malfeita: refatoração "do jeito certo" de três meses contra duas horas, sob prazo apertado; e refatoração que criaria incompatibilidades para muitas pessoas e equipes. Mesmo aí, pede uma alternativa quase tão limpa que caiba em dias, ou tempo agendado com o chefe para voltar depois, e que toda organização reserve uma pequena fração do esforço para limpeza. Em termos dos quadrantes de Cunningham da skill, é dívida deliberada e prudente com plano de pagamento ([skill: tech-mentor-backend, `references/software-craftsmanship.md`]; leitura da wiki).
 
+## Prazo de Validade da Ferramenta: a Design Payoff Line
+
+Segundo [[wiki/sources/design-stamina-hypothesis-martin-fowler]], trocar design por velocidade só compensa enquanto a entrega está abaixo da [[wiki/concepts/design-stamina-hypothesis|design payoff line]], que Fowler estima em **semanas, não meses**. Isso aperta o "faça deploy com debt, pague depois se sobreviver": se a validação demora meses, a dívida já começou a cobrar juros maiores que o ganho antes de a feature provar valor.
+
 ## Key Sources
 
 - [[wiki/sources/fatores-nao-tecnicos-codigo-ruim-bons-desenvolvedores-bernardo-lobato]] — framework de quatro fatores não técnicos; reforça "tornar a dívida visível" sem normalizar atalho como desculpa
@@ -167,3 +171,4 @@ A 16.1 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codi
 - [[wiki/sources/filosofia-do-design-de-software-cap-02-natureza-da-complexidade]] — complexidade incremental e tolerância zero (cap. 2.4)
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: texto do cap. 3; corrige que Ousterhout não cunha "dívida técnica" e que o "para sempre" não se limita à dívida imprudente
 - [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — 16.1: gambiarra aceita com prazo de 3 meses × 2 horas ou incompatibilidade entre equipes; fração do esforço para limpeza
+- [[wiki/sources/design-stamina-hypothesis-martin-fowler]] — dívida como ferramenta tem prazo: só abaixo da payoff line, que Fowler põe em semanas

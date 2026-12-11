@@ -3,8 +3,8 @@ type: concept
 title: "Refatoração"
 aliases: ["refactoring", "refatorar"]
 date_created: 2026-07-15
-date_updated: 2026-12-03
-source_count: 24
+date_updated: 2026-12-11
+source_count: 25
 tags: [refactoring, clean-code, craftsmanship, design-de-software, tech-debt]
 skill: tech-mentor-backend
 status: draft
@@ -147,6 +147,10 @@ A 17.2 de [[wiki/sources/filosofia-do-design-de-software-cap-17-consistencia]] l
 
 A 19.3 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]]: sem suíte de testes, grandes mudanças estruturais são perigosas, os desenvolvedores evitam refatorar, minimizam cada mudança e a complexidade se acumula; com boa suíte, refatoram com confiança. O caso do Tcl: trocar o interpretador por um compilador de byte-code mexeu em quase todo o motor, e só um bug passou dos testes depois do alpha. Converge com "Refatorar é o que torna seguro começar simples" acima.
 
+## O gráfico de Fowler sobre design e velocidade (bliki, 2007)
+
+O benefício 4 acima (investir no design acelera a entrega) tem versão própria no bliki: [[wiki/sources/design-stamina-hypothesis-martin-fowler]]. Fowler admite que é hipótese, porque não dá para medir produtividade nem qualidade de design, e a trata como axioma de toda a obra dele. Ver [[wiki/concepts/design-stamina-hypothesis]].
+
 ## Key Sources
 
 - [[wiki/sources/arquitetura-de-sacrificio]] — substituir *módulos individuais* (com boas fronteiras) é a alternativa incremental ao descarte total do sistema
@@ -180,3 +184,4 @@ Como terceira fase do ciclo de [[wiki/concepts/tdd|TDD]]: em [[wiki/sources/java
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.3: testes unitários tornam a refatoração segura; compilador de byte-code do Tcl
 - [[wiki/sources/javascript-ninja-escrevendo-os-primeiros-testes]]: JavaScript Ninja, semana 33, vídeo 02: Chai, --save-dev, primeiro ciclo red-green-refactor
 - [[wiki/sources/javascript-ninja-escrevendo-mais-testes]]: JavaScript Ninja, semana 33, vídeo 04: isNumber com toString.call, refactor, testes como documentação
+- [[wiki/sources/design-stamina-hypothesis-martin-fowler]] — fonte primária do argumento "investir no design acelera a entrega", admitido como hipótese não testável

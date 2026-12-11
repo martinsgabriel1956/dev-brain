@@ -3,8 +3,8 @@ type: concept
 title: "Entropia de Software"
 aliases: ["software entropy", "software decay", "degradação de código"]
 date_created: 2026-07-27
-date_updated: 2026-12-10
-source_count: 6
+date_updated: 2026-12-11
+source_count: 7
 tags: [refactoring, tech-debt, craftsmanship, design-de-software, code-rot, big-ball-of-mud]
 skill: tech-mentor-backend
 status: draft
@@ -40,6 +40,10 @@ Ousterhout descreve o mesmo acúmulo sem a metáfora física: a complexidade vem
 
 O prefácio do livro ([[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]]) também usa um gramado, mas para o programador, não para o código: o jardineiro de Eton e o [[wiki/concepts/kaizen]] de pequenos cuidados diários. A analogia de jardinagem do código, citada acima via vídeo, é outra passagem do livro e segue sem conferência na fonte primária.
 
+## Entropia como curva de produtividade (Fowler)
+
+[[wiki/sources/design-stamina-hypothesis-martin-fowler]] desenha a entropia como gráfico: sem esforço de design, a base de código se deteriora, fica mais difícil de mudar e a produtividade (inclinação da curva de funcionalidade acumulada) cai. Ver [[wiki/concepts/design-stamina-hypothesis]].
+
 ## Key Sources
 
 - [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] — gramado de Eton como kaizen do programador, distinto da jardinagem do código
@@ -51,3 +55,4 @@ O prefácio do livro ([[wiki/sources/programador-pragmatico-prefacio-primeira-ed
 ## Key sources (adição 2026-10-30)
 
 - [[wiki/sources/spec2cobolrot-envelhecer-cobol-com-ia-complexidade-vs-entropia-historica]] — entropia como acúmulo de soluções localmente justificáveis; complexidade estrutural ≠ entropia histórica
+- [[wiki/sources/design-stamina-hypothesis-martin-fowler]] — deterioração da base de código como queda da inclinação da curva de produtividade

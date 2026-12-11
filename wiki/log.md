@@ -19092,3 +19092,15 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 **Tocadas:** **Concepts com seção nova:** api-gateway, reverse-proxy, rate-limiting, circuit-breaker, kubernetes, service-mesh. **Concepts com linha em Key Sources:** load-balancer, service-discovery, observabilidade, microsservicos, api-composition, api-key, devops-culture, tls, api-economy, api-rest. **Também:** index.md e log.md.
 
 **Notas:** 1. **Contradição:** a fonte diz que REST escala pior que "HTTP API" por statelessness, o oposto do que api-rest e load-balancer registram. O par HTTP/REST parece vir dos tipos de produto do AWS API Gateway (inferência). 2. **Viés de fornecedor:** sem SPOF nem gargalo por acúmulo de funções de borda, que a fonte de Bernardo Lobato aponta. 3. **Data:** as seções de Kubernetes e custo parecem posteriores a 2019, sem data de atualização na página. 4. **Drift encontrado:** kubernetes.md tinha `source_count: 1` com 4 fontes listadas; só somei 1 e não corrigi o resto. 5. Sem página de Ingress; candidata a stub numa fonte de infra.
+
+## [2026-12-11] ingest | Design Stamina Hypothesis (Martin Fowler)
+
+**Fonte:** [[wiki/sources/design-stamina-hypothesis-martin-fowler]] — bliki entry de 20/06/2007 (https://martinfowler.com/bliki/DesignStaminaHypothesis.html). Baixado com `curl` e traduzido para pt-BR em `raw/design-stamina-hypothesis-martin-fowler.md`, texto completo. O pseudo-gráfico (imagem) foi descrito em texto, com a URL da imagem no frontmatter; os links para *TechnicalDebt* e *CannotMeasureProductivity* foram mantidos.
+
+**Skill:** tech-mentor-leadership, `references/tech-debt-management.md` (Quadrante de Fowler e o "único débito aceitável").
+
+**Criados:** [[wiki/sources/design-stamina-hypothesis-martin-fowler]]. O concept [[wiki/concepts/design-stamina-hypothesis]] já existia como stub (vindo da Shopify) e foi reescrito para `stable` com a fonte primária; skill trocada de backend para leadership.
+
+**Tocadas:** **Entity:** martin-fowler. **Concepts com seção nova:** tech-debt, quadrante-de-fowler, tech-debt-como-ferramenta, bduf, emergent-design, entropia-de-software, refatoracao, yagni, monolith-first, arquitetura-de-sacrificio, triade-escopo-tempo-custo-qualidade. **Source:** desconstruindo-o-monolito-shopify (open question). **Também:** index.md e log.md.
+
+**Notas:** 1. **Tensão com a Shopify:** a wiki registrava a hipótese como base para "refatorar o mais tarde possível" e "investir quando a entrega desacelera". Fowler é mais restritivo: payoff line em semanas, não meses, e (inferência a partir do gráfico) a inclinação cai antes do cruzamento das curvas. Marcado no concept e nas duas sources. 2. **Contra a skill:** a referência trata o Prudente + Deliberado como débito aceitável sem condição de horizonte; o artigo põe a condição da payoff line. 3. **Design inclui o evolutivo:** a hipótese não opõe BDUF a emergent design. 4. Seções em yagni e arquitetura-de-sacrificio marcadas como inferência. 5. **Drift corrigido:** arquitetura-de-sacrificio tinha `date_updated` duplicado. 6. *CannotMeasureProductivity* e *TechnicalDebt* (bliki) ficam como candidatos a ingestão.
