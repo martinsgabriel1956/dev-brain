@@ -3,7 +3,7 @@ type: entity
 title: "Kent Beck"
 aliases: ["kent beck"]
 date_created: 2026-07-09
-date_updated: 2026-12-03
+date_updated: 2026-12-11
 source_count: 18
 tags: [autor, tdd, extreme-programming, design-incremental, junit, xunit, yagni]
 skill: tech-mentor-testing
@@ -62,7 +62,7 @@ A mesma fonte cita um tweet famoso de Beck: "O valor econômico de 90% das minha
 
 ## Signatário do Manifesto Ágil e Criador do XP com Ward Cunningham
 
-Em [[wiki/sources/agilidade-manifesto-agil-fabio-akita]], citado como um dos 17 signatários do manifesto de 2001 e, junto com [[wiki/entities/ward-cunningham|Ward Cunningham]] (sem página própria ainda nesta wiki), como criador das práticas de Extreme Programming — a fonte recomenda XP, não Scrum, como ponto de partida para iniciantes que querem entender "agilidade" de verdade. Ver [[wiki/concepts/manifesto-agil-como-adjetivo]].
+Em [[wiki/sources/agilidade-manifesto-agil-fabio-akita]], citado como um dos 17 signatários do manifesto de 2001 e, junto com [[wiki/entities/ward-cunningham|Ward Cunningham]], como criador das práticas de Extreme Programming — a fonte recomenda XP, não Scrum, como ponto de partida para iniciantes que querem entender "agilidade" de verdade. Ver [[wiki/concepts/manifesto-agil-como-adjetivo]].
 
 ## Nota de verificação
 

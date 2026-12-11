@@ -4,7 +4,7 @@ title: "Design Stamina Hypothesis"
 aliases: ["hipótese da estamina do design", "design stamina", "design payoff line", "linha de retorno do design"]
 date_created: 2026-12-09
 date_updated: 2026-12-11
-source_count: 2
+source_count: 3
 tags: [martin-fowler, arquitetura, design, tech-debt, refatoracao, monolito, yagni, produtividade]
 skill: tech-mentor-leadership
 status: stable
@@ -46,7 +46,12 @@ Em [[wiki/sources/desconstruindo-o-monolito-shopify]], é o argumento para não 
 
 [[wiki/concepts/monolith-first]] · [[wiki/concepts/arquitetura-de-sacrificio]] · [[wiki/concepts/yagni]] · [[wiki/concepts/tech-debt]] · [[wiki/concepts/refatoracao]] · [[wiki/concepts/triade-escopo-tempo-custo-qualidade]]
 
+## Reafirmada em 2019
+
+Em [[wiki/sources/technical-debt-martin-fowler]], reescrito em 2019, Fowler repete a conclusão doze anos depois: contrair dívida para acelerar só funciona abaixo da payoff line, e os times chegam a ela "em semanas, não meses". Continua sem dado; é o mesmo julgamento.
+
 ## Key sources
 
 - [[wiki/sources/design-stamina-hypothesis-martin-fowler]] — **fonte primária** (Fowler, 2007): gráfico, payoff line, corolário, "semanas, não meses"
 - [[wiki/sources/desconstruindo-o-monolito-shopify]] — citada na conclusão como base para "refatorar o mais tarde possível"
+- [[wiki/sources/technical-debt-martin-fowler]] — 2019: reafirma a payoff line em semanas, agora no post que define a metáfora

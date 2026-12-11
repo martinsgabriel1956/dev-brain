@@ -26,6 +26,7 @@ date_updated: 2026-12-11
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/technical-debt-martin-fowler]] | Bliki de [[wiki/entities/martin-fowler\|Fowler]] (2003, reescrito em 21/05/2019, fonte primária; raw reescrito por direitos autorais): metáfora de [[wiki/entities/ward-cunningham\|Cunningham]] para [[wiki/concepts/cruft]]; juros (4→6 dias) × principal (5 dias); produtividade não se mede, então amortizar aos poucos; juros por uso, não por tempo (área estável pode ficar, área ativa tolerância zero); metáfora como desculpa só vale abaixo da [[wiki/concepts/design-stamina-hypothesis\|payoff line]] (semanas); tensão com [[wiki/concepts/debt-ratio-sqale]] |
 | [[wiki/sources/csrf-mdn-web-docs]] | Guia de CSRF da [[wiki/entities/mdn-web-docs\|MDN]] (2025-03-21, alterado em 2026-09-29): três condições; três defesas principais alternativas, [[wiki/concepts/csrf-token\|token]] (para `<form>`), [[wiki/concepts/fetch-metadata\|Fetch Metadata]] (`Sec-Fetch-Site`) e [[wiki/concepts/requisicao-simples-cors\|requisição não simples]] (para `fetch()`/XHR; o CORS com credenciais anula); [[wiki/concepts/samesite-cookie\|`SameSite`]] só como defesa em profundidade (`Lax` fraco, site ≠ origem); checklist; não cita `Referer` |
 | [[wiki/sources/csrf-portswigger-web-security-academy]] | Página de CSRF da Web Security Academy da [[wiki/entities/portswigger\|PortSwigger]] (fonte primária, sem data): contorno "parcial" da same-origin policy; três condições (ação relevante, sessão só por cookie, nenhum parâmetro imprevisível); exploit por formulário autoenviado e por `<img>` com GET; entrega igual à do XSS refletido; PoC no [[wiki/entities/burp-suite\|Burp Suite]]; defesas: [[wiki/concepts/csrf-token\|token]], [[wiki/concepts/samesite-cookie\|`SameSite`]] (Chrome `Lax` por padrão desde 2021) e [[wiki/concepts/validacao-por-referer\|`Referer`]], esta a mais fraca |
 | [[wiki/sources/design-stamina-hypothesis-martin-fowler]] | Bliki de [[wiki/entities/martin-fowler\|Fowler]] (20/06/2007, fonte primária): sem design o projeto entrega mais no início e depois desacelera; com design mantém a inclinação e ultrapassa na *design payoff line*; abaixo dela cortar design pode compensar, acima sempre atrasa; Fowler põe a linha em semanas, não meses; hipótese não testável (não se mede produtividade) usada como axioma; limite da metáfora de [[wiki/concepts/tech-debt\|dívida técnica]]; mais restritiva que a leitura da Shopify |
@@ -1362,6 +1363,13 @@ date_updated: 2026-12-11
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Technical Debt: Martin Fowler (2026-12-11)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/cruft]] | Deficiências de qualidade interna que a dívida técnica metaforiza; juros = tempo extra por mudança, principal = custo de limpar |
+| [[wiki/concepts/tech-debt]] | Stub de lint promovido a draft com a fonte primária de Fowler (TL;DR novo) |
 
 ### Cross-site request forgery (CSRF): MDN Web Docs (2026-12-11)
 
@@ -5136,6 +5144,12 @@ date_updated: 2026-12-11
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### Technical Debt: Martin Fowler (2026-12-11)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/ward-cunningham]] | Criador da metáfora da dívida técnica (OOPSLA 1992) e coautor do XP; resolve link quebrado em kent-beck (stub) |
 
 ### Cross-site request forgery (CSRF): PortSwigger (2026-12-11)
 

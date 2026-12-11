@@ -4,7 +4,7 @@ title: "Martin Fowler"
 aliases: ["Fowler", "martinfowler.com"]
 date_created: 2026-07-07
 date_updated: 2026-12-11
-source_count: 40
+source_count: 41
 tags: [thoughtworks, autor, testes, arquitetura, tech-debt, refactoring, agile]
 skill: tech-mentor-testing
 status: stable
@@ -56,6 +56,7 @@ Segundo [[wiki/sources/there-is-always-an-exception-xunitpatterns]] (Meszaros), 
 - [[wiki/concepts/microsservicos]] — coautor (com [[wiki/entities/james-lewis]]) do artigo de 2014 que cunhou a definição do termo hoje citada universalmente na indústria; mesma característica de precisão terminológica descrita acima aparece aqui como recusa a declarar microsserviços "o futuro" sem ressalvas — ver [[wiki/sources/microsservicos-martin-fowler-james-lewis]]
 - [[wiki/concepts/cqrs]] — post do bliki (2011) que popularizou a definição mais citada do termo; mesmo traço de cautela terminológica aparece aqui como reserva explícita ("a maioria das implementações que vi foi problemática") e como restrição de escopo a [[wiki/concepts/bounded-context]] — ver [[wiki/sources/cqrs-martin-fowler]]
 - [[wiki/concepts/design-stamina-hypothesis]] — bliki de 2007 ([[wiki/sources/design-stamina-hypothesis-martin-fowler]]): esforço de design se paga em produtividade a partir da *design payoff line*, que ele põe em semanas, não meses. Traço raro de franqueza: chama a ideia de hipótese não testável e admite que ela é o axioma do qual depende toda a sua obra sobre design
+- [[wiki/concepts/tech-debt]] — não cunhou a metáfora (é de [[wiki/entities/ward-cunningham]]), mas o bliki de 2003, reescrito em 2019 ([[wiki/sources/technical-debt-martin-fowler]]), é a explicação mais citada: [[wiki/concepts/cruft]], juros e principal, juros cobrados por uso; avisa que a metáfora é usada como desculpa para descuidar da qualidade
 
 ## Hospeda, mas não escreve: Consumer-Driven Contracts
 
@@ -155,3 +156,4 @@ Em [[wiki/sources/agilidade-manifesto-agil-fabio-akita]], citado como um dos 17 
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-8-dubles-de-teste]]: "Mocks Aren't Stubs" lido em aula: exemplo do armazém, verificação de estado × comportamento
 - [[wiki/sources/desconstruindo-o-monolito-shopify]] — Design Stamina Hypothesis e Monolith First citados pela Shopify como base da decisão
 - [[wiki/sources/design-stamina-hypothesis-martin-fowler]] — Design Stamina Hypothesis (2007), fonte primária: hipótese assumida como axioma da carreira, payoff line em semanas
+- [[wiki/sources/technical-debt-martin-fowler]] — Technical Debt (2003/2019): cruft, juros × principal, amortização gradual; atribui a metáfora a Cunningham

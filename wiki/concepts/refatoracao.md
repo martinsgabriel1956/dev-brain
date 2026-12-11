@@ -4,7 +4,7 @@ title: "Refatoração"
 aliases: ["refactoring", "refatorar"]
 date_created: 2026-07-15
 date_updated: 2026-12-11
-source_count: 25
+source_count: 26
 tags: [refactoring, clean-code, craftsmanship, design-de-software, tech-debt]
 skill: tech-mentor-backend
 status: draft
@@ -151,6 +151,10 @@ A 19.3 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-so
 
 O benefício 4 acima (investir no design acelera a entrega) tem versão própria no bliki: [[wiki/sources/design-stamina-hypothesis-martin-fowler]]. Fowler admite que é hipótese, porque não dá para medir produtividade nem qualidade de design, e a trata como axioma de toda a obra dele. Ver [[wiki/concepts/design-stamina-hypothesis]].
 
+## Quando limpar compensa: juros contra principal (Fowler, 2019)
+
+[[wiki/sources/technical-debt-martin-fowler]] põe números na decisão: feature de 4 dias leva 6 por causa do [[wiki/concepts/cruft]]; limpar custa 5. Para essa feature só, 9 dias contra 6, não compensa; com mais duas parecidas vindo, compensa. Como as estimativas são imprecisas, o conselho é refatorar aos poucos a cada mudança em vez de um grande pagamento.
+
 ## Key Sources
 
 - [[wiki/sources/arquitetura-de-sacrificio]] — substituir *módulos individuais* (com boas fronteiras) é a alternativa incremental ao descarte total do sistema
@@ -185,3 +189,4 @@ Como terceira fase do ciclo de [[wiki/concepts/tdd|TDD]]: em [[wiki/sources/java
 - [[wiki/sources/javascript-ninja-escrevendo-os-primeiros-testes]]: JavaScript Ninja, semana 33, vídeo 02: Chai, --save-dev, primeiro ciclo red-green-refactor
 - [[wiki/sources/javascript-ninja-escrevendo-mais-testes]]: JavaScript Ninja, semana 33, vídeo 04: isNumber com toString.call, refactor, testes como documentação
 - [[wiki/sources/design-stamina-hypothesis-martin-fowler]] — fonte primária do argumento "investir no design acelera a entrega", admitido como hipótese não testável
+- [[wiki/sources/technical-debt-martin-fowler]] — exemplo 4/6/9 dias de quando refatorar antes da feature compensa
