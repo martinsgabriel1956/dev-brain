@@ -4,7 +4,7 @@ title: "Sessões HTTP e Cookies"
 aliases: ["sessão HTTP", "session ID", "cookie de sessão", "sessão stateful"]
 date_created: 2026-07-27
 date_updated: 2026-12-11
-source_count: 14
+source_count: 15
 tags: [sessao, cookie, autenticacao, stateless, http, seguranca]
 skill: tech-mentor-security
 status: draft
@@ -77,6 +77,10 @@ Redis é o padrão de produção justamente por resolver o caso de múltiplos se
 
 Em [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]], o cookie do [[wiki/entities/better-auth|Better Auth]] é descrito como enviado "automaticamente". Numa SPA em outra origem, porém, o `fetch` só manda o cookie com `credentials: 'include'`, e o servidor precisa responder com a origem explícita e `Access-Control-Allow-Credentials: true`. No SSR, quem repassa os cookies é o servidor.
 
+## Cookie Só É Problema Quando É a Única Prova
+
+A MDN põe "usa apenas cookies para validar que a requisição veio de um usuário autenticado" entre as três condições do [[wiki/concepts/csrf]], e sugere separar papéis: cookie `Lax` para mostrar páginas ao usuário logado, cookie `Strict` para requisições que alteram estado ([[wiki/sources/csrf-mdn-web-docs]], [[wiki/concepts/samesite-cookie]]).
+
 ## Key Sources
 
 - [[wiki/sources/omxterm-terminal-web-pty-websocket-ssh-deploy-docker-traefik-otavio-miranda]] — cookies HttpOnly/Secure/SameSite=Strict + WebSocket via ticket
@@ -93,3 +97,4 @@ Em [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]], o cookie
 - [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: cookie do Better Auth; `credentials: 'include'` em SPA de outra origem
 - [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]]: `'use cache: private'` para ler cookies em escopo cacheado; `cookieStore.set` numa Server Action re-renderiza o dependente
 - [[wiki/sources/csrf-portswigger-web-security-academy]]: sessão só por cookie como uma das três condições do CSRF; Basic e certificado também
+- [[wiki/sources/csrf-mdn-web-docs]]: cookie como única prova de autenticação; `Lax`/`Strict` por papel

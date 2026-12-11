@@ -73,6 +73,7 @@ Página de abertura do tópico de [[wiki/concepts/csrf|CSRF]] na Web Security Ac
 - **Subpáginas não ingeridas:** *XSS vs CSRF*, os três bypasses (token, `SameSite`, `Referer`) e *How to prevent CSRF vulnerabilities*. A wiki já cita o bypass de `SameSite` como `[external]`; os outros são candidatos a ingestão.
 - **APIs JSON e preflight:** a página só trata de formulário e `<img>`. Continua aberta a questão herdada de [[wiki/sources/csrf-cross-site-request-forgery]].
 - **Fetch Metadata** (`Sec-Fetch-Site`) não aparece entre as defesas comuns, embora a skill (`security/browser-security.md`) e a OWASP o tratem como opção. Pode estar na página de prevenção.
+  - **Coberto em outra fonte (2026-12-11):** [[wiki/sources/csrf-mdn-web-docs]] põe `Sec-Fetch-Site` entre as três defesas principais e não cita `Referer` ([[wiki/concepts/fetch-metadata]]).
 - **Data:** sem data de publicação nem de atualização no HTML. A frase sobre o Chrome "desde 2021" situa o texto depois disso.
 
 ## Quotes

@@ -3,8 +3,8 @@ type: concept
 title: "Fetch API"
 aliases: ["fetch", "fetch()", "window.fetch"]
 date_created: 2026-11-16
-date_updated: 2026-12-03
-source_count: 12
+date_updated: 2026-12-11
+source_count: 13
 tags: [frontend, javascript, fetch-api, http, promise, json]
 skill: tech-mentor-frontend
 status: stub
@@ -50,6 +50,10 @@ Em [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]
 
 Em [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]], o XHR ainda é o caminho do curso (2015): síncrono, `abort()` e POST com `setRequestHeader`. Com fetch, o cancelamento é o `AbortController`, e o síncrono não existe.
 
+## Defesa Anti-CSRF com `fetch()`
+
+[[wiki/sources/csrf-mdn-web-docs]] recomenda, para requisições que alteram estado feitas com `fetch()`, garantir que **não sejam simples**: `headers: { "Content-Type": "application/json" }` ou um header customizado. Assim, por padrão, o navegador não as envia entre origens ([[wiki/concepts/requisicao-simples-cors]], [[wiki/concepts/csrf]]). Com token, o `fetch()` lê o valor do cookie ou da página e o manda num header extra ([[wiki/concepts/csrf-token]]).
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-2-media-queries-formulario-javascript-ecoleta]]: estados e municípios do IBGE com fetch + then
@@ -64,3 +68,4 @@ Em [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]], o XHR ainda é 
 - [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: `credentials: 'include'` para mandar o cookie de sessão
 - [[wiki/sources/javascript-ninja-ajax-parte-3-responsetext-json-e-responsexml]]: JavaScript Ninja, semana 28, vídeo 03: isRequestOk, responseText com JSON.parse e responseXML
 - [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: JavaScript Ninja, semana 32, vídeo 04: XHR síncrono, abort e POST com setRequestHeader
+- [[wiki/sources/csrf-mdn-web-docs]]: `fetch()` com JSON ou header customizado como defesa anti-CSRF

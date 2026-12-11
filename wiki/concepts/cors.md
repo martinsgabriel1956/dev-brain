@@ -3,8 +3,8 @@ type: concept
 title: "CORS"
 aliases: ["cross-origin resource sharing", "erro de cors"]
 date_created: 2026-09-30
-date_updated: 2026-12-03
-source_count: 9
+date_updated: 2026-12-11
+source_count: 10
 tags: [cors, navegador, seguranca, http, origem]
 skill: tech-mentor-networking
 status: stub
@@ -38,6 +38,10 @@ Em [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]], `origin:
 
 Em [[wiki/sources/javascript-ninja-api-rest-com-express]], o front em `localhost:9000` chama a API em `:3000` e a aula diz "esse problema se chama CORS". Em [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]], `npm install --save cors` e `app.use(cors())` antes das rotas liberam "qualquer outra [...] origem"; e o primeiro erro era outro: faltava o `http://`, e sem esquema o Chrome diz "Cross origin requests are only supported for protocol schemes". Conferido no navegador embutido (front em `127.0.0.1:9301`, API Node em `:3301`): sem `Access-Control-Allow-Origin`, o GET **chega ao servidor** e o XHR termina com status 0; e um POST `application/x-www-form-urlencoded` (requisição simples, sem preflight `OPTIONS`) foi **gravado** pela API mesmo bloqueado, o que mostra que o CORS restringe a leitura, não a escrita. Em [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]], o `Content-Type` do POST é justamente um dos três tipos simples; a skill lang-dynamic (`nodejs-fastify-advanced.md`) põe o método POST entre os que disparam preflight, o que só vale com outro `Content-Type` ou cabeçalho customizado.
 
+## CORS com Credenciais Reabre o CSRF
+
+[[wiki/sources/csrf-mdn-web-docs]] usa a [[wiki/concepts/requisicao-simples-cors|requisição não simples]] como defesa contra [[wiki/concepts/csrf]] em `fetch()`/XHR, e avisa que o CORS a desfaz: se a resposta à requisição que altera estado traz `Access-Control-Allow-Origin` com a origem do atacante e `Access-Control-Allow-Credentials`, o ataque volta a funcionar a partir dela. Complementa o bullet do topo: bloqueio de CORS não defende formulário, mas a ausência de CORS é o que segura requisições JSON ou com header customizado.
+
 ## Key sources
 - [[wiki/sources/requisicao-http-anatomia-metodos-headers-body-status-code-middleware]] — CORS como política do navegador e correção no servidor
 - [[wiki/sources/nlw-1-diego-fernandes-dia-2-back-end-express-knex-sqlite-ecoleta]]: cors() no Express; não é controle de acesso
@@ -48,3 +52,4 @@ Em [[wiki/sources/javascript-ninja-api-rest-com-express]], o front em `localhost
 - [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express, app.get e o primeiro erro de CORS
 - [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]]: JavaScript Ninja, semana 32, vídeo 03: cors(), req.params e res.status(404).json
 - [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: JavaScript Ninja, semana 32, vídeo 04: XHR síncrono, abort e POST com setRequestHeader
+- [[wiki/sources/csrf-mdn-web-docs]]: requisição simples × não simples; ACAO + ACAC tornam o site vulnerável a CSRF

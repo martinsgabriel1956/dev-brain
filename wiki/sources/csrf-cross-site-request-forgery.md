@@ -3,7 +3,7 @@ type: source
 title: "CSRF: Cross-Site Request Forgery"
 aliases: ["csrf na pratica", "csrf banco e laboratorio portswigger"]
 date_created: 2026-11-03
-date_updated: 2026-11-03
+date_updated: 2026-12-11
 source_file: /home/gabriel-martins/Documentos/dev-brain/raw/csrf-cross-site-request-forgery.md
 source_url: ""
 author: ""
@@ -63,6 +63,7 @@ Vídeo didático, de autor não identificado, que explica [[wiki/concepts/csrf|C
 - **Quais navegadores usam `Lax` por padrão hoje?** A MDN diz apenas "alguns", e a página da PortSwigger trata os demais como adoção futura, sem data. Não foi possível confirmar o estado atual.
 - **Origem ou site?** O vídeo define CSRF por "origens diferentes", mas `SameSite` compara sites. [external] A PortSwigger observa que um pedido entre origens ainda pode ser same-site, o que abre o bypass por domínios irmãos.
 - **APIs JSON:** o vídeo só cobre formulário. O preflight mudaria o vetor em APIs que exigem `application/json`, mas o detalhe da OWASP chegou apenas em resumo e não foi conferido no texto integral.
+  - **Respondida em parte (2026-12-11):** [[wiki/sources/csrf-mdn-web-docs]] confirma que `Content-Type: application/json` ou um header customizado tornam a requisição não simples, que por padrão não sai entre origens. O CORS com credenciais reabre o vetor ([[wiki/concepts/requisicao-simples-cors]]).
 - A descrição do vídeo, com os links prometidos, não veio junto da transcrição.
 - **Fonte primária da PortSwigger:** a página principal de CSRF foi ingerida em [[wiki/sources/csrf-portswigger-web-security-academy]]. As três condições citadas aqui como `[external]` vêm dela. Ela chama o CSRF de contorno "parcial" da same-origin policy, enquanto o vídeo diz que a política não é quebrada; as duas concordam no mecanismo.
 

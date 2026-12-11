@@ -4,7 +4,7 @@ title: "Atributo SameSite de Cookie"
 aliases: ["samesite", "samesite cookie", "SameSite=Lax", "SameSite=Strict", "SameSite=None"]
 date_created: 2026-11-03
 date_updated: 2026-12-11
-source_count: 4
+source_count: 5
 tags: [samesite, cookies, csrf, navegador, seguranca]
 skill: tech-mentor-security
 status: draft
@@ -43,9 +43,21 @@ O vídeo apresenta `SameSite` lado a lado com o [[wiki/concepts/csrf-token|token
 - [[wiki/concepts/sessoes-http-cookies]] — os outros atributos de cookie de sessão (`HttpOnly`, `Secure`)
 - [[wiki/concepts/cross-site-websocket-hijacking]] — a mesma família de ataque no handshake de WebSocket
 
+## Na MDN: só defesa em profundidade
+
+[[wiki/sources/csrf-mdn-web-docs]] é a fonte primária que a wiki citava como `[external]`. Classifica `SameSite` como complemento, "não uma defesa completa":
+
+- **`Lax` é "significativamente mais fraco" que `Strict`:** um formulário autoenviado já é navegação top-level, então um GET leva o cookie; e o *method override* de alguns frameworks faz um GET parecer POST.
+- **Dois cookies, dois papéis:** `Lax` no cookie que decide se o usuário logado vê a página, `Strict` no usado em requisições que alteram estado.
+- **Site, não origem:** quem depende de `SameSite` confia em todos os subdomínios.
+- **Checklist:** `Strict` se der, `Lax` se precisar.
+
+Contradiz [[wiki/sources/browser-security]] ("`SameSite=Strict` elimina CSRF") e suaviza a skill, que usa `Lax` como mitigação "para maioria dos casos" (`appsec-authn-authz.md`). A MDN fica com a OWASP.
+
 ## Key sources
 
 - [[wiki/sources/csrf-cross-site-request-forgery]] — `lax`/`strict` como segunda defesa, sem ressalvas
 - [[wiki/sources/browser-security]] — trade-off de `Strict` com links externos
 - [[wiki/sources/omxterm-terminal-web-pty-websocket-ssh-deploy-docker-traefik-otavio-miranda]] — `SameSite=Strict` em cookies de sessão reais
 - [[wiki/sources/csrf-portswigger-web-security-academy]]: `SameSite` como segunda das três defesas comuns; Chrome `Lax` por padrão desde 2021
+- [[wiki/sources/csrf-mdn-web-docs]]: `SameSite` como defesa em profundidade; fraquezas de `Lax`; `Strict`/`Lax` por papel do cookie

@@ -3,7 +3,7 @@ type: source
 title: "Browser Security"
 aliases: ["browser security", "csp", "cors", "same-origin policy", "spectre browser", "fetch metadata", "coep coop"]
 date_created: 2026-04-23
-date_updated: 2026-11-03
+date_updated: 2026-12-11
 source_file: /home/nemomartins/Documentos/new/dev-study/raw/browser-security.md
 source_url: ""
 date_published: ""
@@ -49,6 +49,8 @@ Browser Security: Same-Origin Policy é a base (scheme+host+port). CORS habilita
 - [[concepts/spectre-meltdown]]
 
 ## Open Questions
+
+- **"`SameSite=Strict` elimina CSRF"?** [[wiki/sources/csrf-mdn-web-docs]] discorda: `SameSite` "não é uma defesa completa", porque compara site, não origem, e confia em todos os subdomínios. Fica como defesa em profundidade ([[wiki/concepts/samesite-cookie]]); Fetch Metadata virou página própria ([[wiki/concepts/fetch-metadata]]).
 
 - CSP em SPAs com código dinâmico (eval, templates) — como implementar sem `unsafe-eval`?
 - COEP com iframes de terceiros (Stripe, Google Maps) — como compatibilizar com isolamento cross-origin?

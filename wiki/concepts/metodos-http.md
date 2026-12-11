@@ -4,7 +4,7 @@ title: "Métodos HTTP"
 aliases: ["http methods", "get post put delete", "verbos http"]
 date_created: 2026-09-30
 date_updated: 2026-12-11
-source_count: 22
+source_count: 23
 tags: [http, api, rest, idempotencia]
 skill: tech-mentor-networking
 status: stub
@@ -80,6 +80,10 @@ Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], o segundo argumento do 
 
 Em [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]], o método é chamado de "verbo" "para não confundir com o método de objeto do JavaScript". Em [[wiki/sources/javascript-ninja-api-rest-com-express]], toda URL digitada no navegador é um GET. Em [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]], o POST manda os dados no corpo (`send`), e a aula justifica com um limite de "256 caracteres" no GET que não existe no HTTP (a RFC 9110 recomenda aceitar ao menos 8.000 octetos); o motivo real para não pôr senha na URL é ela ficar em histórico, logs e `Referer`. Em [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]], recarregar a página reenvia o POST e cadastra Roberto de novo: POST não é idempotente; a aula resolve checando no servidor ([[wiki/concepts/post-redirect-get]]).
 
+## Na MDN: GET, Método Seguro e Method Override
+
+[[wiki/sources/csrf-mdn-web-docs]] tem no checklist "evite usar `GET` para requisições que alteram estado". Duas razões: o ataque cabe num `<img>` sem formulário, e `SameSite=Lax` envia o cookie em navegação top-level com método **seguro** (GET é seguro, POST não). E mesmo bloqueando GET, frameworks com *method override* deixam um GET chegar ao servidor como POST.
+
 ## Key sources
 - [[wiki/sources/requisicao-http-anatomia-metodos-headers-body-status-code-middleware]] — GET/PUT/DELETE idempotentes, POST não
 - [[wiki/sources/csrf-cross-site-request-forgery]] — POST de troca de e-mail explorado por CSRF
@@ -103,3 +107,4 @@ Em [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]], o mé
 - [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]]: JavaScript Ninja, semana 32, vídeo 06: users.push em memória, cadastro duplicado e desafio 32
 - [[wiki/sources/javascript-ninja-testes-introducao-ao-tdd]]: JavaScript Ninja, semana 33, vídeo 01: GET, POST, PUT e DELETE no fecho da API REST; a idempotência fica de fora
 - [[wiki/sources/csrf-portswigger-web-security-academy]]: exploit CSRF autocontido quando a ação aceita GET
+- [[wiki/sources/csrf-mdn-web-docs]]: evitar GET em requisição que altera estado; método seguro e method override contra `Lax`

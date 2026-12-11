@@ -3,8 +3,8 @@ type: entity
 title: "MDN Web Docs"
 aliases: ["MDN", "Mozilla Developer Network", "MDN da Firefox", "developer.mozilla.org"]
 date_created: 2026-11-16
-date_updated: 2026-12-04
-source_count: 28
+date_updated: 2026-12-11
+source_count: 29
 tags: [documentacao, web, html, css, javascript, referencia, mozilla]
 skill: tech-mentor-frontend
 status: stub
@@ -71,3 +71,11 @@ No módulo 02 de [[wiki/entities/react-the-complete-guide]], Max manda consultar
 
 - [[wiki/sources/react-the-complete-guide-modulo-02-10-funcoes-de-array]]
 - [[wiki/sources/react-the-complete-guide-modulo-02-11-encerramento]]
+
+## Guia de Segurança: CSRF
+
+A seção Security da MDN tem guias de ataque, não só referência de API. O de CSRF foi ingerido em [[wiki/sources/csrf-mdn-web-docs]] (criado em 2025-03-21, alterado em 2026-09-29): três defesas principais e `SameSite` como camada extra. Várias páginas de segurança da wiki citavam a MDN como `[external]`; [[wiki/concepts/samesite-cookie]] agora tem fonte primária ingerida.
+
+### Key sources (adição 2026-12-11)
+
+- [[wiki/sources/csrf-mdn-web-docs]]: guia de CSRF da seção Security

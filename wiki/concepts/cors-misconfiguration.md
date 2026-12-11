@@ -3,8 +3,8 @@ type: concept
 title: "CORS Mal Configurado"
 aliases: ["cors misconfiguration", "cors permissivo demais", "access-control-allow-origin wildcard"]
 date_created: 2026-08-03
-date_updated: 2026-11-30
-source_count: 4
+date_updated: 2026-12-11
+source_count: 5
 tags: [cors, seguranca, api-security, csrf]
 skill: tech-mentor-security
 status: stub
@@ -38,9 +38,14 @@ Definir explicitamente uma **allowlist** de origens permitidas, validada no serv
 
 `cors()` sem opções, que libera qualquer origem, é o padrão da aula; serve em desenvolvimento e precisa virar lista de origens em produção. Ver [[wiki/sources/nlw-2-diego-fernandes-dia-2-api-rest-node-express-knex-proffy]].
 
+## Também Abre CSRF
+
+Além de vazar leitura, liberar a origem do atacante com `Access-Control-Allow-Credentials` permite que ele envie requisições **não simples** e autenticadas, o que anula a defesa por `Content-Type: application/json` ou header customizado ([[wiki/sources/csrf-mdn-web-docs]], [[wiki/concepts/requisicao-simples-cors]]).
+
 ## Key Sources
 
 - [[wiki/sources/autenticacao-moderna-senha-sessao-jwt-oauth-mfa-passkeys]]
 - [[wiki/sources/requisicao-http-anatomia-metodos-headers-body-status-code-middleware]] — CORS como política do navegador; correção certa é permitir origem específica no servidor (ver [[wiki/concepts/cors]])
 - [[wiki/sources/nlw-2-diego-fernandes-dia-2-api-rest-node-express-knex-proffy]]: NLW #2, Diego, dia 2: cors() aberto em desenvolvimento
 - [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: `origin: '*'` deixado "por enquanto" num backend com sessão em cookie
+- [[wiki/sources/csrf-mdn-web-docs]]: ACAO com a origem do remetente + ACAC tornam o site vulnerável a CSRF
