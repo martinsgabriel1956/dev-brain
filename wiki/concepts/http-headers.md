@@ -3,8 +3,8 @@ type: concept
 title: "Headers HTTP"
 aliases: ["http headers", "cabeçalhos http", "authorization header", "content-type"]
 date_created: 2026-09-30
-date_updated: 2026-12-03
-source_count: 9
+date_updated: 2026-12-11
+source_count: 10
 tags: [http, headers, api, metadados]
 skill: tech-mentor-networking
 status: stub
@@ -22,6 +22,10 @@ status: stub
 | `Cookie` | dados de sessão ([[wiki/concepts/sessoes-http-cookies]]) |
 | `User-Agent` | origem: navegador, app ou bot |
 | `Cache-Control` | se a resposta pode ser guardada/reaproveitada ([[wiki/concepts/http-caching]]) |
+
+## Referer como defesa
+
+Algumas aplicações checam o `Referer` para barrar [[wiki/concepts/csrf]], aceitando só pedidos do próprio domínio. É menos eficaz que o token ([[wiki/concepts/validacao-por-referer]], [[wiki/sources/csrf-portswigger-web-security-academy]]).
 
 ## Armadilhas de depuração
 
@@ -63,3 +67,4 @@ Em [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]], `setRequestHead
 - [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-status]]: JavaScript Ninja, semana 28, vídeo 02: onreadystatechange, readyState 0 a 4 e status
 - [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]]: JavaScript Ninja, semana 32, vídeo 03: cors(), req.params e res.status(404).json
 - [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: JavaScript Ninja, semana 32, vídeo 04: XHR síncrono, abort e POST com setRequestHeader
+- [[wiki/sources/csrf-portswigger-web-security-academy]]: `Referer` como defesa anti-CSRF

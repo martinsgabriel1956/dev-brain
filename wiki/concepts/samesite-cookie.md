@@ -3,8 +3,8 @@ type: concept
 title: "Atributo SameSite de Cookie"
 aliases: ["samesite", "samesite cookie", "SameSite=Lax", "SameSite=Strict", "SameSite=None"]
 date_created: 2026-11-03
-date_updated: 2026-11-03
-source_count: 3
+date_updated: 2026-12-11
+source_count: 4
 tags: [samesite, cookies, csrf, navegador, seguranca]
 skill: tech-mentor-security
 status: draft
@@ -28,7 +28,7 @@ Atributo que diz ao navegador quando enviar um cookie em requisições vindas de
 
 ## Padrão quando o atributo falta
 
-Varia por navegador. [external] A MDN diz que alguns usam `Lax`, numa versão mais permissiva que também envia o cookie em POST se ele foi definido há no máximo dois minutos. A [PortSwigger](https://portswigger.net/web-security/csrf/bypassing-samesite-restrictions) diz que o Chrome faz isso desde 2021 e os demais usam `None`, mas trata a adoção pelos outros como futura, sem data. O estado atual por navegador não foi confirmado nesta ingestão. Definir o atributo explicitamente evita depender disso (recomendação da wiki).
+Varia por navegador. [external] A MDN diz que alguns usam `Lax`, numa versão mais permissiva que também envia o cookie em POST se ele foi definido há no máximo dois minutos. A [PortSwigger](https://portswigger.net/web-security/csrf/bypassing-samesite-restrictions) diz que o Chrome faz isso desde 2021 e os demais usam `None`, mas trata a adoção pelos outros como futura, sem data. A página principal de CSRF repete o dado: Chrome com `Lax` por padrão desde 2021, "padrão proposto" que os demais devem seguir ([[wiki/sources/csrf-portswigger-web-security-academy]]). O estado atual por navegador não foi confirmado nesta ingestão. Definir o atributo explicitamente evita depender disso (recomendação da wiki).
 
 ## Não é defesa suficiente sozinho
 
@@ -48,3 +48,4 @@ O vídeo apresenta `SameSite` lado a lado com o [[wiki/concepts/csrf-token|token
 - [[wiki/sources/csrf-cross-site-request-forgery]] — `lax`/`strict` como segunda defesa, sem ressalvas
 - [[wiki/sources/browser-security]] — trade-off de `Strict` com links externos
 - [[wiki/sources/omxterm-terminal-web-pty-websocket-ssh-deploy-docker-traefik-otavio-miranda]] — `SameSite=Strict` em cookies de sessão reais
+- [[wiki/sources/csrf-portswigger-web-security-academy]]: `SameSite` como segunda das três defesas comuns; Chrome `Lax` por padrão desde 2021

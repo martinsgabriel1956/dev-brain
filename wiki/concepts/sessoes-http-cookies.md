@@ -3,8 +3,8 @@ type: concept
 title: "Sessões HTTP e Cookies"
 aliases: ["sessão HTTP", "session ID", "cookie de sessão", "sessão stateful"]
 date_created: 2026-07-27
-date_updated: 2026-11-30
-source_count: 13
+date_updated: 2026-12-11
+source_count: 14
 tags: [sessao, cookie, autenticacao, stateless, http, seguranca]
 skill: tech-mentor-security
 status: draft
@@ -39,7 +39,7 @@ Em arquitetura com múltiplos servidores, todos precisam acessar o **mesmo** arm
 
 ## O Envio Automático Como Superfície de Ataque
 
-O passo 4 acima é o que mantém a sessão autenticada e também o que torna [[wiki/concepts/csrf]] possível: o navegador anexa o cookie mesmo quando a requisição foi disparada por outro site ([[wiki/sources/csrf-cross-site-request-forgery]]).
+O passo 4 acima é o que mantém a sessão autenticada e também o que torna [[wiki/concepts/csrf]] possível: o navegador anexa o cookie mesmo quando a requisição foi disparada por outro site ([[wiki/sources/csrf-cross-site-request-forgery]]). O problema não é o cookie em si, e sim a credencial anexada sozinha: autenticação HTTP Basic e por certificado têm o mesmo risco ([[wiki/sources/csrf-portswigger-web-security-academy]]).
 
 ## Invalidar Sessões Antigas ao Trocar a Senha
 
@@ -92,3 +92,4 @@ Em [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]], o cookie
 - [[wiki/sources/csrf-cross-site-request-forgery]] — o envio automático de cookies como peça central do CSRF
 - [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: cookie do Better Auth; `credentials: 'include'` em SPA de outra origem
 - [[wiki/sources/nextjs-16-cache-components-use-cache-diego-fernandes]]: `'use cache: private'` para ler cookies em escopo cacheado; `cookieStore.set` numa Server Action re-renderiza o dependente
+- [[wiki/sources/csrf-portswigger-web-security-academy]]: sessão só por cookie como uma das três condições do CSRF; Basic e certificado também

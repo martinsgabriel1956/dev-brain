@@ -3,8 +3,8 @@ type: concept
 title: "Account Takeover (ATO)"
 aliases: ["account takeover", "ato", "tomada de conta", "sequestro de conta"]
 date_created: 2026-07-31
-date_updated: 2026-09-22
-source_count: 3
+date_updated: 2026-12-11
+source_count: 4
 tags: [account-takeover, ato, appsec, autenticacao, fraude, idor]
 skill: tech-mentor-security
 status: stub
@@ -21,6 +21,10 @@ Classe de vulnerabilidade/ataque em que um agente externo consegue autenticar-se
 ## Segundo Vetor: Brute Force de Senha, Não Vazamento de Credencial
 
 [[wiki/sources/brute-force-painel-admin-vibe-coding-pizzaria-burp-ffuf-hydra]] chega ao mesmo resultado (login completo como admin, sem ser o dono legítimo) por um caminho estruturalmente diferente do vetor acima: em vez de encadear um IDOR que vaza uma credencial já existente, o atacante simplesmente adivinha a senha por [[wiki/concepts/rate-limiting|brute force]], habilitado por [[wiki/concepts/mfa-multifator-autenticacao|ausência de MFA]] e user enumeration (mensagens de erro que confirmam qual usuário existe). Mesmo resultado — ATO —, causa raiz diferente: um é falha de autorização (IDOR expõe segredo alheio), o outro é falha de resistência do próprio mecanismo de autenticação (login aceita tentativas ilimitadas). Ver [[wiki/concepts/ataque-online-vs-offline-senha]] para o enquadramento completo dessa segunda classe.
+
+## Terceiro Vetor: CSRF na Troca de E-mail
+
+[[wiki/sources/csrf-portswigger-web-security-academy]] mostra um caminho sem vazar nem adivinhar credencial: um [[wiki/concepts/csrf]] troca o e-mail da vítima para um do atacante, que então pede a redefinição de senha. A causa raiz é a ação sensível aceitar só o cookie de sessão, sem [[wiki/concepts/csrf-token|token]] nem confirmação da senha atual.
 
 ## Por Que É Mais Grave que um IDOR Isolado
 
@@ -43,3 +47,4 @@ Um IDOR que vaza dados (nome, e-mail, endereço) já é sério, mas está limita
 - [[wiki/sources/fraud-abuse]] — Fraud & Abuse: múltiplas camadas. Device Fingerprinting (FingerprintJS) identifica dispositivos mesmo sem cookies. Velocity Checks detectam padrões anômalos (N tentativas em X segundos). Fraud...
 - [[wiki/sources/vibe-coding-env-exposto-idor-account-takeover-rce-loja-ia]]
 - [[wiki/sources/brute-force-painel-admin-vibe-coding-pizzaria-burp-ffuf-hydra]] — ATO via brute force de senha (Burp Intruder, ffuf, Hydra) habilitado por user enumeration e ausência de rate limit/MFA, sem depender de IDOR
+- [[wiki/sources/csrf-portswigger-web-security-academy]]: ATO por CSRF (troca de e-mail seguida de redefinição de senha)

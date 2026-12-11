@@ -3,8 +3,8 @@ type: concept
 title: "Métodos HTTP"
 aliases: ["http methods", "get post put delete", "verbos http"]
 date_created: 2026-09-30
-date_updated: 2026-12-03
-source_count: 21
+date_updated: 2026-12-11
+source_count: 22
 tags: [http, api, rest, idempotencia]
 skill: tech-mentor-networking
 status: stub
@@ -30,7 +30,7 @@ Escolher o método muda o comportamento em retries e cliques duplos: um POST rep
 
 ## Método e CSRF
 
-No laboratório de [[wiki/sources/csrf-cross-site-request-forgery]], a troca de e-mail é um POST, e ainda assim um formulário de outro site consegue dispará-lo. POST sozinho não protege contra [[wiki/concepts/csrf]]. [external] Aceitar GET em ação que altera estado piora o caso: uma navegação top-level passa por `SameSite=Lax` ([PortSwigger](https://portswigger.net/web-security/csrf/bypassing-samesite-restrictions); ver [[wiki/concepts/samesite-cookie]]).
+No laboratório de [[wiki/sources/csrf-cross-site-request-forgery]], a troca de e-mail é um POST, e ainda assim um formulário de outro site consegue dispará-lo. POST sozinho não protege contra [[wiki/concepts/csrf]]. [external] Aceitar GET em ação que altera estado piora o caso: uma navegação top-level passa por `SameSite=Lax` ([PortSwigger](https://portswigger.net/web-security/csrf/bypassing-samesite-restrictions); ver [[wiki/concepts/samesite-cookie]]). E dispensa site externo: um `<img src="https://site/email/change?email=...">` no próprio domínio já dispara a ação ([[wiki/sources/csrf-portswigger-web-security-academy]]).
 
 ## Na NLW #1, dia 4 (Mayk Brito)
 
@@ -102,3 +102,4 @@ Em [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]], o mé
 - [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: JavaScript Ninja, semana 32, vídeo 04: XHR síncrono, abort e POST com setRequestHeader
 - [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]]: JavaScript Ninja, semana 32, vídeo 06: users.push em memória, cadastro duplicado e desafio 32
 - [[wiki/sources/javascript-ninja-testes-introducao-ao-tdd]]: JavaScript Ninja, semana 33, vídeo 01: GET, POST, PUT e DELETE no fecho da API REST; a idempotência fica de fora
+- [[wiki/sources/csrf-portswigger-web-security-academy]]: exploit CSRF autocontido quando a ação aceita GET

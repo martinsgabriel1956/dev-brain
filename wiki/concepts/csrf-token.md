@@ -3,8 +3,8 @@ type: concept
 title: "Token CSRF"
 aliases: ["csrf token", "anti-csrf token", "synchronizer token"]
 date_created: 2026-11-03
-date_updated: 2026-11-03
-source_count: 1
+date_updated: 2026-12-11
+source_count: 2
 tags: [csrf, csrf-token, seguranca, formularios, appsec]
 skill: tech-mentor-security
 status: draft
@@ -14,7 +14,7 @@ status: draft
 
 Valor único e imprevisível gerado pelo backend, compartilhado com o cliente e exigido em toda ação sensível. O site do atacante consegue disparar a requisição, mas não consegue preencher o token, porque teria de adivinhá-lo ([[wiki/sources/csrf-cross-site-request-forgery]]). É a defesa direta contra [[wiki/concepts/csrf]].
 
-Tira do ataque uma das condições de que ele precisa. [external] A [PortSwigger](https://portswigger.net/web-security/csrf) lista três: ação relevante, sessão só por cookie e nenhum parâmetro imprevisível.
+Tira do ataque uma das condições de que ele precisa. A [[wiki/entities/portswigger|PortSwigger]] lista três: ação relevante, sessão só por cookie e nenhum parâmetro imprevisível. Define o token como valor "único, secreto e imprevisível" gerado no servidor e o põe à frente da [[wiki/concepts/validacao-por-referer|validação por `Referer`]], menos eficaz ([[wiki/sources/csrf-portswigger-web-security-academy]]).
 
 ## Exemplo na fonte
 
@@ -38,3 +38,4 @@ No laboratório, o formulário de troca de e-mail envia apenas o novo e-mail. A 
 ## Key sources
 
 - [[wiki/sources/csrf-cross-site-request-forgery]] — o token como primeira defesa; ausência dele no laboratório
+- [[wiki/sources/csrf-portswigger-web-security-academy]]: definição do token e as três condições do ataque
