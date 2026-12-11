@@ -3,8 +3,8 @@ type: concept
 title: "Microsserviços"
 aliases: ["microsservicos", "microservices", "arquitetura de microsserviços", "decomposição por domínio"]
 date_created: 2026-07-24
-date_updated: 2026-12-09
-source_count: 41
+date_updated: 2026-12-10
+source_count: 42
 tags: [microsservicos, arquitetura, bounded-context, distributed-monolith, circuit-breaker, resiliencia]
 skill: tech-mentor-backend
 status: draft
@@ -189,3 +189,4 @@ Em [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]], 
 - [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]]: cadeia de serviços só diagnosticável com os três sinais
 - [[wiki/sources/desconstruindo-o-monolito-shopify]] — a Shopify recusou microsserviços por custo (pipelines, rede, deploys coordenados) e foi para monolito modular; corrige a nota da Kiper Academy acima
 - [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — Uber: microsserviços em escala degeneram em monolito em rede; DOMA como resposta (2.200 serviços → 70 domínios)
+- [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — com microsserviços, uma requisição pode exigir dezenas de chamadas; o gateway esconde isso do cliente

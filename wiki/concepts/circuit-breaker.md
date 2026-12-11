@@ -3,8 +3,8 @@ type: concept
 title: "Circuit Breaker"
 aliases: ["circuit breaker pattern", "disjuntor", "opossum"]
 date_created: 2026-04-22
-date_updated: 2026-11-03
-source_count: 5
+date_updated: 2026-12-10
+source_count: 6
 tags: [resiliencia, circuit-breaker, system-design]
 skill: tech-mentor-system-design
 status: stable
@@ -119,6 +119,10 @@ Circuit breaker decide **SE** tenta. [[wiki/concepts/bulkhead]] decide **QUANTOS
 
 [[wiki/sources/cinco-design-patterns-strategy-observer-adapter-state-machine-retry-circuit-breaker]] traz o caso de um app cujos requests caem sempre no mesmo provedor de IA ou de pagamento: se ele já está offline, não há por que tentar a cada cliente. O breaker corta a chamada e faz uma sondagem de vez em quando (o exemplo é a cada 10 minutos), o que corresponde ao HALF-OPEN (mapeamento da wiki). A fonte não diz se "global" significa por processo ou compartilhado entre instâncias.
 
+## No API gateway
+
+[[wiki/sources/o-que-faz-um-api-gateway-red-hat]] põe o circuit breaking entre as políticas de tráfego do [[wiki/concepts/api-gateway]]: o gateway monitora saúde e tempo de resposta dos backends e bloqueia ou desvia o tráfego de serviços lentos ou com falha, para evitar falha em cascata. É o breaker na borda, em vez de dentro de cada cliente.
+
 ## Key Sources
 
 - [[wiki/sources/agentes-em-producao]] — Pilotos de agentes funcionam. Produção quebra em 3 pontos: integração com sistemas legados (APIs internas sem docs), state management (sessões longas não cabem no contexto), e governança (auditoria,...
@@ -126,3 +130,4 @@ Circuit breaker decide **SE** tenta. [[wiki/concepts/bulkhead]] decide **QUANTOS
 - [[wiki/sources/circuit-breaker]]
 - [[wiki/sources/vale-a-pena-estudar-microsservicos-mesmo-sem-usar]] — circuit breaker citado como conceito que se aplica em qualquer chamada de API externa (banco, serviço de pagamento, terceiro), mesmo dentro de uma aplicação única — não é exclusividade de sistemas distribuídos, ver [[wiki/concepts/microsservicos]]
 - [[wiki/sources/cinco-design-patterns-strategy-observer-adapter-state-machine-retry-circuit-breaker]] — breaker global: não chamar a cada request um provedor que já se sabe offline, sondando a cada 10 minutos
+- [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — circuit breaking como política de tráfego do API gateway, contra falha em cascata

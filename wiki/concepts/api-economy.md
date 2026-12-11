@@ -3,8 +3,8 @@ type: concept
 title: "API Economy"
 aliases: ["economia das APIs", "API como produto", "API-as-a-product"]
 date_created: 2026-08-18
-date_updated: 2026-10-06
-source_count: 3
+date_updated: 2026-12-10
+source_count: 4
 tags: [api-economy, modelo-de-negocio, api, historia-da-computacao]
 skill: tech-mentor-backend
 status: stub
@@ -36,3 +36,4 @@ Com a popularização das APIs e da API Economy, o controle de taxa migrou das r
 - [[wiki/sources/historia-e-evolucao-das-apis-bernardo-lobato]] — as duas ondas de API economy (anos 2000 abertura pública, anos 2010 API como produto), e a pressão resultante por segurança/governança nos anos 2020
 - [[wiki/sources/historia-oauth2-antipadrao-senha-bernardo-lobato]] — 2006 como o momento em que o antipadrão da senha se tornou insustentável frente ao crescimento da API Economy, motivando a criação do OAuth
 - [[wiki/sources/rate-limit-arquitetura-onde-aplicar-estado-compartilhado-bernardo-lobato]] — controle de taxa chega a APIs e gateways
+- [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — APIs monetizadas ligadas a billing e consumo em camadas (tiered consumption) via gateway

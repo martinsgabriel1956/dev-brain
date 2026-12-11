@@ -3,8 +3,8 @@ type: concept
 title: "Tls"
 aliases: []
 date_created: 2026-09-22
-date_updated: 2026-11-16
-source_count: 4
+date_updated: 2026-12-10
+source_count: 5
 tags: [tls]
 skill: tech-mentor-backend
 status: stub
@@ -31,3 +31,4 @@ Em [[wiki/sources/frontpush-api-e-protocolo-http-metodos-get-post-put-delete]], 
 - [[wiki/sources/tls-mtls-vpn]]
 - [[wiki/sources/requisicao-http-anatomia-metodos-headers-body-status-code-middleware]] — HTTPS: navegador e servidor negociam criptografia antes da requisição sair
 - [[wiki/sources/frontpush-api-e-protocolo-http-metodos-get-post-put-delete]]: FrontPUSH, JavaScript aula 13: HTTPS como criptografia
+- [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — terminação SSL feita no API gateway para tirar carga dos backends
