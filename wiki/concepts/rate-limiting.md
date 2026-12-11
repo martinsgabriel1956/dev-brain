@@ -3,8 +3,8 @@ type: concept
 title: "Rate Limiting"
 aliases: ["throttling", "rate limit", "token bucket", "sliding window"]
 date_created: 2026-04-23
-date_updated: 2026-10-07
-source_count: 19
+date_updated: 2026-12-10
+source_count: 20
 tags: [rate-limiting, token-bucket, sliding-window, redis, throttling, protecao-api, gatekeeper, attack-surface]
 skill: tech-mentor-backend
 status: stub
@@ -68,6 +68,10 @@ Rate limit como decisão de arquitetura: origem em redes de pacotes ([[wiki/conc
 
 Os quatro algoritmos da parte 2 têm páginas próprias: [[wiki/concepts/fixed-window-rate-limit]], [[wiki/concepts/sliding-window-rate-limit]], [[wiki/concepts/token-bucket]], [[wiki/concepts/leaky-bucket]]; critério de escolha em [[wiki/concepts/rate-limit-escolha-de-algoritmo]]; também [[wiki/concepts/client-rate-limit]] e [[wiki/concepts/rate-limit-pesos-por-endpoint]].
 
+## Rate limit, throttling e concorrência como políticas separadas
+
+[[wiki/sources/o-que-faz-um-api-gateway-red-hat]] lista três políticas distintas no gateway: **rate limiting** (teto de requisições por janela, por cliente ou [[wiki/concepts/api-key]]), **throttling** (taxas máximas, tolerância a rajadas e cotas) e **controle de concorrência** (teto de requisições simultâneas no backend). As duas primeiras limitam requisições por tempo; a terceira limita quantas estão em voo ao mesmo tempo, o que protege o backend mesmo quando a taxa está dentro do limite. A fonte não define onde throttling termina e rate limiting começa.
+
 ## Key Sources
 
 
@@ -94,3 +98,4 @@ Os quatro algoritmos da parte 2 têm páginas próprias: [[wiki/concepts/fixed-w
 ## Key sources (adição 2026-10-07)
 
 - [[wiki/sources/desafio-sistema-notificacao-system-design-reprova-senior-ana]] — rate limit por usuário na API de ingestão de notificações.
+- [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — rate limit, throttling (burst, cotas) e controle de concorrência como políticas separadas no gateway

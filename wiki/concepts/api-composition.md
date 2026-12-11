@@ -3,8 +3,8 @@ type: concept
 title: "API Composition"
 aliases: ["api composer", "composição de apis", "agregação de endpoints"]
 date_created: 2026-07-23
-date_updated: 2026-08-27
-source_count: 4
+date_updated: 2026-12-10
+source_count: 5
 tags: [api-composition, fan-out, aggregation-layer, api-gateway, bff, n-plus-one, dataloader, graphql]
 skill: tech-mentor-backend
 status: draft
@@ -56,3 +56,4 @@ O API Composer pode ser um componente dedicado ou, mais comumente na prática, a
 - [[wiki/sources/cqrs-volume-modelo-consistencia-forte-eventual]] — API Composition como opção de consistência forte no CQRS: query service sem base própria, só cache, populado via fan-out sob demanda
 - [[wiki/sources/problema-n-mais-1-graphql-orm-solucoes]] — o endpoint "recebe lista de IDs já conhecida" é a mesma técnica de request collapsing, versão REST/manual do que DataLoader faz automaticamente
 - [[wiki/sources/arquitetura-frontend-dash-fornecedores-vs-microfrontends-super-roupas]] — fan-out para 4 sistemas heterogêneos de fornecedor dentro de um BFF de leitura, como alternativa a unificar os produtos via microfrontends
+- [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — o gateway quebra a requisição em várias, roteia, monta a resposta e registra tudo

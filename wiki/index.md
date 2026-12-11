@@ -26,6 +26,7 @@ date_updated: 2026-12-10
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] | Página de tópico da [[wiki/entities/red-hat|Red Hat]] (2019): [[wiki/concepts/api-gateway|API gateway]] como reverse proxy que agrega serviços e é **parte** de um sistema de [[wiki/concepts/api-management|API management]]; offload de SSL e cache; cinco políticas de tráfego (rate limit, throttling, concorrência, circuit breaking, balanceamento dinâmico); Ingress controller no Kubernetes com Istio/Linkerd; ressalva: trecho "HTTP API × REST API" contradiz statelessness |
 | [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] | Prefácio de [[wiki/entities/the-pragmatic-programmer\|The Pragmatic Programmer]] ([[wiki/entities/andy-hunt\|Hunt]] e [[wiki/entities/dave-thomas\|Thomas]]), tradução do usuário em cinco partes: livro prático e para o indivíduo; não há melhor ferramenta, linguagem ou SO; cinco traços do [[wiki/concepts/programador-pragmatico\|programador pragmático]]; Dica 1 "Importe-se com o Seu Ofício" e Dica 2 "Pense! Sobre o Seu Trabalho" (*THINK!* da IBM); catedrais e [[wiki/concepts/software-craftsmanship\|ofício]] em equipes grandes; gramado de Eton e [[wiki/concepts/kaizen]] |
 | [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] | Post "Traits and Mixins Are Not OOP" ([[wiki/entities/yegor-bugayenko\|Yegor Bugayenko]], 07/03/2017): [[wiki/concepts/mixin-oop\|mixins]] Ruby com `include` e `super` leem o interior da classe e quebram o encapsulamento; [[wiki/concepts/classe-utilitaria\|classe utilitária]] ao menos diz de onde vem o método; decoradores componíveis como alternativa. Exemplo com `extend` não roda (verificado). Raw reescrito por licença |
 | [[wiki/sources/the-clean-architecture-uncle-bob]] | Post original "The Clean Architecture" ([[wiki/entities/uncle-bob\|Uncle Bob]], 13/08/2012, fonte primária): diagrama de círculos que integra cinco arquiteturas (Hexagonal, [[wiki/concepts/onion-architecture\|Onion]], [[wiki/concepts/screaming-architecture\|Screaming]], DCI, BCE); [[wiki/concepts/dependency-rule\|Dependency Rule]] para nomes e formatos de dados; Entities, Use Cases, Interface Adapters, Frameworks & Drivers; quatro círculos só como esquema; Use Case Output Port via DIP; só estruturas simples nas fronteiras. Contradiz a lista de três precursoras |
@@ -1358,6 +1359,12 @@ date_updated: 2026-12-10
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### O que faz um API gateway?: Red Hat (2026-12-10)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/api-management]] | Sistema de gestão de APIs (auth, rate limit, billing, analytics, políticas); o gateway é uma parte dele (stub) |
 
 ### O Programador Pragmático: prefácio da primeira edição (2026-12-10)
 
@@ -5113,6 +5120,12 @@ date_updated: 2026-12-10
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### O que faz um API gateway?: Red Hat (2026-12-10)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/red-hat]] | Empresa open source; OpenShift, OpenShift API Management e 3scale API Management (stub) |
 
 ### O Programador Pragmático: prefácio da primeira edição (2026-12-10)
 

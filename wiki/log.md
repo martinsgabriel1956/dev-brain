@@ -19080,3 +19080,15 @@ O usuário confirmou que a aula 04 ([[wiki/sources/frontpush-otimizacao-de-image
 **Tocadas:** **Entities:** dave-thomas, ibm. **Concepts:** sem-balas-de-prata, apego-a-ferramentas, adaptabilidade, pensamento-critico, programador-generalista, profissional-t-shaped, aprendizado-continuo, ciclo-pdca-deming, entropia-de-software, livros-recomendados-programador. **Também:** index.md e log.md.
 
 **Notas:** 1. **Primeira fonte primária** do livro na wiki; as duas anteriores (refatoração e segurança) são de segunda mão. 2. **Kaizen ganha sentido individual:** antes só aparecia como melhoria de processo (PDCA, Toyota). 3. **Duas jardinagens:** o gramado de Eton (kaizen do programador) é passagem diferente da jardinagem do código citada via vídeo em entropia-de-software. 4. **"Pau pra toda obra" admite especialista no emprego**, o que aproxima o traço do modelo T. 5. **Tradução:** perde o jogo *adopter/adapter* e não atribui a frase das catedrais; sem erro de sentido encontrado.
+
+## [2026-12-10] ingest | O que faz um API gateway? (Red Hat)
+
+**Fonte:** [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — página de tópico da Red Hat (https://www.redhat.com/en/topics/api/what-does-an-api-gateway-do), publicada em 08/01/2019, sem autor nomeado. Baixada com `curl` (o WebFetch foi bloqueado para redhat.com), traduzida para pt-BR em `raw/o-que-faz-um-api-gateway-red-hat.md` sem navegação, rodapé e cards de CTA. A seção de venda dos produtos Red Hat foi mantida por ser parte do corpo.
+
+**Skill:** tech-mentor-backend, `references/api-gateway.md` (tabela HTTP API × REST API da AWS usada para avaliar a seção de custo).
+
+**Criados:** [[wiki/sources/o-que-faz-um-api-gateway-red-hat]]; concept [[wiki/concepts/api-management]] (stub); entity [[wiki/entities/red-hat]] (stub, cobre OpenShift e 3scale).
+
+**Tocadas:** **Concepts com seção nova:** api-gateway, reverse-proxy, rate-limiting, circuit-breaker, kubernetes, service-mesh. **Concepts com linha em Key Sources:** load-balancer, service-discovery, observabilidade, microsservicos, api-composition, api-key, devops-culture, tls, api-economy, api-rest. **Também:** index.md e log.md.
+
+**Notas:** 1. **Contradição:** a fonte diz que REST escala pior que "HTTP API" por statelessness, o oposto do que api-rest e load-balancer registram. O par HTTP/REST parece vir dos tipos de produto do AWS API Gateway (inferência). 2. **Viés de fornecedor:** sem SPOF nem gargalo por acúmulo de funções de borda, que a fonte de Bernardo Lobato aponta. 3. **Data:** as seções de Kubernetes e custo parecem posteriores a 2019, sem data de atualização na página. 4. **Drift encontrado:** kubernetes.md tinha `source_count: 1` com 4 fontes listadas; só somei 1 e não corrigi o resto. 5. Sem página de Ingress; candidata a stub numa fonte de infra.

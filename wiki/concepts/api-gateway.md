@@ -3,8 +3,8 @@ type: concept
 title: "API Gateway"
 aliases: ["api gateway", "gateway de api", "ponto único de entrada de api"]
 date_created: 2026-07-23
-date_updated: 2026-12-09
-source_count: 13
+date_updated: 2026-12-10
+source_count: 14
 tags: [api-gateway, arquitetura-distribuida, gatekeeper, roteamento, edge-functions, single-point-of-failure]
 skill: tech-mentor-backend
 status: stable
@@ -98,6 +98,10 @@ Gateway centraliza rate limit com políticas mais sofisticadas que LB (auth, ide
 
 A Uber usa o conceito dentro da malha, não só na borda: cada domínio tem um gateway que é a única porta de entrada e esconde serviços, tabelas e ETL ([[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]]). Funciona como interface OO; os serviços por trás podem ser reescritos sem migrar consumidores. Duas grandes reescritas de plataforma aconteceram assim. É um uso diferente do gateway de borda (Kong, AWS API Gateway): ver [[wiki/concepts/doma-domain-oriented-microservice-architecture|DOMA]].
 
+## Parte de um sistema de API management (Red Hat)
+
+[[wiki/sources/o-que-faz-um-api-gateway-red-hat]] define o gateway como [[wiki/concepts/reverse-proxy]] que agrega os serviços necessários a cada chamada e o coloca como **uma parte** de um sistema de [[wiki/concepts/api-management]]: o gateway intercepta, o sistema de gestão executa autenticação, roteamento, rate limiting, billing, monitoramento, analytics, políticas, alertas e segurança. Acrescenta à lista de responsabilidades acima o offload de terminação SSL e cache (baixa latência), cinco mecanismos de tráfego (rate limit, throttling com burst e cotas, controle de concorrência, circuit breaking, balanceamento dinâmico) e o papel de Ingress controller no [[wiki/concepts/kubernetes]]. Não fala de single point of failure nem do risco de acumular funções de borda descrito acima. Viés de fornecedor.
+
 ## Key Sources
 
 - [[wiki/sources/api-gateway-bff]]
@@ -113,3 +117,4 @@ A Uber usa o conceito dentro da malha, não só na borda: cada domínio tem um g
 - [[wiki/sources/rate-limit-estrategias-fixed-sliding-token-leaky-bernardo-lobato]] — gateways oferecem fixed window e token bucket; cotas contratuais de API em SaaS/gateway
 - [[wiki/sources/arquitetura-orientada-a-eventos-luiz-gago-faria-otavio-santana-eduardo-macris]] — gestão de API (credenciais, quem consome qual dado) é reaproveitada ao buscar o dado completo após evento enxuto
 - [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — gateway como entrada única de cada domínio, não só da borda
+- [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — gateway como reverse proxy e parte de um sistema de [[wiki/concepts/api-management]]; cinco políticas de tráfego; Ingress controller no Kubernetes

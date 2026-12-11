@@ -3,8 +3,8 @@ type: concept
 title: "Reverse Proxy"
 aliases: ["proxy reverso", "reverse proxy", "web server como proxy"]
 date_created: 2026-07-20
-date_updated: 2026-11-10
-source_count: 6
+date_updated: 2026-12-10
+source_count: 7
 tags: [nginx, reverse-proxy, infra, deploy, web-server, traefik, coolify, auto-update, disponibilidade]
 skill: tech-mentor-infra
 status: stub
@@ -43,6 +43,10 @@ Usuário → Nginx (porta 80) → app na porta 3001 (blue) ou 3002 (green)
 
 O reverse proxy age pelo servidor; o [[wiki/concepts/forward-proxy]] age pelo cliente, como no [[wiki/entities/icmp-browser]] ([[wiki/sources/icmp-browser-navegar-na-internet-via-ping-go-michel-leonardo]]).
 
+## API gateway como reverse proxy
+
+[[wiki/sources/o-que-faz-um-api-gateway-red-hat]] define o [[wiki/concepts/api-gateway]] como um reverse proxy que aceita todas as chamadas de API, agrega os serviços necessários e devolve o resultado. A diferença em relação a um proxy comum é a agregação e as políticas de gestão por cima ([[wiki/concepts/api-management]]).
+
 ## Key Sources
 
 - [[wiki/sources/omxterm-terminal-web-pty-websocket-ssh-deploy-docker-traefik-otavio-miranda]] — Traefik + Let's Encrypt + rate limit em Docker
@@ -55,3 +59,4 @@ O reverse proxy age pelo servidor; o [[wiki/concepts/forward-proxy]] age pelo cl
 ## Key sources (adição 2026-11-10)
 
 - [[wiki/sources/polling-sse-websocket-comunicacao-em-tempo-real]] — SSE funcionaria atrás de proxy reverso por ser HTTP; ressalva de buffer (`X-Accel-Buffering`) em [[wiki/concepts/server-sent-events]]
+- [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — API gateway definido como reverse proxy que agrega serviços

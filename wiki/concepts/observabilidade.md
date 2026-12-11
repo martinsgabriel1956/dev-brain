@@ -3,8 +3,8 @@ type: concept
 title: "Observabilidade"
 aliases: ["observabilidade", "observability", "três pilares", "metrics logs traces"]
 date_created: 2026-04-22
-date_updated: 2026-12-04
-source_count: 22
+date_updated: 2026-12-10
+source_count: 23
 tags: [observabilidade, metricas, logs, traces, prometheus, sre, infraestrutura]
 skill: tech-mentor-system-design
 status: stable
@@ -212,3 +212,4 @@ Para uma introdução ([[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-t
 [[wiki/sources/metodo-star-galego]]: código, logs e AWS X-Ray (tracing distribuído da AWS `[external]`) são as ferramentas citadas para achar um gargalo de I/O num exemplo de currículo.
 
 - [[wiki/sources/metodo-star-galego]]
+- [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — analytics, monitoramento, log de requisições, métricas e tracing distribuído centralizados no API gateway

@@ -3,8 +3,8 @@ type: concept
 title: "DevOps Culture"
 aliases: ["devops", "cultura devops"]
 date_created: 2026-08-23
-date_updated: 2026-10-26
-source_count: 2
+date_updated: 2026-12-10
+source_count: 3
 tags: [devops, cicd, cultura, colaboração]
 skill: tech-mentor-infra
 status: stub
@@ -28,3 +28,4 @@ O segundo requisito citado junto (automação extensiva via [[wiki/concepts/pipe
 
 - [[wiki/sources/continuous-delivery-martin-fowler]]
 - [[wiki/sources/introducao-ao-terraform-iac-devops]] — Introdução ao Terraform: ferramenta-chave de DevOps
+- [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — DevOps usa microsserviços que se comunicam por API; o gateway ganha valor com a complexidade

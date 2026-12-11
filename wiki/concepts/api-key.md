@@ -3,8 +3,8 @@ type: concept
 title: "API Key"
 aliases: ["API Key", "chave de serviço", "service key"]
 date_created: 2026-09-14
-date_updated: 2026-11-16
-source_count: 3
+date_updated: 2026-12-10
+source_count: 4
 tags: [api-key, token, autenticacao, b2b, seguranca]
 skill: tech-mentor-security
 status: draft
@@ -50,3 +50,4 @@ Em [[wiki/sources/frontpush-api-e-protocolo-http-metodos-get-post-put-delete]], 
 - [[wiki/sources/anatomia-de-um-token-1-opaco-vs-autocontido-bernardo-lobato]] — definição, vantagem de simplicidade, risco de vazamento, boas práticas de armazenamento/rotação/mTLS
 - [[wiki/sources/secrets-vazadas-no-github-conceitos-e-riscos]] — formato reconhecível por prefixo como vetor de busca em escala para credenciais vazadas
 - [[wiki/sources/frontpush-api-e-protocolo-http-metodos-get-post-put-delete]]: FrontPUSH, JavaScript aula 13: chave × API pública
+- [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — rate limit aplicado por cliente ou por chave de API no gateway

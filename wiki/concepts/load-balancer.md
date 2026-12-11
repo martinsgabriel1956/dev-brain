@@ -3,8 +3,8 @@ type: concept
 title: "Load Balancer"
 aliases: ["lb", "load balancing", "l4", "l7", "round robin"]
 date_created: 2026-04-23
-date_updated: 2026-11-10
-source_count: 24
+date_updated: 2026-12-10
+source_count: 25
 tags: [load-balancer, l4, l7, round-robin, health-check, alta-disponibilidade, infra, nginx]
 skill: tech-mentor-infra
 status: stub
@@ -118,3 +118,4 @@ LB/proxy reverso aplica rate limit com regras mais genéricas que um API Gateway
 ## Key sources (adição 2026-11-10)
 
 - [[wiki/sources/polling-sse-websocket-comunicacao-em-tempo-real]] — SSE atravessa LB como HTTP comum; ver ressalva sobre WebSocket e camada 7 em [[wiki/concepts/websocket-vs-polling]]
+- [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — balanceamento dinâmico por saúde do servidor como função do API gateway; offload de SSL e cache
