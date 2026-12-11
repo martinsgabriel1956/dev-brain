@@ -56,7 +56,7 @@ Não é contradição frontal: a Shopify tinha mais de dez anos de código, e o 
 
 ## Open Questions
 
-- Fowler linka *TechnicalDebt* e *CannotMeasureProductivity* no bliki; nenhum dos dois está ingerido. *CannotMeasureProductivity* sustenta a parte "não testável" da hipótese e conversa com [[wiki/concepts/dora-metrics]]; candidato a próxima ingestão.
+- Fowler linka *TechnicalDebt* e *CannotMeasureProductivity* no bliki. *TechnicalDebt* foi ingerido em 2026-12-11 ([[wiki/sources/technical-debt-martin-fowler]]) e reafirma a payoff line em semanas; *CannotMeasureProductivity* segue pendente. *CannotMeasureProductivity* sustenta a parte "não testável" da hipótese e conversa com [[wiki/concepts/dora-metrics]]; candidato a próxima ingestão.
 - Existe evidência empírica para ou contra a hipótese publicada depois de 2007? Fowler pede prova ou refutação; a wiki não tem nenhuma.
 - "Semanas, não meses" é número de julgamento, sem dado. Muda com tamanho de time e domínio? A fonte não diz.
 

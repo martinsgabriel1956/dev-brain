@@ -1,18 +1,25 @@
 ---
 type: concept
 title: "Tech Debt"
-aliases: []
+aliases: ["dívida técnica", "débito técnico", "technical debt"]
 date_created: 2026-09-22
 date_updated: 2026-12-11
-source_count: 7
-tags: [tech-debt]
+source_count: 8
+tags: [tech-debt, cruft, qualidade-interna]
 skill: tech-mentor-leadership
-status: stub
+status: draft
 ---
 
 # Tech Debt
 
-Stub criado durante sweep de lint (links quebrados) a partir de referências em 2 página(s) da wiki — conteúdo completo pendente de ingest dedicado.
+## TL;DR
+
+Metáfora de [[wiki/entities/ward-cunningham]] (OOPSLA 1992) para lidar com [[wiki/concepts/cruft]], as deficiências de qualidade interna que tornam o sistema mais difícil de mudar. Fonte primária na wiki: [[wiki/sources/technical-debt-martin-fowler]] (Fowler, 2003/2019).
+
+- **Juros:** esforço extra que cada mudança paga por causa do cruft. **Principal:** esforço para removê-lo.
+- **Juros por uso, não por tempo:** só se paga ao mexer no código. Área ruim e estável pode ficar; área muito ativa pede tolerância zero. É onde a metáfora diverge da dívida financeira.
+- **Amortizar aos poucos:** como não se mede produtividade, a conta é estimativa; limpar um pouco a cada mudança concentra o esforço onde o código mais muda.
+- **Não é licença para descuido:** contrair dívida por urgência só acelera abaixo da [[wiki/concepts/design-stamina-hypothesis|design payoff line]] (semanas). Tipos de dívida: [[wiki/concepts/quadrante-de-fowler]]. Uso consciente: [[wiki/concepts/tech-debt-como-ferramenta]].
 
 ## Contexto das citações
 
@@ -21,7 +28,7 @@ Stub criado durante sweep de lint (links quebrados) a partir de referências em 
 
 ## Pendências
 
-Página não nasceu de um ingest próprio; TL;DR acima é reconstruído apenas a partir do texto das páginas que a citam. Precisa de fonte dedicada para virar `draft`/`stable`.
+A página nasceu de lint como stub; com [[wiki/sources/technical-debt-martin-fowler]] passou a `draft`. Falta a fonte primária do quadrante (*TechnicalDebtQuadrant*) e o texto de Cunningham de 1992.
 
 ## Caso: ACL que sobrevive à migração
 
@@ -43,3 +50,4 @@ Em [[wiki/sources/design-stamina-hypothesis-martin-fowler]], Fowler chama a dív
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-3-objetivo-da-arquitetura-limpa]] — a gambiarra "para limpar depois" como falácia da lebre; posição mais dura que a de dívida consciente
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-4-os-dois-valores-do-software]] — priorizar só comportamento gasta o valor maior, a estrutura; ver [[wiki/concepts/dois-valores-do-software]]
 - [[wiki/sources/design-stamina-hypothesis-martin-fowler]] — fonte primária de Fowler sobre o limite da metáfora: dívida só compensa abaixo da design payoff line
+- [[wiki/sources/technical-debt-martin-fowler]] — **fonte primária** da metáfora: cruft, juros e principal, juros por uso, amortização gradual, metáfora como desculpa

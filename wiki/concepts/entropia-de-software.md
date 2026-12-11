@@ -4,7 +4,7 @@ title: "Entropia de Software"
 aliases: ["software entropy", "software decay", "degradação de código"]
 date_created: 2026-07-27
 date_updated: 2026-12-11
-source_count: 7
+source_count: 8
 tags: [refactoring, tech-debt, craftsmanship, design-de-software, code-rot, big-ball-of-mud]
 skill: tech-mentor-backend
 status: draft
@@ -44,6 +44,10 @@ O prefácio do livro ([[wiki/sources/programador-pragmatico-prefacio-primeira-ed
 
 [[wiki/sources/design-stamina-hypothesis-martin-fowler]] desenha a entropia como gráfico: sem esforço de design, a base de código se deteriora, fica mais difícil de mudar e a produtividade (inclinação da curva de funcionalidade acumulada) cai. Ver [[wiki/concepts/design-stamina-hypothesis]].
 
+## Cruft se acumula onde há mudança (Fowler, 2019)
+
+[[wiki/sources/technical-debt-martin-fowler]] nomeia o resultado da entropia como [[wiki/concepts/cruft]] e diz onde ele cresce: onde se muda código sem atenção à qualidade interna. Mais mudanças, mais risco. Daí a recomendação de tolerância zero nas áreas de muita atividade.
+
 ## Key Sources
 
 - [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] — gramado de Eton como kaizen do programador, distinto da jardinagem do código
@@ -56,3 +60,4 @@ O prefácio do livro ([[wiki/sources/programador-pragmatico-prefacio-primeira-ed
 
 - [[wiki/sources/spec2cobolrot-envelhecer-cobol-com-ia-complexidade-vs-entropia-historica]] — entropia como acúmulo de soluções localmente justificáveis; complexidade estrutural ≠ entropia histórica
 - [[wiki/sources/design-stamina-hypothesis-martin-fowler]] — deterioração da base de código como queda da inclinação da curva de produtividade
+- [[wiki/sources/technical-debt-martin-fowler]] — cruft cresce onde há mais mudanças sem cuidado com qualidade interna

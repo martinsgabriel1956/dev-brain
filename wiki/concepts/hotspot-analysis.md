@@ -3,8 +3,8 @@ type: concept
 title: "Hotspot Analysis (Dívida Técnica)"
 aliases: ["análise de hotspots", "code churn", "complexidade ciclomática", "code hotspot"]
 date_created: 2026-07-28
-date_updated: 2026-10-08
-source_count: 2
+date_updated: 2026-12-11
+source_count: 3
 tags: [tech-debt, metricas, complexidade-ciclomatica, code-churn, sonarqube, codescene]
 skill: tech-mentor-leadership
 status: stub
@@ -42,8 +42,13 @@ CodeScene (hotspots + comportamento de time), SonarQube (métricas de qualidade,
 
 [[wiki/concepts/debt-ratio-sqale]] — dá o número agregado; hotspot analysis diz *onde* dentro desse número atacar primeiro. [[wiki/concepts/paid-framework]] — heurística alternativa mais qualitativa para o mesmo objetivo de priorização.
 
+## O fundamento: juros por uso (Fowler)
+
+[[wiki/sources/technical-debt-martin-fowler]] dá a razão conceitual da técnica: os juros da dívida só são cobrados quando se trabalha naquela parte do código, não com a passagem do tempo (é onde, diz Fowler, a metáfora financeira falha). Área com [[wiki/concepts/cruft]] e estável pode ficar; área muito ativa pede tolerância zero, até porque o cruft se acumula justamente onde há mais mudanças. Hotspot analysis é a versão medida desse critério.
+
 ## Key Sources
 
 - [[wiki/sources/tech-debt-guia-completo-gestao-metricas]]
 
 - [[wiki/sources/sharding-milhoes-de-escritas-partition-key-consistent-hashing-pedro-camaforte]] — hot shard (celebridade/post viral) e soluções; ver [[wiki/concepts/hot-shard]]
+- [[wiki/sources/technical-debt-martin-fowler]] — juros cobrados por uso, não por tempo: fundamento do critério complexidade × frequência de mudança

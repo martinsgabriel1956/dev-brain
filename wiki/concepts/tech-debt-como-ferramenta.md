@@ -4,7 +4,7 @@ title: "Tech Debt como Ferramenta"
 aliases: ["tech debt deliberado", "dívida técnica estratégica", "ship with debt"]
 date_created: 2026-04-26
 date_updated: 2026-12-11
-source_count: 22
+source_count: 23
 tags: [tech-debt, carreira, craftsmanship, estrategia, velocidade, under-engineering, alocacao-de-tempo, medicao]
 skill: tech-mentor-leadership
 status: draft
@@ -148,6 +148,10 @@ A 16.1 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codi
 
 Segundo [[wiki/sources/design-stamina-hypothesis-martin-fowler]], trocar design por velocidade só compensa enquanto a entrega está abaixo da [[wiki/concepts/design-stamina-hypothesis|design payoff line]], que Fowler estima em **semanas, não meses**. Isso aperta o "faça deploy com debt, pague depois se sobreviver": se a validação demora meses, a dívida já começou a cobrar juros maiores que o ganho antes de a feature provar valor.
 
+## A análise que quase nunca é feita (Fowler, 2019)
+
+[[wiki/sources/technical-debt-martin-fowler]] dá a crítica mais direta ao uso da metáfora como licença: o argumento "evitar cruft custa esforço, então com feature urgente contraímos dívida" quase nunca vem com a análise feita. Os juros chegam rápido e desaceleram justamente as features urgentes; os times "estouram todos os cartões" e entregam mais tarde do que entregariam cuidando da qualidade interna. Fowler também lembra que as estimativas para essa decisão (custo da feature com e sem cruft, custo da limpeza) são de baixa precisão, porque não se mede produtividade.
+
 ## Key Sources
 
 - [[wiki/sources/fatores-nao-tecnicos-codigo-ruim-bons-desenvolvedores-bernardo-lobato]] — framework de quatro fatores não técnicos; reforça "tornar a dívida visível" sem normalizar atalho como desculpa
@@ -172,3 +176,4 @@ Segundo [[wiki/sources/design-stamina-hypothesis-martin-fowler]], trocar design 
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: texto do cap. 3; corrige que Ousterhout não cunha "dívida técnica" e que o "para sempre" não se limita à dívida imprudente
 - [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — 16.1: gambiarra aceita com prazo de 3 meses × 2 horas ou incompatibilidade entre equipes; fração do esforço para limpeza
 - [[wiki/sources/design-stamina-hypothesis-martin-fowler]] — dívida como ferramenta tem prazo: só abaixo da payoff line, que Fowler põe em semanas
+- [[wiki/sources/technical-debt-martin-fowler]] — a metáfora como desculpa: análise de dívida por urgência quase nunca é feita; juros cobram rápido; estimativas imprecisas

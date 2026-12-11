@@ -3,8 +3,8 @@ type: concept
 title: "Boy Scout Rule"
 aliases: ["regra do escoteiro", "leave the campground cleaner", "deixe o código mais limpo do que encontrou"]
 date_created: 2026-07-09
-date_updated: 2026-12-02
-source_count: 7
+date_updated: 2026-12-11
+source_count: 8
 tags: [craftsmanship, tech-debt, refactoring, clean-code, principios]
 skill: tech-mentor-leadership
 status: stable
@@ -57,6 +57,10 @@ A 3.2 de *A Philosophy of Software Design* descreve a mesma disciplina sem usar 
 
 A 16.1 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] vai além da regra: "sempre que modificar qualquer código, tente encontrar uma maneira de melhorar o design do sistema pelo menos um pouco", e "se você não está melhorando o design, provavelmente o está piorando". A regra admite deixar o código como estava; Ousterhout diz que isso, na prática, não existe. A skill lista a regra ao lado de *Debt Sprint* e contra o "refactoring project de 6 meses com feature freeze" ([skill: tech-mentor-backend, `references/software-craftsmanship.md`]); o exemplo de três meses da 16.1 vai na mesma direção (alternativa de dias agora, o resto agendado).
 
+## Amortizar o principal aos poucos (Fowler)
+
+Em [[wiki/sources/technical-debt-martin-fowler]], Fowler recomenda pagar o principal da dívida gradualmente: gastar uns dois dias a mais na primeira feature para limpar parte do [[wiki/concepts/cruft]], baixando os juros das próximas. A vantagem que ele aponta é a mesma da regra: limpando o que se toca, o esforço vai sozinho para as áreas que mais mudam, que são as que mais precisam.
+
 ## Key Sources
 
 - [[wiki/sources/fatores-nao-tecnicos-codigo-ruim-bons-desenvolvedores-bernardo-lobato]] — mesmo princípio de disciplina de pagamento contínuo, sem citar a regra nominalmente
@@ -66,3 +70,4 @@ A 16.1 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codi
 - [[wiki/sources/por-que-code-bases-degradam-estrategias-code-rot]] — defende enforçar a regra no code review ("nenhum PR deixa o código pior") com hotfix como única exceção; prazo apertado não é justificativa para gambiarra
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: 3.2, investimento reativo como a mesma disciplina sem o nome
 - [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — 16.1: "se não está melhorando o design, provavelmente o está piorando"
+- [[wiki/sources/technical-debt-martin-fowler]] — amortização gradual do principal concentra a limpeza onde o código mais muda
