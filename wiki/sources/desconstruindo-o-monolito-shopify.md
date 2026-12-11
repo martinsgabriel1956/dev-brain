@@ -3,7 +3,7 @@ type: source
 title: "Desconstruindo o monolito: o monolito modular da Shopify (Kirsten Westeinde)"
 aliases: ["deconstructing the monolith", "deconstructing the monolith shopify", "componentization shopify", "shopify modular monolith 2019"]
 date_created: 2026-12-09
-date_updated: 2026-12-09
+date_updated: 2026-12-11
 source_file: /home/gabriel-martins/Documentos/dev-brain/raw/desconstruindo-o-monolito-shopify.md
 source_url: "https://shopify.engineering/deconstructing-monolith-designing-software-maximizes-developer-productivity"
 author: "Kirsten Westeinde"
@@ -60,6 +60,7 @@ Post de 2019 de [[wiki/entities/kirsten-westeinde|Kirsten Westeinde]] no blog de
 - O post de Dan Manges sobre imposição de fronteiras em Rails é citado sem título; não seguido.
 - Nenhuma métrica de antes e depois (tempo de CI, onboarding, taxa de falhas) é dada. O ganho é relatado, não medido.
 - A palestra de [[wiki/entities/simon-brown]] no GOTO 2018 sobre monolitos modulares fica como leitura indicada.
+- **Fonte primária de Fowler ingerida (2026-12-11):** [[wiki/sources/design-stamina-hypothesis-martin-fowler]] é mais restritiva que a leitura daqui. Fowler põe a design payoff line em semanas, não meses, e (inferência a partir do gráfico) a velocidade cai antes do cruzamento das curvas. "Refatorar o mais tarde possível" é leitura da Shopify, não do artigo.
 
 ## Raw Quotes
 

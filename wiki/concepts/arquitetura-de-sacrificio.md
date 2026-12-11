@@ -3,9 +3,8 @@ type: concept
 title: "Arquitetura de Sacrifício"
 aliases: ["sacrificial architecture", "arquitetura sacrificial", "arquitetura de sacrificio", "código descartável deliberado"]
 date_created: 2026-08-10
-date_updated: 2026-08-10
-date_updated: 2026-08-18
-source_count: 2
+date_updated: 2026-12-11
+source_count: 3
 tags: [arquitetura, evolutionary-design, monolito, microsservicos, tech-debt, refatoracao, martin-fowler]
 skill: tech-mentor-backend
 status: draft
@@ -48,7 +47,12 @@ Substituibilidade modular é argumento pró-[[wiki/concepts/microsservicos|micro
 
 [[wiki/sources/monolith-first-martin-fowler]] cita explicitamente esta mesma ideia (`SacrificialArchitecture`) como um dos quatro caminhos práticos para executar a estratégia [[wiki/concepts/monolith-first]]: tratar o monolito inicial como descartável por inteiro, sem culpa nisso, se ele acelerar a chegada ao mercado — mesma tese central já registrada acima, aplicada especificamente à escolha monolito-vs-microsserviços do dia 1 de um projeto.
 
+## Sacrifício consciente × corte de design
+
+*(inferência)* Arquitetura de sacrifício é escolher uma arquitetura sabendo que será jogada fora; [[wiki/sources/design-stamina-hypothesis-martin-fowler]] trata de outra coisa, cortar o esforço de design para ganhar velocidade. Fowler diz que essa segunda troca só vale abaixo da [[wiki/concepts/design-stamina-hypothesis|design payoff line]].
+
 ## Key Sources
 
 - [[wiki/sources/monolith-first-martin-fowler]] — SacrificialArchitecture citada como um dos caminhos práticos do princípio Monolith First
 - [[wiki/sources/arquitetura-de-sacrificio]] — artigo original de Martin Fowler (2014), com os casos eBay e Google.
+- [[wiki/sources/design-stamina-hypothesis-martin-fowler]] — cortar design por velocidade só vale abaixo da payoff line; diferente de sacrificar uma arquitetura de propósito

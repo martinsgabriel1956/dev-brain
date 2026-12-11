@@ -26,6 +26,7 @@ date_updated: 2026-12-10
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/design-stamina-hypothesis-martin-fowler]] | Bliki de [[wiki/entities/martin-fowler\|Fowler]] (20/06/2007, fonte primária): sem design o projeto entrega mais no início e depois desacelera; com design mantém a inclinação e ultrapassa na *design payoff line*; abaixo dela cortar design pode compensar, acima sempre atrasa; Fowler põe a linha em semanas, não meses; hipótese não testável (não se mede produtividade) usada como axioma; limite da metáfora de [[wiki/concepts/tech-debt\|dívida técnica]]; mais restritiva que a leitura da Shopify |
 | [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] | Página de tópico da [[wiki/entities/red-hat|Red Hat]] (2019): [[wiki/concepts/api-gateway|API gateway]] como reverse proxy que agrega serviços e é **parte** de um sistema de [[wiki/concepts/api-management|API management]]; offload de SSL e cache; cinco políticas de tráfego (rate limit, throttling, concorrência, circuit breaking, balanceamento dinâmico); Ingress controller no Kubernetes com Istio/Linkerd; ressalva: trecho "HTTP API × REST API" contradiz statelessness |
 | [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] | Prefácio de [[wiki/entities/the-pragmatic-programmer\|The Pragmatic Programmer]] ([[wiki/entities/andy-hunt\|Hunt]] e [[wiki/entities/dave-thomas\|Thomas]]), tradução do usuário em cinco partes: livro prático e para o indivíduo; não há melhor ferramenta, linguagem ou SO; cinco traços do [[wiki/concepts/programador-pragmatico\|programador pragmático]]; Dica 1 "Importe-se com o Seu Ofício" e Dica 2 "Pense! Sobre o Seu Trabalho" (*THINK!* da IBM); catedrais e [[wiki/concepts/software-craftsmanship\|ofício]] em equipes grandes; gramado de Eton e [[wiki/concepts/kaizen]] |
 | [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] | Post "Traits and Mixins Are Not OOP" ([[wiki/entities/yegor-bugayenko\|Yegor Bugayenko]], 07/03/2017): [[wiki/concepts/mixin-oop\|mixins]] Ruby com `include` e `super` leem o interior da classe e quebram o encapsulamento; [[wiki/concepts/classe-utilitaria\|classe utilitária]] ao menos diz de onde vem o método; decoradores componíveis como alternativa. Exemplo com `extend` não roda (verificado). Raw reescrito por licença |
@@ -1424,7 +1425,7 @@ date_updated: 2026-12-10
 
 | Page | Hook |
 |---|---|
-| [[wiki/concepts/design-stamina-hypothesis]] | Fowler: sem design anda-se rápido no início e depois a velocidade cai; investir quando a entrega desacelera |
+| [[wiki/concepts/design-stamina-hypothesis]] | Fowler: sem design anda-se rápido no início e depois a velocidade cai; payoff line em semanas, não meses (fonte primária em [[wiki/sources/design-stamina-hypothesis-martin-fowler]]) |
 
 ### Criar conteúdo técnico: carreira à prova de crises (2026-12-09)
 

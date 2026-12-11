@@ -3,8 +3,8 @@ type: concept
 title: "Emergent Design"
 aliases: ["design emergente", "emergent design"]
 date_created: 2026-09-04
-date_updated: 2026-12-03
-source_count: 5
+date_updated: 2026-12-11
+source_count: 6
 tags: [testes, tdd, design, xunit, bduf]
 skill: tech-mentor-testing
 status: stable
@@ -22,6 +22,10 @@ Ver a discussão informal já existente em [[wiki/concepts/tdd]] ("As duas escol
 
 A 19.4 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] é a crítica mais direta da wiki ao design emergente: construir a abstração um teste de cada vez a monta em pedaços que não se encaixam; melhor projetá-la de uma vez quando for necessária ([[wiki/concepts/incrementos-como-abstracoes]]).
 
+## Também conta como design (Fowler, 2007)
+
+[[wiki/sources/design-stamina-hypothesis-martin-fowler]] inclui o design evolutivo na definição de design. Fazer design emergente não é "não fazer design": o projeto sem design do gráfico de Fowler é o que não investe em nenhuma das duas formas. Ver [[wiki/concepts/design-stamina-hypothesis]].
+
 ## Key Sources
 
 - [[wiki/sources/emergent-design-xunitpatterns]] — **fonte primária dedicada**: define o termo diretamente e nomeia o oposto formal, [[wiki/concepts/bduf|BDUF]]
@@ -29,3 +33,4 @@ A 19.4 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-so
 - [[wiki/sources/test-driven-development-xunitpatterns]] — cita o termo, cunhado por contraste com test-first development
 - [[wiki/sources/test-first-development-xunitpatterns]] — confirma, pelo lado do termo-irmão test-first, que essa é a característica que TDD acrescenta e test-first não exige
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.4: crítica ao design que emerge um teste de cada vez
+- [[wiki/sources/design-stamina-hypothesis-martin-fowler]] — design evolutivo conta como esforço de design; "sem design" é não fazer nem um nem outro
