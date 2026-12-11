@@ -3,8 +3,8 @@ type: concept
 title: "Same-Origin Policy"
 aliases: ["same-origin policy", "sop", "política de mesma origem", "cross-origin read", "cross-origin write"]
 date_created: 2026-11-03
-date_updated: 2026-12-03
-source_count: 6
+date_updated: 2026-12-11
+source_count: 7
 tags: [same-origin-policy, navegador, seguranca, origem, cross-origin]
 skill: tech-mentor-security
 status: draft
@@ -26,7 +26,7 @@ Política do navegador que limita como uma origem interage com outra. Duas URLs 
 
 ## O que a política não impede
 
-A escrita passa. É por isso que [[wiki/concepts/csrf]] funciona sem violar a política: a requisição autenticada chega ao servidor, e o atacante não precisa ler a resposta ([[wiki/sources/csrf-cross-site-request-forgery]]). [external] A própria MDN indica um token imprevisível para bloquear escritas entre origens ([[wiki/concepts/csrf-token]]).
+A escrita passa. A [[wiki/entities/portswigger|PortSwigger]] descreve o CSRF como um contorno "parcial" da política, que existe para impedir que sites interfiram uns nos outros ([[wiki/sources/csrf-portswigger-web-security-academy]]). Não contradiz a outra fonte: ninguém lê a resposta. É por isso que [[wiki/concepts/csrf]] funciona sem violar a política: a requisição autenticada chega ao servidor, e o atacante não precisa ler a resposta ([[wiki/sources/csrf-cross-site-request-forgery]]). [external] A própria MDN indica um token imprevisível para bloquear escritas entre origens ([[wiki/concepts/csrf-token]]).
 
 ## Origem não é site
 
@@ -56,3 +56,4 @@ Em [[wiki/sources/javascript-ninja-api-rest-com-express]] e [[wiki/sources/javas
 - [[wiki/sources/javascript-ninja-introducao-ao-ajax]]: JavaScript Ninja, semana 28, vídeo 01: Ajax, os três passos do XHR e a aba Network
 - [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express, app.get e o primeiro erro de CORS
 - [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]]: JavaScript Ninja, semana 32, vídeo 03: cors(), req.params e res.status(404).json
+- [[wiki/sources/csrf-portswigger-web-security-academy]]: CSRF como contorno parcial da política

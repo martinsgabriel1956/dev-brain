@@ -64,6 +64,7 @@ Vídeo didático, de autor não identificado, que explica [[wiki/concepts/csrf|C
 - **Origem ou site?** O vídeo define CSRF por "origens diferentes", mas `SameSite` compara sites. [external] A PortSwigger observa que um pedido entre origens ainda pode ser same-site, o que abre o bypass por domínios irmãos.
 - **APIs JSON:** o vídeo só cobre formulário. O preflight mudaria o vetor em APIs que exigem `application/json`, mas o detalhe da OWASP chegou apenas em resumo e não foi conferido no texto integral.
 - A descrição do vídeo, com os links prometidos, não veio junto da transcrição.
+- **Fonte primária da PortSwigger:** a página principal de CSRF foi ingerida em [[wiki/sources/csrf-portswigger-web-security-academy]]. As três condições citadas aqui como `[external]` vêm dela. Ela chama o CSRF de contorno "parcial" da same-origin policy, enquanto o vídeo diz que a política não é quebrada; as duas concordam no mecanismo.
 
 ## Quotes
 

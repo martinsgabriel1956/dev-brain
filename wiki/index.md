@@ -26,6 +26,7 @@ date_updated: 2026-12-10
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/csrf-portswigger-web-security-academy]] | Página de CSRF da Web Security Academy da [[wiki/entities/portswigger\|PortSwigger]] (fonte primária, sem data): contorno "parcial" da same-origin policy; três condições (ação relevante, sessão só por cookie, nenhum parâmetro imprevisível); exploit por formulário autoenviado e por `<img>` com GET; entrega igual à do XSS refletido; PoC no [[wiki/entities/burp-suite\|Burp Suite]]; defesas: [[wiki/concepts/csrf-token\|token]], [[wiki/concepts/samesite-cookie\|`SameSite`]] (Chrome `Lax` por padrão desde 2021) e [[wiki/concepts/validacao-por-referer\|`Referer`]], esta a mais fraca |
 | [[wiki/sources/design-stamina-hypothesis-martin-fowler]] | Bliki de [[wiki/entities/martin-fowler\|Fowler]] (20/06/2007, fonte primária): sem design o projeto entrega mais no início e depois desacelera; com design mantém a inclinação e ultrapassa na *design payoff line*; abaixo dela cortar design pode compensar, acima sempre atrasa; Fowler põe a linha em semanas, não meses; hipótese não testável (não se mede produtividade) usada como axioma; limite da metáfora de [[wiki/concepts/tech-debt\|dívida técnica]]; mais restritiva que a leitura da Shopify |
 | [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] | Página de tópico da [[wiki/entities/red-hat|Red Hat]] (2019): [[wiki/concepts/api-gateway|API gateway]] como reverse proxy que agrega serviços e é **parte** de um sistema de [[wiki/concepts/api-management|API management]]; offload de SSL e cache; cinco políticas de tráfego (rate limit, throttling, concorrência, circuit breaking, balanceamento dinâmico); Ingress controller no Kubernetes com Istio/Linkerd; ressalva: trecho "HTTP API × REST API" contradiz statelessness |
 | [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] | Prefácio de [[wiki/entities/the-pragmatic-programmer\|The Pragmatic Programmer]] ([[wiki/entities/andy-hunt\|Hunt]] e [[wiki/entities/dave-thomas\|Thomas]]), tradução do usuário em cinco partes: livro prático e para o indivíduo; não há melhor ferramenta, linguagem ou SO; cinco traços do [[wiki/concepts/programador-pragmatico\|programador pragmático]]; Dica 1 "Importe-se com o Seu Ofício" e Dica 2 "Pense! Sobre o Seu Trabalho" (*THINK!* da IBM); catedrais e [[wiki/concepts/software-craftsmanship\|ofício]] em equipes grandes; gramado de Eton e [[wiki/concepts/kaizen]] |
@@ -1360,6 +1361,12 @@ date_updated: 2026-12-10
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Cross-site request forgery (CSRF): PortSwigger (2026-12-11)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/validacao-por-referer]] | Defesa anti-CSRF que aceita só pedidos com `Referer` do próprio domínio; menos eficaz que o token (stub) |
 
 ### O que faz um API gateway?: Red Hat (2026-12-10)
 
@@ -5122,6 +5129,12 @@ date_updated: 2026-12-10
 
 ## Entities
 
+### Cross-site request forgery (CSRF): PortSwigger (2026-12-11)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/burp-suite]] | Ferramenta de teste web da PortSwigger; gerador de PoC de CSRF e Intruder para brute force (stub) |
+
 ### O que faz um API gateway?: Red Hat (2026-12-10)
 
 | Page | Hook |
@@ -5398,7 +5411,7 @@ date_updated: 2026-12-10
 - [[wiki/entities/vue]] — framework JavaScript de UI; linha 3.x, projeto novo com `npm create vue@latest`
 - [[wiki/entities/nodejs]] — runtime JavaScript sobre o V8; traz o npm e roda as ferramentas de front end
 - [[wiki/entities/lodash]] — biblioteca utilitária de JavaScript; `cloneDeep` como gargalo no CPU profile de uma rota Node.js
-- [[wiki/entities/portswigger]] — plataforma do laboratório de CSRF e referência sobre bypasses de `SameSite`
+- [[wiki/entities/portswigger]] — Web Security Academy (página de CSRF ingerida), laboratório de CSRF e bypasses de `SameSite`; empresa do Burp Suite
 - [[wiki/entities/alan-kay]] — cunhou o termo *object-oriented programming*; define POO por mensagens, não por herança
 - [[wiki/entities/fabricio-veronez]] — criador de conteúdo de cloud e DevOps, dono da Formação DevOps Pro; identificação inferida
 - [[wiki/entities/link-nacional]] — empresa/canal brasileiro; roteiro de história do computador

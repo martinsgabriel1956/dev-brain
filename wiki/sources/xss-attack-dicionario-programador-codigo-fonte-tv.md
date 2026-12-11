@@ -61,7 +61,7 @@ Episódio da série "Dicionário do Programador" do [[wiki/entities/codigo-fonte
 ## Open Questions
 
 - A estatística "74% dos ataques em 2019 relacionados a XSS" e "60%+ dos sites vulneráveis" não cita fonte primária no vídeo — vale investigar um relatório específico (ex.: Positive Technologies, Acunetix, OWASP) numa ingestão futura dedicada a dados de mercado de vulnerabilidades.
-- O nome da vulnerabilidade citada como decorrência do mesmo mecanismo de URL (transcrito foneticamente como "skellen Jackson") não pôde ser confirmado como CSRF com certeza — a transcrição automática do áudio original é ambígua nesse trecho específico. Fica como open question até uma fonte que trate CSRF explicitamente ser ingerida.
+- O nome da vulnerabilidade citada como decorrência do mesmo mecanismo de URL (transcrito foneticamente como "skellen Jackson") não pôde ser confirmado como CSRF com certeza — a transcrição automática do áudio original é ambígua nesse trecho específico. Fica como open question até uma fonte que trate CSRF explicitamente ser ingerida. **Atualização 2026-12-11:** [[wiki/sources/csrf-portswigger-web-security-academy]] diz que a entrega do CSRF é "essencialmente a mesma" do XSS refletido, o que torna a leitura "CSRF" plausível; o áudio continua sem confirmação.
 - Nenhuma página de conceito dedicada existe ainda para CSP ou CSRF na wiki — ambos aparecem aqui e em [[wiki/concepts/xss]] apenas como menção lateral dentro de outras páginas, candidatos a stub numa ingestão futura focada neles.
 
 ## Raw Quotes

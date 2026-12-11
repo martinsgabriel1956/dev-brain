@@ -43,6 +43,7 @@ Vídeo de laboratório autorizado (autor/canal não identificados) usa como pret
 
 ## Entidades e Conceitos Tocados
 
+- [[wiki/entities/burp-suite]] (Intruder)
 - [[wiki/concepts/attack-surface]]
 - [[wiki/concepts/rate-limiting]]
 - [[wiki/concepts/ataque-online-vs-offline-senha]]

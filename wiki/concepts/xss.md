@@ -3,8 +3,8 @@ type: concept
 title: "XSS (Cross-Site Scripting)"
 aliases: ["xss", "cross-site scripting", "injeção javascript", "script injection"]
 date_created: 2026-06-10
-date_updated: 2026-12-03
-source_count: 17
+date_updated: 2026-12-11
+source_count: 18
 tags: [security, xss, owasp, appsec, input-sanitization, attack-surface, dvwa, csp]
 skill: tech-mentor-security
 status: draft
@@ -27,6 +27,9 @@ Vulnerabilidade que permite injetar código JavaScript malicioso em páginas ser
 - Roubar cookies de sessão (`document.cookie`)
 - Fazer requisições autenticadas em nome da vítima (CSRF via XSS). [external] Segundo o [cheat sheet da OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html), XSS derruba todas as mitigações de [[wiki/concepts/csrf]], incluindo o [[wiki/concepts/csrf-token]]
 - Redirecionar para sites de phishing
+
+O caminho inverso também vale: a entrega de um CSRF é "essencialmente a mesma" do XSS refletido, por link ou HTML num site popular ([[wiki/sources/csrf-portswigger-web-security-academy]]).
+
 - Keylogging, captura de formulários
 
 ## Como Prevenir
@@ -120,3 +123,4 @@ Em [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]], o `value`
 - [[wiki/sources/javascript-ninja-dom-metodos-parte-2]]: JavaScript Ninja, semana 26, vídeo 05: createTextNode como texto literal
 - [[wiki/sources/javascript-ninja-innerhtml-problemas-de-seguranca]]: JavaScript Ninja, semana 31, vídeo 02: img onerror via innerHTML; script não executa; tratar no back-end
 - [[wiki/sources/javascript-ninja-insertadjacenthtml]]: JavaScript Ninja, semana 31, vídeo 03: insertAdjacentHTML com os mesmos riscos
+- [[wiki/sources/csrf-portswigger-web-security-academy]]: entrega de CSRF igual à do XSS refletido
