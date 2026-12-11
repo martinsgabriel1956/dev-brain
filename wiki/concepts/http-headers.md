@@ -4,7 +4,7 @@ title: "Headers HTTP"
 aliases: ["http headers", "cabeçalhos http", "authorization header", "content-type"]
 date_created: 2026-09-30
 date_updated: 2026-12-11
-source_count: 10
+source_count: 11
 tags: [http, headers, api, metadados]
 skill: tech-mentor-networking
 status: stub
@@ -57,6 +57,10 @@ Em [[wiki/sources/javascript-ninja-ajax-parte-2-onreadystatechange-readystate-e-
 
 Em [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]], `setRequestHeader('Content-Type', 'application/x-www-form-urlencoded')` diz ao servidor como ler o corpo do POST; só vale entre `open` e `send`. Em [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]], a falta do `Access-Control-Allow-Origin` na resposta é o que o navegador acusa no erro de CORS.
 
+## Headers como Defesa Anti-CSRF (MDN)
+
+[[wiki/sources/csrf-mdn-web-docs]] usa headers em duas das três defesas principais: [[wiki/concepts/fetch-metadata|`Sec-Fetch-Site`]], posto pelo navegador, e um header customizado qualquer (ou `Content-Type: application/json`), que torna a requisição [[wiki/concepts/requisicao-simples-cors|não simples]]. Os headers de resposta `Access-Control-Allow-Origin` + `Access-Control-Allow-Credentials` desfazem a segunda. Não fala em `Referer` nem `Origin`.
+
 ## Key sources
 - [[wiki/sources/requisicao-http-anatomia-metodos-headers-body-status-code-middleware]] — headers como frases da conversa
 - [[wiki/sources/jstack-http-e-apis-rest]]: case-insensitive, Authorization Bearer, X-Org-ID (prefixo X- desaconselhado pela RFC 6648)
@@ -68,3 +72,4 @@ Em [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]], `setRequestHead
 - [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]]: JavaScript Ninja, semana 32, vídeo 03: cors(), req.params e res.status(404).json
 - [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: JavaScript Ninja, semana 32, vídeo 04: XHR síncrono, abort e POST com setRequestHeader
 - [[wiki/sources/csrf-portswigger-web-security-academy]]: `Referer` como defesa anti-CSRF
+- [[wiki/sources/csrf-mdn-web-docs]]: `Sec-Fetch-Site`, header customizado e ACAO/ACAC no contexto de CSRF

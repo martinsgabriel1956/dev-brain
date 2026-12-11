@@ -4,7 +4,7 @@ title: "Same-Origin Policy"
 aliases: ["same-origin policy", "sop", "política de mesma origem", "cross-origin read", "cross-origin write"]
 date_created: 2026-11-03
 date_updated: 2026-12-11
-source_count: 7
+source_count: 8
 tags: [same-origin-policy, navegador, seguranca, origem, cross-origin]
 skill: tech-mentor-security
 status: draft
@@ -48,6 +48,10 @@ Em [[wiki/sources/javascript-ninja-introducao-ao-ajax]], o Ajax serve para requi
 
 Em [[wiki/sources/javascript-ninja-api-rest-com-express]] e [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]], a mesma máquina com portas diferentes (front `:9000`, API `:3000`) já é outra origem; "problema de CORS é um problema de origem". Bloqueado, o servidor ainda recebe e processa a requisição (conferido); o navegador só nega a resposta ao script.
 
+## Na MDN: requisição simples e site × origem
+
+[[wiki/sources/csrf-mdn-web-docs]] explica por que a escrita passa: o `<form>` gera [[wiki/concepts/requisicao-simples-cors|requisição simples]], permitida entre origens por compatibilidade; requisições não simples não são enviadas entre origens por padrão. E confirma "origem não é site" com fonte primária: `foo.example.org` e `bar.example.org` são o mesmo site e origens diferentes, o que limita [[wiki/concepts/samesite-cookie|`SameSite`]] e a aceitação de `same-site` no [[wiki/concepts/fetch-metadata]].
+
 ## Key sources
 
 - [[wiki/sources/csrf-cross-site-request-forgery]] — os três cenários e por que CSRF não quebra a política
@@ -57,3 +61,4 @@ Em [[wiki/sources/javascript-ninja-api-rest-com-express]] e [[wiki/sources/javas
 - [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express, app.get e o primeiro erro de CORS
 - [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]]: JavaScript Ninja, semana 32, vídeo 03: cors(), req.params e res.status(404).json
 - [[wiki/sources/csrf-portswigger-web-security-academy]]: CSRF como contorno parcial da política
+- [[wiki/sources/csrf-mdn-web-docs]]: requisição simples passa entre origens; site × origem

@@ -3,8 +3,8 @@ type: entity
 title: "Express"
 aliases: ["Express.js", "express", "ExpressJS"]
 date_created: 2026-11-16
-date_updated: 2026-12-03
-source_count: 15
+date_updated: 2026-12-11
+source_count: 16
 tags: [nodejs, backend, framework, http, javascript]
 skill: lang-dynamic
 status: stub
@@ -68,6 +68,10 @@ No MVP de [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]
 
 Em [[wiki/sources/javascript-ninja-api-rest-com-express]], `npm install --save express`, `var app = express()`, `app.get('/', (req, res) => res.send(...))` e `app.listen(3000)`; `require('express')` acha o pacote em `node_modules`; rota inexistente dá 404. Em [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]], `app.use(cors())`, rota dinâmica `/user/:username` com `req.params`, `res.json` e `res.status(404).json(...)`. Em [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]], `app.post` e `req.body` com `body-parser` (`urlencoded({ extended: false })`); tudo em `app.use` roda antes das rotas. Em [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]], `users.push` em memória com checagem de duplicado. Desde o Express 4.16, `express.urlencoded()`/`express.json()` dispensam o body-parser; o Express 5 muda `extended` para `false` e deixa `req.body` `undefined` sem parser (skill lang-dynamic, `nodejs-platform-2026.md`).
 
+## Fetch Metadata na MDN
+
+[[wiki/sources/csrf-mdn-web-docs]] usa um `app.post("/transfer", ...)` em Express para mostrar a defesa anti-CSRF por [[wiki/concepts/fetch-metadata]]: lê `req.headers["sec-fetch-site"]` e só altera estado com `same-origin` ou `same-site`.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-4-back-end-node-express-nunjucks-ecoleta]]: servidor, rotas GET, `express.static` e integração com Nunjucks (Express 4, 2020)
@@ -85,3 +89,4 @@ Em [[wiki/sources/javascript-ninja-api-rest-com-express]], `npm install --save e
 - [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]]: JavaScript Ninja, semana 32, vídeo 03: cors(), req.params e res.status(404).json
 - [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]]: JavaScript Ninja, semana 32, vídeo 05: app.post, body-parser e some/filter
 - [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]]: JavaScript Ninja, semana 32, vídeo 06: users.push em memória, cadastro duplicado e desafio 32
+- [[wiki/sources/csrf-mdn-web-docs]]: handler Express que checa `Sec-Fetch-Site`

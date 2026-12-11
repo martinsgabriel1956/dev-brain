@@ -1,6 +1,6 @@
 ---
 type: index
-date_updated: 2026-12-10
+date_updated: 2026-12-11
 ---
 
 
@@ -26,6 +26,7 @@ date_updated: 2026-12-10
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/csrf-mdn-web-docs]] | Guia de CSRF da [[wiki/entities/mdn-web-docs\|MDN]] (2025-03-21, alterado em 2026-09-29): três condições; três defesas principais alternativas, [[wiki/concepts/csrf-token\|token]] (para `<form>`), [[wiki/concepts/fetch-metadata\|Fetch Metadata]] (`Sec-Fetch-Site`) e [[wiki/concepts/requisicao-simples-cors\|requisição não simples]] (para `fetch()`/XHR; o CORS com credenciais anula); [[wiki/concepts/samesite-cookie\|`SameSite`]] só como defesa em profundidade (`Lax` fraco, site ≠ origem); checklist; não cita `Referer` |
 | [[wiki/sources/csrf-portswigger-web-security-academy]] | Página de CSRF da Web Security Academy da [[wiki/entities/portswigger\|PortSwigger]] (fonte primária, sem data): contorno "parcial" da same-origin policy; três condições (ação relevante, sessão só por cookie, nenhum parâmetro imprevisível); exploit por formulário autoenviado e por `<img>` com GET; entrega igual à do XSS refletido; PoC no [[wiki/entities/burp-suite\|Burp Suite]]; defesas: [[wiki/concepts/csrf-token\|token]], [[wiki/concepts/samesite-cookie\|`SameSite`]] (Chrome `Lax` por padrão desde 2021) e [[wiki/concepts/validacao-por-referer\|`Referer`]], esta a mais fraca |
 | [[wiki/sources/design-stamina-hypothesis-martin-fowler]] | Bliki de [[wiki/entities/martin-fowler\|Fowler]] (20/06/2007, fonte primária): sem design o projeto entrega mais no início e depois desacelera; com design mantém a inclinação e ultrapassa na *design payoff line*; abaixo dela cortar design pode compensar, acima sempre atrasa; Fowler põe a linha em semanas, não meses; hipótese não testável (não se mede produtividade) usada como axioma; limite da metáfora de [[wiki/concepts/tech-debt\|dívida técnica]]; mais restritiva que a leitura da Shopify |
 | [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] | Página de tópico da [[wiki/entities/red-hat|Red Hat]] (2019): [[wiki/concepts/api-gateway|API gateway]] como reverse proxy que agrega serviços e é **parte** de um sistema de [[wiki/concepts/api-management|API management]]; offload de SSL e cache; cinco políticas de tráfego (rate limit, throttling, concorrência, circuit breaking, balanceamento dinâmico); Ingress controller no Kubernetes com Istio/Linkerd; ressalva: trecho "HTTP API × REST API" contradiz statelessness |
@@ -1361,6 +1362,13 @@ date_updated: 2026-12-10
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Cross-site request forgery (CSRF): MDN Web Docs (2026-12-11)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/fetch-metadata]] | Headers `Sec-Fetch-*` postos pelo navegador; `Sec-Fetch-Site` permite barrar requisição `cross-site` no servidor (defesa anti-CSRF) |
+| [[wiki/concepts/requisicao-simples-cors]] | Requisição simples (form) passa entre origens; JSON ou header customizado não passa, o que defende `fetch()`/XHR de CSRF até o CORS com credenciais liberar |
 
 ### Cross-site request forgery (CSRF): PortSwigger (2026-12-11)
 

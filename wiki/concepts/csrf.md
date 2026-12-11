@@ -4,7 +4,7 @@ title: "CSRF (Cross-Site Request Forgery)"
 aliases: ['csrf', 'xsrf', 'cross-site request forgery']
 date_created: 2026-09-30
 date_updated: 2026-12-11
-source_count: 4
+source_count: 5
 tags: [csrf, seguranca, cookies, owasp, tech-mentor-security]
 skill: tech-mentor-security
 status: draft
@@ -42,6 +42,19 @@ Segundo [[wiki/sources/csrf-portswigger-web-security-academy]]:
 
 ## Defesas
 
+A [[wiki/entities/mdn-web-docs|MDN]] separa três defesas principais, alternativas entre si, de uma camada extra ([[wiki/sources/csrf-mdn-web-docs]]):
+
+| Defesa | Quando usar | Página |
+|---|---|---|
+| Token CSRF | requisições vindas de `<form>`; o mais comum | [[wiki/concepts/csrf-token]] |
+| Fetch Metadata (`Sec-Fetch-Site`) | qualquer mecanismo; barra requisição `cross-site` no servidor | [[wiki/concepts/fetch-metadata]] |
+| Requisição não simples | `fetch()`/XHR com JSON ou header customizado; o CORS com credenciais anula | [[wiki/concepts/requisicao-simples-cors]] |
+| `SameSite` | só defesa em profundidade, junto de uma das anteriores | [[wiki/concepts/samesite-cookie]] |
+
+Checklist da MDN: mapear as requisições que alteram estado com cookie de sessão, aplicar ao menos uma defesa principal, evitar GET e usar `SameSite=Strict` se der, `Lax` se precisar. A MDN não cita `Referer` nem `Origin`.
+
+Detalhes por defesa:
+
 - [[wiki/concepts/csrf-token]] — valor imprevisível exigido nas ações sensíveis.
 - [[wiki/concepts/validacao-por-referer]] — checar o `Referer`; menos eficaz que o token, segundo a PortSwigger.
 - [[wiki/concepts/samesite-cookie]] — `SameSite=Strict` foi a mitigação demonstrada em [[wiki/sources/omxterm-terminal-web-pty-websocket-ssh-deploy-docker-traefik-otavio-miranda]], junto de `HttpOnly` e `Secure`. `[skill: tech-mentor-security]` `Lax` mitiga a maioria dos casos. Tem bypasses conhecidos.
@@ -62,3 +75,4 @@ O [[wiki/entities/better-auth|Better Auth]] valida o `Origin` das requisições 
 - [[wiki/sources/csrf-cross-site-request-forgery]] — mecanismo completo, cenário do banco, laboratório e duas defesas
 - [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: 403 `invalid origin` do Better Auth como defesa anti-CSRF
 - [[wiki/sources/csrf-portswigger-web-security-academy]]: fonte primária das três condições; impacto, entrega, variante GET e as três defesas comuns
+- [[wiki/sources/csrf-mdn-web-docs]]: três defesas principais (token, Fetch Metadata, requisição não simples) e `SameSite` como defesa em profundidade; checklist

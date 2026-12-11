@@ -3,8 +3,8 @@ type: concept
 title: "XMLHttpRequest (XHR)"
 aliases: ["XHR", "XMLHttpRequest", "readyState", "onreadystatechange", "responseText"]
 date_created: 2026-11-16
-date_updated: 2026-12-03
-source_count: 11
+date_updated: 2026-12-11
+source_count: 12
 tags: [javascript, web-api, xhr, ajax, http, assincrono, readystate, lang-dynamic]
 skill: lang-dynamic
 status: stub
@@ -67,6 +67,10 @@ Quatro vídeos sobre o XHR na era ES5. Em [[wiki/sources/javascript-ninja-introd
 
 Em [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]], a revisão: `open` com verbo e URL, `send`, `onreadystatechange`, `readyState` 0 a 4, `status`, `responseText` e `responseXML`. Em [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]], o terceiro parâmetro do `open` (`false` = síncrono: sem evento, mas trava a interface e o Chrome avisa), `onreadystatechange` (uma função) × `addEventListener('readystatechange')` (várias), e o `abort()` no `readyState` 2 para pegar só os headers. Conferido no navegador embutido: síncrono devolve `readyState` 4 e 200 na linha seguinte; assíncrono lido logo após o `send` está em 1 com status 0; o abort no 2 gera `[4, 0]` e `onabort`. Para só cabeçalhos, o método HEAD é o caminho direto. Em [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]] e [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]], o POST: `setRequestHeader('Content-Type', 'application/x-www-form-urlencoded')` entre `open` e `send`, corpo `username=Roberto&age=32`. Em [[wiki/sources/javascript-ninja-api-rest-com-express]], o XHR do front em `:9000` para a API em `:3000` falha primeiro por falta de `http://` na URL.
 
+## Defesa Anti-CSRF
+
+A mesma regra do `fetch()` vale para o XHR: requisições que alteram estado não devem ser [[wiki/concepts/requisicao-simples-cors|simples]]; um `setRequestHeader` com header customizado ou `Content-Type: application/json` basta, enquanto o CORS não liberar a origem com credenciais ([[wiki/sources/csrf-mdn-web-docs]]).
+
 ## Key sources
 
 - [[wiki/sources/frontpush-ajax-xmlhttprequest-open-send-readystate]]: FrontPUSH, JavaScript aula 14: XHR com open, send, readyState e responseText
@@ -80,3 +84,4 @@ Em [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]], a rev
 - [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express, app.get e o primeiro erro de CORS
 - [[wiki/sources/javascript-ninja-ajax-sincrono-abort-e-post]]: JavaScript Ninja, semana 32, vídeo 04: XHR síncrono, abort e POST com setRequestHeader
 - [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]]: JavaScript Ninja, semana 32, vídeo 05: app.post, body-parser e some/filter
+- [[wiki/sources/csrf-mdn-web-docs]]: XHR com requisição não simples como defesa anti-CSRF

@@ -3,8 +3,8 @@ type: concept
 title: "Defense in Depth"
 aliases: ["defense in depth", "defesa em profundidade", "camadas de segurança", "layered security"]
 date_created: 2026-06-05
-date_updated: 2026-10-09
-source_count: 7
+date_updated: 2026-12-11
+source_count: 8
 tags: [defense-in-depth, security, arquitetura-seguranca, least-privilege, gatekeeper, waf]
 skill: tech-mentor-security
 status: stable
@@ -51,6 +51,10 @@ Cada camada assume que a anterior pode falhar: mesmo que o agente escape da cela
 - [[wiki/concepts/valet-key-pattern]] — aplica least privilege na camada de credenciais
 - [[wiki/concepts/hardening-de-servidor]] — camada de infraestrutura (SO/serviço), fora da pilha de aplicação listada acima
 
+## Exemplo: `SameSite` Contra CSRF
+
+[[wiki/sources/csrf-mdn-web-docs]] organiza as defesas contra [[wiki/concepts/csrf]] nesse formato: uma defesa principal ([[wiki/concepts/csrf-token|token]], [[wiki/concepts/fetch-metadata|Fetch Metadata]] ou [[wiki/concepts/requisicao-simples-cors|requisição não simples]]) e [[wiki/concepts/samesite-cookie|`SameSite`]] como camada extra, que sozinho "não é uma defesa completa".
+
 ## Key Sources
 
 - [[wiki/sources/secure-design-patterns]] — 7 padrões de design seguro: Defense in Depth (múltiplas camadas independentes), Least Privilege (permissão mínima necessária), Secure Defaults (configuração padrão é segura), Fail Secure/Closed...
@@ -60,3 +64,4 @@ Cada camada assume que a anterior pode falhar: mesmo que o agente escape da cela
 - [[wiki/sources/ai-jail-sandbox-para-agentes-de-ia-akita]] — modelo de três camadas (sessão/AI Jail, código/Git, SO imutável) contra agentes de IA comprometidos
 - [[wiki/sources/seguranca-rede-wifi-pequeno-comercio-mikrotik-isolamento-clientes]] — Em pequeno comércio, as camadas são: Wi-Fi da operadora off → AP separado por finalidade → firewall `drop` entre faixas → IP fixo → [[wiki/concepts/client-isolation]]; ver [[wiki/concepts/segmentacao-de-rede-por-faixa-de-ip-e-firewall]].
 - [[wiki/sources/dotenv-arquivo-env-boas-praticas-secret-manager]] — analogia das casas (câmera, cerca, cachorro): camadas de acesso SSH/credenciais/cofre
+- [[wiki/sources/csrf-mdn-web-docs]]: `SameSite` como camada de defesa em profundidade contra CSRF

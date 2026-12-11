@@ -4,7 +4,7 @@ title: "Token CSRF"
 aliases: ["csrf token", "anti-csrf token", "synchronizer token"]
 date_created: 2026-11-03
 date_updated: 2026-12-11
-source_count: 2
+source_count: 3
 tags: [csrf, csrf-token, seguranca, formularios, appsec]
 skill: tech-mentor-security
 status: draft
@@ -35,7 +35,12 @@ No laboratório, o formulário de troca de e-mail envia apenas o novo e-mail. A 
 - [[wiki/concepts/oauth2]] — o parâmetro `state` cumpre papel análogo no fluxo de login (inferência da wiki; a fonte não trata de OAuth)
 - [[wiki/concepts/sessoes-http-cookies]] — o envio automático de cookies é o que torna o token necessário
 
+## Na MDN
+
+[[wiki/sources/csrf-mdn-web-docs]] põe o token como primeira das três defesas principais, a mais comum quando a requisição sai de um `<form>`. Acrescenta: se o token **muda a cada uso**, nem um token vazado depois permite replay; em `fetch()`, o token pode vir de um cookie ou da página e seguir num header extra (o formato double-submit, sem a ressalva da OWASP sobre a versão ingênua); e frameworks já trazem a proteção, como a tag `csrf_token` do Django. O pré-requisito é mapear todas as requisições que alteram estado. Para `fetch()`/XHR, a MDN oferece alternativas sem token: [[wiki/concepts/requisicao-simples-cors]] e [[wiki/concepts/fetch-metadata]].
+
 ## Key sources
 
 - [[wiki/sources/csrf-cross-site-request-forgery]] — o token como primeira defesa; ausência dele no laboratório
 - [[wiki/sources/csrf-portswigger-web-security-academy]]: definição do token e as três condições do ataque
+- [[wiki/sources/csrf-mdn-web-docs]]: token rotativo contra replay, token em header no `fetch()`, Django

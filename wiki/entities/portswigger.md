@@ -4,7 +4,7 @@ title: "PortSwigger"
 aliases: ["portswigger", "web security academy"]
 date_created: 2026-11-03
 date_updated: 2026-12-11
-source_count: 2
+source_count: 3
 tags: [portswigger, appsec, laboratorio, pentest, csrf]
 skill: tech-mentor-security
 status: stub
@@ -22,3 +22,4 @@ A página de abertura do tópico de CSRF agora está ingerida em [[wiki/sources/
 
 - [[wiki/sources/csrf-cross-site-request-forgery]] — laboratório com troca de e-mail vulnerável
 - [[wiki/sources/csrf-portswigger-web-security-academy]]: página da Web Security Academy sobre CSRF
+- [[wiki/sources/csrf-mdn-web-docs]]: a MDN remete à página de bypass de `SameSite` da Web Security Academy
