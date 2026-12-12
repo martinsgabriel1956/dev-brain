@@ -71,3 +71,7 @@ As ferramentas de ATS que este checklist não nomeia aparecem em [[wiki/sources/
 ## O checklist em uso (2026-12-12)
 
 [[wiki/sources/analise-de-curriculos-galego]]: o autor aplica este checklist, item a item, em três CVs reais.
+
+## Open question resolvida (2026-12-12)
+
+A tensão "customização por vaga × descrição fixa" foi respondida por [[wiki/sources/ter-multiplos-curriculos-galego]]: uma a três versões por tipo de vaga, com a mesma descrição base.

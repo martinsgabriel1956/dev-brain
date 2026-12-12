@@ -4,7 +4,7 @@ title: "Currículo vs Portfólio"
 aliases: ["currículo vs portfólio", "promise vs proof", "promessa vs prova"]
 date_created: 2026-04-23
 date_updated: 2026-12-12
-source_count: 25
+source_count: 26
 tags: [carreira, contratação, portfólio, evidência]
 skill: tech-mentor-leadership
 status: stable
@@ -163,3 +163,9 @@ Em [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]], o projeto pesso
 [[wiki/sources/projetos-networking-e-oss-galego]]: qualquer projeto "é definitivamente melhor do que nada", mas brilha mais no CV e no LinkedIn o **produto com usuários reais**, com o número de usuários e um domínio próprio. Exemplos: transcritor de vídeo do YouTube, cortador de silêncio de áudio, diretório, buscador, chatbot. Biblioteca que resolve um problema também conta, e participar do projeto de outra pessoa que ganha usuários é "uma experiência legal de você trazer".
 
 - [[wiki/sources/projetos-networking-e-oss-galego]]
+
+## Quantas versões por trilha (2026-12-12)
+
+[[wiki/sources/ter-multiplos-curriculos-galego]] dá a versão moderada de "vários currículos por trilha": um a três, "mais que três é exagero" (contra 3 a 4 em [[wiki/sources/novos-cargos-ia-e-hunting-de-vagas-fora-do-linkedin]]). As versões são "razoavelmente parecidas": muda o que fica em evidência, não a história.
+
+- [[wiki/sources/ter-multiplos-curriculos-galego]]

@@ -4,7 +4,7 @@ title: "Profile summary (resumo no topo do currículo)"
 aliases: ["profile summary", "resumo do perfil", "resumo profissional", "sumário do currículo", "objetivo profissional"]
 date_created: 2026-12-04
 date_updated: 2026-12-12
-source_count: 6
+source_count: 7
 tags: [carreira, curriculo]
 skill: tech-mentor-leadership
 status: stub
@@ -55,3 +55,9 @@ Frase genérica ("profissional que adora colaborar e ama a tecnologia", "dedicad
 Em [[wiki/sources/mais-analises-de-curriculos-galego]], o resumo de um analista de sistemas ("atualmente atuo o cargo de analista de sistemas… trabalho na empresa…") está "muito grande". Bastaria cargo, anos de experiência, empresa e tecnologia: "O resto não tem tanto valor."
 
 - [[wiki/sources/mais-analises-de-curriculos-galego]]
+
+## Um summary por versão (2026-12-12)
+
+[[wiki/sources/ter-multiplos-curriculos-galego]]: o summary é a parte que mais muda entre versões do CV: "sou dev full stack com X anos", "sou dev back-end com X anos", "sou dev front-end com X anos". O corpo é guiado por essa frase.
+
+- [[wiki/sources/ter-multiplos-curriculos-galego]]

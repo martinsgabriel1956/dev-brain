@@ -74,3 +74,7 @@ O convidado é [[wiki/entities/murillo-pezzuol]]. A aula dele foi ingerida: [[wi
 ## Aula entregue (2026-12-12)
 
 O tópico "projetos, networking, open source" do roteiro virou a aula [[wiki/sources/projetos-networking-e-oss-galego]].
+
+## Múltiplos currículos: aula entregue (2026-12-12)
+
+A pergunta "até que ponto faz sentido" ter múltiplos currículos foi respondida em [[wiki/sources/ter-multiplos-curriculos-galego]]: de um a três, por tipo de vaga.

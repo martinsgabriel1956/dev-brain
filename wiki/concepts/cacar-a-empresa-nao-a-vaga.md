@@ -3,8 +3,8 @@ type: concept
 title: "Caçar a empresa, não a vaga"
 aliases: ["target company list","lista de empresas-alvo"]
 date_created: 2026-10-07
-date_updated: 2026-11-25
-source_count: 8
+date_updated: 2026-12-12
+source_count: 9
 tags: [carreira, busca-de-vagas, estrategia, mercado-internacional]
 skill: tech-mentor-leadership
 status: stub
@@ -54,3 +54,9 @@ O primeiro dos [[wiki/concepts/tres-canais-de-vaga-internacional]] de [[wiki/sou
 - [[wiki/sources/onde-procurar-vagas-guia-definitivo]]
 - [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]] — requisitos das empresas-alvo como ponto de partida
 - [[wiki/sources/acompanhando-as-applications-galego]] — núcleo de 20 a 30 empresas com aplicação customizada
+
+## Contraponto: quantos currículos (2026-12-12)
+
+[[wiki/sources/ter-multiplos-curriculos-galego]] concorda que o CV é por trilha e não por empresa, mas fica em um a três ("mais que três é exagero"), não em 3 a 4. Para quem aplica sempre para o mesmo perfil (back-end Java em fintechs), basta um.
+
+- [[wiki/sources/ter-multiplos-curriculos-galego]]

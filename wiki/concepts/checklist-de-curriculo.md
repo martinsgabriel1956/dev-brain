@@ -4,7 +4,7 @@ title: "Checklist de currículo"
 aliases: ["checklist de CV", "resume checklist", "revisão final do currículo"]
 date_created: 2026-12-04
 date_updated: 2026-12-12
-source_count: 6
+source_count: 7
 tags: [carreira, curriculo, checklist, ats]
 skill: tech-mentor-leadership
 status: draft
@@ -81,3 +81,9 @@ A tensão "tech stack × uma página" aparece na prática: para estágios ele pr
 [[wiki/sources/mais-analises-de-curriculos-galego]] termina pedindo que a pessoa use o checklist no próprio CV e "imagine o que eu diria do seu currículo". Itens que aparecem de novo: datas completas (a educação sem data de início), contato no topo, bullets em vez de parágrafo, tecnologia em cada atividade e número de impacto. Dois itens que a lista não tem: tirar o motivo de saída do emprego e transformar a seção "Aprendendo" em competência quando já houver domínio.
 
 - [[wiki/sources/mais-analises-de-curriculos-galego]]
+
+## Tensão resolvida: customização × descrição fixa (2026-12-12)
+
+[[wiki/sources/ter-multiplos-curriculos-galego]] resolve a primeira tensão acima no sentido da leitura conciliadora. A descrição base fica; a "customização por vaga" do checklist significa ter **uma a três versões por tipo de vaga**, não uma por empresa. Cada versão muda o summary, a seleção e a ordem dos bullets e a ordem das tecnologias.
+
+- [[wiki/sources/ter-multiplos-curriculos-galego]]

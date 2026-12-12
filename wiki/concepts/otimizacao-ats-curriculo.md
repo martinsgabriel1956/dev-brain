@@ -4,7 +4,7 @@ title: "Otimização de Currículo para ATS"
 aliases: ["ATS", "applicant tracking system", "robô que lê currículo", "keyword matching currículo"]
 date_created: 2026-07-15
 date_updated: 2026-12-12
-source_count: 17
+source_count: 18
 tags: [carreira, contratação, ats, currículo]
 skill: tech-mentor-leadership
 status: draft
@@ -122,3 +122,9 @@ Em [[wiki/sources/acompanhando-as-applications-galego]], a aplicação seletiva 
 [[wiki/sources/mais-analises-de-curriculos-galego]] cobra que a lista de ferramentas de cada experiência esteja completa: "C++, sistemas distribuídos só?" Faltam a lib, o framework e a cloud (quem trabalha no Google "deve estar usando o GCP"; é suposição dele). E "SQL" não basta: "É Postgres? Sempre pego nesse ponto." É o mesmo princípio de não abreviar keywords da aula anterior.
 
 - [[wiki/sources/mais-analises-de-curriculos-galego]]
+
+## A resposta: de um a três currículos (2026-12-12)
+
+A aula prometida saiu: [[wiki/sources/ter-multiplos-curriculos-galego]]. Um CV por empresa é "loucura"; **de um a três** por tipo de vaga basta, e "mais que três é exagero". O que varia entre as versões é o summary ("sou dev back-end com X anos"), a seleção e a ordem dos bullets e a ordem das tecnologias. Nada de apagar experiência nem omitir tecnologia que você conhece. Só vale para vagas "de naturezas muito diferentes": quem aplica só para back-end Java precisa de um currículo. O risco que justifica a segunda versão é mandar um CV 100% back-end para vaga de front-end.
+
+- [[wiki/sources/ter-multiplos-curriculos-galego]]

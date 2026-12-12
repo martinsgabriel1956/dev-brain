@@ -4,7 +4,7 @@ title: "Estrutura de currículo"
 aliases: ["estrutura de CV", "CV preto no branco", "barra de habilidade no currículo", "porcentagem de habilidade"]
 date_created: 2026-11-23
 date_updated: 2026-12-12
-source_count: 10
+source_count: 11
 tags: [carreira, curriculo, cv, primeira-vaga, t-shaped]
 skill: tech-mentor-leadership
 status: stub
@@ -109,3 +109,9 @@ O checklist prometido saiu: [[wiki/sources/checklist-de-curriculo-galego]], cons
 - **Parágrafo longo** vira 4 ou 5 bullets.
 
 - [[wiki/sources/mais-analises-de-curriculos-galego]]
+
+## Título do cargo em versões diferentes (2026-12-12)
+
+[[wiki/sources/ter-multiplos-curriculos-galego]]: em cada versão do CV, o título do emprego passado pode ficar genérico ("desenvolvedor de software", "engenheiro de software") em vez de virar "dev back-end" no CV de back-end, desde que a descrição bata com a realidade. "As empresas acabam não ligando tanto assim pra isso." O limite implícito é não declarar um cargo que você não teve.
+
+- [[wiki/sources/ter-multiplos-curriculos-galego]]

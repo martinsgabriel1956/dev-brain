@@ -3,7 +3,7 @@ type: source
 title: "Currículo Google: formatação, concisão e o método XYZ (Augusto Galego)"
 aliases: ["currículo Google", "currículo Google método XYZ", "dicas de currículo do Google"]
 date_created: 2026-12-04
-date_updated: 2026-12-04
+date_updated: 2026-12-12
 source_file: /home/nemomartins/Documentos/new/dev-study/raw/curriculo-google-metodo-xyz-galego.md
 source_url: ""
 author: "Augusto Galego (se nomeia na fala: \"Eu, Augusto\"; vínculo com o curso pela pasta 'galego')"
@@ -77,3 +77,7 @@ Legenda SRT em português, limpa com **text-cleaner** sem tradução; os exemplo
 A aula do STAR a que esta remete foi ingerida: [[wiki/sources/metodo-star-galego]].
 
 O checklist do módulo pede currículo "adaptado para a vaga/setor", o que reabre a pergunta da descrição fixa: [[wiki/sources/checklist-de-curriculo-galego]].
+
+## Open question resolvida (2026-12-12)
+
+A tensão "descrição intacta × currículo por vaga" foi respondida por [[wiki/sources/ter-multiplos-curriculos-galego]]. A descrição fica, e o que muda em uma a três versões é o destaque.
