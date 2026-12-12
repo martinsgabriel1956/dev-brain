@@ -4,7 +4,7 @@ title: "Currículo vs Portfólio"
 aliases: ["currículo vs portfólio", "promise vs proof", "promessa vs prova"]
 date_created: 2026-04-23
 date_updated: 2026-12-12
-source_count: 24
+source_count: 25
 tags: [carreira, contratação, portfólio, evidência]
 skill: tech-mentor-leadership
 status: stable
@@ -157,3 +157,9 @@ Em [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]], o projeto pesso
 [[wiki/sources/mais-analises-de-curriculos-galego]] reprova a descrição "construí o projeto pra servir como portfólio no meu currículo": "não me interessa se você fez o projeto pra demonstrar que você conhece tecnologia". O certo: nome do projeto, o que ele é, a stack e o link, para o recrutador não precisar "clicar nesse link pra descobrir o que é o projeto". No outro CV, projetos de curso (cloud computing) entram como projetos, e "tá correto".
 
 - [[wiki/sources/mais-analises-de-curriculos-galego]]
+
+## Que projeto vale mais (2026-12-12)
+
+[[wiki/sources/projetos-networking-e-oss-galego]]: qualquer projeto "é definitivamente melhor do que nada", mas brilha mais no CV e no LinkedIn o **produto com usuários reais**, com o número de usuários e um domínio próprio. Exemplos: transcritor de vídeo do YouTube, cortador de silêncio de áudio, diretório, buscador, chatbot. Biblioteca que resolve um problema também conta, e participar do projeto de outra pessoa que ganha usuários é "uma experiência legal de você trazer".
+
+- [[wiki/sources/projetos-networking-e-oss-galego]]

@@ -3,8 +3,8 @@ type: entity
 title: "Twitter"
 aliases: ["Twitter", "X"]
 date_created: 2026-08-24
-date_updated: 2026-11-25
-source_count: 4
+date_updated: 2026-12-12
+source_count: 5
 tags: [oauth2, historia, api-economy]
 skill: tech-mentor-security
 status: stub
@@ -26,3 +26,9 @@ Rede social onde [[wiki/entities/blaine-cook]] trabalhava por volta de 2006-2007
 - [[wiki/sources/historia-do-front-end-akita-ep4]] — criou o Less e o Bootstrap ([[wiki/entities/twitter-bootstrap]])
 - [[wiki/sources/principios-do-design-eixo-simetria-consistencia-simplicidade]] — retweet/resposta deslocados no feed como eixo de reforço (UI)
 - [[wiki/sources/networking-com-criacao-de-conteudo-galego]] — publicar conteúdo na íntegra
+
+## Fonte de emprego por networking (2026-12-12)
+
+Em [[wiki/sources/projetos-networking-e-oss-galego]], [[wiki/entities/augusto-galego]] conta que o emprego atual veio de amigos feitos no Twitter, que depois formaram um grupo de WhatsApp. O Twitter também aparece como lugar onde se postam projetos.
+
+- [[wiki/sources/projetos-networking-e-oss-galego]]

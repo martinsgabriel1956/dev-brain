@@ -3,8 +3,8 @@ type: concept
 title: "Comunidade Técnica"
 aliases: ["comunidade de tecnologia", "meetup", "comunidade open source", "ciclo de retribuição"]
 date_created: 2026-07-30
-date_updated: 2026-12-02
-source_count: 6
+date_updated: 2026-12-12
+source_count: 7
 tags: [comunidade, mentoria, retribuicao, meetup, networking, carreira]
 skill: tech-mentor-leadership
 status: draft
@@ -60,3 +60,9 @@ Em [[wiki/sources/networking-com-criacao-de-conteudo-galego]], publicar na ínte
 - [[wiki/sources/papinho-tech-solo-q-and-a-carreira]] — comunidades por afinidade técnica (linguagem/ferramenta) como motor de networking e o dever de retribuir
 - [[wiki/sources/networking-com-criacao-de-conteudo-galego]] — distribuir conteúdo em comunidades e pedir feedback
 - [[wiki/sources/aula-bonus-como-iniciar-desenvolvimento-de-software-carrilho-galego]]: vaga em grupo de comunidade com concorrência baixa; eventos como vitrine
+
+## Discord como comunidade principal (2026-12-12)
+
+[[wiki/sources/projetos-networking-e-oss-galego]] aponta o Discord como lugar principal: comunidades de tecnologia (Flutter), de paradigma (Elixir, Haskell), de Indie Hackers (quem quer monetizar projetos), de empresas de ensino (Rocketseat, aberto e gratuito) e de aprender programação. O Reddit serve para postar projeto e receber feedback, mas, na opinião dele, é uma comunidade "muito fraca", com "pouca ajuda, pouca interação". O roteiro de uso: postar o projeto, postar dúvidas, pedir opinião e interagir.
+
+- [[wiki/sources/projetos-networking-e-oss-galego]]

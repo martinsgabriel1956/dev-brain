@@ -3,8 +3,8 @@ type: concept
 title: "Networking de Carreira"
 aliases: ["networking", "mercado invisível de vagas", "mercado de indicações"]
 date_created: 2026-07-20
-date_updated: 2026-12-09
-source_count: 16
+date_updated: 2026-12-12
+source_count: 17
 tags: [carreira, networking, contratacao, senioridade]
 skill: tech-mentor-leadership
 status: stub
@@ -99,3 +99,9 @@ Na aula de [[wiki/entities/lucas-carrilho]], quase toda vaga veio de rede: o est
 ## Key sources (adição 2026-12-09)
 
 - [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — inbound de vagas por quem conhece suas publicações
+
+## Pares do mesmo nível e o peso por fase (2026-12-12)
+
+[[wiki/sources/projetos-networking-e-oss-galego]]: no início da carreira, projetos e networking pesam muito; "mais avançado na sua carreira, o que vai pesar mais mesmo é o networking". O networking que ele recomenda é o de **pares**: gente "provavelmente no mesmo nível que você", e onde ela entrar, você provavelmente também serve. O emprego atual do autor veio de amigos feitos no Twitter, que depois viraram um grupo de WhatsApp. Mesmo assim, ele diz que não é obrigatório: "perfeitamente possível e plausível você ter sucesso sem participar de nada disso".
+
+- [[wiki/sources/projetos-networking-e-oss-galego]]

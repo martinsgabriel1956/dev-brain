@@ -4,7 +4,7 @@ title: "Augusto Galego"
 aliases: ["Augusto Galego", "augustogalego.com"]
 date_created: 2026-07-20
 date_updated: 2026-12-12
-source_count: 38
+source_count: 39
 tags: [pessoa, programador, youtuber, brasil, devops, system-design, carreira, agentes-ia, code-review]
 skill: tech-mentor-infra
 status: stub
@@ -193,3 +193,9 @@ O curso de carreira inclui uma aula bônus dada por [[wiki/entities/lucas-carril
 [[wiki/sources/mais-analises-de-curriculos-galego]] (inferido): mais dois CVs (um com Google e Facebook, um analista back-end brasileiro). O fechamento ("com esse conhecimento que você adquiriu nesse módulo aqui inteiro") sugere que encerra a parte de currículo.
 
 - [[wiki/sources/mais-analises-de-curriculos-galego]]
+
+## Módulo "Currículo e Cover Letter": projetos, networking e open source (2026-12-12)
+
+[[wiki/sources/projetos-networking-e-oss-galego]] (inferido): projetos com usuários reais, entrar em projetos alheios, open source e comunidades no Discord. Fato biográfico: o emprego atual dele "foi por causa de amigos que eu fiz no Twitter". Ele diz que não fazia muito networking no passado e hoje faz "bem mais".
+
+- [[wiki/sources/projetos-networking-e-oss-galego]]

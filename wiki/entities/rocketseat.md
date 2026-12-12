@@ -3,8 +3,8 @@ type: entity
 title: "Rocketseat"
 aliases: ["Rocket Seat", "Rocket City"]
 date_created: 2026-11-13
-date_updated: 2026-12-04
-source_count: 35
+date_updated: 2026-12-12
+source_count: 36
 tags: [empresa, educacao, programacao, branding]
 skill: ux-ui-mentor
 status: stub
@@ -137,3 +137,9 @@ Um curso de React da Rocketseat (nome não aparece nos arquivos) tem um módulo 
 - [[wiki/sources/rocketseat-acessibilidade-01-anexo-documento-acessibilidade]]: módulo de acessibilidade, documento do Notion
 - [[wiki/sources/rocketseat-acessibilidade-02-guidelines-de-acessibilidade]]: módulo de acessibilidade, aula 02
 - [[wiki/sources/rocketseat-acessibilidade-03-funcionalidades-da-web-acessivel]]: módulo de acessibilidade, aula 03: a logo como exemplo de rótulo
+
+## Discord aberto (2026-12-12)
+
+[[wiki/sources/projetos-networking-e-oss-galego]] cita o Discord da Rocketseat como exemplo de Discord de "grandes empresas de programação", aberto e gratuito.
+
+- [[wiki/sources/projetos-networking-e-oss-galego]]

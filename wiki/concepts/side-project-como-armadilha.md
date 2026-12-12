@@ -3,8 +3,8 @@ type: concept
 title: "Side Project Como Armadilha"
 aliases: ["side project curse", "maldição do side project", "manutenção de projeto open source popular"]
 date_created: 2026-07-23
-date_updated: 2026-07-29
-source_count: 2
+date_updated: 2026-12-12
+source_count: 3
 tags: [carreira, side-project, open-source, gestao-de-tempo, burnout]
 skill: tech-mentor-leadership
 status: draft
@@ -48,3 +48,9 @@ A fonte reconhece explicitamente que **escopo** é o fator que mais frequentemen
 
 - [[wiki/sources/verdades-duras-programador-20-anos-pedro-nauck]]
 - [[wiki/sources/14-habitos-desenvolvedores-altamente-produtivos]] — Hábito 8, framework de 6 perguntas para escolher/escopar side project antes de começar (contraponto complementar, não contraditório)
+
+## Contraponto: projeto com usuários como meta (2026-12-12)
+
+[[wiki/sources/projetos-networking-e-oss-galego]] empurra na direção oposta: o projeto pessoal que mais vale no CV é "produto ou projeto com usuários reais", num domínio próprio. É exatamente o tipo de projeto que, ao ganhar tração, gera a carga de manutenção descrita aqui. A aula não trata desse custo. A sugestão de aceitar colaboradores e entrar em equipe é, na prática, uma forma de dividir a carga.
+
+- [[wiki/sources/projetos-networking-e-oss-galego]]

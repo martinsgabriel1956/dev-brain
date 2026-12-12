@@ -3,8 +3,8 @@ type: concept
 title: "Contribuir com Open Source"
 aliases: ["contribuição open source", "contribuir com projetos open source"]
 date_created: 2026-07-10
-date_updated: 2026-12-09
-source_count: 6
+date_updated: 2026-12-12
+source_count: 7
 tags: [carreira, aprendizado, recursos, open-source]
 skill: tech-mentor-leadership
 status: stub
@@ -52,3 +52,9 @@ Contribuir com projetos open source que você já usa no dia a dia é apontado c
 ## Key sources (adição 2026-12-09)
 
 - [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] — o que falta às alternativas abertas: a camada de produto
+
+## Pela comunidade do software que você usa (2026-12-12)
+
+[[wiki/sources/projetos-networking-e-oss-galego]]: se você usa muito um software open source, ele provavelmente tem fórum próprio ou um Slack; fazer parte disso e contribuir "é legal", porque são "comunidades fortes". Ele estende a ideia a projetos pessoais de outras pessoas (pedir para entrar oferecendo ajuda real) e aos seus (publicar e aceitar ajuda de quem tem interesses parecidos).
+
+- [[wiki/sources/projetos-networking-e-oss-galego]]
