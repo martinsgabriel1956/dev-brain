@@ -3,8 +3,8 @@ type: concept
 title: "Documentar Conquistas"
 aliases: ["keep notes about wins", "registro de vitórias", "bullet journal dev"]
 date_created: 2026-04-22
-date_updated: 2026-12-10
-source_count: 10
+date_updated: 2026-12-12
+source_count: 11
 tags: [carreira, habitos, produtividade, performance, liderança]
 skill: tech-mentor-leadership
 status: stub
@@ -78,3 +78,9 @@ Em [[wiki/sources/curriculo-google-metodo-xyz-galego]], Galego admite não lembr
 [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]: o recrutador quer ver valor entregue: "quanto por cento de request você melhorou", "quantos clientes você trouxe". "Você precisa encontrar esses números." É o argumento a favor de anotá-los na hora.
 
 - [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]
+
+## "Melhor em quanto?" (2026-12-12)
+
+Em [[wiki/sources/analise-de-curriculos-galego]], os números que salvam um bullet vêm de medições que a pessoa já fez: accuracy de 78% para 83%, scraping 20% mais rápido, eficiência de algoritmo +10%. O compressor de imagens "melhor do que algoritmos tradicionais" e os apps de iOS sem número de usuários ficaram sem esse dado.
+
+- [[wiki/sources/analise-de-curriculos-galego]]

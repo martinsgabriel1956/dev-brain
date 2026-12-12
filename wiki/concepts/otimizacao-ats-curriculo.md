@@ -3,8 +3,8 @@ type: concept
 title: "Otimização de Currículo para ATS"
 aliases: ["ATS", "applicant tracking system", "robô que lê currículo", "keyword matching currículo"]
 date_created: 2026-07-15
-date_updated: 2026-12-10
-source_count: 15
+date_updated: 2026-12-12
+source_count: 16
 tags: [carreira, contratação, ats, currículo]
 skill: tech-mentor-leadership
 status: draft
@@ -110,3 +110,9 @@ Em [[wiki/sources/acompanhando-as-applications-galego]], a aplicação seletiva 
 
 - [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]: matching language, buzzword, títulos corretos, skill relevante, auditoria de palavras
 - [[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]: Tech Stack por emprego, sigla e nome por extenso
+
+## Não abreviar keywords (2026-12-12)
+
+[[wiki/sources/analise-de-curriculos-galego]]: "o recrutador talvez não dê Ctrl F em JS, talvez ele dê Ctrl F em JavaScript". Escreva o termo por extenso. A mesma lógica pede tecnologias que o candidato usou e não listou: Git, controle de versão, CI/CD e o framework da linguagem (quem fez back-end em PHP "geralmente tem um Laravel aí"). É o inverso das "dependências" do checklist (Django implica Python): aqui a linguagem sugere o framework que falta. No CV "estilo gringa", ele conta as menções como o ATS faria: "JavaScript mencionado, JavaScript mencionado, C++ mencionado". `[external]` Alguns ATS normalizam sinônimos, mas não dá para contar com isso, e o Ctrl F humano não normaliza.
+
+- [[wiki/sources/analise-de-curriculos-galego]]

@@ -3,8 +3,8 @@ type: concept
 title: "Currículo vs Portfólio"
 aliases: ["currículo vs portfólio", "promise vs proof", "promessa vs prova"]
 date_created: 2026-04-23
-date_updated: 2026-12-09
-source_count: 22
+date_updated: 2026-12-12
+source_count: 23
 tags: [carreira, contratação, portfólio, evidência]
 skill: tech-mentor-leadership
 status: stable
@@ -145,3 +145,9 @@ Em [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]], o projeto pesso
 ## Key sources (adição 2026-12-09)
 
 - [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — GitHub cheio de projetos gerados por IA não prova nada; publicar a explicação
+
+## Link e prova em cada projeto (2026-12-12)
+
+[[wiki/sources/analise-de-curriculos-galego]] cobra o link em quase todo item: o projeto de faculdade ("aqui tá o link do projeto no GitHub"), o sistema de tranca (o link do GitHub é "muito bom", mas o CV precisa dizer o que é o sistema), o compressor de imagens ("me dá um link pra eu ver isso aí no GitHub") e os apps ("tem usuários? Eu consigo baixar e ver?"). O link não substitui a descrição no próprio CV.
+
+- [[wiki/sources/analise-de-curriculos-galego]]

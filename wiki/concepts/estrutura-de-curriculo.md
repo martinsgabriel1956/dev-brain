@@ -3,8 +3,8 @@ type: concept
 title: "Estrutura de currículo"
 aliases: ["estrutura de CV", "CV preto no branco", "barra de habilidade no currículo", "porcentagem de habilidade"]
 date_created: 2026-11-23
-date_updated: 2026-12-10
-source_count: 8
+date_updated: 2026-12-12
+source_count: 9
 tags: [carreira, curriculo, cv, primeira-vaga, t-shaped]
 skill: tech-mentor-leadership
 status: stub
@@ -86,3 +86,14 @@ O checklist prometido saiu: [[wiki/sources/checklist-de-curriculo-galego]], cons
 
 - [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]
 - [[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]
+
+## Três currículos revisados (2026-12-12)
+
+[[wiki/sources/analise-de-curriculos-galego]] aplica a estrutura a casos reais:
+- **Ordem:** para estudante que já trabalhou, educação ou experiência primeiro, "tanto faz". Num CV só de estágios, educação em cima é aceitável ("eu, pessoalmente, trocaria").
+- **Mesma empresa, cargos diferentes:** estágio, júnior e pleno viram três experiências separadas, cada uma com o que foi feito no cargo, mesmo na mesma empresa.
+- **Seções:** cursos (Udemy) vão "lá pro final"; línguas em seção própria; hobbies sem relação (Taekwondo, Eagle Scout) são os primeiros a sair se faltar espaço; hackathon fica.
+- **Educação de quem não se formou:** "expected graduation", GPA alto (3.8), minor e matérias relevantes. Igual à aula do formato.
+- **Espaço em branco** não tira ponto, mas é sinal de que dá para detalhar mais.
+
+- [[wiki/sources/analise-de-curriculos-galego]]

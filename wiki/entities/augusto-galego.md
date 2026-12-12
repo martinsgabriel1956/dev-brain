@@ -3,8 +3,8 @@ type: entity
 title: "Augusto Galego"
 aliases: ["Augusto Galego", "augustogalego.com"]
 date_created: 2026-07-20
-date_updated: 2026-12-10
-source_count: 36
+date_updated: 2026-12-12
+source_count: 37
 tags: [pessoa, programador, youtuber, brasil, devops, system-design, carreira, agentes-ia, code-review]
 skill: tech-mentor-infra
 status: stub
@@ -181,3 +181,9 @@ O curso de carreira inclui uma aula bônus dada por [[wiki/entities/lucas-carril
 [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]: [[wiki/entities/murillo-pezzuol]] dá a aula do módulo e cita o Galego ("o Galego gosta muito aqui do Excalidraw", "assistir uma aula do Galego sobre Docker, Kubernetes"). O Galego disponibiliza os templates ([[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]).
 
 - [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]
+
+## Módulo "Currículo e Cover Letter": análise de currículos (2026-12-12)
+
+[[wiki/sources/analise-de-curriculos-galego]] (inferido): revisa três currículos públicos com o checklist do curso ao lado. São um estudante back-end da FATEC, um estudante de fora "quase ideal" e um front-end pleno. Fecha dizendo que talvez faça outra aula de análise.
+
+- [[wiki/sources/analise-de-curriculos-galego]]

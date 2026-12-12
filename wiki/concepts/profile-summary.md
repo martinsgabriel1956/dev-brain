@@ -3,8 +3,8 @@ type: concept
 title: "Profile summary (resumo no topo do currículo)"
 aliases: ["profile summary", "resumo do perfil", "resumo profissional", "sumário do currículo", "objetivo profissional"]
 date_created: 2026-12-04
-date_updated: 2026-12-10
-source_count: 4
+date_updated: 2026-12-12
+source_count: 5
 tags: [carreira, curriculo]
 skill: tech-mentor-leadership
 status: stub
@@ -43,3 +43,9 @@ Frase genérica ("profissional que adora colaborar e ama a tecnologia", "dedicad
 
 - [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]
 - [[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]
+
+## Dois summaries genéricos revisados (2026-12-12)
+
+[[wiki/sources/analise-de-curriculos-galego]] reprova dois resumos reais. O primeiro ("sempre gostei de estudar, sou apaixonado por tecnologia… a inserção no mercado de trabalho apenas aumentará esse sentimento") tem "grandes chances de não ser lido". Bastaria "sou estudante e desenvolvedor nas linguagens tal, tal e tal". No segundo, a única palavra que importa é "JavaScript". "Excelentes habilidades de comunicação" sai, e "inglês avançado" vai para uma seção de línguas. O terceiro CV tem **dois** resumos (um geral, um da experiência), o que ele não entende. Confirma a regra do Galego: summary opcional e curto.
+
+- [[wiki/sources/analise-de-curriculos-galego]]
