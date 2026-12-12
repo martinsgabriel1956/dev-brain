@@ -4,7 +4,7 @@ title: "Profile summary (resumo no topo do currículo)"
 aliases: ["profile summary", "resumo do perfil", "resumo profissional", "sumário do currículo", "objetivo profissional"]
 date_created: 2026-12-04
 date_updated: 2026-12-12
-source_count: 5
+source_count: 6
 tags: [carreira, curriculo]
 skill: tech-mentor-leadership
 status: stub
@@ -49,3 +49,9 @@ Frase genérica ("profissional que adora colaborar e ama a tecnologia", "dedicad
 [[wiki/sources/analise-de-curriculos-galego]] reprova dois resumos reais. O primeiro ("sempre gostei de estudar, sou apaixonado por tecnologia… a inserção no mercado de trabalho apenas aumentará esse sentimento") tem "grandes chances de não ser lido". Bastaria "sou estudante e desenvolvedor nas linguagens tal, tal e tal". No segundo, a única palavra que importa é "JavaScript". "Excelentes habilidades de comunicação" sai, e "inglês avançado" vai para uma seção de línguas. O terceiro CV tem **dois** resumos (um geral, um da experiência), o que ele não entende. Confirma a regra do Galego: summary opcional e curto.
 
 - [[wiki/sources/analise-de-curriculos-galego]]
+
+## Summary longo de analista (2026-12-12)
+
+Em [[wiki/sources/mais-analises-de-curriculos-galego]], o resumo de um analista de sistemas ("atualmente atuo o cargo de analista de sistemas… trabalho na empresa…") está "muito grande". Bastaria cargo, anos de experiência, empresa e tecnologia: "O resto não tem tanto valor."
+
+- [[wiki/sources/mais-analises-de-curriculos-galego]]

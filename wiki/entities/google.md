@@ -3,8 +3,8 @@ type: entity
 title: "Google"
 aliases: ["Google DeepMind", "Gemini"]
 date_created: 2026-07-03
-date_updated: 2026-12-10
-source_count: 54
+date_updated: 2026-12-12
+source_count: 55
 tags: [google, gemini, llm, storage, organização]
 skill: tech-mentor-ai
 status: stub
@@ -225,3 +225,9 @@ Em [[wiki/sources/frontpush-propriedade-animation-parte-2-curvas-cubic-bezier-ed
 [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]] usa o guia oficial do Life at Google como referência. A headline leva nome, e-mail, endereço, GitHub e linguagens de programação. Recém-formado começa por educação, certificações e projetos; experiente, pela experiência.
 
 - [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]
+
+## No currículo revisado (2026-12-12)
+
+Em [[wiki/sources/mais-analises-de-curriculos-galego]], uma experiência no Google "já vale o currículo" ("Pronto, acabou o currículo. Mas tá."), mas ainda precisa descrever o trabalho e a stack.
+
+- [[wiki/sources/mais-analises-de-curriculos-galego]]

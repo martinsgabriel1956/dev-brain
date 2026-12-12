@@ -4,7 +4,7 @@ title: "Currículo vs Portfólio"
 aliases: ["currículo vs portfólio", "promise vs proof", "promessa vs prova"]
 date_created: 2026-04-23
 date_updated: 2026-12-12
-source_count: 23
+source_count: 24
 tags: [carreira, contratação, portfólio, evidência]
 skill: tech-mentor-leadership
 status: stable
@@ -151,3 +151,9 @@ Em [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]], o projeto pesso
 [[wiki/sources/analise-de-curriculos-galego]] cobra o link em quase todo item: o projeto de faculdade ("aqui tá o link do projeto no GitHub"), o sistema de tranca (o link do GitHub é "muito bom", mas o CV precisa dizer o que é o sistema), o compressor de imagens ("me dá um link pra eu ver isso aí no GitHub") e os apps ("tem usuários? Eu consigo baixar e ver?"). O link não substitui a descrição no próprio CV.
 
 - [[wiki/sources/analise-de-curriculos-galego]]
+
+## Descreva o projeto, não a intenção (2026-12-12)
+
+[[wiki/sources/mais-analises-de-curriculos-galego]] reprova a descrição "construí o projeto pra servir como portfólio no meu currículo": "não me interessa se você fez o projeto pra demonstrar que você conhece tecnologia". O certo: nome do projeto, o que ele é, a stack e o link, para o recrutador não precisar "clicar nesse link pra descobrir o que é o projeto". No outro CV, projetos de curso (cloud computing) entram como projetos, e "tá correto".
+
+- [[wiki/sources/mais-analises-de-curriculos-galego]]

@@ -4,7 +4,7 @@ title: "Documentar Conquistas"
 aliases: ["keep notes about wins", "registro de vitórias", "bullet journal dev"]
 date_created: 2026-04-22
 date_updated: 2026-12-12
-source_count: 11
+source_count: 12
 tags: [carreira, habitos, produtividade, performance, liderança]
 skill: tech-mentor-leadership
 status: stub
@@ -84,3 +84,9 @@ Em [[wiki/sources/curriculo-google-metodo-xyz-galego]], Galego admite não lembr
 Em [[wiki/sources/analise-de-curriculos-galego]], os números que salvam um bullet vêm de medições que a pessoa já fez: accuracy de 78% para 83%, scraping 20% mais rápido, eficiência de algoritmo +10%. O compressor de imagens "melhor do que algoritmos tradicionais" e os apps de iOS sem número de usuários ficaram sem esse dado.
 
 - [[wiki/sources/analise-de-curriculos-galego]]
+
+## Achievements e o número que falta (2026-12-12)
+
+[[wiki/sources/mais-analises-de-curriculos-galego]]: rank em Codeforces e TopCoder, olimpíada e hackathon entram como achievements. Na experiência, o número de impacto continua faltando: "SMS pra melhorar a response rate, me dá um número".
+
+- [[wiki/sources/mais-analises-de-curriculos-galego]]

@@ -66,3 +66,7 @@ Aula (~22:30) do módulo Currículo e Cover Letter em que [[wiki/entities/august
 ## Notas de ingest
 
 Legenda SRT `~/Documentos/new/transcribe/transcricoes/galego/Análise de Currículos.pt.srt`, em português, limpa com **text-cleaner** em `raw/analise-de-curriculos-galego.md` com três `##`, um por currículo. Correções de ASR e trechos literais na entrada de 2026-12-12 do `wiki/log.md`.
+
+## Continuação (2026-12-12)
+
+A aula seguinte, [[wiki/sources/mais-analises-de-curriculos-galego]], revisa mais dois CVs e parece encerrar a parte de currículo do módulo. A promessa do fim desta ("vou ver se eu faço mais uma aula") foi cumprida.

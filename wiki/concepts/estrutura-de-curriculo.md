@@ -4,7 +4,7 @@ title: "Estrutura de currículo"
 aliases: ["estrutura de CV", "CV preto no branco", "barra de habilidade no currículo", "porcentagem de habilidade"]
 date_created: 2026-11-23
 date_updated: 2026-12-12
-source_count: 9
+source_count: 10
 tags: [carreira, curriculo, cv, primeira-vaga, t-shaped]
 skill: tech-mentor-leadership
 status: stub
@@ -97,3 +97,15 @@ O checklist prometido saiu: [[wiki/sources/checklist-de-curriculo-galego]], cons
 - **Espaço em branco** não tira ponto, mas é sinal de que dá para detalhar mais.
 
 - [[wiki/sources/analise-de-curriculos-galego]]
+
+## Mais dois currículos revisados (2026-12-12)
+
+[[wiki/sources/mais-analises-de-curriculos-galego]] acrescenta:
+- **Datas da educação:** a de conclusão é "a mais importante", mas ponha também a de início.
+- **Foto:** "não vai fazer você ganhar nada" e pode prejudicar; melhor não ter, mas "não é um problema grande".
+- **Interesses:** dispensáveis. **Achievements** de programação competitiva, olimpíada ou hackathon: "traz que é massa".
+- **Seção "Aprendendo":** se já aprendeu, vira competência técnica; se não, talvez não precise. Depende de espaço.
+- **Motivo de saída** ("demissão sem justa causa", "salário atrasado") não vai no CV: o entrevistador vai perguntar.
+- **Parágrafo longo** vira 4 ou 5 bullets.
+
+- [[wiki/sources/mais-analises-de-curriculos-galego]]

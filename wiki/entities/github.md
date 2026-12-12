@@ -4,7 +4,7 @@ title: "GitHub"
 aliases: ["github.com"]
 date_created: 2026-09-23
 date_updated: 2026-12-12
-source_count: 25
+source_count: 26
 tags: [plataforma, git, incidente, sistemas-distribuidos, security]
 skill: tech-mentor-system-design
 status: stub
@@ -102,3 +102,9 @@ Em [[wiki/sources/javascript-ninja-metodos-de-objeto-continuacao]], o curso vive
 [[wiki/sources/analise-de-curriculos-galego]]: o link do GitHub no topo conta como ponto positivo. Cada projeto deveria ter o seu link, e o link não dispensa descrever o projeto no CV. Git e controle de versão também precisam aparecer escritos.
 
 - [[wiki/sources/analise-de-curriculos-galego]]
+
+## Contato e versionamento (2026-12-12)
+
+[[wiki/sources/mais-analises-de-curriculos-galego]]: LinkedIn e GitHub fazem parte do contato que falta num CV. Noutro, "utilizei GitHub pra versionamento de código" é um bullet direto, aprovado.
+
+- [[wiki/sources/mais-analises-de-curriculos-galego]]
