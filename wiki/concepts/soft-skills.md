@@ -3,8 +3,8 @@ type: concept
 title: "Soft Skills"
 aliases: ["habilidades humanas", "habilidades interpessoais", "people skills"]
 date_created: 2026-05-19
-date_updated: 2026-12-04
-source_count: 11
+date_updated: 2026-12-12
+source_count: 12
 tags: [soft-skills, carreira, liderança, comunicação, colaboração]
 skill: tech-mentor-leadership
 status: stable
@@ -74,3 +74,9 @@ Na aula de wireframes de [[wiki/entities/nasser|Násser]] ([[wiki/sources/wirefr
 [[wiki/sources/checklist-de-curriculo-galego]] manda tirar "detalhes desnecessários, como soft skills exageradas" e frases como "profissional dedicado, proativo". Não contradiz a aula do STAR: lá a soft skill aparece demonstrada numa história, não declarada numa lista.
 
 - [[wiki/sources/checklist-de-curriculo-galego]]
+
+## Coragem de falar, treinada na câmera (2026-12-12)
+
+[[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]: gravar para a câmera enfrenta a vergonha e deixa a pessoa mais desinibida para falar com desconhecidos, tirar dúvida no trabalho e fazer entrevistas ("não vai ser nada de muito novo"). Ressalva do próprio [[wiki/entities/guilherme-pessoa]]: depois de dois anos, a vergonha de ser ouvido gravando continua.
+
+- [[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]

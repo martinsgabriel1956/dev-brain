@@ -3,8 +3,8 @@ type: concept
 title: "Branding pessoal"
 aliases: ["marca pessoal", "personal branding", "personal brand"]
 date_created: 2026-11-22
-date_updated: 2026-12-09
-source_count: 6
+date_updated: 2026-12-12
+source_count: 7
 tags: [carreira, freelance, branding, posicionamento, expertise]
 skill: tech-mentor-leadership
 status: stub
@@ -40,3 +40,9 @@ Em [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-ren
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-descobrir-o-nicho-ideal]]: "as pessoas querem uma marca para poder melhor representar elas" como demanda
 - [[wiki/sources/networking-com-criacao-de-conteudo-galego]] — criação de conteúdo como escolha, não requisito
 - [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — LinkedIn como lugar do branding pessoal; autoridade na entrevista
+
+## Visibilidade como conexão (2026-12-12)
+
+[[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]: para [[wiki/entities/guilherme-pessoa]], a visibilidade do conteúdo vale mais pelas conexões que gera do que pela marca em si. "Fazer conexões é uma parada extremamente importante."
+
+- [[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]

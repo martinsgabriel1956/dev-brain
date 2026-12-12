@@ -4,7 +4,7 @@ title: "Augusto Galego"
 aliases: ["Augusto Galego", "augustogalego.com"]
 date_created: 2026-07-20
 date_updated: 2026-12-12
-source_count: 40
+source_count: 41
 tags: [pessoa, programador, youtuber, brasil, devops, system-design, carreira, agentes-ia, code-review]
 skill: tech-mentor-infra
 status: stub
@@ -205,3 +205,9 @@ O curso de carreira inclui uma aula bônus dada por [[wiki/entities/lucas-carril
 [[wiki/sources/ter-multiplos-curriculos-galego]] (inferido): um a três currículos, não um por empresa. Fato biográfico: quando aplicava, tinha duas versões, Node e Python, porque trabalhou "simultaneamente com Node e com Python" nas últimas três empresas, com mais de 4 anos em cada. Em Python, Django e FastAPI; em Node, microsserviços. Do front-end, só React "com capacidade em produção".
 
 - [[wiki/sources/ter-multiplos-curriculos-galego]]
+
+## Aula bônus com convidado: criar conteúdo (Guilherme PC) (2026-12-12)
+
+[[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]: o convidado [[wiki/entities/guilherme-pessoa]] conheceu o Galego por DM e hoje trabalha com ele. Cita os vídeos do Galego como exemplo de conteúdo que "entrega o ouro". O convidado defende criar conteúdo com mais força que o Galego, que o trata como opcional.
+
+- [[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]

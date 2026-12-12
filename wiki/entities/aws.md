@@ -3,8 +3,8 @@ type: entity
 title: "AWS"
 aliases: ["amazon web services"]
 date_created: 2026-09-15
-date_updated: 2026-11-25
-source_count: 9
+date_updated: 2026-12-12
+source_count: 10
 tags: [empresa, cloud, forward-deployed-engineer, solutions-architect]
 skill: tech-mentor-leadership
 status: stub
@@ -46,3 +46,9 @@ Em [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]], AWS aparece nas
 - [[wiki/sources/upload-download-arquivos-gigantes-presigned-url-multipart-tier-s]] — S3 (presigned URL, multipart até 50 TB), SQS para evento de conclusão, CloudFront com egress S3→CF gratuito
 - [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-ecoleta]]: escala e S3 para front estático
 - [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]] — AWS como requisito de vagas de dev em fintech
+
+## Tema de conteúdo (2026-12-12)
+
+[[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]: AWS aparece como exemplo de tema que obriga quem cria conteúdo a estudar mais.
+
+- [[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]

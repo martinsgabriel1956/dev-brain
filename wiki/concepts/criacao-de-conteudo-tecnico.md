@@ -3,8 +3,8 @@ type: concept
 title: "Criação de conteúdo técnico (para carreira)"
 aliases: ["criar conteúdo", "conteúdo técnico", "criação de conteúdo para networking", "publicar na íntegra"]
 date_created: 2026-11-25
-date_updated: 2026-12-09
-source_count: 2
+date_updated: 2026-12-12
+source_count: 3
 tags: [carreira, networking, criacao-de-conteudo, aprendizado, visibilidade, linkedin]
 skill: tech-mentor-leadership
 status: draft
@@ -58,3 +58,16 @@ Em [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-ren
 
 - [[wiki/sources/networking-com-criacao-de-conteudo-galego]]: conteúdo é opcional; aprendizado e comunidade como motivos; publicar na íntegra; link nos comentários
 - [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — conteúdo como primeiro passo; formato texto + visual; desafio de 60 dias; contradiz o "opcional" de Galego
+
+## Cinco motivos, pelo convidado do curso (2026-12-12)
+
+Em [[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]], [[wiki/entities/guilherme-pessoa]] dá a versão a favor, dentro do mesmo curso em que o Galego chama conteúdo de opcional:
+1. **Visibilidade e conexões** (sócio, investidor, quem indica).
+2. **Aprender todo dia:** querer "agregar valor" obriga a estudar.
+3. **Margem para arriscar:** financeira (renda online) e de rede ("a uma DM de distância").
+4. **Coragem:** a câmera treina a fala para entrevistas.
+5. **"Karma positivo":** a cadeia de ajuda.
+
+Formatos que ele cita: explicativo, lifestyle, o próprio software ([[wiki/concepts/build-in-public]]) e o diário do processo ("hoje eu estou estudando uma coisa e aconteceu isso"). Converge com a página: pessoas, não métricas ("500 pessoas é muita gente"). Diverge do Galego sobre ser opcional: "faça isso sem pensar duas vezes".
+
+- [[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]

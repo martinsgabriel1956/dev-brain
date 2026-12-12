@@ -62,3 +62,7 @@ Aula curta (~9:50) de [[wiki/entities/augusto-galego]] (autoria inferida), prova
 ## Mesma tese, outro canal (2026-12-12)
 
 [[wiki/sources/projetos-networking-e-oss-galego]] aplica a comunidades a mesma ressalva que esta aula faz sobre conteúdo: participar "não é algo que eu acho necessário", mas vale a pena se você tem tempo. Também traz o relato do emprego atual vindo de amigos do Twitter.
+
+## Contraponto no mesmo curso (2026-12-12)
+
+[[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]: o convidado [[wiki/entities/guilherme-pessoa]] quer "convencer vocês de criar conteúdo", enquanto esta aula trata conteúdo como opcional. Mesmo mecanismo (rede, aprendizado, visibilidade); ênfase diferente.

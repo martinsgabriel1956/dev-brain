@@ -4,7 +4,7 @@ title: "Comunidade Técnica"
 aliases: ["comunidade de tecnologia", "meetup", "comunidade open source", "ciclo de retribuição"]
 date_created: 2026-07-30
 date_updated: 2026-12-12
-source_count: 7
+source_count: 8
 tags: [comunidade, mentoria, retribuicao, meetup, networking, carreira]
 skill: tech-mentor-leadership
 status: draft
@@ -66,3 +66,9 @@ Em [[wiki/sources/networking-com-criacao-de-conteudo-galego]], publicar na ínte
 [[wiki/sources/projetos-networking-e-oss-galego]] aponta o Discord como lugar principal: comunidades de tecnologia (Flutter), de paradigma (Elixir, Haskell), de Indie Hackers (quem quer monetizar projetos), de empresas de ensino (Rocketseat, aberto e gratuito) e de aprender programação. O Reddit serve para postar projeto e receber feedback, mas, na opinião dele, é uma comunidade "muito fraca", com "pouca ajuda, pouca interação". O roteiro de uso: postar o projeto, postar dúvidas, pedir opinião e interagir.
 
 - [[wiki/sources/projetos-networking-e-oss-galego]]
+
+## Retribuição e cadeia de ajuda (2026-12-12)
+
+[[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]] descreve o mesmo ciclo de recebimento e retribuição: [[wiki/entities/guilherme-pessoa]] foi acolhido pelos colegas no primeiro emprego e decidiu "ser essa pessoa para alguém" com quem entrou depois. Com conteúdo, a retribuição vira uma "cadeia de ajuda" que se multiplica: a pergunta que você explicou num Reels cai na entrevista de alguém. Ele chama isso de "karma positivo".
+
+- [[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]

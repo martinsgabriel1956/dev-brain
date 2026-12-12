@@ -3,8 +3,8 @@ type: concept
 title: "Aprender Ensinando"
 aliases: ["learn by teaching", "feynman technique", "ensinar para aprender", "técnica feynman aplicada a código"]
 date_created: 2026-04-29
-date_updated: 2026-12-09
-source_count: 3
+date_updated: 2026-12-12
+source_count: 4
 tags: [aprendizado, mentoria, pair-programming, gaps, onboarding, metacognição]
 skill: tech-mentor-leadership
 status: stable
@@ -48,3 +48,9 @@ Em [[wiki/sources/networking-com-criacao-de-conteudo-galego]], criar conteúdo �
 - [[wiki/sources/como-aprender-novas-codebases]]
 - [[wiki/sources/networking-com-criacao-de-conteudo-galego]] — criar conteúdo para cristalizar o aprendizado
 - [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — ensinar como motivo para criar conteúdo; justificado pela pirâmide (sem base)
+
+## Conteúdo como motivo para estudar (2026-12-12)
+
+[[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]: quem cria conteúdo "vai querer achar coisas para agregar valor" e estuda mais (AWS, arquitetura hexagonal), ganhando repertório. É o mesmo mecanismo, com motivação externa: o público.
+
+- [[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]

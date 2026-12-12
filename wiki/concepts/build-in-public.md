@@ -3,8 +3,8 @@ type: concept
 title: "Build in Public"
 aliases: ["construir em público", "codar em live", "live coding como conteúdo"]
 date_created: 2026-08-18
-date_updated: 2026-12-09
-source_count: 4
+date_updated: 2026-12-12
+source_count: 5
 tags: [build-in-public, live-coding, criacao-de-conteudo, comunidade-tecnica, transparencia]
 skill: tech-mentor-leadership
 status: stub
@@ -40,3 +40,9 @@ Para [[wiki/entities/lucas-carrilho]], construir em público é o primeiro difer
 - [[wiki/sources/networking-com-criacao-de-conteudo-galego]] — motivos para criar conteúdo (aprendizado e comunidade)
 - [[wiki/sources/aula-bonus-como-iniciar-desenvolvimento-de-software-carrilho-galego]]: build in public como diferencial do iniciante (GitHub + LinkedIn + eventos)
 - [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — documentar a jornada publicando o que estuda
+
+## Exemplo citado: AbacatePay (2026-12-12)
+
+[[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]: [[wiki/entities/guilherme-pessoa]] cita Daniel Lima, do AbacatePay, como quem ganha visibilidade "documentando a jornada" de construir um software. O argumento é que um investidor rolando o feed pode ver e investir (exemplo hipotético, "5 milhões nesse moleque").
+
+- [[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]

@@ -3,7 +3,7 @@ type: source
 title: "Criar conteúdo técnico: o plano para uma carreira à prova de crises (Renato Augusto)"
 aliases: ["carreira à prova de crises", "criar conteúdo no LinkedIn", "desafio dos 60 dias", "substituição do portfólio tradicional"]
 date_created: 2026-12-09
-date_updated: 2026-12-09
+date_updated: 2026-12-12
 source_count: 0
 tags: [carreira, criacao-de-conteudo, linkedin, portfolio, networking, branding-pessoal, junior, mercado-de-trabalho, ia, aprendizado]
 skill: tech-mentor-leadership
@@ -110,3 +110,7 @@ O formato recomendado vem de criadores que só publicam no LinkedIn, sobretudo [
 
 - [[wiki/sources/networking-com-criacao-de-conteudo-galego]] — a posição oposta: conteúdo é opcional
 - [[wiki/sources/como-nunca-mais-esquecer-o-que-voce-estuda-programacao]] — o vídeo do projeto impossível citado aqui
+
+## Outra voz a favor (2026-12-12)
+
+[[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]: [[wiki/entities/guilherme-pessoa]] também defende conteúdo para qualquer nível e acrescenta dois motivos que esta fonte não usa: margem financeira para arriscar e "karma positivo".
