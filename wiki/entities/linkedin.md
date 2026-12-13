@@ -3,8 +3,8 @@ type: entity
 title: "LinkedIn"
 aliases: []
 date_created: 2026-08-24
-date_updated: 2026-12-10
-source_count: 19
+date_updated: 2026-12-12
+source_count: 20
 tags: [plataforma, contratacao, networking, carreira]
 skill: tech-mentor-leadership
 status: stub
@@ -88,3 +88,9 @@ No board de [[wiki/sources/acompanhando-as-applications-galego]], "LinkedIn" é 
 - [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — Superblocks do LinkedIn citado como inspiração da DOMA (sem detalhes)
 
 - [[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]] — vaga de Senior Backend Engineer Node tirada do LinkedIn para testar o currículo no Jobscan
+
+## Projeto no perfil (2026-12-12)
+
+[[wiki/sources/projetos-networking-e-oss-galego]]: o LinkedIn é o canal que "você já vai ter que manter". Projeto com usuários reais "vai brilhar mais no seu LinkedIn", e é lá também que outras pessoas postam projetos em que dá para pedir para entrar.
+
+- [[wiki/sources/projetos-networking-e-oss-galego]]

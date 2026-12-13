@@ -3,8 +3,8 @@ type: entity
 title: "Augusto Galego"
 aliases: ["Augusto Galego", "augustogalego.com"]
 date_created: 2026-07-20
-date_updated: 2026-12-10
-source_count: 36
+date_updated: 2026-12-12
+source_count: 41
 tags: [pessoa, programador, youtuber, brasil, devops, system-design, carreira, agentes-ia, code-review]
 skill: tech-mentor-infra
 status: stub
@@ -181,3 +181,33 @@ O curso de carreira inclui uma aula bônus dada por [[wiki/entities/lucas-carril
 [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]: [[wiki/entities/murillo-pezzuol]] dá a aula do módulo e cita o Galego ("o Galego gosta muito aqui do Excalidraw", "assistir uma aula do Galego sobre Docker, Kubernetes"). O Galego disponibiliza os templates ([[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]).
 
 - [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]
+
+## Módulo "Currículo e Cover Letter": análise de currículos (2026-12-12)
+
+[[wiki/sources/analise-de-curriculos-galego]] (inferido): revisa três currículos públicos com o checklist do curso ao lado. São um estudante back-end da FATEC, um estudante de fora "quase ideal" e um front-end pleno. Fecha dizendo que talvez faça outra aula de análise.
+
+- [[wiki/sources/analise-de-curriculos-galego]]
+
+## Módulo "Currículo e Cover Letter": mais análises e fechamento (2026-12-12)
+
+[[wiki/sources/mais-analises-de-curriculos-galego]] (inferido): mais dois CVs (um com Google e Facebook, um analista back-end brasileiro). O fechamento ("com esse conhecimento que você adquiriu nesse módulo aqui inteiro") sugere que encerra a parte de currículo.
+
+- [[wiki/sources/mais-analises-de-curriculos-galego]]
+
+## Módulo "Currículo e Cover Letter": projetos, networking e open source (2026-12-12)
+
+[[wiki/sources/projetos-networking-e-oss-galego]] (inferido): projetos com usuários reais, entrar em projetos alheios, open source e comunidades no Discord. Fato biográfico: o emprego atual dele "foi por causa de amigos que eu fiz no Twitter". Ele diz que não fazia muito networking no passado e hoje faz "bem mais".
+
+- [[wiki/sources/projetos-networking-e-oss-galego]]
+
+## Módulo "Currículo e Cover Letter": múltiplos currículos (2026-12-12)
+
+[[wiki/sources/ter-multiplos-curriculos-galego]] (inferido): um a três currículos, não um por empresa. Fato biográfico: quando aplicava, tinha duas versões, Node e Python, porque trabalhou "simultaneamente com Node e com Python" nas últimas três empresas, com mais de 4 anos em cada. Em Python, Django e FastAPI; em Node, microsserviços. Do front-end, só React "com capacidade em produção".
+
+- [[wiki/sources/ter-multiplos-curriculos-galego]]
+
+## Aula bônus com convidado: criar conteúdo (Guilherme PC) (2026-12-12)
+
+[[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]: o convidado [[wiki/entities/guilherme-pessoa]] conheceu o Galego por DM e hoje trabalha com ele. Cita os vídeos do Galego como exemplo de conteúdo que "entrega o ouro". O convidado defende criar conteúdo com mais força que o Galego, que o trata como opcional.
+
+- [[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]

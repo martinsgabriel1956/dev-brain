@@ -3,7 +3,7 @@ type: source
 title: "Formato de um bom currículo (Augusto Galego)"
 aliases: ["formato de um bom currículo", "seções do currículo", "montando o currículo no Google Docs"]
 date_created: 2026-12-04
-date_updated: 2026-12-10
+date_updated: 2026-12-12
 source_file: /home/nemomartins/Documentos/new/dev-study/raw/formato-de-um-bom-curriculo-galego.md
 source_url: ""
 author: "Augusto Galego (põe o próprio nome no currículo de exemplo; vínculo com o curso pela pasta 'galego')"
@@ -78,3 +78,7 @@ Legenda SRT em português, limpa com **text-cleaner** sem tradução. O autor di
 ## Aula do Murilo ingerida (2026-12-10)
 
 A aula anunciada como a próxima é [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]. Ela confirma o limite de uma página até 5 anos e duas acima.
+
+## Aplicado a CVs reais (2026-12-12)
+
+[[wiki/sources/analise-de-curriculos-galego]] confere três currículos contra este formato: seção de línguas, datas com início e fim, uma página, summary curto e educação com "expected graduation" e GPA.

@@ -3,8 +3,8 @@ type: entity
 title: "Google Cloud Platform (GCP)"
 aliases: ["GCP", "Google Cloud"]
 date_created: 2026-10-09
-date_updated: 2026-11-21
-source_count: 4
+date_updated: 2026-12-12
+source_count: 5
 tags: [google, cloud, ia, receita]
 skill: tech-mentor-ai
 status: stub
@@ -30,3 +30,9 @@ Em [[wiki/sources/frontpush-introducao-hospedagem-de-websites-url-localhost-port
 - [[wiki/sources/introducao-ao-terraform-iac-devops]] — Introdução ao Terraform: provider Google
 - [[wiki/sources/utilizar-ou-nao-kubernetes-fluxo-de-decisao-cloud]] — de-para de compute (App Engine, Compute Engine)
 - [[wiki/sources/frontpush-introducao-hospedagem-de-websites-url-localhost-porta]]: FrontPUSH, hospedagem aula 01: entre as grandes clouds
+
+## Sugerido num currículo (2026-12-12)
+
+[[wiki/sources/mais-analises-de-curriculos-galego]]: para quem trabalhou no Google, o autor supõe uso de GCP e sugere listar "coisas da GCP". É suposição; o CV não diz.
+
+- [[wiki/sources/mais-analises-de-curriculos-galego]]

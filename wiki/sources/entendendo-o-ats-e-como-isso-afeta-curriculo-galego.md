@@ -3,7 +3,7 @@ type: source
 title: "Entendendo o ATS e como isso afeta o currículo (Augusto Galego)"
 aliases: ["aula de ATS do Galego", "entendendo o ATS", "como vencer o ATS"]
 date_created: 2026-12-10
-date_updated: 2026-12-10
+date_updated: 2026-12-12
 source_file: /home/nemomartins/Documentos/new/dev-study/raw/entendendo-o-ats-e-como-isso-afeta-curriculo-galego.md
 source_url: ""
 author: "Augusto Galego (inferido: pasta 'galego' e referências ao curso; ele não se nomeia na aula)"
@@ -74,3 +74,7 @@ Aula de ~11 min do módulo Currículo e Cover Letter de [[wiki/entities/augusto-
 ## Notas de ingest
 
 Legenda SRT em português, limpa com **text-cleaner** sem tradução. Correções de ASR e passagens literais estão no [[wiki/log]]. Autoria inferida: o autor não se nomeia, mas fala do "curso", da "aula de melhoria de currículo" e da aula de mapeamento ("o processo ali descrito").
+
+## Título da vaga e múltiplos currículos (2026-12-12)
+
+[[wiki/sources/ter-multiplos-curriculos-galego]] dá o resto da resposta: as versões mudam o summary (o título com que você se apresenta), e o cargo passado pode ficar genérico. Não é uma versão por título de vaga.

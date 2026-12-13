@@ -3,8 +3,8 @@ type: concept
 title: "Currículo vs Portfólio"
 aliases: ["currículo vs portfólio", "promise vs proof", "promessa vs prova"]
 date_created: 2026-04-23
-date_updated: 2026-12-09
-source_count: 22
+date_updated: 2026-12-12
+source_count: 26
 tags: [carreira, contratação, portfólio, evidência]
 skill: tech-mentor-leadership
 status: stable
@@ -145,3 +145,27 @@ Em [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]], o projeto pesso
 ## Key sources (adição 2026-12-09)
 
 - [[wiki/sources/criar-conteudo-tecnico-linkedin-carreira-a-prova-de-crises-renato-augusto]] — GitHub cheio de projetos gerados por IA não prova nada; publicar a explicação
+
+## Link e prova em cada projeto (2026-12-12)
+
+[[wiki/sources/analise-de-curriculos-galego]] cobra o link em quase todo item: o projeto de faculdade ("aqui tá o link do projeto no GitHub"), o sistema de tranca (o link do GitHub é "muito bom", mas o CV precisa dizer o que é o sistema), o compressor de imagens ("me dá um link pra eu ver isso aí no GitHub") e os apps ("tem usuários? Eu consigo baixar e ver?"). O link não substitui a descrição no próprio CV.
+
+- [[wiki/sources/analise-de-curriculos-galego]]
+
+## Descreva o projeto, não a intenção (2026-12-12)
+
+[[wiki/sources/mais-analises-de-curriculos-galego]] reprova a descrição "construí o projeto pra servir como portfólio no meu currículo": "não me interessa se você fez o projeto pra demonstrar que você conhece tecnologia". O certo: nome do projeto, o que ele é, a stack e o link, para o recrutador não precisar "clicar nesse link pra descobrir o que é o projeto". No outro CV, projetos de curso (cloud computing) entram como projetos, e "tá correto".
+
+- [[wiki/sources/mais-analises-de-curriculos-galego]]
+
+## Que projeto vale mais (2026-12-12)
+
+[[wiki/sources/projetos-networking-e-oss-galego]]: qualquer projeto "é definitivamente melhor do que nada", mas brilha mais no CV e no LinkedIn o **produto com usuários reais**, com o número de usuários e um domínio próprio. Exemplos: transcritor de vídeo do YouTube, cortador de silêncio de áudio, diretório, buscador, chatbot. Biblioteca que resolve um problema também conta, e participar do projeto de outra pessoa que ganha usuários é "uma experiência legal de você trazer".
+
+- [[wiki/sources/projetos-networking-e-oss-galego]]
+
+## Quantas versões por trilha (2026-12-12)
+
+[[wiki/sources/ter-multiplos-curriculos-galego]] dá a versão moderada de "vários currículos por trilha": um a três, "mais que três é exagero" (contra 3 a 4 em [[wiki/sources/novos-cargos-ia-e-hunting-de-vagas-fora-do-linkedin]]). As versões são "razoavelmente parecidas": muda o que fica em evidência, não a história.
+
+- [[wiki/sources/ter-multiplos-curriculos-galego]]

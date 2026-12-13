@@ -3,8 +3,8 @@ type: concept
 title: "Applicant Tracking System (ATS)"
 aliases: ["ats","application tracking system"]
 date_created: 2026-10-07
-date_updated: 2026-12-10
-source_count: 6
+date_updated: 2026-12-12
+source_count: 7
 tags: [carreira, contratacao, busca-de-vagas, ats]
 skill: tech-mentor-leadership
 status: stub
@@ -49,3 +49,9 @@ Em [[wiki/sources/buscadores-e-outsourcing-galego]], o [[wiki/entities/lever]] �
 [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]] chama o ATS de "robô recrutador" das plataformas de vaga (LinkedIn Jobs e outras) e repete um número sem fonte: 70% dos currículos recusados. É a mesma família do "75%" da aula do Galego, que `[external]` vem de um pitch da Preptel sem dados.
 
 - [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]
+
+## Contagem de menções num CV real (2026-12-12)
+
+Em [[wiki/sources/analise-de-curriculos-galego]], o autor lê um currículo "estilo gringa" como o ATS leria: "JavaScript mencionado, JavaScript mencionado, C++ mencionado". E pede o termo por extenso ("JavaScript", não "JS"), porque é ele que a busca vai procurar.
+
+- [[wiki/sources/analise-de-curriculos-galego]]

@@ -3,8 +3,8 @@ type: entity
 title: "Itaú"
 aliases: ["itau unibanco"]
 date_created: 2026-09-15
-date_updated: 2026-11-25
-source_count: 2
+date_updated: 2026-12-12
+source_count: 3
 tags: [empresa, banco, fintech, forward-deployed-engineer, cloud]
 skill: tech-mentor-leadership
 status: stub
@@ -24,3 +24,9 @@ Terceira vaga da demo de [[wiki/sources/mapear-requisitos-de-multiplas-vagas-gal
 
 - [[wiki/sources/forward-deployed-engineers-origem-palantir-onda-brasil]] — relato de funcionários da AWS atuando internamente no banco
 - [[wiki/sources/mapear-requisitos-de-multiplas-vagas-galego]] — requisitos de uma vaga pleno Java/AWS
+
+## Saída para a Europa (2026-12-12)
+
+[[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]: [[wiki/entities/guilherme-pessoa]] estava no Itaú e saiu para tentar a vida na Europa (Portugal). A base financeira veio da programação e da renda de conteúdo.
+
+- [[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]

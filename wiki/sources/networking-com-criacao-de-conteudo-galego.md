@@ -3,7 +3,7 @@ type: source
 title: "Networking com criação de conteúdo"
 aliases: ["networking com criação de conteúdo", "criar conteúdo para networking", "conteúdo técnico e carreira"]
 date_created: 2026-11-25
-date_updated: 2026-11-25
+date_updated: 2026-12-12
 source_file: /home/nemomartins/Documentos/new/dev-study/raw/networking-com-criacao-de-conteudo-galego.md
 source_url: ""
 author: "Augusto Galego (inferido: pasta 'galego' da transcrição; relato coerente com a entidade: sênior morando na Europa, já trabalhou para empresas dos EUA e da Austrália, começou a criar conteúdo em 2024 com LeetCode; o nome não é dito)"
@@ -58,3 +58,11 @@ Aula curta (~9:50) de [[wiki/entities/augusto-galego]] (autoria inferida), prova
 - "você não precisa criar conteúdo pra ter uma carreira de sucesso"
 - "É muito difícil você criar a network publicando um post no Dev.to e nunca mais falando sobre esse post"
 - "Você não precisa ficar criando conteúdo que você não gosta pra impressionar pessoas que você não conhece."
+
+## Mesma tese, outro canal (2026-12-12)
+
+[[wiki/sources/projetos-networking-e-oss-galego]] aplica a comunidades a mesma ressalva que esta aula faz sobre conteúdo: participar "não é algo que eu acho necessário", mas vale a pena se você tem tempo. Também traz o relato do emprego atual vindo de amigos do Twitter.
+
+## Contraponto no mesmo curso (2026-12-12)
+
+[[wiki/sources/aula-bonus-como-criar-conteudo-pode-te-ajudar-guilherme-pc-galego]]: o convidado [[wiki/entities/guilherme-pessoa]] quer "convencer vocês de criar conteúdo", enquanto esta aula trata conteúdo como opcional. Mesmo mecanismo (rede, aprendizado, visibilidade); ênfase diferente.

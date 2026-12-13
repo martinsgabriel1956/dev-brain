@@ -3,7 +3,7 @@ type: source
 title: "Novos cargos pós-IA e hunting de vagas fora do LinkedIn"
 aliases: ["hunting de vagas ATS","vagas na gringa Ashby Greenhouse Lever","novos cargos IA"]
 date_created: 2026-10-07
-date_updated: 2026-11-16
+date_updated: 2026-12-12
 source_count: 1
 tags: [tech-mentor-leadership, tech-mentor-ai, carreira, mercado-de-trabalho, busca-de-vagas, ats, forward-deployed-engineer, agent-engineer, ai-engineer, design-engineer]
 skill: tech-mentor-leadership
@@ -67,3 +67,7 @@ Contexto: a autora trabalha há ~2 anos com clientes americanos. Tudo abaixo é 
 ## Ver também
 
 - [[wiki/sources/introducao-mapeando-vagas]] — mesma direção: Big Techs buscadas no próprio site, não no LinkedIn
+
+## Contraponto: quantos currículos (2026-12-12)
+
+[[wiki/sources/ter-multiplos-curriculos-galego]]: um a três currículos, "mais que três é exagero"; aqui, 3 a 4. As duas fontes concordam que a divisão é por trilha, não por empresa.

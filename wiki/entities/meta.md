@@ -3,8 +3,8 @@ type: entity
 title: "Meta"
 aliases: ["Facebook", "Meta Platforms"]
 date_created: 2026-07-16
-date_updated: 2026-12-10
-source_count: 21
+date_updated: 2026-12-12
+source_count: 22
 tags: [empresa, demissao, ai-washing, era-agentica, graphql, api-design, ci-cd, deploy]
 skill: tech-mentor-ai
 status: stub
@@ -104,3 +104,9 @@ O create-react-app é "mantido basicamente pelo Facebook ou por uma comunidade e
 
 - [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]
 - [[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]
+
+## Estágio no Facebook num currículo revisado (2026-12-12)
+
+[[wiki/sources/mais-analises-de-curriculos-galego]]: estágio no Facebook com campanha de SMS, testes A/B, PHP e Python. Falta o número da melhora na response rate.
+
+- [[wiki/sources/mais-analises-de-curriculos-galego]]

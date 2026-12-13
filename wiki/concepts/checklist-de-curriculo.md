@@ -3,8 +3,8 @@ type: concept
 title: "Checklist de currículo"
 aliases: ["checklist de CV", "resume checklist", "revisão final do currículo"]
 date_created: 2026-12-04
-date_updated: 2026-12-10
-source_count: 4
+date_updated: 2026-12-12
+source_count: 7
 tags: [carreira, curriculo, checklist, ats]
 skill: tech-mentor-leadership
 status: draft
@@ -67,3 +67,23 @@ O item "passa numa ferramenta de ATS" não nomeava nenhuma. [[wiki/sources/enten
 O checklist pede CV sem imagens nem tabelas. Um dos templates da aula convidada ([[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]), o do amigo da Meta, é montado com tabelas em duas colunas. O próprio Murillo condena o layout vertical e mesmo assim diz que esse "passou do ATS".
 
 - [[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]
+
+## O checklist aplicado a três currículos (2026-12-12)
+
+Em [[wiki/sources/analise-de-curriculos-galego]] o autor revisa três CVs reais "ponto a ponto" com o checklist aberto ao lado. Os itens que mais reprovaram: **línguas faladas** (ausente num, dentro do resumo no outro), **datas** ("concluído em 2022" sem início), **página única** (um CV com "duas páginas e duas frases"), **tecnologia em cada atividade** ("qual banco de dados?") e **conquistas quantificadas** ("melhor em quanto?"). Passaram com folga: formatação simples, negrito com parcimônia, contato completo. A aula acrescenta dois itens que a lista não tem: não abreviar keywords ("JavaScript", não "JS") e separar cargos diferentes na mesma empresa.
+
+A tensão "tech stack × uma página" aparece na prática: para estágios ele prefere uma seção de stack global no fim a uma por experiência.
+
+- [[wiki/sources/analise-de-curriculos-galego]]
+
+## Fechamento da parte de currículo (2026-12-12)
+
+[[wiki/sources/mais-analises-de-curriculos-galego]] termina pedindo que a pessoa use o checklist no próprio CV e "imagine o que eu diria do seu currículo". Itens que aparecem de novo: datas completas (a educação sem data de início), contato no topo, bullets em vez de parágrafo, tecnologia em cada atividade e número de impacto. Dois itens que a lista não tem: tirar o motivo de saída do emprego e transformar a seção "Aprendendo" em competência quando já houver domínio.
+
+- [[wiki/sources/mais-analises-de-curriculos-galego]]
+
+## Tensão resolvida: customização × descrição fixa (2026-12-12)
+
+[[wiki/sources/ter-multiplos-curriculos-galego]] resolve a primeira tensão acima no sentido da leitura conciliadora. A descrição base fica; a "customização por vaga" do checklist significa ter **uma a três versões por tipo de vaga**, não uma por empresa. Cada versão muda o summary, a seleção e a ordem dos bullets e a ordem das tecnologias.
+
+- [[wiki/sources/ter-multiplos-curriculos-galego]]

@@ -3,8 +3,8 @@ type: concept
 title: "Currículo para vaga internacional"
 aliases: ["currículo para a gringa", "CV internacional", "resume para fora do Brasil", "currículo em inglês"]
 date_created: 2026-12-10
-date_updated: 2026-12-10
-source_count: 2
+date_updated: 2026-12-12
+source_count: 3
 tags: [carreira, curriculo, vaga-internacional, ats]
 skill: tech-mentor-leadership
 status: stub
@@ -45,3 +45,9 @@ Traduzir o cargo é legítimo. Inflar o cargo ou listar skill que não se usou �
 
 - [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]
 - [[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]
+
+## Um CV "estilo gringa" revisado (2026-12-12)
+
+[[wiki/sources/analise-de-curriculos-galego]] revisa um CV de estudante de fora ("também pegaria bem no Brasil"): uma página cheia, sem espaço em branco, "expected graduation", GPA 3.8, major e minor (o autor explica que "fora do Brasil tem esse major e minor"; no Brasil o equivalente do GPA seria "talvez o IAA"), estágios com bullets específicos, projetos, accomplishments e atividades extracurriculares. Ele chama de "quase ideal".
+
+- [[wiki/sources/analise-de-curriculos-galego]]

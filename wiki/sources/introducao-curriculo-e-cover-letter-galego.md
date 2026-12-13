@@ -3,7 +3,7 @@ type: source
 title: "Introdução ao módulo Currículo e Cover Letter (curso de carreira, autoria inferida: Augusto Galego)"
 aliases: ["módulo currículo e cover letter", "introdução currículo e cover letter", "módulo de CV e cover letter"]
 date_created: 2026-12-04
-date_updated: 2026-12-10
+date_updated: 2026-12-12
 source_file: /home/nemomartins/Documentos/new/dev-study/raw/introducao-curriculo-e-cover-letter-galego.md
 source_url: ""
 author: "Augusto Galego (autoria inferida: pasta de transcrições 'galego'; o nome não é dito)"
@@ -70,3 +70,11 @@ A aula de ATS anunciada aqui é [[wiki/sources/entendendo-o-ats-e-como-isso-afet
 ## Quem é o Murilo (2026-12-10)
 
 O convidado é [[wiki/entities/murillo-pezzuol]]. A aula dele foi ingerida: [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]. A pergunta "Quem é o Murilo?" fica respondida; ele diz mais de 7 anos como programador e mais de 5 em Londres.
+
+## Aula entregue (2026-12-12)
+
+O tópico "projetos, networking, open source" do roteiro virou a aula [[wiki/sources/projetos-networking-e-oss-galego]].
+
+## Múltiplos currículos: aula entregue (2026-12-12)
+
+A pergunta "até que ponto faz sentido" ter múltiplos currículos foi respondida em [[wiki/sources/ter-multiplos-curriculos-galego]]: de um a três, por tipo de vaga.

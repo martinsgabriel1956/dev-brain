@@ -3,8 +3,8 @@ type: concept
 title: "Método STAR em Bullet Points de Currículo"
 aliases: ["método STAR", "STAR method resume", "bullet points objetivos", "situação tarefa ação resultado"]
 date_created: 2026-09-04
-date_updated: 2026-12-10
-source_count: 7
+date_updated: 2026-12-12
+source_count: 8
 tags: [carreira, currículo, entrevistas, comunicação]
 skill: tech-mentor-leadership
 status: draft
@@ -73,3 +73,9 @@ No currículo, "um currículo todo cheio de método STAR o tempo todo fica muito
 [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]: depois de conversar com tech recruiters, Murillo diz que "eles não estão lembrando do método STAR". Na cabeça deles estão o cargo, o projeto e o que foi entregue. A alternativa dele: um parágrafo de contexto, com "um pouquinho do STAR", e bullets de impacto. O teste dele: se o bullet colado numa job description ainda faz sentido ("implementando o CRUD, criando API REST"), ele não é impacto. Contradiz a ênfase do curso no STAR, mas o formato é compatível com o [[wiki/concepts/metodo-xyz]].
 
 - [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]
+
+## Citado na revisão de CVs (2026-12-12)
+
+Em [[wiki/sources/analise-de-curriculos-galego]], STAR aparece junto do XYZ como o padrão que os bullets vagos não seguem ("XYZ e método STAR"). A cobrança concreta é a mesma: tarefa, tecnologia e resultado.
+
+- [[wiki/sources/analise-de-curriculos-galego]]

@@ -3,8 +3,8 @@ type: concept
 title: "Método XYZ (fórmula de currículo do Google)"
 aliases: ["método XYZ", "fórmula XYZ", "XYZ formula", "Accomplished X as measured by Y by doing Z", "método XYZ do Google"]
 date_created: 2026-12-04
-date_updated: 2026-12-10
-source_count: 8
+date_updated: 2026-12-12
+source_count: 10
 tags: [carreira, curriculo, bullet-points]
 skill: tech-mentor-leadership
 status: draft
@@ -81,3 +81,15 @@ Em [[wiki/sources/entendendo-o-ats-e-como-isso-afeta-curriculo-galego]], o Enhan
 
 - [[wiki/sources/curriculo-para-a-gringa-murillo-pezzuol-galego]]
 - [[wiki/sources/templates-curriculo-gringa-murillo-pezzuol]]
+
+## Especificidade como o erro mais comum (2026-12-12)
+
+[[wiki/sources/analise-de-curriculos-galego]] usa o XYZ como régua em três CVs: "Que entregou qual resultado pro cliente, né? Aquilo que a gente sempre conversa. XYZ e método STAR." O que falta nos bullets fracos: qual banco (MySQL? Postgres?), quais features, qual linguagem, qual resultado. "Etc não pega muito bem." "Atuei como desenvolvedor de todo o sistema de tranca" não diz o que o sistema faz. Os bons exemplos têm o Y: classificador de 78% para 83% de accuracy, scraping 20% mais rápido. E onde houve medição (a escolha do algoritmo de ordenação em produção), "dava pra trazer um número". Na migração de Vue 2 para 3, o Y é o porquê: "ficou mais rápido em quanto?". Para ele, a falta de especificidade "é geralmente onde as pessoas pecam mais".
+
+- [[wiki/sources/analise-de-curriculos-galego]]
+
+## "Google. Pronto, acabou o currículo. Mas tá." (2026-12-12)
+
+[[wiki/sources/mais-analises-de-curriculos-galego]] repete a régua: nem uma experiência no Google dispensa dizer o que foi feito, com o quê e com que resultado. Exemplos vagos: "reporting tool", "Next Generation Simulation Engine", "SMS pra melhorar a response rate" ("me dá um número, melhorou como?"), "corrigindo bugs e implementando funcionalidades" ("me cita uma"). O bom exemplo do módulo: "integração de serviços via JMS, JCA, REST e SOA". No fechamento, de novo: o que quase sempre falta é o detalhamento das atividades no trabalho.
+
+- [[wiki/sources/mais-analises-de-curriculos-galego]]

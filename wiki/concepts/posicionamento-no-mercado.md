@@ -3,8 +3,8 @@ type: concept
 title: "Posicionamento no mercado"
 aliases: ["posicionamento profissional", "posicionamento de carreira", "escolher uma área", "título de portfólio"]
 date_created: 2026-11-22
-date_updated: 2026-12-04
-source_count: 7
+date_updated: 2026-12-12
+source_count: 8
 tags: [carreira, posicionamento, portfolio, freelance, t-shaped, especialista]
 skill: tech-mentor-leadership
 status: stub
@@ -53,3 +53,9 @@ Nas [[wiki/sources/frontpush-monetizacao-freelancer-como-descobrir-o-nicho-ideal
 [[wiki/sources/formato-de-um-bom-curriculo-galego]]: se o cargo interno tem "um nome estranho" ("analista de servidores sênior") mas o trabalho é de back-end, escreva "desenvolvedor back-end sênior". O mesmo título vai embaixo do nome e no [[wiki/concepts/profile-summary]].
 
 - [[wiki/sources/formato-de-um-bom-curriculo-galego]]
+
+## Um título por versão, não vários num CV (2026-12-12)
+
+[[wiki/sources/ter-multiplos-curriculos-galego]] resolve o "full stack que também quer vaga de front-end ou back-end" com versões do CV, cada uma com um título só, em vez de um título que acumula tudo. Mas sem esconder o resto: o CV de front-end ainda cita Node.
+
+- [[wiki/sources/ter-multiplos-curriculos-galego]]
