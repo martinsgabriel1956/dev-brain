@@ -3,8 +3,8 @@ type: entity
 title: "Stripe"
 aliases: []
 date_created: 2026-10-07
-date_updated: 2026-11-25
-source_count: 5
+date_updated: 2026-12-14
+source_count: 6
 tags: [organizacao, pagamentos, cultura]
 skill: tech-mentor-leadership
 status: draft
@@ -33,3 +33,7 @@ Em [[wiki/sources/acompanhando-as-applications-galego]], o Stripe é a empresa d
 - [[wiki/sources/elementos-da-interface-visao-geral-proposito-consistencia-simplicidade]] — site como exemplo de consistência visual
 - [[wiki/sources/variacao-de-cores-tons-claros-escuros-hsb-padrao-de-luminosidade]] — azul em gradiente como exceção às regras de paleta
 - [[wiki/sources/acompanhando-as-applications-galego]] — empresa-exemplo do board de candidaturas
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]: MCP server do Stripe como exemplo de token sensível e de tool limitada a leitura num [[wiki/concepts/mcp-gateway]]

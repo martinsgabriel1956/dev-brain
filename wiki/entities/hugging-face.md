@@ -3,8 +3,8 @@ type: entity
 title: "Hugging Face"
 aliases: ["HF", "🤗"]
 date_created: 2026-07-29
-date_updated: 2026-09-18
-source_count: 2
+date_updated: 2026-12-14
+source_count: 3
 tags: [hugging-face, organização, mlops, hub-de-modelos]
 skill: tech-mentor-security
 status: stub
@@ -26,3 +26,7 @@ Plataforma e hub de modelos de IA — hospeda modelos open-weight, datasets e be
 
 - [[wiki/sources/modelo-openai-escapa-sandbox-benchmark-cyberseguranca]] — alvo de um ataque real via credencial vazada, explorado por um agente de IA autônomo
 - [[wiki/sources/self-attention-mecanismo-transformers]] — guia intuitivo de embeddings citado como demonstração visual de proximidade semântica no espaço vetorial
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]: Hugging Face MCP como um dos quatro servers ligados ao gateway da demo

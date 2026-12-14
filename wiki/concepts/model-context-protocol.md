@@ -3,8 +3,8 @@ type: concept
 title: "Model Context Protocol (MCP)"
 aliases: ["MCP", "model context protocol", "protocol mcp"]
 date_created: 2026-06-02
-date_updated: 2026-11-10
-source_count: 11
+date_updated: 2026-12-14
+source_count: 12
 tags: [mcp, model-context-protocol, tools, harness, json-rpc, anthropic]
 skill: tech-mentor-ai
 status: stable
@@ -73,6 +73,10 @@ MCPs aparecem como parte da capacidade "lembrar e acessar novos conhecimentos" a
 
 [[wiki/sources/fluxo-completo-feature-com-ia-design-doc-worktrees-valdemar-neto]] resume: MCP é para o conhecimento que está em outro lugar, skill é local e tática. Vale como regra de bolso, mas MCP também roda localmente sobre STDIO, como registrado acima. O exemplo usa só dois servidores, Atlassian e Context7, "para não confundir ninguém".
 
+## Da conexão direta ao gateway
+
+Vídeo introdutório explica o MCP pela analogia com o HTTP (mesmo protocolo, qualquer host fala com qualquer server) e mostra o próximo passo em empresa: em vez de cada IDE ligar direto em cada server com o próprio token, um [[wiki/concepts/mcp-gateway]] centraliza credenciais, servers aprovados e filtro de tools. O vídeo só cobre a primitiva tools. [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]
+
 ## Key Sources
 
 - [[wiki/sources/fluxo-completo-feature-com-ia-design-doc-worktrees-valdemar-neto]] — MCP para o remoto; uso de só dois servidores
@@ -87,3 +91,7 @@ MCPs aparecem como parte da capacidade "lembrar e acessar novos conhecimentos" a
 - [[wiki/sources/8-pontos-arquitetura-de-software-na-era-da-ia]] — migração de STDIO para streamable HTTP como requisito de escala e SSE como transporte depreciado
 - [[wiki/sources/mcp-stateless-fim-do-handshake-server-discover-lucas-montano]] — mudança de spec (2026) removendo handshake/sessão stateful do core do protocolo; método `server discover`; cross-call state via handle assinado pelo servidor
 - [[wiki/sources/harness-engineering-dicionario-do-programador-guias-sensores]] — MCP como memória/conhecimento
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]: introdução + MCP gateway (conteúdo patrocinado pela Storm MCP)

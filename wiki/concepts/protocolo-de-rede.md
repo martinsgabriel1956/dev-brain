@@ -3,8 +3,8 @@ type: concept
 title: "Protocolo de Rede"
 aliases: ["network protocol", "TCP/IP", "HTTP", "modelo em camadas", "OSI"]
 date_created: 2026-06-26
-date_updated: 2026-11-21
-source_count: 8
+date_updated: 2026-12-14
+source_count: 9
 tags: [cs-fundamentals, redes, protocolos, tcp-ip, http, networking]
 skill: cs-fundamentals
 status: draft
@@ -86,6 +86,10 @@ Antes de qualquer resposta HTTP chegar, três etapas já consumiram latência: *
 - [[acid]] — bancos de dados distribuídos dependem de redes confiáveis; latência de rede é uma variável em sistemas distribuídos
 - [[wiki/concepts/server-sent-events]] — exemplo de conexão TCP/HTTP mantida aberta indefinidamente para streaming unidirecional
 
+## Analogia: MCP como "HTTP dos agentes"
+
+O MCP é apresentado como protocolo no mesmo sentido do HTTP: um formato comum que deixa hosts e servers diferentes se entenderem. [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]
+
 ## Key sources
 
 - [[wiki/sources/portas-de-rede-como-funcionam]] — porta como endereçamento de serviço dentro do host, faixas IANA e portas dinâmicas
@@ -102,3 +106,7 @@ Em [[wiki/sources/frontpush-ip-e-dns-ipv4-ipv6-ip-publico-privado-registro-br]]:
 ## Key sources (adição 2026-10-09)
 - [[wiki/sources/url-vs-uri-diferenca-urn-identificacao-localizacao]] — a URL carrega protocolo + host + recurso: o ponto de entrada das camadas descritas aqui
 - [[wiki/sources/frontpush-ip-e-dns-ipv4-ipv6-ip-publico-privado-registro-br]]: FrontPUSH, hospedagem aula 02: protocolo como regras de comunicação; IP
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]: analogia MCP × HTTP

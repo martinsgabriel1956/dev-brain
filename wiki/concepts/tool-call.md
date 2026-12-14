@@ -3,8 +3,8 @@ type: concept
 title: "Tool Call"
 aliases: ["function calling", "tool use", "chamada de ferramenta"]
 date_created: 2026-06-02
-date_updated: 2026-11-24
-source_count: 10
+date_updated: 2026-12-14
+source_count: 11
 tags: [tool-call, harness, agente, llm, function-calling, tool-overload]
 skill: tech-mentor-ai
 status: stable
@@ -66,6 +66,10 @@ Forçar o modelo a usar `web_search` antes de responder (em vez de confiar na re
 
 Assim como um programa em JavaScript não sabe que horas são e faz uma syscall ao OS para obter o timestamp, o LLM não sabe o que tem no seu filesystem e faz uma "syscall" ao harness para descobrir.
 
+## Available tools e filtro de tools
+
+O ciclo do MCP descrito como available tools → usar tool com parâmetros → resultado de volta para a LLM; ex.: o Context7 encadeia `resolve-library-id` e `get-library-docs`. Um [[wiki/concepts/mcp-gateway]] pode esconder tools (tirar `get users` do Notion, deixar o Stripe só com leitura), o que reduz o que o agente consegue fazer. [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]
+
 ## Key Sources
 
 - [[wiki/sources/formacao-ia-devs-aula-04-harness]]
@@ -79,3 +83,7 @@ Assim como um programa em JavaScript não sabe que horas são e faz uma syscall 
 - [[wiki/sources/frontpush-ia-o-que-acontece-no-backstage-da-ia]]: FrontPUSH, módulo de IA, parte 3: o agente roda, testa e lê outputs no diretório do usuário (tool calls descritas sem o nome)
 
 - [[wiki/sources/jev-typesafe-ai-system-one-model-decisoes-tipadas-codigo-fonte-tv]] — 'chamo a ferramenta?' como [[wiki/concepts/perguntas-tipadas-choice-score-noul]] em vez de LLM + JSON
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]: ciclo de tools no MCP e filtro de tools no gateway

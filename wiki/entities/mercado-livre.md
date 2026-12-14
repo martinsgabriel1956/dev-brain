@@ -3,8 +3,8 @@ type: entity
 title: "Mercado Livre"
 aliases: ["MELI", "Mercado Pago", "Mercado Livre/Mercado Pago"]
 date_created: 2026-07-03
-date_updated: 2026-12-02
-source_count: 5
+date_updated: 2026-12-14
+source_count: 6
 tags: [mercado-livre, mercado-pago, fintech, e-commerce, iso-27001, pci-dss, zero-trust, golang]
 skill: tech-mentor-security
 status: draft
@@ -41,3 +41,7 @@ Maior plataforma de e-commerce e pagamentos da América Latina (via Mercado Pago
 ## Key sources (adição 2026-10-06)
 
 - [[wiki/sources/introducao-arquitetura-de-software-conceitos-decisoes-kiper-academy]] — home usada como exemplo de que "aplicação" muda conforme quem olha (busca, banners, corredores, carrinho, perfil, Mercado Play).
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]: a narradora relata que o Mercado Livre já usava gateways de MCP (sem detalhe; ver [[wiki/concepts/mcp-gateway]])

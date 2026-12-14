@@ -3,8 +3,8 @@ type: concept
 title: "MCP — Arquitetura Host/Client/Server"
 aliases: ["mcp arquitetura", "mcp host client server", "mcp componentes"]
 date_created: 2026-06-02
-date_updated: 2026-09-14
-source_count: 4
+date_updated: 2026-12-14
+source_count: 5
 tags: [mcp, arquitetura, host, client, server, json-rpc, stdio, sse, streamable-http]
 skill: tech-mentor-ai
 status: stable
@@ -57,9 +57,17 @@ Cada tool registrada pelo MCP ocupa espaço no contexto quando listada para o LL
 
 Citado como exemplo de hype tecnológico em formação (junto com Vibe Coding) em [[wiki/sources/como-identificar-o-proximo-hype-tecnologico]] — um dos sinais de assunto "pipocando" repetidamente em múltiplos canais ao mesmo tempo. Ver [[wiki/concepts/avaliar-hype-tecnologico]] para o modelo de decisão sobre embarcar ou não num hype como este.
 
+## Gateway entre host e servers
+
+Variante corporativa da arquitetura: o host se conecta a um único [[wiki/concepts/mcp-gateway]], que encaminha para os servers liberados. A demo mostra o host carregando 21 tools de quatro servers por uma só configuração. [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]
+
 ## Key Sources
 
 - [[wiki/sources/formacao-ia-devs-aula-01-mcp-parte1]]
 - [[wiki/sources/formacao-ia-devs-aula-02-mcp-parte2]]
 - [[wiki/sources/como-identificar-o-proximo-hype-tecnologico]]
 - [[wiki/sources/mcp-stateless-fim-do-handshake-server-discover-lucas-montano]] — mudança de spec removendo o handshake obrigatório do core do protocolo
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]: host → gateway → servers

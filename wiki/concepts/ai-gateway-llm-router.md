@@ -3,8 +3,8 @@ type: concept
 title: "AI Gateway / LLM Router (Proxy Multi-Provider)"
 aliases: ["ai gateway", "llm gateway", "proxy multi-provider", "litellm", "portkey"]
 date_created: 2026-08-05
-date_updated: 2026-09-30
-source_count: 5
+date_updated: 2026-12-14
+source_count: 6
 tags: [tech-mentor-ai, ai-gateway, llm-router, proxy-pattern, fallback, multi-provider]
 skill: tech-mentor-ai
 status: stub
@@ -65,6 +65,10 @@ O modelo mais barato nem sempre serve para toda parte de um sistema. Uma pipelin
 
 [[wiki/sources/openrouter-como-profissional-provedores-quantizacao-retencao-fallback-ronald-hulk]] mostra o lado de fallback dentro de um gateway gerenciado: o roteamento automático é valioso, mas sem restringir ([[wiki/concepts/pool-de-provedores-llm]]) pode cair em provedor de menor [[wiki/concepts/quantizacao-de-llm|quantização]] ou sem [[wiki/concepts/zero-data-retention|ZDR]].
 
+## Não confundir com MCP gateway
+
+O AI gateway fica entre a aplicação e os provedores de LLM (modelo, custo, fallback); o [[wiki/concepts/mcp-gateway]] fica entre o agente e as ferramentas (servers, tools, credenciais). [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]
+
 ## Key Sources
 
 - [[wiki/sources/rotacao-de-contas-free-tier-llm-router-hostinger]]
@@ -72,3 +76,7 @@ O modelo mais barato nem sempre serve para toda parte de um sistema. Uma pipelin
 - [[wiki/sources/agent-waves-custo-modelos-fortes-fracos-kimi]] — caso medido de modelo forte/coordenador + modelo barato/worker num único pipeline multiagente
 - [[wiki/sources/prompt-caching-kv-cache-engenharia-de-contexto-ronald-hulk]] — prompt caching como alavanca de custo detalhada por provider (Anthropic, OpenAI, OpenRouter)
 - [[wiki/sources/openrouter-como-profissional-provedores-quantizacao-retencao-fallback-ronald-hulk]] — roteamento gerenciado com fallback: pool de provedores e riscos da chamada crua
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]: distinção entre AI gateway e MCP gateway

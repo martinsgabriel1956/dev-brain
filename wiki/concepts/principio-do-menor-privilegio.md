@@ -3,8 +3,8 @@ type: concept
 title: "Princípio do Menor Privilégio"
 aliases: ["least privilege", "principle of least privilege", "PoLP", "menor privilégio", "permissão mínima"]
 date_created: 2026-06-10
-date_updated: 2026-08-28
-source_count: 5
+date_updated: 2026-12-14
+source_count: 6
 tags: [security, least-privilege, iam, vpc, appsec, arquitetura-seguranca, defense-in-depth]
 skill: tech-mentor-security
 status: stable
@@ -61,6 +61,10 @@ O menor privilégio também se aplica ao próprio acesso SSH: [[wiki/concepts/ss
 - [[secure-by-default]] — o menor privilégio é o default seguro para permissões
 - [[wiki/concepts/secrets-management]] — secrets acessíveis apenas pelos serviços que precisam deles
 
+## Menor privilégio para agentes via MCP gateway
+
+Um [[wiki/concepts/mcp-gateway]] por perfil: júnior só com alguns apps e só leitura; sênior/tech lead com escrita. Filtrar tools (Stripe só `read`, sem `get users` no Notion) limita o que o agente faz em nome do usuário. [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]
+
 ## Key Sources
 
 - [[wiki/sources/cinco-praticas-seguranca-pragmatic-programmer]] — exemplos: backend read-only, banco dentro de VPC, bastion host para acesso externo
@@ -68,3 +72,7 @@ O menor privilégio também se aplica ao próprio acesso SSH: [[wiki/concepts/ss
 - [[wiki/sources/ai-jail-sandbox-para-agentes-de-ia-akita]] — permissões granulares de leitura/escrita por pasta para um agente de IA
 - [[wiki/sources/oracle-demite-milhares-anatomia-agente-dba-autonomo]] — whitelist de tool calling como um dos 4 componentes de um agente autônomo de produção
 - [[wiki/sources/sql-injection-guia-completo-solucoes-galego]] — usuário de banco dedicado por serviço, restrito a `SELECT`/`INSERT`/`DELETE`, como camada de contenção contra SQL Injection e contra comprometimento total do servidor
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]: menor privilégio aplicado a tools de agente

@@ -3,8 +3,8 @@ type: entity
 title: "Anthropic"
 aliases: ["Anthropic", "Antrópica"]
 date_created: 2026-06-02
-date_updated: 2026-12-09
-source_count: 41
+date_updated: 2026-12-14
+source_count: 42
 tags: [anthropic, claude, llm, harness, mcp, ia-para-devs, custo-de-ia, loop-engineering, claude-tag, slack, memory-layers, prompt-caching]
 skill: tech-mentor-ai
 status: stable
@@ -199,3 +199,7 @@ O [[wiki/entities/artcraft]], suíte de alternativas à Adobe e ao Office, foi f
 ## Key sources (adição 2026-12-09)
 
 - [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] — Claude usado no ArtCraft; o Claude como canal de dúvida do usuário
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]: MCP apresentado como protocolo aberto criado pela Anthropic

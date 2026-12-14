@@ -3,8 +3,8 @@ type: entity
 title: "Cursor"
 aliases: ["Cursor IDE", "Cursor AI"]
 date_created: 2026-08-27
-date_updated: 2026-11-10
-source_count: 6
+date_updated: 2026-12-14
+source_count: 7
 tags: [cursor, harness, ide, agentes-ia, ia-para-devs]
 skill: tech-mentor-ai
 status: stub
@@ -53,3 +53,7 @@ Citado como ferramenta com harness embutido (user harness configurável por cima
 ## Key sources (adição 2026-10-07)
 
 - [[wiki/sources/como-trabalhar-com-projeto-caotico-sem-surtar-andre-casciotti]] — citado (com Claude Code e Lovable) como ferramenta que torna criar software fácil; manter em produção continua com devs
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]: host MCP; o gateway do Storm MCP tem atalho "add to Cursor" (OAuth ou API key)

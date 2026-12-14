@@ -3,8 +3,8 @@ type: concept
 title: "Secrets Management"
 aliases: ["secrets management", "gerenciamento de segredos", "env variables", "credenciais", ".env"]
 date_created: 2026-06-10
-date_updated: 2026-10-09
-source_count: 9
+date_updated: 2026-12-14
+source_count: 10
 tags: [security, secrets-management, env, credenciais, devsecops, ci-cd, under-engineering]
 skill: tech-mentor-security
 status: stable
@@ -94,6 +94,10 @@ Propriedade desejável: **secrets configurados não são mais visíveis** — ne
 - [[secure-by-default]] — o default deve ser que credenciais nunca estejam no código
 - [[wiki/concepts/hardening-de-servidor]] — bloquear acesso a dotfiles é uma regra de hardening de servidor, não só de gestão de segredos
 
+## Token de MCP server compartilhado
+
+Ligar cada IDE direto num MCP server do Stripe obriga a distribuir o token para todos os devs ("até pro júnior"). O [[wiki/concepts/mcp-gateway]] guarda a credencial do server num lugar só e entrega ao dev uma chave do gateway. [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]
+
 ## Key Sources
 
 - [[wiki/sources/cinco-praticas-seguranca-pragmatic-programmer]] — regra de não commitar + .env + ferramentas de secrets management; história do frontend com credenciais hardcoded
@@ -105,3 +109,7 @@ Propriedade desejável: **secrets configurados não são mais visíveis** — ne
 - [[wiki/sources/toolkit-aws-servicos-essenciais-para-aplicacoes-escalaveis]] — menção rápida do AWS Secrets Manager dentro de um tour geral do toolkit da AWS, sem detalhamento além do escopo já documentado nesta página (chaves de API, credenciais de banco de dados)
 - [[wiki/sources/secrets-vazadas-no-github-conceitos-e-riscos]] — ângulo da descoberta em escala: formato reconhecível de chaves por prefixo, limites de indexação da busca do GitHub, por que histórico de git precisa ser varrido
 - [[wiki/sources/dotenv-arquivo-env-boas-praticas-secret-manager]] — `.env` vs cofre: quando usar cada um, fallback ambiente→arquivo, o que não vai no `.env`; ver [[wiki/concepts/dotenv]], [[wiki/concepts/secret-manager]]
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]: token de MCP server como segredo espalhado

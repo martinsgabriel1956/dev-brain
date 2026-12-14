@@ -26,6 +26,7 @@ date_updated: 2026-12-11
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]] | Vídeo patrocinado (Storm MCP), autora não identificada: [[wiki/concepts/model-context-protocol\|MCP]] como "HTTP dos agentes"; host → server; available tools → tool → resultado; demo do [[wiki/entities/context7\|Context7]] no Trae; riscos de ligar cada IDE direto em cada server (token do Stripe para 100 devs, server inseguro) e o [[wiki/concepts/mcp-gateway]] (ponto único, auth, políticas, rate limit, filtro de servers e tools, um gateway por perfil) |
 | [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]] | [[wiki/entities/andre-casciotti\|André Casciotti]]: lista de prioridades para testar legado do zero ([[wiki/concepts/prioridade-de-teste-unitario-em-legado]]): regra de negócio → fluxo de negócio → infraestrutura → resto (controllers, config, DTO, views/JS); maior erro é começar pelo fluxo (domínio anêmico, mocks exigem entender DI); método de uma linha ensina caminho feliz/infeliz, combinatória, datas, exceções; 100% de cobertura é "relatório para chefe ver"; diverge da priorização por risco (characterization tests) da skill |
 | [[wiki/sources/technical-debt-martin-fowler]] | Bliki de [[wiki/entities/martin-fowler\|Fowler]] (2003, reescrito em 21/05/2019, fonte primária; raw reescrito por direitos autorais): metáfora de [[wiki/entities/ward-cunningham\|Cunningham]] para [[wiki/concepts/cruft]]; juros (4→6 dias) × principal (5 dias); produtividade não se mede, então amortizar aos poucos; juros por uso, não por tempo (área estável pode ficar, área ativa tolerância zero); metáfora como desculpa só vale abaixo da [[wiki/concepts/design-stamina-hypothesis\|payoff line]] (semanas); tensão com [[wiki/concepts/debt-ratio-sqale]] |
 | [[wiki/sources/csrf-mdn-web-docs]] | Guia de CSRF da [[wiki/entities/mdn-web-docs\|MDN]] (2025-03-21, alterado em 2026-09-29): três condições; três defesas principais alternativas, [[wiki/concepts/csrf-token\|token]] (para `<form>`), [[wiki/concepts/fetch-metadata\|Fetch Metadata]] (`Sec-Fetch-Site`) e [[wiki/concepts/requisicao-simples-cors\|requisição não simples]] (para `fetch()`/XHR; o CORS com credenciais anula); [[wiki/concepts/samesite-cookie\|`SameSite`]] só como defesa em profundidade (`Lax` fraco, site ≠ origem); checklist; não cita `Referer` |
@@ -1369,6 +1370,12 @@ date_updated: 2026-12-11
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### MCP: o que é, como funciona e MCP gateway (2026-12-14)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/mcp-gateway]] | Ponto de entrada único entre agentes e MCP servers: centraliza credenciais, servers aprovados, rate limit e filtro de tools por perfil |
 
 ### Por onde começar teste unitário em sistema legado: André Casciotti (2026-12-14)
 
@@ -5156,6 +5163,12 @@ date_updated: 2026-12-11
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### MCP: o que é, como funciona e MCP gateway (2026-12-14)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/context7]] | MCP server de documentação atualizada de bibliotecas (`resolve-library-id`, `get-library-docs`) (stub) |
 
 ### Technical Debt: Martin Fowler (2026-12-11)
 
