@@ -3,8 +3,8 @@ type: concept
 title: "Acoplamento que Impede o Teste Unitário"
 aliases: ["3 tipos de acoplamento", "acoplamento mata teste unitário"]
 date_created: 2026-10-05
-date_updated: 2026-10-05
-source_count: 1
+date_updated: 2026-12-14
+source_count: 2
 tags: [testes, teste-unitario, acoplamento, testabilidade]
 skill: tech-mentor-testing
 status: draft
@@ -31,3 +31,7 @@ Relaciona-se a [[wiki/concepts/acoplamento]] (taxonomia geral), [[wiki/concepts/
 ## Key sources
 
 - [[wiki/sources/tres-tipos-de-acoplamento-que-impedem-teste-unitario-andre-casciotti]]
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]: continuação: por que começar o teste pela regra sem dependências, não pelo fluxo acoplado

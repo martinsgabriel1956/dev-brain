@@ -3,8 +3,8 @@ type: concept
 title: "Test Doubles"
 aliases: ["dublê de teste", "mock stub fake spy", "xunit test patterns"]
 date_created: 2026-04-22
-date_updated: 2026-12-10
-source_count: 36
+date_updated: 2026-12-14
+source_count: 37
 tags: [testes, test-doubles, mock, stub, fake, spy, dummy]
 skill: tech-mentor-testing
 status: stable
@@ -124,6 +124,10 @@ Em [[wiki/sources/jstack-criando-a-primeira-rota-da-api]], "mocks" nomeia a past
 
 Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]], um dos motivos para pôr uma interface entre Controller e caso de uso é poder substituí-la nos testes, por exemplo para simular um erro do caso de uso.
 
+## O difícil é a dependência, não o mock
+
+Para André Casciotti, mock "parece um negócio cabalístico" porque falta entender dependência e [[wiki/concepts/dependency-injection]], não por causa do mock em si. No teste de fluxo aparecem `Setup`/`Returns` (stub) e, às vezes, `Verify`; checar todos os mocks com `Verify` não é sempre necessário. Por isso ele manda aprender primeiro em classes de regra sem dependências ([[wiki/concepts/prioridade-de-teste-unitario-em-legado]]). [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]
+
 ## Key Sources
 
 - [[wiki/sources/doc-xunitpatterns]] — verbete de glossário dedicado à definição formal de DOC, o que um Test Double substitui
@@ -165,3 +169,7 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]]
 - [[wiki/sources/tres-tipos-de-acoplamento-que-impedem-teste-unitario-andre-casciotti]] — Exemplo do reflexo errado de mockar o detalhe interno (`IMongoCollection`) em vez de injetar a abstração do repositório ([[wiki/concepts/acoplamento-que-impede-teste-unitario]]); premissa em [[wiki/concepts/teste-unitario-sem-io]].
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-8-dubles-de-teste]]: curso de Otávio Lemos lê "Mocks Aren't Stubs": armazém de whisky, MailService; agrupa spy com os de estado
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]]: aula 13: interface do caso de uso como ponto de substituição em testes
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]: mock como segunda etapa do aprendizado; `Verify` nem sempre

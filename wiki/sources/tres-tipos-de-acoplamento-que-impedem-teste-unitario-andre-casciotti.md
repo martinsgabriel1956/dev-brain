@@ -3,7 +3,7 @@ type: source
 title: "3 Tipos de Acoplamento que Atrapalham o Teste Unitário (André Casciotti)"
 aliases: ["acoplamento e teste unitário", "new, herança e static impedem teste"]
 date_created: 2026-10-05
-date_updated: 2026-10-05
+date_updated: 2026-12-14
 source_file: /home/gabriel-martins/Documentos/dev-brain/raw/tres-tipos-de-acoplamento-que-impedem-teste-unitario-andre-casciotti.md
 source_url: ""
 author: "André Casciotti (canal Próximo Nível / Dev que Resolve)"
@@ -60,3 +60,7 @@ status: draft
 - "Acoplamento mata teste unitário, porque você começa a ter muita dependência e, para fazer o teste, precisa ir carregando essas dependências."
 - "Quando a gente faz teste unitário esse problema vai naturalmente desaparecendo, porque como acoplamento impede o teste você se vê forçado a aprender a fazer código melhor."
 - "Antes de tentar corrigir qualquer coisa é aprender a identificar."
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]: vídeo seguinte do autor sobre teste: a ordem de prioridade para testar legado

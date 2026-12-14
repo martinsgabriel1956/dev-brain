@@ -3,8 +3,8 @@ type: concept
 title: "Testes como Aprendizado"
 aliases: ["escrever testes para aprender", "testes como ferramenta de entendimento"]
 date_created: 2026-06-20
-date_updated: 2026-10-05
-source_count: 5
+date_updated: 2026-12-14
+source_count: 6
 tags: [testes, onboarding, aprendizado, codebase, tdd]
 skill: tech-mentor-leadership
 status: stable
@@ -40,6 +40,10 @@ Cada teste é uma impressão ativa e densa: você formula uma hipótese (expecta
 
 [[wiki/sources/o-que-estudar-guia-para-iniciantes-andre-casciotti]] acrescenta um argumento estrutural para aprender teste unitário **logo no início**, em vez de mais tarde: quem já é sênior tende a resistir a testar porque lida com métodos legados grandes e complexos (5.000 linhas), onde escrever teste parece caro e pouco natural. O iniciante nunca teve contato com esse tipo de método, então a barreira mental é menor — aprender o hábito antes de acumular código legado complicado é mais barato do que tentar adquiri-lo depois. Quem entra no mercado já sabendo testar "ganha vantagem em qualquer time".
 
+## A escada: aprender a testar com o simples
+
+André Casciotti trata a habilidade de testar como uma escada: começar por métodos de uma linha de regra de negócio (caminho feliz/infeliz, combinação de condições, datas, exceções) antes de testar fluxo com mocks e infraestrutura. Quem pula degraus "vai bater a cara na escada"; com habilidade, os testes difíceis depois "custam muito barato". [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]
+
 ## Key sources
 
 - [[wiki/sources/como-aprender-novas-codebases]]
@@ -50,3 +54,7 @@ Cada teste é uma impressão ativa e densa: você formula uma hipótese (expecta
 ## Key sources (adição 2026-10-05)
 
 - [[wiki/sources/tres-tipos-de-acoplamento-que-impedem-teste-unitario-andre-casciotti]] — Fazer teste unitário força a baixar o acoplamento e ensina a enxergá-lo ([[wiki/concepts/acoplamento-que-impede-teste-unitario]]).
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]: progressão de habilidade de teste em legado

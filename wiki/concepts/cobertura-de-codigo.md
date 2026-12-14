@@ -3,8 +3,8 @@ type: concept
 title: "Cobertura de código (code coverage)"
 aliases: ["code coverage", "cobertura de testes", "test coverage", "statements branches functions lines", "coverage report"]
 date_created: 2026-12-03
-date_updated: 2026-12-03
-source_count: 1
+date_updated: 2026-12-14
+source_count: 2
 tags: [testes, cobertura, code-coverage, istanbul, nyc, c8, metricas, qualidade]
 skill: tech-mentor-testing
 status: stub
@@ -39,6 +39,14 @@ Mesmo código, mesmo teste (só "é uma função"), conferido em 2026-12-03 no N
 
 Istanbul (CLI `istanbul cover`) está descontinuado e aponta para o **nyc**. Alternativas: **c8** (V8), `node --test --experimental-test-coverage` (embutido, ver `node:test` na skill) e a cobertura dos runners Vitest e Jest `[external]`.
 
+## Meta de 100%: "relatório para chefe ver"
+
+André Casciotti rejeita perseguir 100% de cobertura: tem código que não dá para testar (`Program.cs`) e já se ignora; controllers podem ir junto. O critério é utilidade e retorno do teste. [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]]: JavaScript Ninja, semana 33, vídeo 06: Istanbul com `_mocha`, as quatro métricas, cobertura subindo teste a teste e o aviso de que cobertura não garante nada
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]: contra meta de cobertura; ignorar controllers

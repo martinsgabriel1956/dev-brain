@@ -3,8 +3,8 @@ type: concept
 title: "Middleware"
 aliases: ["middlewares", "pedágio da requisição"]
 date_created: 2026-09-30
-date_updated: 2026-12-03
-source_count: 5
+date_updated: 2026-12-14
+source_count: 6
 tags: [backend, http, middleware, autenticacao, validacao]
 skill: tech-mentor-networking
 status: stub
@@ -30,9 +30,17 @@ Em [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-eco
 
 Em [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]], `app.use(cors())` antes das rotas. Em [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]], `app.use(bodyParser.urlencoded({ extended: false }))`: o que é registrado com `use` roda "antes de bater na tua rota", então a ordem pode importar; entre `cors` e `body-parser`, não. O que importa é o parser vir antes da rota que lê `req.body` (skill lang-dynamic, `nap-frameworks.md`: middlewares executam em ordem de registro).
 
+## Teste de middleware
+
+Middleware customizado (ASP.NET) entra no bloco de infraestrutura de [[wiki/concepts/prioridade-de-teste-unitario-em-legado]]: depende de `HttpContext` e do pipeline, e costuma ser escrito uma vez e não mudar mais, então testá-lo rende pouco no começo. [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]
+
 ## Key sources
 - [[wiki/sources/requisicao-http-anatomia-metodos-headers-body-status-code-middleware]] — middleware como pedágio
 - [[wiki/sources/nlw-1-diego-fernandes-dia-2-back-end-express-knex-sqlite-ecoleta]]: app.use como "plugin": express.json, cors, static
 - [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-ecoleta]]: ordem upload → validação → controller
 - [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]]: JavaScript Ninja, semana 32, vídeo 03: cors(), req.params e res.status(404).json
 - [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]]: JavaScript Ninja, semana 32, vídeo 05: app.post, body-parser e some/filter
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]: middleware como infraestrutura de baixa prioridade de teste

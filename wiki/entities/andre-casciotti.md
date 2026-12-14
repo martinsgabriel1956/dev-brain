@@ -3,8 +3,8 @@ type: entity
 title: "André Casciotti"
 aliases: ["Próximo Nível (canal)"]
 date_created: 2026-07-03
-date_updated: 2026-10-14
-source_count: 11
+date_updated: 2026-12-14
+source_count: 12
 tags: [carreira, mentoria, youtube, criador-de-conteudo]
 skill: tech-mentor-leadership
 status: stub
@@ -73,3 +73,7 @@ Criador de conteúdo técnico, apresentador do quadro "Próximo Nível" (canal n
 ## Key sources (adição 2026-10-14)
 
 - [[wiki/sources/como-sair-do-ciclo-de-bugs-e-retrabalho-andre-casciotti]] — décima primeira fonte: sair do ciclo de bugs e retrabalho com 3 passos — causa raiz, evidenciar, provar; conceitos-chave [[wiki/concepts/ciclo-de-bugs-e-retrabalho]], [[wiki/concepts/tres-passos-para-lidar-com-bug]], [[wiki/concepts/evidenciar-o-problema]], [[wiki/concepts/provar-que-corrigiu]], [[wiki/concepts/analise-de-impacto-da-correcao]], [[wiki/concepts/armadilha-da-certeza-do-dev-experiente]], [[wiki/concepts/analise-de-requisitos-aplicada-a-bugs]]; cita o curso 'Dev que Resolve'
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]: décima segunda fonte, a lista de prioridades de teste unitário em legado (regra de negócio → fluxo → infraestrutura → resto); conceito-chave [[wiki/concepts/prioridade-de-teste-unitario-em-legado]]; cita o curso Dev que Resolve

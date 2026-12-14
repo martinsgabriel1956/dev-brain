@@ -26,6 +26,7 @@ date_updated: 2026-12-11
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]] | [[wiki/entities/andre-casciotti\|André Casciotti]]: lista de prioridades para testar legado do zero ([[wiki/concepts/prioridade-de-teste-unitario-em-legado]]): regra de negócio → fluxo de negócio → infraestrutura → resto (controllers, config, DTO, views/JS); maior erro é começar pelo fluxo (domínio anêmico, mocks exigem entender DI); método de uma linha ensina caminho feliz/infeliz, combinatória, datas, exceções; 100% de cobertura é "relatório para chefe ver"; diverge da priorização por risco (characterization tests) da skill |
 | [[wiki/sources/technical-debt-martin-fowler]] | Bliki de [[wiki/entities/martin-fowler\|Fowler]] (2003, reescrito em 21/05/2019, fonte primária; raw reescrito por direitos autorais): metáfora de [[wiki/entities/ward-cunningham\|Cunningham]] para [[wiki/concepts/cruft]]; juros (4→6 dias) × principal (5 dias); produtividade não se mede, então amortizar aos poucos; juros por uso, não por tempo (área estável pode ficar, área ativa tolerância zero); metáfora como desculpa só vale abaixo da [[wiki/concepts/design-stamina-hypothesis\|payoff line]] (semanas); tensão com [[wiki/concepts/debt-ratio-sqale]] |
 | [[wiki/sources/csrf-mdn-web-docs]] | Guia de CSRF da [[wiki/entities/mdn-web-docs\|MDN]] (2025-03-21, alterado em 2026-09-29): três condições; três defesas principais alternativas, [[wiki/concepts/csrf-token\|token]] (para `<form>`), [[wiki/concepts/fetch-metadata\|Fetch Metadata]] (`Sec-Fetch-Site`) e [[wiki/concepts/requisicao-simples-cors\|requisição não simples]] (para `fetch()`/XHR; o CORS com credenciais anula); [[wiki/concepts/samesite-cookie\|`SameSite`]] só como defesa em profundidade (`Lax` fraco, site ≠ origem); checklist; não cita `Referer` |
 | [[wiki/sources/csrf-portswigger-web-security-academy]] | Página de CSRF da Web Security Academy da [[wiki/entities/portswigger\|PortSwigger]] (fonte primária, sem data): contorno "parcial" da same-origin policy; três condições (ação relevante, sessão só por cookie, nenhum parâmetro imprevisível); exploit por formulário autoenviado e por `<img>` com GET; entrega igual à do XSS refletido; PoC no [[wiki/entities/burp-suite\|Burp Suite]]; defesas: [[wiki/concepts/csrf-token\|token]], [[wiki/concepts/samesite-cookie\|`SameSite`]] (Chrome `Lax` por padrão desde 2021) e [[wiki/concepts/validacao-por-referer\|`Referer`]], esta a mais fraca |
@@ -1368,6 +1369,12 @@ date_updated: 2026-12-11
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Por onde começar teste unitário em sistema legado: André Casciotti (2026-12-14)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/prioridade-de-teste-unitario-em-legado]] | Ordem para testar legado: regra de negócio → fluxo → infraestrutura → resto; classe de fluxo vs. classe de negócio; contraponto por risco |
 
 ### Technical Debt: Martin Fowler (2026-12-11)
 

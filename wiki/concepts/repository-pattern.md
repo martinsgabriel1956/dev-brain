@@ -3,8 +3,8 @@ type: concept
 title: "Repository Pattern"
 aliases: ["padrão repositório", "repository"]
 date_created: 2026-05-01
-date_updated: 2026-12-10
-source_count: 11
+date_updated: 2026-12-14
+source_count: 12
 tags: [design-patterns, data-access, repository, infrastructure]
 skill: tech-mentor-backend
 status: stub
@@ -45,6 +45,10 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-p
 
 Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]], o caso de uso `CreateNote` depende das interfaces `NoteRepository` e `UserRepository` (listar todos, `findByEmail`, adicionar), "uma coisa bem estável", em vez de MongoDB ou Postgres.
 
+## Testar a query do repositório
+
+André Casciotti sugere duas perguntas antes de testar repositório contra o banco: se a query muda toda hora, ela não está carregando regra de negócio? E, se só quer validar a geração, por que não extrair a montagem para uma classe que retorna a query como string e testar essa classe? Contraponto: [[wiki/concepts/testes-integracao-banco-real]]. [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]
+
 ## Key Sources
 
 - [[wiki/sources/design-pattern-proxy]]
@@ -58,3 +62,7 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-pr
 - [[wiki/sources/frontpush-spa-metodos-tradicional-vs-spa-json-api-multiplos-clientes]]: FrontPUSH, React aula 04: ProdutoDAO em PHP (Data Access Object, "Database Access Object" na fala)
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-principle]]: aula 15: quando segregar a interface do repositório
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]: aula 16: repositórios como abstração estável sobre o banco volátil
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]: repositório como infraestrutura de prioridade 3; extrair a geração da query

@@ -3,8 +3,8 @@ type: concept
 title: "Hard-to-Test Code"
 aliases: ["código difícil de testar", "highly coupled code", "hard-coded dependency", "código altamente acoplado"]
 date_created: 2026-09-22
-date_updated: 2026-10-05
-source_count: 2
+date_updated: 2026-12-14
+source_count: 3
 tags: [testes, test-smell, xunit, terminologia, acoplamento, testabilidade]
 skill: tech-mentor-testing
 status: stub
@@ -35,3 +35,7 @@ Criado a partir de uma fonte primária dedicada. **Humble Object**, **Obscure Te
 ## Key sources (adição 2026-10-05)
 
 - [[wiki/sources/tres-tipos-de-acoplamento-que-impedem-teste-unitario-andre-casciotti]] — Demonstração em C#/.NET de *Highly Coupled Code*: `new`, herança e estáticos fazem o teste sair pela rede ([[wiki/concepts/acoplamento-que-impede-teste-unitario]]).
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]: classe de fluxo de negócio (agregadora de dependências) como o código mais difícil de testar num legado; comece pela regra pura

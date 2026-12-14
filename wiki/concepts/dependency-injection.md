@@ -3,8 +3,8 @@ type: concept
 title: "Dependency Injection"
 aliases: ["DI", "injeção de dependência"]
 date_created: 2026-08-04
-date_updated: 2026-12-10
-source_count: 12
+date_updated: 2026-12-14
+source_count: 13
 tags: [design-patterns, acoplamento, testabilidade, di]
 skill: tech-mentor-backend
 status: stub
@@ -50,6 +50,10 @@ Técnica em que um componente recebe suas dependências de fora (via construtor,
 
 Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]: na hora de criar o caso de uso, o main injeta as implementações concretas das interfaces que ele usa. É a mecânica que torna o [[wiki/concepts/dependency-inversion-principle|DIP]] praticável.
 
+## Pré-requisito para testar classes de fluxo
+
+Segundo André Casciotti, "a maioria dos devs... fala que entende injeção de dependência, mas de verdade não sabe por que a gente faz"; sem isso não adianta testar classes de fluxo, porque o mock "tira proveito" da injeção para substituir coisas. [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]
+
 ## Key Sources
 
 - [[wiki/sources/tres-estagios-de-acoplamento-observer-pattern-na-pratica]] — DI citada como técnica que afrouxa mas não remove o acoplamento do segundo estágio; base de testes unitários e de integração
@@ -73,3 +77,7 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-pr
 - [[wiki/sources/cinco-design-patterns-strategy-observer-adapter-state-machine-retry-circuit-breaker]] — injetar dependência na classe de estratégia facilita testar e trocar o provedor de e-mail
 - [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]] — contexto injetado pelo construtor, sem o nome DI (7.5)
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]: aula 16: injeção pelo main ao criar o caso de uso
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]: DI como pré-requisito conceitual do teste de fluxo

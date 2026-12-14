@@ -3,8 +3,8 @@ type: concept
 title: "Modelo de Domínio Anêmico"
 aliases: ["anemic domain model", "domínio anêmico", "entidade anêmica", "classe anêmica", "anemic model"]
 date_created: 2026-08-13
-date_updated: 2026-11-25
-source_count: 4
+date_updated: 2026-12-14
+source_count: 5
 tags: [oop, ddd, encapsulamento, invariante, regra-de-negocio, anti-pattern, backend]
 skill: tech-mentor-backend
 status: stub
@@ -49,6 +49,10 @@ que rejeita `x <= 0` protege a invariante.
 
 No cap. 5 de *A Philosophy of Software Design*, getters e setters públicos expõem a variável tanto quanto se ela fosse pública ([[wiki/sources/filosofia-do-design-de-software-cap-05-ocultacao-de-informacao-e-vazamento]], 5.1). O argumento dele não é a invariante, e sim a dependência: quem usa o getter passa a depender da representação interna, e mudá-la muda todos os chamadores. Uma classe anêmica tem os dois defeitos. Ver [[wiki/concepts/ocultamento-de-informacao]].
 
+## Efeito no teste: a regra mora na classe de fluxo
+
+André Casciotti descreve o domínio anêmico como o padrão do legado ("classes de negócio magras que não fazem porcaria nenhuma", só get/set, na prática DTOs) e mostra o efeito no teste: como as regras ficam em métodos privados das classes de fluxo, é lá que se mexe e é lá que o dev quer testar primeiro, justamente onde o teste é mais difícil (mocks, dependências). Ver [[wiki/concepts/prioridade-de-teste-unitario-em-legado]]. [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]
+
 ## Key sources
 
 - [[wiki/sources/encapsulamento-proteger-estado-invalido]] — a classe "não anêmica" como fim do
@@ -56,3 +60,7 @@ No cap. 5 de *A Philosophy of Software Design*, getters e setters públicos exp�
   encapsulamento: toda mutação passa pelas regras de negócio do próprio objeto
 - [[wiki/sources/vertical-slice-organizar-codigo-por-funcionalidade-bernardo-lobato]] — crítica a modelo de domínio centralizado que infla com todas as features; ver [[wiki/concepts/dominio-centralizado-vs-modelo-por-slice]]
 - [[wiki/sources/filosofia-do-design-de-software-cap-05-ocultacao-de-informacao-e-vazamento]]: getters e setters como exposição da representação (dependência, não só invariante)
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]: domínio anêmico empurra as regras para a classe de fluxo e o teste para o lugar mais difícil

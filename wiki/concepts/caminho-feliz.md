@@ -3,8 +3,8 @@ type: concept
 title: "Caminho Feliz"
 aliases: ["happy path", "fluxo principal", "golden path"]
 date_created: 2026-05-13
-date_updated: 2026-11-24
-source_count: 3
+date_updated: 2026-12-14
+source_count: 4
 tags: [caminho-feliz, happy-path, fundamentos, cs-fundamentals]
 skill: cs-fundamentals
 status: draft
@@ -42,8 +42,16 @@ Na [[wiki/sources/frontpush-dashboards-principios-parte-1|aula 04 do módulo de 
 
 Na [[wiki/sources/frontpush-dashboards-wireframes-e-fluxos|aula 07 do módulo de dashboards]]: "qual que é o primeiro fluxo? É o fluxo do sucesso. É como se nada tivesse dado errado": login, boas-vindas, cadastro, e "quais são as primeiras mensagens que vão aparecer".
 
+## Caminho feliz e infeliz no teste de um booleano
+
+Para um método que retorna booleano, testar quando ele dá `true` e quando dá `false`. Com duas condições num AND, um caso válido e três inválidos; com OR, outra combinação. André Casciotti chama isso de análise combinatória dos resultados esperados. [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]
+
 ## Key sources
 
 - [[wiki/sources/logica-de-programacao-quatro-passos]]
 - [[wiki/sources/frontpush-dashboards-principios-parte-1]]: FrontPUSH, dashboards aula 04: "fluxo do sucesso" no login
 - [[wiki/sources/frontpush-dashboards-wireframes-e-fluxos]]: FrontPUSH, dashboards aula 07: fluxo do sucesso primeiro
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]: caminho feliz/infeliz e combinatória de condições no teste unitário
