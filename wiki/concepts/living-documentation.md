@@ -4,7 +4,7 @@ title: "Living Documentation"
 aliases: ["documentação viva", "docs from tests", "cucumber report", "structurizr"]
 date_created: 2026-04-22
 date_updated: 2026-12-14
-source_count: 11
+source_count: 12
 tags: [testes, documentação, bdd, openapi, ci, living-docs, readme, agents-md]
 skill: tech-mentor-testing
 status: stable
@@ -119,6 +119,10 @@ Em [[wiki/sources/javascript-ninja-red-green-blue]], [[wiki/sources/javascript-n
 
 Para [[wiki/entities/balta]], a spec de [[wiki/concepts/spec-driven-development]] só tem valor se for mantida junto com o código: spec e código evoluem no mesmo commit, toda correção de comportamento muda a spec primeiro, e "a spec desatualizada volta a ser a documentação morta". Inverte o par antigo (código durável, documentação descartável). [[wiki/sources/spec-driven-development-o-que-e-balta]]
 
+## Dica 13: Embuta a Documentação, Não a Anexe Depois (Pragmatic Programmer)
+
+O Tópico 7 trata documentação como parte integral do desenvolvimento, mantida "ao alcance das mãos, no próprio código" [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]]. Comente módulos e funções exportadas; fora da API, comente só o porquê (propósito, trade-offs, alternativas descartadas). Comentar cada função mecanicamente cria duas coisas para atualizar e viola [[wiki/concepts/dry]]. É a mesma regra de proximidade do Ousterhout, cap. 16, vinda de outra tradição.
+
 ## Key Sources
 
 - [[wiki/sources/living-documentation]]
@@ -135,3 +139,4 @@ Para [[wiki/entities/balta]], a spec de [[wiki/concepts/spec-driven-development]
 ## Key sources (adição 2026-12-14)
 
 - [[wiki/sources/spec-driven-development-o-que-e-balta]]: spec como documentação viva no mesmo commit do código
+- [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]] — Dica 13: documentação embutida, comentários sobre o porquê

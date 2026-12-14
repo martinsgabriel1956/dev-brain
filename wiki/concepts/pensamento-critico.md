@@ -3,8 +3,8 @@ type: concept
 title: "Pensamento Crítico"
 aliases: ["critical thinking", "resolução de problemas", "raciocínio analítico"]
 date_created: 2026-05-19
-date_updated: 2026-12-10
-source_count: 5
+date_updated: 2026-12-14
+source_count: 6
 tags: [soft-skills, pensamento-critico, resolução-de-problemas, carreira]
 skill: tech-mentor-leadership
 status: stable
@@ -51,6 +51,10 @@ No uso de IA para gerar software ou arquitetura, pensamento crítico é exatamen
 
 No prefácio de [[wiki/entities/the-pragmatic-programmer]] ([[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]]), o pensador crítico é um dos cinco traços do [[wiki/concepts/programador-pragmatico]]: raramente toma algo como certo sem os fatos e, diante de "é assim que se faz" ou de um fornecedor que promete resolver tudo, "fareja um desafio". A Dica 2 estende isso ao próprio trabalho: avaliação crítica contínua de cada decisão, todo dia, nunca no piloto automático, com o *THINK!* da [[wiki/entities/ibm]] como mantra.
 
+## Dica 10: Analise Criticamente o Que Você Lê e Ouve
+
+O Tópico 6 do Pragmatic Programmer liga pensamento crítico ao [[wiki/concepts/portfolio-de-conhecimento]]: o portfólio só vale se o conhecimento for preciso e não vier de modismo de fornecedor, mídia ou dogma. Lembra que o primeiro resultado de busca e o livro em destaque podem ser pagos. Perguntas propostas: os cinco porquês ([[wiki/concepts/causa-raiz]]), quem se beneficia ("siga o dinheiro"), qual o contexto ("melhor para quem?"), quando ou onde funcionaria (raciocínio de segunda ordem) e qual o modelo subjacente [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]].
+
 ## Key Sources
 
 - [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] — pensador crítico como traço e Dica 2, "Pense! Sobre o Seu Trabalho"
@@ -61,3 +65,4 @@ No prefácio de [[wiki/entities/the-pragmatic-programmer]] ([[wiki/sources/progr
 ## Key sources (adição 2026-10-30)
 
 - [[wiki/sources/no-robots-in-the-gym-ia-tarefas-de-academia-ler-e-escrever]] — pensamento crítico como tarefa de academia; estudo Microsoft (autorrelato)
+- [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]] — Dica 10 e as cinco perguntas do Tópico 6

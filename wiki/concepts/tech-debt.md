@@ -3,8 +3,8 @@ type: concept
 title: "Tech Debt"
 aliases: ["dívida técnica", "débito técnico", "technical debt"]
 date_created: 2026-09-22
-date_updated: 2026-12-11
-source_count: 8
+date_updated: 2026-12-14
+source_count: 9
 tags: [tech-debt, cruft, qualidade-interna]
 skill: tech-mentor-leadership
 status: draft
@@ -38,6 +38,10 @@ A página nasceu de lint como stub; com [[wiki/sources/technical-debt-martin-fow
 
 Em [[wiki/sources/design-stamina-hypothesis-martin-fowler]], Fowler chama a dívida técnica de "analogia fantástica", mas impõe um limite: negligenciar design economiza tempo agora e acumula dívida que desacelera depois, e contrair dívida só vale abaixo da [[wiki/concepts/design-stamina-hypothesis|design payoff line]]. Acima dela é como pegar um empréstimo e demorar tanto a usar o principal que os juros já passaram do ganho. Dois testes, então: o valor entregue supera os juros? A entrega está abaixo da linha?
 
+## Ceticismo do Pragmatic Programmer
+
+O Tópico 3 chama "dívida técnica" de nome otimista para o apodrecimento de software, com a noção implícita de que será paga, e completa: "Provavelmente não vão" [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]]. É o contraponto à [[wiki/concepts/tech-debt-como-ferramenta|dívida deliberada e prudente]]: o livro descreve o caso comum, sem plano de pagamento, que o quadrante de Fowler chama de imprudente. A saída do livro para quando não dá para pagar já é "fechar com tapumes" ([[wiki/concepts/janelas-quebradas]]): conter e deixar visível.
+
 ## Key sources
 
 - [[wiki/concepts/ciclo-da-desgraca-software]]
@@ -51,3 +55,4 @@ Em [[wiki/sources/design-stamina-hypothesis-martin-fowler]], Fowler chama a dív
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-4-os-dois-valores-do-software]] — priorizar só comportamento gasta o valor maior, a estrutura; ver [[wiki/concepts/dois-valores-do-software]]
 - [[wiki/sources/design-stamina-hypothesis-martin-fowler]] — fonte primária de Fowler sobre o limite da metáfora: dívida só compensa abaixo da design payoff line
 - [[wiki/sources/technical-debt-martin-fowler]] — **fonte primária** da metáfora: cruft, juros e principal, juros por uso, amortização gradual, metáfora como desculpa
+- [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]] — "provavelmente não vão" pagar; janelas quebradas e tapumes

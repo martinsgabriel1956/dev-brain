@@ -3,8 +3,8 @@ type: concept
 title: "Tríade Escopo-Tempo-Custo e a Quarta Variável Invisível"
 aliases: ["iron triangle", "triângulo de ferro de projetos", "quarta variável qualidade"]
 date_created: 2026-09-22
-date_updated: 2026-12-11
-source_count: 2
+date_updated: 2026-12-14
+source_count: 3
 tags: [gestao-de-projetos, escopo, qualidade, engineering-management]
 skill: tech-mentor-leadership
 status: stub
@@ -36,7 +36,12 @@ Tempo e custo costumam ser os fatores fixos de um projeto (prazo definido pelo n
 
 [[wiki/sources/design-stamina-hypothesis-martin-fowler]] chega a conclusão parecida por outro caminho: cortar design para ganhar tempo só funciona no curtíssimo prazo (abaixo da [[wiki/concepts/design-stamina-hypothesis|design payoff line]], semanas); depois, sempre atrasa. Os dois autores apontam a mesma dificuldade: qualidade (e produtividade) não se medem direito, por isso a perda passa despercebida.
 
+## Dica 8: Faça da Qualidade uma Questão de Requisitos
+
+O Pragmatic Programmer põe qualidade explicitamente na mesa: escopo e qualidade do sistema "devem ser discutidos como parte dos requisitos", e o usuário participa da decisão de quando está bom o bastante. Com um piso que não se negocia: requisitos do usuário e padrões básicos de desempenho, privacidade e segurança. Prometer prazo impossível cortando o básico de engenharia é antiprofissional [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]]. Ver [[wiki/concepts/good-enough-engineering]].
+
 ## Key Sources
 
 - [[wiki/sources/sobre-ser-gerente-fabio-akita]]
 - [[wiki/sources/design-stamina-hypothesis-martin-fowler]] — cortar design para ganhar prazo só funciona abaixo da payoff line
+- [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]] — Dica 8: qualidade como requisito, com piso não negociável

@@ -3,8 +3,8 @@ type: concept
 title: "Causa Raiz (Root Cause)"
 aliases: ["root cause", "root cause analysis", "RCA", "causa raiz"]
 date_created: 2026-05-01
-date_updated: 2026-10-14
-source_count: 3
+date_updated: 2026-12-14
+source_count: 4
 tags: [debugging, resolucao-de-problemas, sre, pensamento-estruturado]
 skill: tech-mentor-leadership
 status: stable
@@ -50,6 +50,10 @@ Por que não existe o índice?
 
 [[wiki/sources/arquitetura-frontend-dash-fornecedores-vs-microfrontends-super-roupas]] aplica a mesma regra de ouro num caso de arquitetura frontend: o sintoma visível era "a experiência está fragmentada entre 4 sistemas de fornecedor", mas a causa raiz do problema reportado pela operação era falta de visibilidade de status/atraso entre esses sistemas. Atacar o sintoma (unificar tudo via [[wiki/concepts/microfrontends-parciais|microfrontends]]) custaria 3+ meses sem resolver o problema real; atacar a causa raiz (dashboard read-only + [[wiki/concepts/bff-pattern|BFF]] agregador) resolveu em menos de 2 meses.
 
+## Os cinco porquês como pensamento crítico (Pragmatic Programmer)
+
+O Tópico 6 apresenta os cinco porquês como "truque favorito de consultoria", não só para incidentes, mas para avaliar o que se lê e ouve: pergunte "por quê?" ao menos cinco vezes, "como uma criança petulante de quatro anos (mas de forma educada)" [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]]. Ver [[wiki/concepts/pensamento-critico]].
+
 ## Key Sources
 
 - [[wiki/sources/pensamento-estruturado-resolucao-de-problemas]]
@@ -58,3 +62,4 @@ Por que não existe o índice?
 ## Key sources (adição 2026-10-14)
 
 - [[wiki/sources/como-sair-do-ciclo-de-bugs-e-retrabalho-andre-casciotti]] — corrigir sintoma vs. causa raiz em bugs de código: um `if` no ponto do erro gera novos bugs e empilha gambiarra; 3 perguntas antes de editar (estado, fluxo de negócio, por que está assim); ver [[wiki/concepts/tres-passos-para-lidar-com-bug]]
+- [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]] — cinco porquês aplicados a leitura e argumentos (Tópico 6)

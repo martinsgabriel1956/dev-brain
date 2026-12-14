@@ -3,8 +3,8 @@ type: concept
 title: "Aprendizado Contínuo"
 aliases: ["lifelong learning", "continuous learning", "aprendizado permanente"]
 date_created: 2026-05-19
-date_updated: 2026-12-10
-source_count: 5
+date_updated: 2026-12-14
+source_count: 6
 tags: [soft-skills, aprendizado, carreira, mentalidade]
 skill: tech-mentor-leadership
 status: stable
@@ -59,6 +59,10 @@ Na [[wiki/sources/frontpush-monetizacao-freelancer-como-criar-boas-ofertas|aula 
 
 O prefácio de [[wiki/entities/the-pragmatic-programmer]] ([[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]]) põe o aprendizado contínuo em dois traços do [[wiki/concepts/programador-pragmatico]]: o **curioso**, "acumulador" de pequenos fatos que podem pesar numa decisão anos depois, e o **"pau pra toda obra"**, que se mantém atualizado. O fecho do prefácio dá o ritmo: [[wiki/concepts/kaizen]], pequenas melhorias todo dia, refinando o que já sabe e somando ferramentas, como o jardineiro de Eton que cuida do gramado todos os dias.
 
+## Portfólio de conhecimento (Pragmatic Programmer, Tópico 6)
+
+O livro formaliza o aprendizado contínuo como gestão de carteira: investir regularmente, diversificar, equilibrar risco, comprar na baixa e rebalancear ([[wiki/concepts/portfolio-de-conhecimento]]). Metas concretas: uma linguagem por ano, um livro técnico por mês, meetups, ambientes diferentes. No Tópico 1 o estudo fora do expediente é "mais do que razoável", porque o investimento é em você [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]].
+
 ## Key Sources
 
 - [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] — prefácio do Pragmatic Programmer: curiosidade e kaizen individual
@@ -66,3 +70,4 @@ O prefácio de [[wiki/entities/the-pragmatic-programmer]] ([[wiki/sources/progra
 - [[wiki/sources/profissional-do-futuro-ia-identidade-aprendizado]]
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-construir-um-portfolio]]: argumento contra porcentagem no CV
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-criar-boas-ofertas]]: "o maior ativo é você"
+- [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]] — Dica 9 e metas do portfólio de conhecimento; estudo no próprio tempo (Tópico 1)

@@ -3,8 +3,8 @@ type: concept
 title: "Autonomia e Responsabilidade"
 aliases: ["autonomia técnica", "ownership", "responsabilidade profissional"]
 date_created: 2026-05-19
-date_updated: 2026-10-07
-source_count: 7
+date_updated: 2026-12-14
+source_count: 8
 tags: [soft-skills, autonomia, responsabilidade, carreira, ownership]
 skill: tech-mentor-leadership
 status: stable
@@ -61,6 +61,10 @@ O mesmo par vale no nível organizacional: [[wiki/sources/talk-about-platforms-e
 
 [[wiki/sources/times-menores-multiplos-papeis-ia-compressao-cruzamento-valorizacao]]: quem acumula papéis e responsabilidade guarda mais contexto e decide mais rápido. Ver [[wiki/concepts/contexto-concentrado-como-valor]] e [[wiki/concepts/nao-delegar-o-que-nao-conhece]].
 
+## Dica 3: Você Tem Autonomia (Pragmatic Programmer)
+
+O Tópico 1 chama de "a dica mais importante do livro": é a sua vida, você a comanda. Ambiente ruim, tente consertar, mas não para sempre ("mude sua organização ou mude de organização", [[wiki/entities/martin-fowler]]); tecnologia passando, estude no seu tempo; quer remoto, peça, e se disserem não, procure quem diga sim. O original é *agency*; a tradução do usuário optou por "autonomia" e registra "protagonismo" como alternativa [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]]. A [[wiki/concepts/sopa-de-pedra]] (Dica 6) é a mesma autonomia aplicada a mudar a organização por dentro.
+
 ## Key Sources
 
 - [[wiki/sources/soft-skills-carreira-tecnologia-eduarda]]
@@ -73,3 +77,4 @@ O mesmo par vale no nível organizacional: [[wiki/sources/talk-about-platforms-e
 ## Key sources (adição 2026-10-07)
 
 - [[wiki/sources/como-trabalhar-com-projeto-caotico-sem-surtar-andre-casciotti]] — quem resolve mais problemas ganha mais autonomia; pouca autonomia sobre problemas enraizados ([[wiki/concepts/foco-no-que-esta-ao-seu-alcance]])
+- [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]] — Dica 3 (agency) e a ponte com a sopa de pedra

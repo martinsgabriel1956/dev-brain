@@ -3,8 +3,8 @@ type: concept
 title: "DRY (Don't Repeat Yourself)"
 aliases: ["dry principle", "não se repita", "duplicação de código"]
 date_created: 2026-08-18
-date_updated: 2026-12-10
-source_count: 12
+date_updated: 2026-12-14
+source_count: 13
 tags: [dry, code-smells, duplicacao, abstracao, under-engineering, yagni]
 skill: tech-mentor-backend
 status: stub
@@ -77,6 +77,10 @@ A 16.4 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codi
 
 Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]], os desenvolvedores extraem `regularHours` "com cuidado para não duplicar o código", e com isso acoplam o cálculo do CFO ao relatório do COO. Código igual que atende a atores diferentes não é conhecimento duplicado ([[wiki/concepts/duplicacao-acidental]]).
 
+## DRY na escrita em linguagem natural (Pragmatic Programmer, Tópico 7)
+
+A Dica 11 pede tratar o português ("ou qual seja a sua língua nativa") como mais uma linguagem de programação e aplicar DRY à escrita. A Dica 13 aplica DRY aos comentários: comentar o *como* repete o que o código já diz [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]]. O próprio DRY é tratado no capítulo seguinte do livro, ainda não ingerido em primeira mão.
+
 ## Key Sources
 
 - [[wiki/sources/9-code-smells-como-identificar-codigo-ruim]]
@@ -91,3 +95,4 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-p
 - [[wiki/sources/javascript-ninja-eventos-captura-e-bubbling]]: JavaScript Ninja, semana 25, vídeo 02: a função on abstrai o addEventListener repetido
 - [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — 16.4: cada decisão de design documentada uma vez; referências em vez de cópias
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]]: aula 12: regularHours como DRY aplicado a duplicação acidental
+- [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]] — DRY aplicado à escrita e aos comentários (Dicas 11 e 13)

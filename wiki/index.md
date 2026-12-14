@@ -35,6 +35,7 @@ date_updated: 2026-12-11
 | [[wiki/sources/design-stamina-hypothesis-martin-fowler]] | Bliki de [[wiki/entities/martin-fowler\|Fowler]] (20/06/2007, fonte primária): sem design o projeto entrega mais no início e depois desacelera; com design mantém a inclinação e ultrapassa na *design payoff line*; abaixo dela cortar design pode compensar, acima sempre atrasa; Fowler põe a linha em semanas, não meses; hipótese não testável (não se mede produtividade) usada como axioma; limite da metáfora de [[wiki/concepts/tech-debt\|dívida técnica]]; mais restritiva que a leitura da Shopify |
 | [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] | Página de tópico da [[wiki/entities/red-hat|Red Hat]] (2019): [[wiki/concepts/api-gateway|API gateway]] como reverse proxy que agrega serviços e é **parte** de um sistema de [[wiki/concepts/api-management|API management]]; offload de SSL e cache; cinco políticas de tráfego (rate limit, throttling, concorrência, circuit breaking, balanceamento dinâmico); Ingress controller no Kubernetes com Istio/Linkerd; ressalva: trecho "HTTP API × REST API" contradiz statelessness |
 | [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] | Prefácio de [[wiki/entities/the-pragmatic-programmer\|The Pragmatic Programmer]] ([[wiki/entities/andy-hunt\|Hunt]] e [[wiki/entities/dave-thomas\|Thomas]]), tradução do usuário em cinco partes: livro prático e para o indivíduo; não há melhor ferramenta, linguagem ou SO; cinco traços do [[wiki/concepts/programador-pragmatico\|programador pragmático]]; Dica 1 "Importe-se com o Seu Ofício" e Dica 2 "Pense! Sobre o Seu Trabalho" (*THINK!* da IBM); catedrais e [[wiki/concepts/software-craftsmanship\|ofício]] em equipes grandes; gramado de Eton e [[wiki/concepts/kaizen]] |
+| [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]] | Capítulo 1 de [[wiki/entities/the-pragmatic-programmer\|The Pragmatic Programmer]], tradução do usuário em oito partes: Dica 3 autonomia; Dica 4 opções em vez de desculpas; Dica 5 [[wiki/concepts/janelas-quebradas\|janelas quebradas]]; Dicas 6 e 7 [[wiki/concepts/sopa-de-pedra\|sopa de pedra]] e [[wiki/concepts/sapo-fervido\|sapo fervido]]; Dica 8 qualidade como requisito; Dicas 9 e 10 [[wiki/concepts/portfolio-de-conhecimento\|portfólio de conhecimento]] e pensamento crítico; Dicas 11 a 13 comunicação e documentação embutida |
 | [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] | Post "Traits and Mixins Are Not OOP" ([[wiki/entities/yegor-bugayenko\|Yegor Bugayenko]], 07/03/2017): [[wiki/concepts/mixin-oop\|mixins]] Ruby com `include` e `super` leem o interior da classe e quebram o encapsulamento; [[wiki/concepts/classe-utilitaria\|classe utilitária]] ao menos diz de onde vem o método; decoradores componíveis como alternativa. Exemplo com `extend` não roda (verificado). Raw reescrito por licença |
 | [[wiki/sources/the-clean-architecture-uncle-bob]] | Post original "The Clean Architecture" ([[wiki/entities/uncle-bob\|Uncle Bob]], 13/08/2012, fonte primária): diagrama de círculos que integra cinco arquiteturas (Hexagonal, [[wiki/concepts/onion-architecture\|Onion]], [[wiki/concepts/screaming-architecture\|Screaming]], DCI, BCE); [[wiki/concepts/dependency-rule\|Dependency Rule]] para nomes e formatos de dados; Entities, Use Cases, Interface Adapters, Frameworks & Drivers; quatro círculos só como esquema; Use Case Output Port via DIP; só estruturas simples nas fronteiras. Contradiz a lista de três precursoras |
 | [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] | Post da [[wiki/entities/uber]] ([[wiki/entities/adam-gluck\|Adam Gluck]], 2020): de dois monolitos a ~2.200 microsserviços; em escala, debug por 50 serviços de 12 times e [[wiki/concepts/distributed-monolith\|monolitos em rede]]; resposta é a [[wiki/concepts/doma-domain-oriented-microservice-architecture\|DOMA]] (domínios, cinco camadas por [[wiki/concepts/blast-radius]], gateway por domínio, extensões de lógica e de dados via Protobuf `Any`); meia-vida de microsserviço de 1,5 ano; startups podem adiar microsserviços. Corrige a nota da Kiper Academy |
@@ -1420,7 +1421,11 @@ date_updated: 2026-12-11
 
 | Page | Hook |
 |---|---|
-| [[wiki/concepts/programador-pragmatico]] | Cinco traços (early adopter, curioso, pensador crítico, realista, "pau pra toda obra") e as Dicas 1 e 2 do prefácio |
+| [[wiki/concepts/programador-pragmatico]] | Cinco traços (early adopter, curioso, pensador crítico, realista, "pau pra toda obra"), Dicas 1 e 2 do prefácio e o mapa das Dicas 3 a 13 do Capítulo 1 |
+| [[wiki/concepts/janelas-quebradas]] | Dica 5 do Pragmatic Programmer: a primeira falha ignorada sinaliza abandono e dispara a entropia; conserte ou "feche com tapumes"; primeiro, não cause danos |
+| [[wiki/concepts/sopa-de-pedra]] | Dica 6: catalisar mudança pedindo algo pequeno, entregando bem e deixando os outros pedirem o resto; risco de virar "sopa de sapo" |
+| [[wiki/concepts/sapo-fervido]] | Dica 7, Lembre-se do Quadro Geral: desastres começam pequenos demais para notar; diferente das janelas quebradas (ninguém percebe vs. ninguém se importa) |
+| [[wiki/concepts/portfolio-de-conhecimento]] | Dica 9: conhecimento como ativo que expira, gerido como carteira (regularidade, diversificação, risco, comprar na baixa, rebalancear); par com a Dica 10 |
 | [[wiki/concepts/kaizen]] | Pequenas melhorias contínuas; do Modelo Toyota ao hábito diário do programador (stub) |
 | [[wiki/concepts/software-craftsmanship]] | Programar como ofício; catedrais medievais: engenharia e trabalho artesanal convivem (stub) |
 
@@ -4797,7 +4802,7 @@ date_updated: 2026-12-11
 | [[wiki/concepts/flash-attention]] | Stub gerado no sweep de lint (links quebrados) a partir de 2 citações — conteúdo completo pendente de ingest dedicado |
 | [[wiki/concepts/four-golden-signals]] | Stub gerado no sweep de lint (links quebrados) a partir de 2 citações — conteúdo completo pendente de ingest dedicado |
 | [[wiki/concepts/gdpr]] | Stub gerado no sweep de lint (links quebrados) a partir de 2 citações — conteúdo completo pendente de ingest dedicado |
-| [[wiki/concepts/good-enough-engineering]] | Stub gerado no sweep de lint (links quebrados) a partir de 2 citações — conteúdo completo pendente de ingest dedicado |
+| [[wiki/concepts/good-enough-engineering]] | Software bom o bastante: não é desleixo; usuário decide quando basta, com piso de desempenho, privacidade e segurança; Dica 8 "Faça da Qualidade uma Questão de Requisitos"; saiba a hora de parar |
 | [[wiki/concepts/goroutines]] | Stub gerado no sweep de lint (links quebrados) a partir de 2 citações — conteúdo completo pendente de ingest dedicado |
 | [[wiki/concepts/graphrag]] | Stub gerado no sweep de lint (links quebrados) a partir de 1 citações — conteúdo completo pendente de ingest dedicado |
 | [[wiki/concepts/hinted-handoff]] | Stub gerado no sweep de lint (links quebrados) a partir de 2 citações — conteúdo completo pendente de ingest dedicado |
@@ -5205,7 +5210,7 @@ date_updated: 2026-12-11
 
 | Page | Hook |
 |---|---|
-| [[wiki/entities/the-pragmatic-programmer]] | Livro de Hunt e Thomas (1999; 2ª ed. 2019); hub das três fontes que o citam (stub) |
+| [[wiki/entities/the-pragmatic-programmer]] | Livro de Hunt e Thomas (1999; 2ª ed. 2019); prefácio e Capítulo 1 em primeira mão (tradução do usuário), mais duas fontes de segunda mão (stub) |
 | [[wiki/entities/andy-hunt]] | Coautor de The Pragmatic Programmer com Dave Thomas (stub) |
 
 ### Traits and Mixins Are Not OOP: Yegor Bugayenko (2026-12-10)

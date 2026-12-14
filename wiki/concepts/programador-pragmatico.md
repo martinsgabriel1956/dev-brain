@@ -3,8 +3,8 @@ type: concept
 title: "Programador Pragmático"
 aliases: ["pragmatic programmer (perfil)", "características do programador pragmático", "pragmatismo em programação"]
 date_created: 2026-12-10
-date_updated: 2026-12-10
-source_count: 1
+date_updated: 2026-12-14
+source_count: 2
 tags: [pragmatic-programmer, carreira, perfil-profissional, pensamento-critico, generalista]
 skill: tech-mentor-leadership
 status: draft
@@ -36,6 +36,23 @@ O custo é tempo. O retorno prometido é envolvimento, domínio crescente, melho
 - O "realista" é o traço que justifica os outros: quem acha a Dica 2 trabalhosa demais já está sendo realista, dizem os autores.
 - O "pau pra toda obra" admite especialização no emprego. Fica mais perto do modelo T do que do generalista puro.
 
+## A filosofia do Capítulo 1 (Dicas 3 a 13)
+
+O Capítulo 1 transforma o perfil do prefácio em sete atitudes [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]]:
+
+| Tópico | Dica | Atitude | Página |
+|---|---|---|---|
+| 1. É a Sua Vida | 3. Você Tem Autonomia | mude a organização ou mude de organização | [[wiki/concepts/autonomia-responsabilidade]] |
+| 2. O Gato Comeu Meu Código-Fonte | 4. Ofereça Opções, Não Dê Desculpas Esfarrapadas | responsabilidade assumida, confiança da equipe | [[wiki/concepts/extreme-ownership]] |
+| 3. Entropia de Software | 5. Não Conviva com Janelas Quebradas | conter a degradação cedo | [[wiki/concepts/janelas-quebradas]] |
+| 4. Sopa de Pedra e Sapos Fervidos | 6. Seja um Catalisador de Mudanças; 7. Lembre-se do Quadro Geral | provocar mudança, perceber a mudança lenta | [[wiki/concepts/sopa-de-pedra]], [[wiki/concepts/sapo-fervido]] |
+| 5. Software Bom o Bastante | 8. Faça da Qualidade uma Questão de Requisitos | usuário decide quão bom é bom o bastante | [[wiki/concepts/good-enough-engineering]] |
+| 6. Seu Portfólio de Conhecimento | 9. Invista Regularmente...; 10. Analise Criticamente... | aprender como investidor, filtrar como cético | [[wiki/concepts/portfolio-de-conhecimento]] |
+| 7. Comunique-se! | 11, 12, 13 | comunicação e documentação como parte do trabalho | [[wiki/concepts/comunicacao-tecnica]] |
+
+O fio comum, segundo a abertura do capítulo, é o contexto maior: sem ele não dá para fazer concessões inteligentes nem decidir com informação. O "realista" do prefácio reaparece no Tópico 5, e o "pensador crítico", na Dica 10.
+
 ## Key Sources
 
 - [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]]
+- [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]] — Capítulo 1: sete tópicos e Dicas 3 a 13 que formam a filosofia do perfil

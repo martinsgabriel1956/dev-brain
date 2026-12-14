@@ -3,8 +3,8 @@ type: concept
 title: "Comunicação Técnica"
 aliases: ["comunicação", "comunicação efetiva", "tradução técnica", "emissor receptor"]
 date_created: 2026-04-23
-date_updated: 2026-10-09
-source_count: 13
+date_updated: 2026-12-14
+source_count: 14
 tags: [carreira, comunicação, liderança, soft-skills]
 skill: tech-mentor-leadership
 status: stable
@@ -74,6 +74,16 @@ O princípio "tradução é responsabilidade de quem emite" tem uma aplicação 
 
 [[wiki/entities/andre-casciotti]] estende comunicação à visibilidade: falar do trabalho com números relativos ("-50%" em vez de "-1 segundo"), comunicar testes e roteiros, e dizer o que se quer ao gestor, que não é vidente. Ver [[wiki/concepts/visibilidade-das-entregas]] e [[wiki/concepts/objetivos-de-carreira-explicitos]].
 
+## Comunique-se! (Pragmatic Programmer, Tópico 7)
+
+Três dicas [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]]:
+
+- **Dica 11, O Inglês é Apenas Mais Uma Linguagem de Programação:** escrever em linguagem natural com os princípios do código ([[wiki/concepts/dry]], ETC, automação).
+- **Dica 12, É Tanto o Que Você Diz Quanto a Forma Como Você Diz:** saiba o que quer dizer, conheça o público (o mesmo *message broker* explicado de quatro jeitos para usuários, marketing, gerência e devs), escolha momento e estilo, capriche no visual, envolva o público com rascunhos, ouça, dê retorno às pessoas.
+- **Dica 13, Embuta a Documentação, Não a Anexe Depois:** ver [[wiki/concepts/living-documentation]].
+
+O box "Comunicação Online" estende as regras a e-mail e redes: revise antes de enviar, cite pouco e com atribuição, confira destinatários; e-mails e posts são para sempre.
+
 ## Key Sources
 
 - [[wiki/sources/tres-caracteristicas-melhor-candidato]]
@@ -90,3 +100,4 @@ O princípio "tradução é responsabilidade de quem emite" tem uma aplicação 
 - [[wiki/sources/erros-dev-brasileiro-aplicar-vaga-gringa-augusto-galego]] — comunicação em entrevista: contar história com impacto, explicar o porquê e narrar o raciocínio ([[wiki/concepts/storytelling-em-entrevista]])
 
 - [[wiki/sources/como-acabar-com-inseguranca-ao-entregar-codigo-andre-casciotti]] — Formalizar combinados por escrito ([[wiki/concepts/o-certo-e-um-combinado]])
+- [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]] — Tópico 7, Dicas 11 a 13

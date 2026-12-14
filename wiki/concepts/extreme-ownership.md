@@ -3,8 +3,8 @@ type: concept
 title: "Extreme Ownership"
 aliases: ["ownership extremo", "Jocko Willink", "responsabilidade total"]
 date_created: 2026-04-22
-date_updated: 2026-10-26
-source_count: 7
+date_updated: 2026-12-14
+source_count: 8
 tags: [liderança, carreira, responsabilidade, ego, ownership]
 skill: tech-mentor-leadership
 status: stable
@@ -67,6 +67,10 @@ Sêniors e tech leads que praticam extreme ownership constroem confiança mais r
 
 [[wiki/sources/times-menores-multiplos-papeis-ia-compressao-cruzamento-valorizacao]] usa "ownership" (termo em inglês, sem citar Willink) como o traço que separa o sênior por resultado do "sênior do papel". Ver [[wiki/concepts/contexto-concentrado-como-valor]].
 
+## "O Gato Comeu Meu Código-Fonte" (Pragmatic Programmer, Tópico 2)
+
+A versão do livro: responsabilidade é algo que você aceita ativamente, mesmo sem controlar tudo, e pode recusar diante de situação impossível, risco grande ou ética duvidosa. Aceita, não culpe fornecedor, linguagem, gerência ou colegas; sem plano de contingência ou sem backup, a culpa é sua. **Dica 4: Ofereça Opções, Não Dê Desculpas Esfarrapadas** — ensaie a conversa com o pato de borracha, antecipe o "você já tentou...?" e leve opções (refatorar, prototipar, testar, automatizar, pedir recurso ou ajuda). Completar "Eu não sei" com "— mas eu vou descobrir" [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]]. O direito explícito de recusar responsabilidade é o que separa essa postura da autoflagelação descrita acima. Convive com o [[wiki/concepts/blameless-post-mortem]]: o indivíduo assume, a organização não caça culpado.
+
 ## Key Sources
 
 - [[wiki/sources/como-lidar-com-politica-empresarial-lideranca-engenharia]] — overreach de ownership fora do próprio escopo, sem capital político prévio, gerando resistência em vez de mudança
@@ -80,3 +84,4 @@ Sêniors e tech leads que praticam extreme ownership constroem confiança mais r
 ## Key sources (adição 2026-10-26)
 
 - [[wiki/sources/anthropic-code-review-por-agentes-sete-camadas]] — regra "você mergeou, você é o dono" aplicada a PRs de agente; explicitamente não é para achar culpado.
+- [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]] — Tópico 2 e Dica 4: aceitar, recusar e oferecer opções

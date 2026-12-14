@@ -3,8 +3,8 @@ type: concept
 title: "Confiança Profissional do Dev"
 aliases: ["confiança no trabalho", "autoconfiança dev", "loop de erro"]
 date_created: 2026-09-23
-date_updated: 2026-10-09
-source_count: 4
+date_updated: 2026-12-14
+source_count: 5
 tags: [carreira, confianca, mentalidade, dialogo-interno, soft-skills]
 skill: tech-mentor-leadership
 status: draft
@@ -34,6 +34,10 @@ Atitude/diálogo interno negativo → hábito → medo e crenças limitantes →
 
 Confiança sem resultado não sustenta o emprego. Evidência: apenas a experiência do autor, sem pesquisa citada. Relacionado: [[wiki/concepts/sindrome-do-impostor]].
 
+## Confiança da equipe (Pragmatic Programmer, Tópico 2)
+
+O livro abre o Tópico 2 com a confiança: a equipe precisa contar com você, e você com ela; sem isso não há segurança para falar, propor ideias ou depender dos outros. Cita uma metanálise sobre confiança e desempenho de equipe (doi 10.1037/apl0000110, não lida nesta ingest) e ilustra com a equipe ninja cujo laser ficou em casa porque o gato brincava com o ponto vermelho: "esse tipo de quebra de confiança pode ser difícil de reparar" [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]]. A forma de não quebrá-la é a Dica 4 ([[wiki/concepts/extreme-ownership]]).
+
 ## Key Sources
 
 
@@ -42,3 +46,4 @@ Confiança sem resultado não sustenta o emprego. Evidência: apenas a experiên
 - [[wiki/sources/como-ser-dev-essencial-e-ganhar-mais-andre-casciotti]] — mesmo autor: essencialidade e confiança do gestor vêm de entregar apesar dos problemas e de autonomia ([[wiki/concepts/dev-essencial-e-raridade]])
 
 - [[wiki/sources/como-acabar-com-inseguranca-ao-entregar-codigo-andre-casciotti]] — Insegurança na entrega e antídotos ([[wiki/concepts/inseguranca-na-entrega]])
+- [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]] — confiança da equipe como base da responsabilidade (Tópico 2)

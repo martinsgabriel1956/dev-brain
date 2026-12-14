@@ -3,8 +3,8 @@ type: entity
 title: "Martin Fowler"
 aliases: ["Fowler", "martinfowler.com"]
 date_created: 2026-07-07
-date_updated: 2026-12-11
-source_count: 41
+date_updated: 2026-12-14
+source_count: 42
 tags: [thoughtworks, autor, testes, arquitetura, tech-debt, refactoring, agile]
 skill: tech-mentor-testing
 status: stable
@@ -112,6 +112,10 @@ Em [[wiki/sources/agilidade-manifesto-agil-fabio-akita]], citado como um dos 17 
 
 [[wiki/sources/o-que-estudar-vale-a-pena-aprender-programar-com-ia]] cita o blog de Fowler como leitura contínua (não um artigo específico) ao retomar estudo técnico depois de um período focado em empreendedorismo — event-driven architecture, monolitos, microsserviços, divisão de responsabilidade, estruturação e migração de dados. Não acrescenta claim técnico novo sobre Fowler; registra o blog como hábito de estudo recomendado, coerente com o volume de fontes primárias do bliki já documentado nesta entity.
 
+## "Mude sua organização ou mude de organização"
+
+O Tópico 1 de [[wiki/entities/the-pragmatic-programmer]] atribui a Fowler a frase *change your organization or change your organization* (via wiki C2), usada para sustentar a Dica 3, Você Tem Autonomia. Em inglês a graça é a repetição; a tradução do usuário resolveu com "mudar sua organização ou mudar de organização" [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]].
+
 ## Key Sources
 
 - [[wiki/sources/there-is-always-an-exception-xunitpatterns]] — cita o artigo "JunitNewInstance" de Fowler, defendendo a abordagem do JUnit (nova instância por Test Method) contra a exceção do NUnit 2.x/TestNG
@@ -157,3 +161,4 @@ Em [[wiki/sources/agilidade-manifesto-agil-fabio-akita]], citado como um dos 17 
 - [[wiki/sources/desconstruindo-o-monolito-shopify]] — Design Stamina Hypothesis e Monolith First citados pela Shopify como base da decisão
 - [[wiki/sources/design-stamina-hypothesis-martin-fowler]] — Design Stamina Hypothesis (2007), fonte primária: hipótese assumida como axioma da carreira, payoff line em semanas
 - [[wiki/sources/technical-debt-martin-fowler]] — Technical Debt (2003/2019): cruft, juros × principal, amortização gradual; atribui a metáfora a Cunningham
+- [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]] — frase "mude sua organização ou mude de organização" citada no Tópico 1

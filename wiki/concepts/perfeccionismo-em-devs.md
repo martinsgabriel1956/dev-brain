@@ -3,8 +3,8 @@ type: concept
 title: "Perfeccionismo em Devs"
 aliases: ["perfeccionismo", "perfectionism", "never good enough"]
 date_created: 2026-04-29
-date_updated: 2026-09-23
-source_count: 2
+date_updated: 2026-12-14
+source_count: 3
 tags: [psicologia, produtividade, carreira, projetos, self-handicapping]
 skill: tech-mentor-leadership
 status: stable
@@ -47,7 +47,12 @@ O perfeccionismo é frequentemente **proteção psicológica**, não busca de qu
 - [[wiki/concepts/paralisia-por-analise]] — perfeccionismo na escolha de tecnologia/arquitetura
 - [[wiki/concepts/scope-creep]] — perfeccionismo gera adições infinitas
 
+## Saiba a hora de parar (Pragmatic Programmer, Tópico 5)
+
+Programar é como pintar: camada sobre camada e a pintura se perde na tinta. "Não estrague um programa perfeitamente bom com excessos de enfeites e refinamentos"; ele nunca seria perfeito. O livro também diz que é antiprofissional polir o código "só mais uma vez" ignorando prazos e caixa dos usuários [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]]. Ver [[wiki/concepts/good-enough-engineering]].
+
 ## Key Sources
 
 - [[wiki/sources/por-que-devs-nao-terminam-projetos]]
 - [[wiki/sources/como-ser-dev-essencial-e-ganhar-mais-andre-casciotti]] — "abandone o perfeccionismo": entregar com consciência e melhoria contínua, jogo da carreira é para ganhar ([[wiki/concepts/entregar-apesar-dos-problemas]])
+- [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]] — "saiba a hora de parar" e o polimento como falta profissional
