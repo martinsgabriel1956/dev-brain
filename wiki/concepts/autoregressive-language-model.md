@@ -3,8 +3,8 @@ type: concept
 title: "Autoregressive Language Model"
 aliases: ["modelo autorregressivo", "decoder-only", "causal LM"]
 date_created: 2026-05-17
-date_updated: 2026-08-17
-source_count: 3
+date_updated: 2026-12-14
+source_count: 4
 tags: [llm, transformer, arquitetura, autoregressive]
 skill: tech-mentor-ai
 status: draft
@@ -55,8 +55,13 @@ Isso explica por que **todo provider de LLM cobra mais caro por token de output 
 
 A pesquisa de [[j-space-interpretabilidade]] da Anthropic (Jacobian Lens) opera diretamente sobre o mecanismo de previsão do próximo token que define esse tipo de modelo: calcula, via derivadas parciais (Jacobiano), a direção nas ativações residuais do stream que mais aumenta a probabilidade de cada palavra do vocabulário aparecer na próxima posição — tornando legível (e alterável) parte do processamento interno que antecede a escolha do token gerado.
 
+## "Cada palavra gerada é alimentada de volta"
+
+[[wiki/sources/como-uma-llm-funciona-por-dentro]]: o modelo gera uma palavra, adiciona ao input e roda tudo de novo, até decidir que a resposta acabou. É o que permite textos longos e coerentes, porque cada palavra nova considera tudo que veio antes.
+
 ## Fontes
 
 - [[wiki/sources/gpt3-language-models-are-few-shot-learners]]
 - [[wiki/sources/jspace-cerebro-cloud-antropic]]
 - [[wiki/sources/tokens-o-que-sao-e-por-que-custam-caro]] — por que a geração autorregressiva torna o token de output estruturalmente mais caro que o de input
+- [[wiki/sources/como-uma-llm-funciona-por-dentro]]: loop gera → realimenta → roda de novo

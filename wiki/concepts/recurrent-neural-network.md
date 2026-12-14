@@ -3,8 +3,8 @@ type: concept
 title: "Recurrent Neural Network (RNN)"
 aliases: ["RNN", "rede neural recorrente"]
 date_created: 2026-10-09
-date_updated: 2026-10-14
-source_count: 3
+date_updated: 2026-12-14
+source_count: 4
 tags: [ai, llm-fundamentals, rnn, sequence-models]
 skill: tech-mentor-ai
 status: draft
@@ -25,6 +25,10 @@ Rede neural que processa a sequência **passo a passo**, carregando um **estado 
 
 Contexto histórico: o Transformer substituiu o processamento sequencial palavra a palavra (típico de arquiteturas anteriores, como RNNs) por análise simultânea, permitindo treino paralelo em GPUs. [[wiki/sources/10-conceitos-fundamentais-ia-moderna-bernardo-lobato]]
 
+## Por que o Transformer as substituiu
+
+[[wiki/sources/como-uma-llm-funciona-por-dentro]] resume: as RNNs liam "uma palavra por vez, em sequência", eram lentas e "tendiam a esquecer o começo" em textos longos. O Transformer processa tudo em paralelo e deixa cada palavra olhar para todas as outras.
+
 ## Key Sources
 
 - [[wiki/sources/google-nao-esta-perdendo-corrida-ia-memory-caching-gemini-live]]
@@ -35,3 +39,4 @@ Contexto histórico: o Transformer substituiu o processamento sequencial palavra
 Para imagens, a arquitetura clássica é a [[wiki/concepts/cnn-rede-neural-convolucional]].
 
 - [[wiki/sources/gemini-embedding-2-embedding-multimodal-google]] — contraste com CNN (imagens) usada para vetores de busca visual
+- [[wiki/sources/como-uma-llm-funciona-por-dentro]]: lentas, sequenciais, esquecem o começo; motivo da troca pelo Transformer

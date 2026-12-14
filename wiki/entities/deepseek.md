@@ -3,8 +3,8 @@ type: entity
 title: "DeepSeek"
 aliases: ["Deep Seek", "DeepSeek AI"]
 date_created: 2026-07-21
-date_updated: 2026-11-30
-source_count: 6
+date_updated: 2026-12-14
+source_count: 7
 tags: [deepseek, china, llm, open-source, organização, prompt-caching]
 skill: tech-mentor-ai
 status: stub
@@ -31,6 +31,10 @@ Lançamento relatado: [[wiki/entities/deepseek-harness]], harness open source "e
 
 Em [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]], o DeepSeek aparece como competitivo em desafios de programação e raciocínio passo a passo, com "alto desempenho sem exigir recursos computacionais massivos". O vídeo não menciona que os pesos são abertos nem a arquitetura [[wiki/concepts/mixture-of-experts|MoE]], que é de onde vem a eficiência.
 
+## DeepSeek R1, V3.1 e V3.2
+
+Em [[wiki/sources/como-uma-llm-funciona-por-dentro]]: o **R1** (janeiro de 2025) viralizou e chamou atenção para os modelos abertos da China; MoE com 671B parâmetros totais e 37B ativos; treino "bem mais barato" que o dos americanos; licença MIT. O vídeo diz que superou GPT e Claude em matemática e programação competitiva; o paper compara com o OpenAI o1 em patamar parecido (https://arxiv.org/abs/2501.12948) `[external]`. O **V3.1** é híbrido (alterna raciocínio profundo e resposta direta) e o **V3.2** já está disponível. O custo de ~US$ 5,6M que circulou cobre só a última rodada de treino do V3 `[external]`.
+
 ## Key Sources
 
 - [[wiki/sources/kimi-k3-china-mercado-ia-open-source]]
@@ -39,3 +43,4 @@ Em [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]], o DeepS
 - [[wiki/sources/openrouter-como-profissional-provedores-quantizacao-retencao-fallback-ronald-hulk]] — DeepSeek V4 Flash usado em clientes via OpenRouter; exemplo de modelo servido por vários provedores em FP4/FP8/16
 - [[wiki/sources/harness-engineering-dicionario-do-programador-guias-sensores]] — DeepSeek Harness
 - [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]: raciocínio, código e eficiência; pesos abertos omitidos
+- [[wiki/sources/como-uma-llm-funciona-por-dentro]]: R1 (MoE 671B/37B, MIT), V3.1 híbrido, V3.2

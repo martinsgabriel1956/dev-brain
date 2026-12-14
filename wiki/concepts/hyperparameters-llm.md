@@ -3,8 +3,8 @@ type: concept
 title: "Hiperparâmetros de LLM"
 aliases: ["hyperparameters", "temperature", "stop sequence", "max tokens", "top-p"]
 date_created: 2026-05-17
-date_updated: 2026-09-30
-source_count: 2
+date_updated: 2026-12-14
+source_count: 3
 tags: [llm, hyperparameters, temperature, prompt-engineering, inferência]
 skill: tech-mentor-ai
 status: stable
@@ -59,7 +59,12 @@ Penaliza tokens que já apareceram no completion — reduz repetição. Útil pa
 
 Em [[wiki/sources/versionamento-de-prompts-reprodutibilidade-rollback-metadados-golden-dataset]], a temperatura é um dos campos guardados em cada versão de prompt ([[wiki/concepts/metadados-de-prompt]]), pois mudar de temperatura ou de modelo muda o comportamento e impede reproduzir a versão anterior.
 
+## Temperatura: precisão × criatividade
+
+Em [[wiki/sources/como-uma-llm-funciona-por-dentro]]: a última camada produz uma probabilidade para cada token do vocabulário; temperatura 0 escolhe sempre o mais provável (previsível e repetitivo), temperatura alta espalha as probabilidades (mais criativo e imprevisível). É por isso que a mesma pergunta dá respostas diferentes. Ressalva: mesmo com 0, APIs reais podem variar por não determinismo de GPU e batching `[external]`.
+
 ## Fontes
 
 - [[wiki/sources/microsoft-prompt-engineering-guide]]
 - [[wiki/sources/versionamento-de-prompts-reprodutibilidade-rollback-metadados-golden-dataset]] — temperatura/modelo/esforço como metadados de versão
+- [[wiki/sources/como-uma-llm-funciona-por-dentro]]: temperatura 0 × alta; por que a mesma pergunta muda de resposta

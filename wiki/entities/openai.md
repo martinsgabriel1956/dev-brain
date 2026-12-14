@@ -3,8 +3,8 @@ type: entity
 title: "OpenAI"
 aliases: ["Open AI"]
 date_created: 2026-05-17
-date_updated: 2026-11-30
-source_count: 34
+date_updated: 2026-12-14
+source_count: 35
 tags: [openai, organização, llm, ia, cartao-corporativo, prompt-caching]
 skill: tech-mentor-ai
 status: stable
@@ -158,3 +158,4 @@ Citada em [[wiki/sources/5-modelos-economicos-para-vender-servicos-de-ia-ronald-
 - [[wiki/sources/frontpush-google-pagespeed-core-web-vitals-acessibilidade-meta-tags]]: FrontPUSH, otimização aula 05: palavras-chave via ChatGPT
 - [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]: gerações do GPT-3.5 ao GPT-5.2 contadas para leigos
 - [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: GPT-3.5 Turbo como padrão rotineiro; Completion legacy
+- [[wiki/sources/como-uma-llm-funciona-por-dentro]]: GPT-3 com 96 camadas; ChatGPT como exemplo de inferência; GPT como modelo fechado

@@ -3,8 +3,8 @@ type: concept
 title: "LLM (Large Language Model)"
 aliases: ["LLM", "large language model", "modelo de linguagem grande"]
 date_created: 2026-10-14
-date_updated: 2026-11-30
-source_count: 5
+date_updated: 2026-12-14
+source_count: 6
 tags: [ia, llm, llm-fundamentals, transformers, probabilistico]
 skill: tech-mentor-ai
 status: draft
@@ -38,6 +38,10 @@ Em [[wiki/sources/frontpush-ia-o-que-voce-deve-saber-de-ia]], [[wiki/entities/na
 
 Comparações populares de "modelos de IA" ([[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]) misturam LLMs (GPT, Llama, DeepSeek) com produtos construídos sobre eles (ChatGPT, Perplexity, Grok no X) e com geradores de imagem (Midjourney). Ver [[wiki/concepts/modelo-vs-produto-de-ia]].
 
+## Pipeline completo numa linha só
+
+Em [[wiki/sources/como-uma-llm-funciona-por-dentro]]: texto → tokens → embeddings → dezenas de camadas de atenção + feed forward → distribuição de probabilidade → próxima palavra, uma por vez. **Parâmetro** é um número decimal ajustado no treino (analogia do botão de rádio), e o treino tem três fases: pré-treinamento, [[wiki/concepts/fine-tuning]] e [[wiki/concepts/rlhf]]. O que diferencia modelos com a mesma base Transformer: dados de treino, tamanho e alinhamento. Tese do autor: "tudo isso é álgebra linear aplicada em escala" e nenhuma LLM "entende o que tá dizendo".
+
 ## Key Sources
 
 - [[wiki/sources/10-conceitos-fundamentais-ia-moderna-bernardo-lobato]]
@@ -45,3 +49,4 @@ Comparações populares de "modelos de IA" ([[wiki/sources/principais-modelos-de
 - [[wiki/sources/frontpush-ia-o-que-sao-as-llms]]: FrontPUSH, módulo de IA, parte 2: definição, fluxo do prompt à resposta e quatro pilares
 - [[wiki/sources/frontpush-ia-o-que-acontece-no-backstage-da-ia]]: FrontPUSH, módulo de IA, parte 3: o "Jarvis do Homem de Ferro"; abreviações e regionalismos (Sul × Nordeste) como o que a LLM precisa entender
 - [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]: mapa popular de LLMs misturando modelo e produto
+- [[wiki/sources/como-uma-llm-funciona-por-dentro]]: pipeline tokens → embeddings → atenção → próxima palavra; parâmetros; três fases de treino; dados × tamanho × alinhamento

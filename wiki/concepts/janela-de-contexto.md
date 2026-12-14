@@ -3,8 +3,8 @@ type: concept
 title: "Janela de Contexto"
 aliases: ["context window", "context length", "janela de tokens"]
 date_created: 2026-05-18
-date_updated: 2026-11-30
-source_count: 13
+date_updated: 2026-12-14
+source_count: 14
 tags: [llm, tokens, agentes-ia, llmops]
 skill: tech-mentor-ai
 status: draft
@@ -80,6 +80,10 @@ Janela de 128k tokens não equivale a 128k palavras: a razão tokens/palavra var
 
 Em [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]], lidar com documentos muito longos aparece como a característica mais marcante do Claude. `[skill: tech-mentor-ai]` Em 2026, o Claude tem 200K tokens (1M em beta), o Gemini 1M a 2M e o Llama 4 Scout 10M. O tamanho do contexto deixou de ser diferencial de um único fornecedor.
 
+## Por que a janela existe: custo quadrático
+
+Em [[wiki/sources/como-uma-llm-funciona-por-dentro]]: a atenção compara cada token com todos os outros, então o custo cresce com o quadrado do número de tokens (dobrar o contexto = 4× mais cálculo). Analogia da mesa de escritório: quando enche, o que estava no começo "cai no chão". Duas ressalvas: cortar mensagens antigas é coisa do aplicativo de chat, não do modelo (numa API, estourar a janela dá erro); e o "esquecer" lá pela centésima resposta também é [[wiki/concepts/degradacao-de-contexto]], que vem antes de a janela encher. O mesmo vídeo cita o [[wiki/entities/minimax]]-01 com 4M tokens via atenção linear.
+
 ## Key Sources
 
 - [[wiki/sources/fluxo-completo-feature-com-ia-design-doc-worktrees-valdemar-neto]] — meta de 30% e percentuais observados na demonstração
@@ -98,3 +102,4 @@ Em [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]], lidar c
 
 - [[wiki/sources/engenharia-de-contexto-write-select-compress-isolate-felipe-fagundes]] — tese: o problema é o que entra na janela, não o tamanho; janela maior não resolve
 - [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]: contexto longo deixou de ser diferencial de um fornecedor
+- [[wiki/sources/como-uma-llm-funciona-por-dentro]]: custo quadrático da atenção; analogia da mesa; corte é do app, não do modelo

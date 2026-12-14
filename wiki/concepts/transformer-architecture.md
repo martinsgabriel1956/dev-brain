@@ -3,8 +3,8 @@ type: concept
 title: "Transformer Architecture"
 aliases: ["transformers", "arquitetura transformer"]
 date_created: 2026-09-18
-date_updated: 2026-11-24
-source_count: 6
+date_updated: 2026-12-14
+source_count: 7
 tags: [transformers, llm-fundamentals, self-attention, embeddings, attention-is-all-you-need]
 skill: tech-mentor-ai
 status: stable
@@ -56,6 +56,10 @@ Self-attention é O(n²) no comprimento da sequência — para n tokens, a matri
 
 Visão introdutória: o Transformer analisa todos os tokens **simultaneamente** (não em sequência), pesa relevância por atenção e prevê o próximo token; é uma arquitetura de rede neural, ou seja, ainda [[wiki/concepts/deep-learning]]; o treino paralelo em GPUs viabilizou modelos enormes. Exemplos: "ele/ela" (animal/rua) e "banco". [[wiki/sources/10-conceitos-fundamentais-ia-moderna-bernardo-lobato]]
 
+## Bloco atenção + feed forward, repetido
+
+Em [[wiki/sources/como-uma-llm-funciona-por-dentro]]: depois da atenção, cada token passa por uma rede feed forward densa (duas camadas, ativação no meio). Analogia: a atenção é a reunião em que todos trocam informação; o feed forward é cada um voltar pra mesa e processar o que ouviu. O bloco se repete dezenas ou centenas de vezes (GPT-3: 96 camadas). Leitura do autor: primeiras camadas pegam gramática, as do meio conceitos abstratos, as finais ideias complexas (é a leitura usual de interpretabilidade, não uma regra). **[skill: tech-mentor-ai]** O vídeo omite o *positional encoding* e o `Add & Norm` (residual + normalização) entre as etapas.
+
 ## Key Sources
 
 - [[wiki/sources/como-llms-funcionam]] — visão geral da arquitetura, complexidade O(n²), FlashAttention, MoE, Mamba/SSM como alternativas
@@ -64,3 +68,4 @@ Visão introdutória: o Transformer analisa todos os tokens **simultaneamente** 
 - [[wiki/sources/10-conceitos-fundamentais-ia-moderna-bernardo-lobato]] — visão didática: processamento simultâneo, atenção, previsão do próximo token, situado entre deep learning e LLM
 - [[wiki/sources/frontpush-ia-o-que-voce-deve-saber-de-ia]]: FrontPUSH, módulo de IA, parte 1: 5º degrau da escada de evolução, adiado para a parte 2
 - [[wiki/sources/frontpush-ia-o-que-sao-as-llms]]: FrontPUSH, módulo de IA, parte 2: "o Transformer analisa as relações entre todos os tokens", passo do fluxo do slide
+- [[wiki/sources/como-uma-llm-funciona-por-dentro]]: atenção = reunião, feed forward = voltar pra mesa; 96 camadas do GPT-3; omite positional encoding

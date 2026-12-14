@@ -4,7 +4,7 @@ title: "Anthropic"
 aliases: ["Anthropic", "Antrópica"]
 date_created: 2026-06-02
 date_updated: 2026-12-14
-source_count: 42
+source_count: 43
 tags: [anthropic, claude, llm, harness, mcp, ia-para-devs, custo-de-ia, loop-engineering, claude-tag, slack, memory-layers, prompt-caching]
 skill: tech-mentor-ai
 status: stable
@@ -203,3 +203,4 @@ O [[wiki/entities/artcraft]], suíte de alternativas à Adobe e ao Office, foi f
 ## Key sources (adição 2026-12-14)
 
 - [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]: MCP apresentado como protocolo aberto criado pela Anthropic
+- [[wiki/sources/como-uma-llm-funciona-por-dentro]]: Claude como modelo fechado; alinhamento como "personalidade" (Claude responde diferente do GPT)

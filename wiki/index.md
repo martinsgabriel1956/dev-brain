@@ -1,6 +1,6 @@
 ---
 type: index
-date_updated: 2026-12-11
+date_updated: 2026-12-14
 ---
 
 
@@ -26,6 +26,7 @@ date_updated: 2026-12-11
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/como-uma-llm-funciona-por-dentro]] | Vídeo de divulgação, autor não identificado: pipeline da [[wiki/concepts/llm-large-language-model\|LLM]] de ponta a ponta (tokens → embeddings → [[wiki/concepts/self-attention\|atenção Q/K/V]] + feed forward × 96 camadas → próxima palavra); treino em três fases (pré-treino com backpropagation, fine-tuning, [[wiki/concepts/rlhf\|RLHF]]); temperatura, alucinação, janela por custo quadrático; dados × tamanho × alinhamento; pesos abertos de [[wiki/entities/deepseek\|DeepSeek]] R1 (MoE 671B/37B, MIT) e [[wiki/entities/minimax\|MiniMax]]-01 (Lightning Attention, 4M tokens); M2.5 × Opus 4.5 não verificado |
 | [[wiki/sources/spec-driven-development-o-que-e-balta]] | [[wiki/entities/balta\|Balta]], 1º vídeo da série de outubro: o gargalo passou da geração para a revisão; [[wiki/concepts/vibe-coding\|vibe coding]] só para o descartável; [[wiki/concepts/spec-driven-development\|SDD]] com spec durável como fonte de verdade, sete passos do [[wiki/entities/spec-kit\|Spec Kit]] ([[wiki/concepts/constituicao-de-projeto\|constituição]] → spec → clarificação → plano → tarefas → análise → implementação) e desafio de API geradora de senhas em .NET |
 | [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]] | Vídeo patrocinado (Storm MCP), autora não identificada: [[wiki/concepts/model-context-protocol\|MCP]] como "HTTP dos agentes"; host → server; available tools → tool → resultado; demo do [[wiki/entities/context7\|Context7]] no Trae; riscos de ligar cada IDE direto em cada server (token do Stripe para 100 devs, server inseguro) e o [[wiki/concepts/mcp-gateway]] (ponto único, auth, políticas, rate limit, filtro de servers e tools, um gateway por perfil) |
 | [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]] | [[wiki/entities/andre-casciotti\|André Casciotti]]: lista de prioridades para testar legado do zero ([[wiki/concepts/prioridade-de-teste-unitario-em-legado]]): regra de negócio → fluxo de negócio → infraestrutura → resto (controllers, config, DTO, views/JS); maior erro é começar pelo fluxo (domínio anêmico, mocks exigem entender DI); método de uma linha ensina caminho feliz/infeliz, combinatória, datas, exceções; 100% de cobertura é "relatório para chefe ver"; diverge da priorização por risco (characterization tests) da skill |
@@ -1372,6 +1373,12 @@ date_updated: 2026-12-11
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Como uma LLM funciona por dentro (2026-12-14)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/rlhf]] | Pós-treino com preferência humana: gerar várias respostas, ranquear, treinar reward model, maximizar a nota; efeitos colaterais (bajulação, confiança aparente) |
 
 ### Spec Driven Development: Balta (2026-12-14)
 
@@ -5175,6 +5182,12 @@ date_updated: 2026-12-11
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### Como uma LLM funciona por dentro (2026-12-14)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/minimax]] | Empresa chinesa de pesos abertos: MiniMax-01 com Lightning Attention (456B, 4M tokens); M2.5 (stub) |
 
 ### Spec Driven Development: Balta (2026-12-14)
 

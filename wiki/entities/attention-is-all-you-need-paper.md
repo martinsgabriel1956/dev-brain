@@ -3,8 +3,8 @@ type: entity
 title: "Attention Is All You Need (paper)"
 aliases: ["attention is all you need", "paper transformers 2017", "vaswani et al 2017"]
 date_created: 2026-09-18
-date_updated: 2026-10-14
-source_count: 3
+date_updated: 2026-12-14
+source_count: 4
 tags: [paper, transformers, self-attention, attention-is-all-you-need, llm-fundamentals]
 skill: tech-mentor-ai
 status: stub
@@ -37,3 +37,4 @@ Citado como artigo do Google (2017) que apresentou o Transformer, base dos LLMs;
 - [[wiki/sources/self-attention-mecanismo-transformers]] — cita o paper como marco histórico (nome + ano), sem leitura direta do texto original
 - [[wiki/sources/google-nao-esta-perdendo-corrida-ia-memory-caching-gemini-live]] — origem Google; pesquisa de eficiência posterior
 - [[wiki/sources/10-conceitos-fundamentais-ia-moderna-bernardo-lobato]] — citado como origem do Transformer (Google, 2017)
+- [[wiki/sources/como-uma-llm-funciona-por-dentro]]: citado como o marco de 2017 do Google que trocou RNN por Transformer

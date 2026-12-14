@@ -3,8 +3,8 @@ type: concept
 title: "Alucinação de LLM"
 aliases: ["hallucination", "llm hallucination", "alucinacao", "llm mente"]
 date_created: 2026-07-30
-date_updated: 2026-11-30
-source_count: 13
+date_updated: 2026-12-14
+source_count: 14
 tags: [alucinacao, hallucination, ai-safety, rag, guardrails, llm-as-judge, faithfulness]
 skill: tech-mentor-ai
 status: draft
@@ -82,6 +82,10 @@ O vídeo de divulgação [[wiki/sources/principais-modelos-de-ia-e-o-que-diferen
 
 Em [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]]: o modelo tipado "pode alucinar", escolhendo a opção errada, mas não sai do formato. A afirmação de que, por ser calibrado, "a chance de alucinar é muito menor" confunde detectar o erro com reduzi-lo ([[wiki/concepts/calibracao-de-probabilidade]]).
 
+## Padrão, não fato
+
+Em [[wiki/sources/como-uma-llm-funciona-por-dentro]]: o modelo "não armazena fatos como se fosse um banco de dados", aprende padrões estatísticos; sabe que "Brasil" e "Copa" aparecem juntos, mas o ano é "uma aposta probabilística". Exemplos: biblioteca Python que não existe, dado estatístico errado. Conclusão: verificar quando a precisão importa. O vídeo põe o [[wiki/concepts/rlhf]] como remédio; outras páginas mostram que ele também ensina a soar confiante.
+
 ## Key Sources
 
 - [[wiki/sources/building-projects-in-the-ai-era-himanshu-singh]] — reinício heurístico de sessão (sem threshold técnico) como mitigação prática de alucinação/degradação
@@ -101,3 +105,4 @@ Em [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]]: o modelo 
 - [[wiki/sources/jev-typesafe-ai-system-one-model-decisoes-tipadas-codigo-fonte-tv]] — modelo que expõe confiança calibrada ([[wiki/concepts/rlcd]]) mitiga; schema válido não garante acerto
 - [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]]: "erros com muita confiança" como descrição leiga
 - [[wiki/sources/jev-saida-tipada-e-confianca-calibrada-pascoa-dev]]: alucinação continua; calibração ajuda a detectar, não a evitar
+- [[wiki/sources/como-uma-llm-funciona-por-dentro]]: padrões estatísticos, não banco de fatos; exemplo Brasil/Copa

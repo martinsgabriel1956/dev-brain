@@ -3,8 +3,8 @@ type: entity
 title: "Google"
 aliases: ["Google DeepMind", "Gemini"]
 date_created: 2026-07-03
-date_updated: 2026-12-12
-source_count: 55
+date_updated: 2026-12-14
+source_count: 56
 tags: [google, gemini, llm, storage, organização]
 skill: tech-mentor-ai
 status: stub
@@ -231,3 +231,4 @@ Em [[wiki/sources/frontpush-propriedade-animation-parte-2-curvas-cubic-bezier-ed
 Em [[wiki/sources/mais-analises-de-curriculos-galego]], uma experiência no Google "já vale o currículo" ("Pronto, acabou o currículo. Mas tá."), mas ainda precisa descrever o trabalho e a stack.
 
 - [[wiki/sources/mais-analises-de-curriculos-galego]]
+- [[wiki/sources/como-uma-llm-funciona-por-dentro]]: origem do Transformer (2017); Gemini como modelo fechado

@@ -3,8 +3,8 @@ type: concept
 title: "Tokenização"
 aliases: ["token", "tokens", "encode/decode llm", "vocabulário de tokens"]
 date_created: 2026-07-03
-date_updated: 2026-11-24
-source_count: 7
+date_updated: 2026-12-14
+source_count: 8
 tags: [tokenizacao, llm-fundamentals, tokens, vocabulario, bpe]
 skill: tech-mentor-ai
 status: stable
@@ -76,6 +76,10 @@ Visão introdutória: o modelo nunca vê palavras, só IDs numéricos sem signif
 
 Em [[wiki/sources/frontpush-ia-o-que-sao-as-llms]], o token é "a menor unidade de informação que o modelo consegue processar", o que está certo. A fala, porém, compara a tokenização a extrair "palavras-chave" e montar um "mapa mental". Tokens são pedaços de subpalavra, incluindo conjunções e pontuação; o "mapa mental" descreve a [[wiki/concepts/context-compaction|compactação de contexto]], não a tokenização.
 
+## Tokenizador "sabe" o radical? (correção)
+
+Em [[wiki/sources/como-uma-llm-funciona-por-dentro]]: "programar" vira "program" + "ar", e o vídeo diz que o tokenizador é "inteligente suficiente" porque "programa", "programar" e "programação" compartilham o radical. Correção: o BPE só junta os pares mais frequentes; a relação de sentido entre essas palavras quem aprende são os [[wiki/concepts/embedding-vectors]], no treino. O vídeo também diz que o vocabulário vai de 30 mil a 100 mil tokens; modelos recentes passam disso (~128k no Llama 3, ~200k no `o200k` da OpenAI) `[external, não verificado nesta sessão]`.
+
 ## Key Sources
 
 - [[wiki/sources/tokens-llm-fundamentos-typescript]]
@@ -85,3 +89,4 @@ Em [[wiki/sources/frontpush-ia-o-que-sao-as-llms]], o token é "a menor unidade 
 - [[wiki/sources/10-conceitos-fundamentais-ia-moderna-bernardo-lobato]] — tokens como ponte texto→número, subpalavras, 1,3–1,7 tokens/palavra em português
 - [[wiki/sources/frontpush-ia-o-que-sao-as-llms]]: FrontPUSH, módulo de IA, parte 2: pilar 1; analogia do mapa mental corrigida
 - [[wiki/sources/frontpush-ia-o-que-acontece-no-backstage-da-ia]]: FrontPUSH, módulo de IA, parte 3: tokens "para aglutinar para poder consumir o menor recurso possível" (compressão do BPE, sim; escolha de tokens por pedido, não)
+- [[wiki/sources/como-uma-llm-funciona-por-dentro]]: "program" + "ar"; ID inteiro sem significado; tokenizador × embedding na relação entre palavras
