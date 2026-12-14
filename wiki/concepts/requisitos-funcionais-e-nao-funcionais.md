@@ -3,8 +3,8 @@ type: concept
 title: "Requisitos Funcionais e Não Funcionais"
 aliases: ["requisitos funcionais", "requisitos não funcionais", "RNF", "functional requirements", "non-functional requirements", "levantamento de requisitos"]
 date_created: 2026-09-03
-date_updated: 2026-11-24
-source_count: 15
+date_updated: 2026-12-14
+source_count: 16
 tags: [system-design, requisitos, arquitetura, entrevistas, escopo]
 skill: tech-mentor-system-design
 status: stub
@@ -65,6 +65,10 @@ Na [[wiki/sources/frontpush-dashboards-principios-parte-2|aula 05 do módulo de 
 
 Na [[wiki/sources/frontpush-dashboards-levantamento-de-requisitos-dashclass|aula 06 do módulo de dashboards]], gamificação aparece como requisito não funcional ("quais são as características que ele quer que eu faça"). Medalhas, progresso e notificações são funções do sistema; a confusão vem de tratar não funcional como "o que o cliente pede além".
 
+## Requisito sem teste não é requisito
+
+Critério de [[wiki/entities/balta]] para specs de IA: "se ninguém consegue derivar um teste do seu requisito, ele não é considerado um requisito". Exemplo de não funcional: "o sistema tem que ser rápido" (ruim) × "listagem responde até 300 ms com 10.000 registros" (bom). Ele sugere numerar os funcionais (RF01, RF02) para saber depois onde deu erro. [[wiki/sources/spec-driven-development-o-que-e-balta]]
+
 ## Key Sources
 
 - [[wiki/sources/tres-mentiras-que-te-reprovam-em-entrevistas-de-arquitetura-de-sistemas]] — as três perguntas mínimas; pular esta etapa é a "mentira nº 1" (achar que o enunciado já define o problema)
@@ -86,3 +90,7 @@ Na [[wiki/sources/frontpush-dashboards-levantamento-de-requisitos-dashclass|aula
 - [[wiki/sources/desafio-sistema-notificacao-system-design-reprova-senior-ana]] — perguntas que revelam requisitos: multi-canal, opt-out, templates, prioridade, custo, picos.
 
 - [[wiki/sources/como-acabar-com-inseguranca-ao-entregar-codigo-andre-casciotti]] — O requisito é um combinado formalizado ([[wiki/concepts/o-certo-e-um-combinado]])
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/spec-driven-development-o-que-e-balta]]: requisito verificável com critério de aceite desde o nascimento

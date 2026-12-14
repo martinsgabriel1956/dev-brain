@@ -3,8 +3,8 @@ type: concept
 title: "Atomic Commits"
 aliases: ["commit atômico", "commits pequenos", "PR pequeno", "unidade funcional de commit"]
 date_created: 2026-04-22
-date_updated: 2026-12-02
-source_count: 6
+date_updated: 2026-12-14
+source_count: 7
 tags: [git, commits, hábitos, craftsmanship, code-review, qualidade]
 skill: tech-mentor-leadership
 status: stable
@@ -81,6 +81,10 @@ Não existe número mágico de linhas, mas o princípio é: **um PR deve ser rev
 
 A 16.3 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] limita o papel da mensagem de commit: informação de que desenvolvedores vão precisar no futuro, como o problema sutil que motivou uma mudança, vai no código, porque quase ninguém vasculha o log e achar a mensagem certa é tedioso. Sem isso, alguém desfaz a mudança e recria o bug. Uma cópia na mensagem é aceitável. Não contradiz esta página: a mensagem continua servindo ao revisor e ao histórico; só não é o lugar da explicação para quem vai mexer no código (leitura da wiki).
 
+## Um commit por tarefa de agente
+
+No [[wiki/concepts/spec-driven-development]] do Balta, cada tarefa implementada pelo agente gera um commit rastreável; se uma tarefa falha, volta-se à tarefa, não ao prompt, e dá para desfazer só ela. [[wiki/sources/spec-driven-development-o-que-e-balta]]
+
 ## Key Sources
 
 - [[wiki/sources/habitos-ruins-de-programador]]
@@ -89,3 +93,7 @@ A 16.3 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codi
 - [[wiki/sources/git-flow-farsa-solucao-maturidade-rebase-lucas-montano]] — um-arquivo-um-commit como facilitador de conflitos de rebase num fluxo só-main
 - [[wiki/sources/como-ser-otimo-programador-sem-usar-o-cerebro]] — planejamento via commits atômicos; menor commit para cherry-pick
 - [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — 16.3: informação para o mantenedor futuro vai no código, não só na mensagem de commit
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/spec-driven-development-o-que-e-balta]]: commit por tarefa na implementação do SDD

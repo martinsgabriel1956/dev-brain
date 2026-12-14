@@ -26,6 +26,7 @@ date_updated: 2026-12-11
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/spec-driven-development-o-que-e-balta]] | [[wiki/entities/balta\|Balta]], 1º vídeo da série de outubro: o gargalo passou da geração para a revisão; [[wiki/concepts/vibe-coding\|vibe coding]] só para o descartável; [[wiki/concepts/spec-driven-development\|SDD]] com spec durável como fonte de verdade, sete passos do [[wiki/entities/spec-kit\|Spec Kit]] ([[wiki/concepts/constituicao-de-projeto\|constituição]] → spec → clarificação → plano → tarefas → análise → implementação) e desafio de API geradora de senhas em .NET |
 | [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]] | Vídeo patrocinado (Storm MCP), autora não identificada: [[wiki/concepts/model-context-protocol\|MCP]] como "HTTP dos agentes"; host → server; available tools → tool → resultado; demo do [[wiki/entities/context7\|Context7]] no Trae; riscos de ligar cada IDE direto em cada server (token do Stripe para 100 devs, server inseguro) e o [[wiki/concepts/mcp-gateway]] (ponto único, auth, políticas, rate limit, filtro de servers e tools, um gateway por perfil) |
 | [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]] | [[wiki/entities/andre-casciotti\|André Casciotti]]: lista de prioridades para testar legado do zero ([[wiki/concepts/prioridade-de-teste-unitario-em-legado]]): regra de negócio → fluxo de negócio → infraestrutura → resto (controllers, config, DTO, views/JS); maior erro é começar pelo fluxo (domínio anêmico, mocks exigem entender DI); método de uma linha ensina caminho feliz/infeliz, combinatória, datas, exceções; 100% de cobertura é "relatório para chefe ver"; diverge da priorização por risco (characterization tests) da skill |
 | [[wiki/sources/technical-debt-martin-fowler]] | Bliki de [[wiki/entities/martin-fowler\|Fowler]] (2003, reescrito em 21/05/2019, fonte primária; raw reescrito por direitos autorais): metáfora de [[wiki/entities/ward-cunningham\|Cunningham]] para [[wiki/concepts/cruft]]; juros (4→6 dias) × principal (5 dias); produtividade não se mede, então amortizar aos poucos; juros por uso, não por tempo (área estável pode ficar, área ativa tolerância zero); metáfora como desculpa só vale abaixo da [[wiki/concepts/design-stamina-hypothesis\|payoff line]] (semanas); tensão com [[wiki/concepts/debt-ratio-sqale]] |
@@ -1370,6 +1371,12 @@ date_updated: 2026-12-11
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Spec Driven Development: Balta (2026-12-14)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/constituicao-de-projeto]] | Passo 0 do SDD: regras globais que o agente não pode quebrar e que prevalecem sobre o plano |
 
 ### MCP: o que é, como funciona e MCP gateway (2026-12-14)
 
@@ -5163,6 +5170,12 @@ date_updated: 2026-12-11
 | [[wiki/concepts/encadeamento-de-metodos]] | `a.f().g()` sobre o valor devolvido; por valor novo (strings, `map`/`filter`) ou por `this` (builder, jQuery); quebra quando o tipo muda, o método devolve outra coisa ou surge `undefined` (`?.`) |
 
 ## Entities
+
+### Spec Driven Development: Balta (2026-12-14)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/spec-kit]] | Toolkit open source do GitHub para SDD (CLI, clarificação e análise cruzada) |
 
 ### MCP: o que é, como funciona e MCP gateway (2026-12-14)
 

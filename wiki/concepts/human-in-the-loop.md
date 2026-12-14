@@ -3,8 +3,8 @@ type: concept
 title: "Human-in-the-Loop (HITL)"
 aliases: ["HITL", "human in the loop", "aprovação humana agente"]
 date_created: 2026-06-02
-date_updated: 2026-11-24
-source_count: 14
+date_updated: 2026-12-14
+source_count: 15
 tags: [hitl, human-in-the-loop, agente, spec-driven, aprovacao, controle, checkpoint, erros-compostos]
 skill: tech-mentor-ai
 status: stable
@@ -71,6 +71,10 @@ O [[wiki/concepts/plan-mode|Plan Mode]] é uma forma leve de HITL: o humano revi
 
 No [[wiki/entities/california-dmv]], a saída de ARC + watsonx passa por revisores técnicos (COBOL) e de negócio (legislação/processos), e a revisão realimenta o ciclo — ver [[wiki/concepts/descoberta-de-regras-de-negocio-legado]].
 
+## Portões de revisão no SDD
+
+No [[wiki/concepts/spec-driven-development]] do Balta, a validação humana entre fases ("revision gates") é um dos quatro princípios: depois da clarificação, sobre o relatório de análise e depois da implementação. O erro comum é aprovar sem ler. Motivo: código gerado rápido acumula decisões implícitas da IA que ninguém revisou. [[wiki/sources/spec-driven-development-o-que-e-balta]]
+
 ## Key Sources
 
 - [[wiki/sources/agentes-core]] — Um agente é um LLM em loop: decide, age via tools, observa resultado, itera. A diferença para um pipeline é a capacidade de roteamento dinâmico — o LLM escolhe o próximo passo. Complexidade...
@@ -94,3 +98,7 @@ No [[wiki/entities/california-dmv]], a saída de ARC + watsonx passa por revisor
 ## Key sources (adição 2026-10-26)
 
 - [[wiki/sources/anthropic-code-review-por-agentes-sete-camadas]] — humano dimensionado por risco (0/1/2) e teto de 3–4 rodadas antes de escalar a uma pessoa ([[wiki/concepts/classificador-de-risco-de-revisao-humana]], [[wiki/concepts/ruido-e-loop-de-nitpick-em-revisao-por-agente]]).
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/spec-driven-development-o-que-e-balta]]: portões de revisão humana entre as fases do SDD

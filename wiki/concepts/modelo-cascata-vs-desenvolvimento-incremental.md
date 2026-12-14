@@ -3,8 +3,8 @@ type: concept
 title: "Modelo Cascata vs. Desenvolvimento Incremental"
 aliases: ["waterfall", "waterfall model", "agile design", "design incremental"]
 date_created: 2026-07-10
-date_updated: 2026-12-03
-source_count: 7
+date_updated: 2026-12-14
+source_count: 8
 tags: [waterfall, agile, design, processo, ousterhout, complexidade]
 skill: tech-mentor-backend
 status: draft
@@ -56,6 +56,10 @@ A introdução do cap. 16 ([[wiki/sources/filosofia-do-design-de-software-cap-16
 
 [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] confirma o resumo da seção acima e dá a forma positiva da régua: o ágil (formalizado em 2001) concorda com o incremental, mas o incremento deve ser uma abstração, não uma funcionalidade ([[wiki/concepts/incrementos-como-abstracoes]]). O exemplo do risco tático é o conselho "mínimo de uso específico, refatore depois", que é o [[wiki/concepts/yagni]].
 
+## SDD não é cascata
+
+[[wiki/entities/balta]] separa [[wiki/concepts/spec-driven-development]] de waterfall: no cascata, uma spec enorme escrita uma vez, no início, por uma pessoa e implementada por outra, "nem preciso dizer que dá totalmente errado"; no SDD, uma spec curta por funcionalidade, iterativa e versionada com branch e pull request. Se mudar a spec custa caro, a funcionalidade está grande demais. [[wiki/sources/spec-driven-development-o-que-e-balta]]
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-introducao]]
@@ -65,3 +69,7 @@ A introdução do cap. 16 ([[wiki/sources/filosofia-do-design-de-software-cap-16
 - [[wiki/sources/filosofia-do-design-de-software-cap-03-codigo-funcional-nao-e-suficiente]]: 3.3, cascata como investimento inicial gigante que não funciona
 - [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codigo-existente]] — introdução: o design maduro é determinado mais pelas mudanças do que pela concepção inicial
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.2: ágil incremental como o livro, mas incrementos devem ser abstrações
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/spec-driven-development-o-que-e-balta]]: SDD como especificação incremental, não cascata

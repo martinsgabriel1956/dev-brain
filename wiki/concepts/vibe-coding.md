@@ -3,8 +3,8 @@ type: concept
 title: "Vibe Coding"
 aliases: ["vibe coding", "vibe-coding", "coding por vibração", "agentic coding", "orquestração de agentes"]
 date_created: 2026-04-23
-date_updated: 2026-12-09
-source_count: 31
+date_updated: 2026-12-14
+source_count: 32
 tags: [vibe-coding, agentes-ia, produtividade, divida-cognitiva, ai-brainfry, paralelismo-cognitivo]
 skill: tech-mentor-ai
 status: stable
@@ -141,6 +141,10 @@ Em [[wiki/sources/omxterm-terminal-web-pty-websocket-ssh-deploy-docker-traefik-o
 
 [[wiki/sources/no-robots-in-the-gym-ia-tarefas-de-academia-ler-e-escrever]] iguala vibe coding a [[wiki/concepts/vibe-leitura]]: assim como pedir à IA o resumo de um livro não ensina literatura, fazer 90% vibe codando não forma um bom escritor de código manual. Usar a IA "como professor", aqui e ali, pode funcionar. O autor deixa em aberto se escrever código à mão ainda importa.
 
+## Definição original e quando ainda serve (Balta)
+
+[[wiki/entities/balta]] usa a definição original de [[wiki/entities/andrej-karpathy]] (fevereiro de 2025): se render às vibes e esquecer que o código existe; ciclo prompt → gerar → executar → prompt, revisão opcional e contexto que morre com o chat. Serve para o descartável (scripts, editores de Markdown, protótipos a partir de design system, POC, testar uma stack nova); falha em sistemas que vivem anos, times (a IA é estocástica, cada pessoa obtém um resultado diferente), regra de negócio real e ambientes com auditoria. Ele contrapõe com [[wiki/concepts/spec-driven-development]] e chama de "vibe code disfarçado" aceitar sem ler o que a IA sugere numa spec. [[wiki/sources/spec-driven-development-o-que-e-balta]]
+
 ## Key Sources
 - [[wiki/sources/o-que-faz-um-engenheiro-de-ia-ser-bom-ronald-hulk]] — vibe coding sem acabamento deixou de ser vantagem em take-home ([[wiki/concepts/acabamento-em-take-home]]); ponto de partida para quem não é de software ([[wiki/concepts/ciclo-construir-e-aprender-em-ia]])
 
@@ -220,3 +224,7 @@ O [[wiki/entities/artcraft]] é o caso de uma suíte inteira (alternativas a Pho
 ## Key sources (adição 2026-12-09)
 
 - [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] — ArtCraft: suíte inteira gerada com IA; o código não é o produto
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/spec-driven-development-o-que-e-balta]]: definição de Karpathy, usos legítimos e tabela vibe coding × SDD

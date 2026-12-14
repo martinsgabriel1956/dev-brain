@@ -3,8 +3,8 @@ type: concept
 title: "Rules (Padrão de Harness)"
 aliases: ["rules harness", "agents.md", "cursorrules", "guardrails ia", "regras agente"]
 date_created: 2026-06-02
-date_updated: 2026-11-10
-source_count: 6
+date_updated: 2026-12-14
+source_count: 7
 tags: [rules, agents-md, harness, system-prompt, guardrails, code-quality, projetos-novos]
 skill: tech-mentor-ai
 status: stable
@@ -87,6 +87,10 @@ Em `.claude/rules/`, uma rule sem `paths` carrega sempre, junto do CLAUDE.md; co
 
 [[wiki/sources/fluxo-completo-feature-com-ia-design-doc-worktrees-valdemar-neto]] mantém na rule o básico do projeto e acrescenta instruções quando um plano erra, como os comandos corretos de migration. A afirmação de que rules "são do Cursor" é imprecisa diante da tabela acima.
 
+## Constituição do Spec Kit
+
+O [[wiki/entities/spec-kit]] tem um equivalente às rules: a [[wiki/concepts/constituicao-de-projeto]], com padrões que valem para o projeto inteiro e prevalecem sobre o plano. [[wiki/sources/spec-driven-development-o-que-e-balta]]
+
 ## Key Sources
 
 - [[wiki/sources/fluxo-completo-feature-com-ia-design-doc-worktrees-valdemar-neto]] — rule curta, melhorada a cada lacuna de plano
@@ -95,3 +99,7 @@ Em `.claude/rules/`, uma rule sem `paths` carrega sempre, junto do CLAUDE.md; co
 - [[wiki/sources/formacao-ia-devs-aula-03-skills]]
 - [[wiki/sources/5-ou-6-dicas-para-projetos-novos]]
 - [[wiki/sources/harness-engineering-dicionario-do-programador-guias-sensores]] — AGENTS.md por módulo
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/spec-driven-development-o-que-e-balta]]: constituição como rules no fluxo de SDD

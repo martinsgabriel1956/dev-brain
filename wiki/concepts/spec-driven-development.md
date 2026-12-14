@@ -3,8 +3,8 @@ type: concept
 title: "Spec-Driven Development"
 aliases: ["SDD", "spec driven", "desenvolvimento orientado a especificação", "planning-first"]
 date_created: 2026-06-02
-date_updated: 2026-11-10
-source_count: 24
+date_updated: 2026-12-14
+source_count: 25
 tags: [spec-driven, planejamento, ia-para-devs, harness, agente, qualidade, loop-engineering]
 skill: tech-mentor-ai
 status: stable
@@ -89,7 +89,7 @@ A spec não é uma "living documentation" permanente. É produzida para guiar um
 - **Cairo**: harness com spec-driven nativo
 - **Claude Code Plan Mode**: `/plan` ou Shift+Tab para entrar no modo de planejamento sem executar
 - **TLC Spec Driven** (Tech Leads Club): skill instalável globalmente que conduz as quatro fases (specify → design → tasks → execute) via perguntas iterativas; se um PRD já existir, a skill usa-o como ponto de partida e só pergunta o que não estiver claro. Fases são opcionais — projeto pequeno pode pedir só spec + tasks, pulando o design.
-- **Spec Kit** (GitHub): mesma família de princípios, considerado mais engessado/opinativo que a alternativa acima
+- **[[wiki/entities/spec-kit|Spec Kit]]** (GitHub): mesma família de princípios, considerado mais engessado/opinativo que a alternativa acima
 - **Spec Writer** (skill pessoal, autor não identificado): skill em 6 etapas (validar inputs → entrevista → sumarizar → gerar documento → validar contra os [[wiki/concepts/criterios-de-uma-boa-spec|7 critérios de qualidade de spec]] → escrever output) que converte uma feature de um PRD já existente numa tech spec granular (technical overview, componentes, decisões técnicas, contratos de API, migration, estratégia de teste). Sem relação confirmada com "TLC Spec Driven" — nomes, etapas e critério de validação são diferentes. Ver [[wiki/sources/spec-writer-skill-criterios-de-boa-spec]]
 
 ## Execução com Subagentes Paralelos a Partir do Breakdown de Tasks
@@ -167,6 +167,17 @@ O ponto não invalida SDD como definido acima (spec como contrato de execução,
 
 [[wiki/sources/claude-code-tudo-que-precisa-saber-harness-comandos-contexto]] argumenta que o modelo forte deve especificar e o simples executar, porque "a gente gasta muito mais pedindo correção do que mandando um prompt bem detalhado". ADR, RFC e PRD dão à IA o porquê das decisões. É argumento, sem medição.
 
+## Versão do Balta: sete passos e spec durável
+
+[[wiki/entities/balta]] apresenta o SDD no formato do [[wiki/entities/spec-kit]]: [[wiki/concepts/constituicao-de-projeto]] (uma vez por projeto) → especificação → clarificação → plano → tarefas → análise → implementação, cada passo gerando um arquivo que alimenta o seguinte, com portão humano depois da clarificação, da análise e da implementação. Quatro princípios: intenção antes de implementação, especificação executável ("se ninguém consegue derivar um teste do seu requisito, ele não é um requisito"), contexto explícito e portões de revisão. [[wiki/sources/spec-driven-development-o-que-e-balta]]
+
+Duas diferenças em relação ao resto desta página:
+
+- **Spec durável, não descartável.** Para ele, a spec é o artefato que fica e o código é regenerável; spec e código mudam no mesmo commit, e commit de código sem mudança de spec é sinal de erro. Isso contradiz a seção "Relação com Documentação" acima (spec arquivada após o merge). São duas escolas: spec como plano de execução × spec como fonte de verdade permanente.
+- **Clarificação como passo próprio.** A IA lê a spec v1, pergunta o que ficou ambíguo ou duplicado e grava as respostas de volta (v2), antes de qualquer decisão técnica.
+
+Armadilhas que ele mesmo lista: spec ruim gera código ruim mais rápido; cerimônia demais em projeto pequeno; spec vaga vira código vago; aceitar tudo que a IA sugere na spec "é só um vibe code disfarçado"; spec abandonada é pior que nenhuma.
+
 ## Key Sources
 
 - [[wiki/sources/claude-code-tudo-que-precisa-saber-harness-comandos-contexto]] — modelo forte especifica, simples executa
@@ -193,3 +204,7 @@ O ponto não invalida SDD como definido acima (spec como contrato de execução,
 - [[wiki/sources/loop-engineering-guia-pratico-casos-reais-desastres-lucas-montano]] — critério objetivo "um teste automático sabe dizer se ficou pronto?" para decidir entre spec+revisão e loop autônomo; ritmo "spec de dia, loop de noite"
 - [[wiki/sources/subagentes-quando-vale-a-pena-custo-velocidade-tlc-spec-driven]] — benchmark de granularidade de subagentes na execução do breakdown de tasks: 1 por task piora tudo; agrupamento coeso (sweet spot de 3) iguala ou supera 1 agente único
 - [[wiki/sources/como-ser-otimo-programador-sem-usar-o-cerebro]] — especificar primeiro (chamado de BDD), sem IA
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/spec-driven-development-o-que-e-balta]]: sete passos (constituição a implementação), quatro princípios, spec durável no mesmo commit do código, comparação com vibe coding e armadilhas

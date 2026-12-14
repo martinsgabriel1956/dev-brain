@@ -3,8 +3,8 @@ type: concept
 title: "Plan Mode"
 aliases: ["modo planejamento", "auto-accept", "shift tab claude code"]
 date_created: 2026-05-31
-date_updated: 2026-11-10
-source_count: 5
+date_updated: 2026-12-14
+source_count: 6
 tags: [claude-code, plan-mode, agente-ia, workflow, context-engineering]
 skill: tech-mentor-ai
 status: stable
@@ -95,6 +95,10 @@ O Codex não salva o plano automaticamente — configure o harness para fazê-lo
 
 [[wiki/sources/fluxo-completo-feature-com-ia-design-doc-worktrees-valdemar-neto]] gera o plano em modo de plano, revisa contra os padrões do projeto e o envia a um agente novo para executar, porque criar o plano já consumiu mais de 30% da janela. Assim, correções posteriores não acontecem numa janela cheia.
 
+## Plano como passo do SDD
+
+Na versão do [[wiki/entities/spec-kit]] apresentada por [[wiki/entities/balta]], o plano (`plan.md`) é onde entra todo o técnico (stack, arquitetura, modelo de dados, contrato de API, decisões com justificativa), depois da spec e da clarificação. Ele afirma que, com o modo plan, os agentes "acertam muito mais" e gastam menos tokens; ir direto da spec à implementação gasta muito token. Afirmação sem medição. [[wiki/sources/spec-driven-development-o-que-e-balta]]
+
 ## Key Sources
 
 - [[wiki/sources/fluxo-completo-feature-com-ia-design-doc-worktrees-valdemar-neto]] — plano enviado a agente novo para executar
@@ -102,3 +106,7 @@ O Codex não salva o plano automaticamente — configure o harness para fazê-lo
 - [[wiki/sources/claude-code-guia-pratico-full-cycle]]
 - [[wiki/sources/formacao-ia-devs-aula-03-plan-mode]]
 - [[wiki/sources/extrair-melhor-codigo-de-agentes-ia-planejamento-plan-mode-skills]] — modo plan na IDE [[wiki/entities/verdent-ai|Verdent]]: mapeia dependências, gera especificação técnica com diagrama Mermaid, pergunta em pontos ambíguos e só codifica ("build") após o plano ser revisado e comentado
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/spec-driven-development-o-que-e-balta]]: plano como passo 3 do SDD

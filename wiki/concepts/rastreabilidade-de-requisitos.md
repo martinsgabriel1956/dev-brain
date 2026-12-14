@@ -3,8 +3,8 @@ type: concept
 title: "Rastreabilidade de requisitos"
 aliases: ["matriz de rastreabilidade", "requirements traceability", "ticar os requisitos", "checklist de requisitos"]
 date_created: 2026-11-24
-date_updated: 2026-11-24
-source_count: 1
+date_updated: 2026-12-14
+source_count: 2
 tags: [levantamento-de-requisitos, rastreabilidade, fluxos, wireframe, escopo, dashboard]
 skill: ux-ui-mentor
 status: stub
@@ -20,6 +20,14 @@ Ligar cada requisito à tela, fluxo ou funcionalidade que o atende, para que nen
 
 Em projetos maiores, vira matriz formal (requisito × caso de uso × tela × teste) e serve também para a validação de aceite.
 
+## Requisito → tarefa → commit no SDD
+
+[[wiki/entities/balta]] usa a rastreabilidade como diferença central entre vibe coding (nenhuma) e [[wiki/concepts/spec-driven-development]]: requisitos numerados (RF01, RF02), tarefas com ID e origem (T01 vem da constituição, T02 de um RF), um commit por tarefa. Na fase de análise, a IA cruza constituição, spec, plano e tarefas e aponta requisito órfão e tarefa sem origem ("essa tarefa a IA inventou"). [[wiki/sources/spec-driven-development-o-que-e-balta]]
+
 ## Key Sources
 
 - [[wiki/sources/frontpush-dashboards-wireframes-e-fluxos]]: "vai desenhando e vai ticando"
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/spec-driven-development-o-que-e-balta]]: rastreabilidade requisito → tarefa → commit e análise cruzada por IA

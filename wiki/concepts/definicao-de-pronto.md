@@ -3,8 +3,8 @@ type: concept
 title: "Definição de Pronto"
 aliases: ["definition of done", "DoD", "o que é pronto", "pronto de verdade"]
 date_created: 2026-04-22
-date_updated: 2026-10-09
-source_count: 4
+date_updated: 2026-12-14
+source_count: 5
 tags: [hábitos, qualidade, craftsmanship, código, entrega, carreira]
 skill: tech-mentor-leadership
 status: stable
@@ -56,6 +56,10 @@ A ordem importa. Primeiro confirmar que a implementação cobre a regra de negó
 - [[wiki/concepts/pensamento-em-producao]] — "pronto" só se confirma depois de validar em produção
 - [[wiki/concepts/quality-gate]] — versão formalizada e automatizável do mesmo princípio: em vez de um checklist pessoal, um conjunto de critérios de entrada/saída avaliado de forma binária (aprovado/reprovado) em um ponto do ciclo de vida do software
 
+## Definição de pronto por tarefa de agente
+
+No [[wiki/concepts/spec-driven-development]] do Balta, cada tarefa do `tasks.md` tem critério de conclusão explícito (ex.: "quando eu der um get no repositório, trago 10 itens"), origem e dependências; tarefa boa é pequena, ordenada e verificável. O desafio da série define pronto como: compila sem erro nem warning, todos os testes passam, roda sem erro. [[wiki/sources/spec-driven-development-o-que-e-balta]]
+
 ## Key Sources
 
 - [[wiki/sources/habitos-ruins-de-programador]]
@@ -63,3 +67,7 @@ A ordem importa. Primeiro confirmar que a implementação cobre a regra de negó
 - [[wiki/sources/como-nao-ser-humilhado-no-primeiro-code-review]] — regra de negócio como critério #1, antes de estilo
 
 - [[wiki/sources/como-acabar-com-inseguranca-ao-entregar-codigo-andre-casciotti]] — "Pronto" para o usuário = resolve o problema ([[wiki/concepts/funcionar-e-resolver-problema]])
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/spec-driven-development-o-que-e-balta]]: critério de conclusão por tarefa de agente

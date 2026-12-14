@@ -3,8 +3,8 @@ type: entity
 title: "GitHub"
 aliases: ["github.com"]
 date_created: 2026-09-23
-date_updated: 2026-12-12
-source_count: 26
+date_updated: 2026-12-14
+source_count: 27
 tags: [plataforma, git, incidente, sistemas-distribuidos, security]
 skill: tech-mentor-system-design
 status: stub
@@ -43,6 +43,10 @@ Em [[wiki/sources/frontpush-ajax-xmlhttprequest-open-send-readystate]], a API `/
 Em [[wiki/sources/frontpush-promises-resolve-reject-then-catch]], a API `/users` do GitHub é consultada de novo, agora via Promise; com a URL alterada de propósito, o 404 cai no `catch`.
 
 Em [[wiki/sources/frontpush-axios-cdn-get-then-encapsulamento-xhr]], a mesma API `/users` do GitHub, agora com `axios.get`; o usuário fica em `response.data`.
+
+## Spec Kit
+
+O GitHub mantém o [[wiki/entities/spec-kit]], toolkit open source de [[wiki/concepts/spec-driven-development]]. [[wiki/sources/spec-driven-development-o-que-e-balta]]
 
 ## Key sources
 
@@ -108,3 +112,7 @@ Em [[wiki/sources/javascript-ninja-metodos-de-objeto-continuacao]], o curso vive
 [[wiki/sources/mais-analises-de-curriculos-galego]]: LinkedIn e GitHub fazem parte do contato que falta num CV. Noutro, "utilizei GitHub pra versionamento de código" é um bullet direto, aprovado.
 
 - [[wiki/sources/mais-analises-de-curriculos-galego]]
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/spec-driven-development-o-que-e-balta]]: Spec Kit

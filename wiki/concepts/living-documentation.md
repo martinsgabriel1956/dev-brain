@@ -3,8 +3,8 @@ type: concept
 title: "Living Documentation"
 aliases: ["documentação viva", "docs from tests", "cucumber report", "structurizr"]
 date_created: 2026-04-22
-date_updated: 2026-12-03
-source_count: 10
+date_updated: 2026-12-14
+source_count: 11
 tags: [testes, documentação, bdd, openapi, ci, living-docs, readme, agents-md]
 skill: tech-mentor-testing
 status: stable
@@ -115,6 +115,10 @@ A 16.2 de [[wiki/sources/filosofia-do-design-de-software-cap-16-modificando-codi
 
 Em [[wiki/sources/javascript-ninja-red-green-blue]], [[wiki/sources/javascript-ninja-escrevendo-mais-testes]] e [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]], a lista de `it` que o [[wiki/entities/mocha|Mocha]] imprime é a documentação do módulo ("o módulo de soma deveria ser uma função [...] deveria retornar um erro se receber somente um parâmetro"), útil porque "depois de um tempo [...] você esquece como ele está funcionando". É a versão para devs da ideia desta página; a especificação legível por negócio fica com o [[wiki/concepts/bdd|BDD]].
 
+## Spec desatualizada volta a ser documentação morta
+
+Para [[wiki/entities/balta]], a spec de [[wiki/concepts/spec-driven-development]] só tem valor se for mantida junto com o código: spec e código evoluem no mesmo commit, toda correção de comportamento muda a spec primeiro, e "a spec desatualizada volta a ser a documentação morta". Inverte o par antigo (código durável, documentação descartável). [[wiki/sources/spec-driven-development-o-que-e-balta]]
+
 ## Key Sources
 
 - [[wiki/sources/living-documentation]]
@@ -127,3 +131,7 @@ Em [[wiki/sources/javascript-ninja-red-green-blue]], [[wiki/sources/javascript-n
 - [[wiki/sources/javascript-ninja-red-green-blue]]: JavaScript Ninja, semana 33, vídeo 03: baby steps (return 10), testes de erro com return new Error
 - [[wiki/sources/javascript-ninja-escrevendo-mais-testes]]: JavaScript Ninja, semana 33, vídeo 04: isNumber com toString.call, refactor, testes como documentação
 - [[wiki/sources/javascript-ninja-documentacao-do-mocha-e-code-coverage]]: JavaScript Ninja, semana 33, vídeo 06: hooks do Mocha, done, Istanbul e os limites da cobertura
+
+## Key sources (adição 2026-12-14)
+
+- [[wiki/sources/spec-driven-development-o-que-e-balta]]: spec como documentação viva no mesmo commit do código
