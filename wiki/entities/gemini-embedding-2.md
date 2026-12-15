@@ -3,8 +3,8 @@ type: entity
 title: "Gemini Embedding 2"
 aliases: ["Gemini Embedding 2", "embedding 2 do Gemini"]
 date_created: 2026-10-14
-date_updated: 2026-10-14
-source_count: 1
+date_updated: 2026-12-15
+source_count: 2
 tags: [gemini, google, embeddings, multimodal, produto]
 skill: tech-mentor-ai
 status: draft
@@ -21,6 +21,15 @@ Modelo de [[wiki/concepts/embedding-multimodal]] do [[wiki/entities/google]], la
 
 Não testado pelo apresentador; números vêm da página do Google relatada no vídeo.
 
+## Antecessor: `gemini-embedding-001`
+
+Modelo só de texto usado na demo de [[wiki/sources/embeddings-e-bases-vetoriais-por-debaixo-dos-panos-michele-brito]], em 1536 dimensões. Da documentação do Google (https://ai.google.dev/gemini-api/docs/embeddings) `[external]`:
+
+- os espaços dos dois modelos são **incompatíveis**; migrar exige re-embedar tudo ([[wiki/concepts/migracao-de-modelo-de-embedding]]);
+- o 001 aceita 2.048 tokens por entrada e de 128 a 3072 dimensões;
+- abaixo de 3072, o 001 exige normalização manual; o Embedding 2 já normaliza.
+
 ## Key sources
 
 - [[wiki/sources/gemini-embedding-2-embedding-multimodal-google]]
+- [[wiki/sources/embeddings-e-bases-vetoriais-por-debaixo-dos-panos-michele-brito]] — demo com o antecessor, `gemini-embedding-001`

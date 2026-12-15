@@ -3,8 +3,8 @@ type: concept
 title: "RAG em três etapas (recuperar, aumentar, gerar)"
 aliases: ["retrieve augment generate", "pipeline RAG de três etapas", "RAG"]
 date_created: 2026-10-06
-date_updated: 2026-11-30
-source_count: 2
+date_updated: 2026-12-15
+source_count: 3
 tags: [rag, retrieval, prompt, llm, pipeline]
 skill: tech-mentor-ai
 status: draft
@@ -28,7 +28,12 @@ Padrão "recuperar, então gerar" de [[wiki/entities/danqi-chen]] (2017); termo 
 
 Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], responder com base no conteúdo da plataforma "envolve vários conceitos: trabalhar com banco de dados, vetores, busca semântica, embeddings". É o pipeline de RAG, deixado para um próximo vídeo.
 
+## Quem faz o quê
+
+Resumo de [[wiki/sources/embeddings-e-bases-vetoriais-por-debaixo-dos-panos-michele-brito]]: o [[wiki/concepts/modelo-de-embedding]] **representa**, o [[wiki/concepts/vector-store]] **recupera**, a LLM **responde**. A ingestão roda uma vez (documentos → chunking → embedding → banco); a consulta roda a cada pergunta. A diferença entre RAG e busca semântica pura está no fim: em vez de devolver os top-N ao cliente, o RAG os envia à LLM como contexto.
+
 ## Key Sources
 
 - [[wiki/sources/rag-spring-ai-microagente-recomendacao-michele-brito]] — três etapas com implementação em Spring AI e uso dentro de um [[wiki/concepts/microagente]]
 - [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: RAG como próximo passo do chatbot simples
+- [[wiki/sources/embeddings-e-bases-vetoriais-por-debaixo-dos-panos-michele-brito]] — onde embeddings e base vetorial entram no RAG; representa, recupera, responde

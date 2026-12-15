@@ -3,8 +3,8 @@ type: concept
 title: "Indexação vetorial (fase offline do RAG)"
 aliases: ["indexação RAG", "ingestão de documentos RAG", "indexar no vector store"]
 date_created: 2026-10-06
-date_updated: 2026-10-06
-source_count: 1
+date_updated: 2026-12-15
+source_count: 2
 tags: [rag, indexacao, embeddings, vector-store, chunking, metadados]
 skill: tech-mentor-ai
 status: draft
@@ -34,6 +34,11 @@ Com eventos, o agente indexa conforme chegam: novo produto entra no catálogo; n
 
 `vectorStore.add(List<Document>)`; o embedding é gerado "por baixo dos panos" ([[wiki/entities/spring-ai]]).
 
+## O mesmo modelo dos dois lados
+
+[[wiki/sources/embeddings-e-bases-vetoriais-por-debaixo-dos-panos-michele-brito]] reforça que o [[wiki/concepts/modelo-de-embedding]] da indexação tem de ser o mesmo das consultas. Modelo, dimensão, métrica e índice formam o contrato da base, definido na criação; mudar o modelo obriga a reindexar tudo ([[wiki/concepts/migracao-de-modelo-de-embedding]]).
+
 ## Key Sources
 
 - [[wiki/sources/rag-spring-ai-microagente-recomendacao-michele-brito]]
+- [[wiki/sources/embeddings-e-bases-vetoriais-por-debaixo-dos-panos-michele-brito]] — fluxo completo da ingestão e o contrato da base vetorial

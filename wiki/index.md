@@ -26,6 +26,7 @@ date_updated: 2026-12-15
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/embeddings-e-bases-vetoriais-por-debaixo-dos-panos-michele-brito]] | [[wiki/entities/michele-brito\|Michele Brito]]: o que fica por baixo do RAG: [[wiki/concepts/modelo-de-embedding\|modelo de embedding]] (não é a LLM do chat) → vetor de dimensão fixa → `content` + `embedding` + `metadata` no [[wiki/concepts/vector-store\|vector store]]; busca com métrica + algoritmo ([[wiki/concepts/busca-de-vizinhos-mais-proximos\|KNN × ANN]], [[wiki/concepts/hnsw\|HNSW]]); [[wiki/concepts/migracao-de-modelo-de-embedding\|trocar o modelo]] refaz a base. Demo em [[wiki/entities/spring-ai\|Spring AI]]. Ressalvas: mais dimensões não garantem precisão; embedding pode ser invertido em texto |
 | [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]] | Vídeo de 2024, autor não identificado: hello world em [[wiki/concepts/assembly]] x86-64 no Linux sem a biblioteca de C; [[wiki/concepts/registrador-de-cpu\|registradores]], `as` + `gcc -nostdlib`, `_start`, [[wiki/concepts/syscall\|syscalls]] `exit` (60) e `write` (1), `call` × `jmp`, [[wiki/concepts/aslr-e-pie\|PIE e ASLR]]. Código reconstruído e testado. Correções: `.intel_syntax` escolhe Intel × AT&T; o erro de PIE vem do endereço absoluto, não da seção `.data` |
 | [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]] | [[wiki/entities/erick-wendel\|Erick Wendel]]: bibliotecas como o Express usam o pacote [[wiki/entities/debug-npm\|debug]] no lugar de `console.log`; `DEBUG` liga e filtra por namespace (`api:main`, `api:math`); não trocar o `console.log` global; [[wiki/entities/pino\|Pino]] ou Winston em produção. Correções: `debug` ligado também escreve síncrono, e o bloqueio do `console.log` depende do destino (terminal, arquivo, pipe) |
 | [[wiki/sources/como-uma-llm-funciona-por-dentro]] | Vídeo de divulgação, autor não identificado: pipeline da [[wiki/concepts/llm-large-language-model\|LLM]] de ponta a ponta (tokens → embeddings → [[wiki/concepts/self-attention\|atenção Q/K/V]] + feed forward × 96 camadas → próxima palavra); treino em três fases (pré-treino com backpropagation, fine-tuning, [[wiki/concepts/rlhf\|RLHF]]); temperatura, alucinação, janela por custo quadrático; dados × tamanho × alinhamento; pesos abertos de [[wiki/entities/deepseek\|DeepSeek]] R1 (MoE 671B/37B, MIT) e [[wiki/entities/minimax\|MiniMax]]-01 (Lightning Attention, 4M tokens); M2.5 × Opus 4.5 não verificado |
@@ -1375,6 +1376,14 @@ date_updated: 2026-12-15
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Embeddings e bases vetoriais: Michele Brito (2026-12-15)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/modelo-de-embedding]] | Texto → um vetor de tamanho fixo; objetivo, saída e tamanho diferentes da LLM; frase × token |
+| [[wiki/concepts/busca-de-vizinhos-mais-proximos]] | KNN exato (força bruta) × ANN aproximado; recall@K; quando não usar índice |
+| [[wiki/concepts/migracao-de-modelo-de-embedding]] | Contrato da base vetorial; re-embedar tudo, reconstruir o índice, blue-green sem downtime |
 
 ### Primeiros passos em assembly x86-64 no Linux (2026-12-15)
 
@@ -4822,7 +4831,7 @@ date_updated: 2026-12-15
 | [[wiki/concepts/goroutines]] | Stub gerado no sweep de lint (links quebrados) a partir de 2 citações — conteúdo completo pendente de ingest dedicado |
 | [[wiki/concepts/graphrag]] | Stub gerado no sweep de lint (links quebrados) a partir de 1 citações — conteúdo completo pendente de ingest dedicado |
 | [[wiki/concepts/hinted-handoff]] | Stub gerado no sweep de lint (links quebrados) a partir de 2 citações — conteúdo completo pendente de ingest dedicado |
-| [[wiki/concepts/hnsw]] | Stub gerado no sweep de lint (links quebrados) a partir de 1 citações — conteúdo completo pendente de ingest dedicado |
+| [[wiki/concepts/hnsw]] | Índice ANN em grafo de camadas; `m`, `ef_construction`, `ef_search`; até 2.000 dimensões no pgvector |
 | [[wiki/concepts/hpa]] | Stub gerado no sweep de lint (links quebrados) a partir de 2 citações — conteúdo completo pendente de ingest dedicado |
 | [[wiki/concepts/http2]] | Stub gerado no sweep de lint (links quebrados) a partir de 2 citações — conteúdo completo pendente de ingest dedicado |
 | [[wiki/concepts/hybrid-search]] | Busca semântica + por palavra-chave em paralelo, unidas por fusion; cobre o que a semântica sozinha perde |

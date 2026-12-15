@@ -3,7 +3,7 @@ type: source
 title: "RAG com Spring AI: microagente de recomendação de passeios (Michele Brito)"
 aliases: ["rag spring ai", "microagente de recomendação", "rag em microsserviços"]
 date_created: 2026-10-06
-date_updated: 2026-10-06
+date_updated: 2026-12-15
 source_file: /home/gabriel-martins/Documentos/dev-brain/raw/rag-spring-ai-microagente-recomendacao-michele-brito.md
 source_url: ""
 author: "[[wiki/entities/michele-brito]]"
@@ -73,6 +73,7 @@ Conceitos existentes: [[wiki/concepts/rag-arquitetura-avancada]], [[wiki/concept
 
 ## Open questions
 
+- **Continuação (2026-12-15):** [[wiki/sources/embeddings-e-bases-vetoriais-por-debaixo-dos-panos-michele-brito]] abre o que fica por baixo deste pipeline e mostra `similarityThreshold`, ausente aqui.
 - **Microagente vs. RAG puro vs. agente:** [[wiki/sources/rag-introducao-pipeline-completo]] diz que RAG com contexto injetado é "uma consulta de API", não um agente. Aqui o "microagente" é essencialmente um serviço que faz RAG + uma chamada de LLM + propagação do resultado; o termo "agente" é usado de forma mais frouxa. Ver [[wiki/concepts/microagente]] e [[wiki/concepts/agente-ia]].
 - Faltam: avaliação da qualidade (recall, relevância), custo e latência por evento, falha do LLM (timeout, fallback), idempotência na reentrega de eventos, [[wiki/concepts/elegibilidade-de-chunks|threshold de similaridade]], re-ranking/[[wiki/concepts/hybrid-search|busca híbrida]]. O demo também usa a mesma base para catálogo e histórico; privacidade/isolamento por usuário depende só do filtro de metadados (ver risco em [[wiki/sources/rag-introducao-pipeline-completo]]).
 - O vídeo afirma que o RAG reduz alucinações, mas a regra "só recomendar o que está no catálogo" é garantida só pelo prompt: nada valida a saída (o LLM pode citar tour fora do catálogo). **Inferência minha.**

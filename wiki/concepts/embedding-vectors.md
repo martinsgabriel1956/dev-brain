@@ -3,8 +3,8 @@ type: concept
 title: "Embedding Vectors"
 aliases: ["embeddings de token", "word embeddings", "token embeddings", "matriz de embeddings"]
 date_created: 2026-09-18
-date_updated: 2026-12-14
-source_count: 7
+date_updated: 2026-12-15
+source_count: 8
 tags: [embeddings, llm-fundamentals, tokenizacao, transformers, self-attention]
 skill: tech-mentor-ai
 status: stable
@@ -50,6 +50,10 @@ Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], embeddin
 
 Em [[wiki/sources/como-uma-llm-funciona-por-dentro]], o ID inteiro do token não carrega sentido ("o número 4520 não diz nada"); o embedding, sim: um vetor de centenas ou milhares de dimensões em que vetores próximos são significados próximos. Fórmula do autor: embeddings "transformam significado em geometria". O vídeo usa a ilustração estática (rei, rainha, JavaScript/Python em outro grupo); dentro da LLM o embedding de entrada passa pelas camadas de atenção e vira contextual.
 
+## Da palavra à frase: números próximos, posição a posição
+
+[[wiki/sources/embeddings-e-bases-vetoriais-por-debaixo-dos-panos-michele-brito]] usa vetores de 5 dimensões para mostrar a proximidade a olho nu: Java `[1.5, -0.4, 7.2, 19.6, 20.2]` e Spring Boot `[1.7, -0.3, 6.9, 19.1, 21.1]`; a consulta "fruta" cai junto de maçã e morango. O vídeo trata do embedding de **texto inteiro**, feito por um [[wiki/concepts/modelo-de-embedding]], não do embedding de token desta página. A diferença explica o exemplo do "banco" da praça e do dinheiro: os vetores só se separam quando o modelo vê a frase.
+
 ## Key Sources
 
 - [[wiki/sources/self-attention-mecanismo-transformers]] — explicação didática de como a matriz de embeddings é treinada e por que sozinha não resolve ambiguidade contextual; cita demonstrações do Hugging Face e do TensorFlow Embedding Projector
@@ -57,6 +61,7 @@ Em [[wiki/sources/como-uma-llm-funciona-por-dentro]], o ID inteiro do token não
 - [[wiki/sources/rag-spring-ai-microagente-recomendacao-michele-brito]] — uso de embeddings de documento/consulta (modelos OpenAI/Gemini) para busca por similaridade num [[wiki/concepts/vector-store]]; distinto do embedding de token desta página
 - [[wiki/sources/10-conceitos-fundamentais-ia-moderna-bernardo-lobato]] — contexto: tokens → IDs; embeddings não aprofundados
 - [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: embeddings como próximo passo do chatbot
+- [[wiki/sources/embeddings-e-bases-vetoriais-por-debaixo-dos-panos-michele-brito]] — vetores de 5 dimensões, espaço semântico e "banco" em duas frases; embedding de texto inteiro
 
 ## Adição (2026-10-14)
 

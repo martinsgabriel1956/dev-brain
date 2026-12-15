@@ -3,8 +3,8 @@ type: concept
 title: "Busca Semântica"
 aliases: ["semantic search", "dense retrieval", "busca vetorial"]
 date_created: 2026-09-29
-date_updated: 2026-11-30
-source_count: 4
+date_updated: 2026-12-15
+source_count: 5
 tags: [rag, busca-semantica, embeddings, retrieval, dense-retrieval]
 skill: tech-mentor-ai
 status: draft
@@ -30,11 +30,18 @@ Busca que se preocupa com **significado**, não com palavras exatas. Chunks são
 
 Em [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]], busca semântica entra na lista de conceitos para um chatbot sobre o conteúdo da plataforma (vídeo ou blog).
 
+## "Como recuperar a senha"
+
+Exemplo de [[wiki/sources/embeddings-e-bases-vetoriais-por-debaixo-dos-panos-michele-brito]]: a base tem "redefinir credenciais de acesso da conta". `LIKE '%senha%'` devolve zero, porque não há palavra em comum; a busca semântica encontra.
+
+Fluxo: query → **mesmo [[wiki/concepts/modelo-de-embedding]] da ingestão** → vetor → métrica + algoritmo ([[wiki/concepts/busca-de-vizinhos-mais-proximos|KNN ou ANN]]) → top-K → `content` original. A busca sempre devolve os K mais próximos, mesmo que nenhum seja bom; para recusar, é preciso um limiar ([[wiki/concepts/elegibilidade-de-chunks]]).
+
 ## Key sources
 
 - [[wiki/sources/rag-busca-hibrida-semantica-e-textual-ronald-hulk]] — mecânica (pergunta → embedding → comparação) e limite com palavras-chave isoladas
 - [[wiki/sources/rag-spring-ai-microagente-recomendacao-michele-brito]] — recuperação semântica (não exata como SQL) via embedding da query + topK + filtro: [[wiki/concepts/recuperacao-com-filtro-de-metadados]]
 - [[wiki/sources/chatbot-com-openai-e-vercel-ai-sdk-diego-fernandes]]: busca semântica para chatbot sobre conteúdo próprio
+- [[wiki/sources/embeddings-e-bases-vetoriais-por-debaixo-dos-panos-michele-brito]] — `LIKE` × significado, fluxo completo da consulta e demo com quatro buscas
 
 ## Adição (2026-10-14)
 
