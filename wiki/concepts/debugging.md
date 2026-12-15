@@ -3,8 +3,8 @@ type: concept
 title: "Debugging"
 aliases: ["depuração", "encontrar bugs"]
 date_created: 2026-07-09
-date_updated: 2026-12-07
-source_count: 23
+date_updated: 2026-12-15
+source_count: 24
 tags: [debugging, resolucao-de-problemas, pensamento-estruturado]
 skill: tech-mentor-leadership
 status: stub
@@ -49,6 +49,10 @@ Em [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]], Mayk lê os erros 
 
 Em [[wiki/sources/frontpush-estruturas-condicionais-booleanos-comparadores-javascript]], [[wiki/entities/nasser|Násser]] faz do `console.log` um hábito: "o programador sempre tem que estar plotando no console para ver qual é a direção que o código está tomando" quando há "bifurcações". O depurador do DevTools faz o mesmo sem editar o código.
 
+## Logs que ficam no código, desligados (Node.js)
+
+Em [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]], em vez de espalhar e apagar `console.log`, cada módulo ganha um namespace no [[wiki/entities/debug-npm|debug]] (`api:main`, `api:math`). Para investigar, liga-se só o módulo suspeito com `DEBUG=api:math`. Também serve para ver por dentro de bibliotecas como o [[wiki/entities/express]].
+
 ## Key Sources
 
 - [[wiki/sources/pensamento-estruturado-resolucao-de-problemas]]
@@ -58,6 +62,7 @@ Em [[wiki/sources/frontpush-estruturas-condicionais-booleanos-comparadores-javas
 - [[wiki/sources/nlw-1-dia-3-itens-de-coleta-modal-pagina-de-resultados-ecoleta]]: três bugs ao vivo; console.log como sonda
 - [[wiki/sources/nlw-1-dia-5-banco-de-dados-sqlite-cadastro-pesquisa-ecoleta]]: console.log nas duas pontas; erro simulado; Network
 - [[wiki/sources/nlw-2-dia-5-banco-de-dados-sqlite-proffy]]: NLW #2, dia 5: lendo erros de SQL e de rota
+- [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]]: namespaces do `debug` para investigar um módulo por vez
 
 ## No JavaScript Ninja, semana 7, vídeo 01 (Fernando Daciuk)
 

@@ -3,8 +3,8 @@ type: concept
 title: "Poluição do escopo global (JavaScript)"
 aliases: ["poluição do escopo global", "global namespace pollution", "variável global implícita", "implicit global", "global leak", "globais acidentais"]
 date_created: 2026-11-24
-date_updated: 2026-12-04
-source_count: 18
+date_updated: 2026-12-15
+source_count: 19
 tags: [javascript, escopo, escopo-global, var, modo-estrito, memoria, boas-praticas]
 skill: lang-dynamic
 status: stub
@@ -88,6 +88,10 @@ Em [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]], um `counter` 
 
 Em [[wiki/sources/javascript-ninja-uglifyjs-parte-2]], um custo novo do global: o minificador não renomeia `window` nem nada que possa vir de fora; passado à IIFE como parâmetro, encolhe. Em [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]], o argumento final do curso: objeto pendurado no `window` nunca é coletado, e acumular isso é memory leak, "a verdadeira ideia por trás de você nunca utilizar variáveis globais" ([[wiki/concepts/garbage-collection-javascript]]). Precisão: global ocupa memória a página toda, mas leak é o que cresce sem querer; a colisão de nomes continua sendo o motivo principal.
 
+## Sobrescrever uma função global (`console.log`)
+
+Problema vizinho, citado em [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]]: trocar o `console.log` global por outra implementação. Centraliza o log, mas o time pode não saber da troca, e uma falha de performance ali atinge todo código que usa a função. Melhor importar um logger explícito.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-escopo-de-variaveis-e-funcoes]]: JavaScript Ninja, semana 4, vídeo 03: global como erro de design; variável sem var; conflito de nomes e memória
@@ -106,6 +110,7 @@ Em [[wiki/sources/javascript-ninja-uglifyjs-parte-2]], um custo novo do global: 
 - [[wiki/sources/javascript-ninja-closure-e-manipulacao-de-css]]: JavaScript Ninja, semana 30, vídeo 01: counter global mexido por outra função
 - [[wiki/sources/javascript-ninja-uglifyjs-parte-2]]: JavaScript Ninja, aula bônus, vídeo 03: globais não são renomeadas pelo mangle
 - [[wiki/sources/javascript-ninja-objetos-garbage-collection-e-encerramento]]: JavaScript Ninja, aula bônus, vídeo 06: objeto no window nunca é coletado; memory leak
+- [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]]: por que não substituir o `console.log` global
 
 ## No React: The Complete Guide, módulo 05 (Maximilian Schwarzmüller)
 

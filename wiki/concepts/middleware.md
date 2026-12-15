@@ -3,8 +3,8 @@ type: concept
 title: "Middleware"
 aliases: ["middlewares", "pedágio da requisição"]
 date_created: 2026-09-30
-date_updated: 2026-12-14
-source_count: 6
+date_updated: 2026-12-15
+source_count: 7
 tags: [backend, http, middleware, autenticacao, validacao]
 skill: tech-mentor-networking
 status: stub
@@ -34,12 +34,17 @@ Em [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]], `app.us
 
 Middleware customizado (ASP.NET) entra no bloco de infraestrutura de [[wiki/concepts/prioridade-de-teste-unitario-em-legado]]: depende de `HttpContext` e do pipeline, e costuma ser escrito uma vez e não mudar mais, então testá-lo rende pouco no começo. [[wiki/sources/por-onde-comecar-teste-unitario-sistema-legado-andre-casciotti]]
 
+## Middleware de log com `debug`
+
+Em [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]], um middleware do [[wiki/entities/express]] registra cada requisição no namespace `api:main` e chama `next()` para continuar o processo. Logar body e query, como no exemplo, pede cuidado com senha e token.
+
 ## Key sources
 - [[wiki/sources/requisicao-http-anatomia-metodos-headers-body-status-code-middleware]] — middleware como pedágio
 - [[wiki/sources/nlw-1-diego-fernandes-dia-2-back-end-express-knex-sqlite-ecoleta]]: app.use como "plugin": express.json, cors, static
 - [[wiki/sources/nlw-1-diego-fernandes-dia-5-upload-validacao-github-deploy-ecoleta]]: ordem upload → validação → controller
 - [[wiki/sources/javascript-ninja-api-rest-cors-e-parametros-de-rota]]: JavaScript Ninja, semana 32, vídeo 03: cors(), req.params e res.status(404).json
 - [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]]: JavaScript Ninja, semana 32, vídeo 05: app.post, body-parser e some/filter
+- [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]]: middleware que loga cada requisição e chama next
 
 ## Key sources (adição 2026-12-14)
 

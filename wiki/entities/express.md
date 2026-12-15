@@ -3,8 +3,8 @@ type: entity
 title: "Express"
 aliases: ["Express.js", "express", "ExpressJS"]
 date_created: 2026-11-16
-date_updated: 2026-12-11
-source_count: 16
+date_updated: 2026-12-15
+source_count: 17
 tags: [nodejs, backend, framework, http, javascript]
 skill: lang-dynamic
 status: stub
@@ -72,6 +72,10 @@ Em [[wiki/sources/javascript-ninja-api-rest-com-express]], `npm install --save e
 
 [[wiki/sources/csrf-mdn-web-docs]] usa um `app.post("/transfer", ...)` em Express para mostrar a defesa anti-CSRF por [[wiki/concepts/fetch-metadata]]: lê `req.headers["sec-fetch-site"]` e só altera estado com `same-origin` ou `same-site`.
 
+## Logs internos com `DEBUG`
+
+Em [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]], rodar a aplicação com `DEBUG=*` mostra os logs internos do Express (rotas, dados da requisição). Ele usa o pacote [[wiki/entities/debug-npm|debug]] como dependência; a versão 5.3.0 declara `debug ^4.4.0` ([external](https://registry.npmjs.org/express/latest)). Para usar o `debug` no seu código, declare-o no seu `package.json`.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-dia-4-back-end-node-express-nunjucks-ecoleta]]: servidor, rotas GET, `express.static` e integração com Nunjucks (Express 4, 2020)
@@ -90,3 +94,4 @@ Em [[wiki/sources/javascript-ninja-api-rest-com-express]], `npm install --save e
 - [[wiki/sources/javascript-ninja-ajax-post-na-pratica-e-body-parser]]: JavaScript Ninja, semana 32, vídeo 05: app.post, body-parser e some/filter
 - [[wiki/sources/javascript-ninja-ajax-post-cadastro-em-memoria]]: JavaScript Ninja, semana 32, vídeo 06: users.push em memória, cadastro duplicado e desafio 32
 - [[wiki/sources/csrf-mdn-web-docs]]: handler Express que checa `Sec-Fetch-Site`
+- [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]]: logs internos ligados por `DEBUG`; `debug` como dependência

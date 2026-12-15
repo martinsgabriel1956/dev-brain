@@ -3,8 +3,8 @@ type: concept
 title: "API de console"
 aliases: ["console", "console.log", "console.time", "console.timeEnd", "console.table", "console.clear", "Console Standard"]
 date_created: 2026-12-02
-date_updated: 2026-12-04
-source_count: 3
+date_updated: 2026-12-15
+source_count: 4
 tags: [javascript, debugging, console, devtools, browser-api]
 skill: lang-dynamic
 status: stub
@@ -47,8 +47,13 @@ O objeto global `console`, com métodos para escrever no console do ambiente. N�
 
 Em [[wiki/sources/javascript-ninja-diferencas-entre-console-log-e-return]], `console.log` dentro de uma função não é o resultado dela: `var r = f(1)` recebe `undefined`. O console "serve somente para você debugar"; o usuário não o vê, e "esqueça o `console.log` [...] em produção". Precisões: no servidor, log é observabilidade, por logger estruturado (skill lang-dynamic); no browser, `no-console` no ESLint e `drop_console` no minificador `[external]`.
 
+## Por que bibliotecas evitam `console.log` no Node
+
+Em [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]], [[wiki/entities/erick-wendel]] aponta dois problemas: polui o terminal conforme o sistema cresce e é "uma função bloqueante". Precisão: a escrita é síncrona para arquivo e para terminal em POSIX, mas assíncrona para pipe em POSIX ([external](https://nodejs.org/api/process.html#a-note-on-process-io)). A alternativa em desenvolvimento é o [[wiki/entities/debug-npm|debug]], desligado por padrão; em produção, um logger como o [[wiki/entities/pino]]. Trocar a função global não é boa ideia: quem chama `console.log` espera o comportamento normal.
+
 ## Key sources
 
 - [[wiki/sources/javascript-ninja-debug-parte-3]]: JavaScript Ninja, semana 23, vídeo 03: console como objeto do browser; console.clear
 - [[wiki/sources/javascript-ninja-debug-parte-4]]: JavaScript Ninja, semana 23, vídeo 04: console.time, console.timeEnd e console.table
 - [[wiki/sources/javascript-ninja-diferencas-entre-console-log-e-return]]: JavaScript Ninja, aula bônus, vídeo 05: console.log serve para debugar, não para retornar valor
+- [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]]: console.log polui e bloqueia; não substituir o global

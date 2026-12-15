@@ -3,8 +3,8 @@ type: entity
 title: "Node.js"
 aliases: ["Node", "node"]
 date_created: 2026-11-12
-date_updated: 2026-12-04
-source_count: 27
+date_updated: 2026-12-15
+source_count: 28
 tags: [nodejs, javascript, runtime, v8, backend, tooling]
 skill: tech-mentor-frontend
 status: stub
@@ -97,6 +97,10 @@ Em [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]], Node 
 
 Os testes da semana rodam no Node, na linha de comando, com o [[wiki/entities/mocha|Mocha]]. Em [[wiki/sources/javascript-ninja-tdd-style-assert]], o módulo `assert` embutido (`equal`, `strictEqual`, `deepEqual`, `throws`), na doc das versões 4.4.x LTS e 5.x. Hoje o Node também tem runner próprio (`node:test`, com cobertura) e `node:assert/strict`.
 
+## `console.log` e as alternativas de log
+
+Em [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]]: `console.log` para desenvolvimento, [[wiki/entities/debug-npm|debug]] para logs ligados por variável de ambiente, [[wiki/entities/pino]] ou Winston para produção. O Node também tem `util.debuglog`, nativo, que o vídeo não cita ([external](https://nodejs.org/api/util.html)).
+
 ## Key sources
 
 - [[wiki/sources/configurando-ambiente-vue-node-npm-vue-cli]]
@@ -125,6 +129,7 @@ Os testes da semana rodam no Node, na linha de comando, com o [[wiki/entities/mo
 - [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]]: JavaScript Ninja, semana 32, vídeo 01: revisão do XHR e introdução a API REST
 - [[wiki/sources/javascript-ninja-api-rest-com-express]]: JavaScript Ninja, semana 32, vídeo 02: API REST com Express, app.get e o primeiro erro de CORS
 - [[wiki/sources/javascript-ninja-tdd-style-assert]]: JavaScript Ninja, semana 33, vídeo 05: assert.equal × strictEqual; "formato TDD" × "formato BDD"
+- [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]]: console.log, debug, Pino e Winston
 
 ## No React: The Complete Guide, módulo 03 (Maximilian Schwarzmüller)
 

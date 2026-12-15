@@ -54,7 +54,7 @@ Identificar `*Sync` no codebase. Cada chamada síncrona bloqueia o event loop in
 
 **Fix:** delegar para tarefa assíncrona → continuar atendendo → entregar quando pronto.
 
-**Logs:** `console.log` síncrono → usar **Pino** (assíncrono, multithreads para logs).
+**Logs:** `console.log` síncrono → usar **[[wiki/entities/pino|Pino]]** (assíncrono, multithreads para logs).
 
 ### Dica 3 — Arquitetura Assíncrona
 

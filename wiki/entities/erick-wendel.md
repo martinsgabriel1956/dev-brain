@@ -3,8 +3,8 @@ type: entity
 title: "Erick Wendel"
 aliases: ["Erick Wendel"]
 date_created: 2026-07-21
-date_updated: 2026-11-11
-source_count: 4
+date_updated: 2026-12-15
+source_count: 5
 tags: [criador-de-conteudo, node-js, testes, brasil, carreira, junior]
 skill: tech-mentor-testing
 status: stub
@@ -24,9 +24,14 @@ Criador de conteúdo brasileiro sobre Node.js e testes automatizados, com quase 
 
 Em [[wiki/sources/cpu-profiling-nodejs-inspector-autocannon-erick-wendel]], apresenta-se como consultor de performance em aplicações JavaScript, com clientes cujas aplicações travavam sob muitos usuários. Mostra [[wiki/concepts/cpu-profiling]] com o módulo nativo `node:inspector/promises`, que diz ter ajudado a implementar no Node.js (não conferido), e [[wiki/concepts/teste-de-carga]] com autocannon. Vende o treinamento JavaScript Expert.
 
+## Alternativa ao `console.log`
+
+Em [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]], do começo do canal ("mil inscritos em apenas um mês"), mostra o pacote [[wiki/entities/debug-npm|debug]] no Express e recomenda [[wiki/entities/pino]] ou Winston em produção. Cita um artigo seu no freeCodeCamp. O argumento do `console.log` síncrono volta em [[wiki/sources/5-dicas-performance-javascript]].
+
 ## Key Sources
 
 - [[wiki/sources/3-pilares-testes-automatizados-produtividade]]
 - [[wiki/sources/o-que-sobrou-pro-dev-junior-eric-wendel]] — reflexão sobre o futuro do Dev Júnior na era da IA; comparação de sua trajetória com a dos irmãos que estão começando agora
 - [[wiki/sources/o-que-esperam-de-pleno-2026-revisao]] — citado como gatilho (tweet) de um vídeo de outro apresentador sobre requisitos de pleno, não como autor
 - [[wiki/sources/cpu-profiling-nodejs-inspector-autocannon-erick-wendel]]: CPU profiling com `node:inspector/promises` e autocannon num caso de consultoria; diz ter contribuído com o módulo (não conferido)
+- [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]]: pacote debug no lugar de console.log; Pino e Winston em produção

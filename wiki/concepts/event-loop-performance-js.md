@@ -3,8 +3,8 @@ type: concept
 title: "Event Loop e Performance JavaScript"
 aliases: ["event loop js", "bloqueio event loop", "nodejs performance", "single thread js"]
 date_created: 2026-06-02
-date_updated: 2026-12-01
-source_count: 13
+date_updated: 2026-12-15
+source_count: 14
 tags: [javascript, nodejs, event-loop, performance, web-streams, async]
 skill: lang-dynamic
 status: stable
@@ -114,6 +114,10 @@ Em [[wiki/sources/javascript-ninja-settimeout]], o `setInterval` de 100 ms põe 
 
 Em [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]], o `setInterval` põe o callback no event loop a cada intervalo, "não interessa se tem alguma outra coisa rodando na minha thread", e por isso "a nossa performance vai ser pior". Um intervalo não acumula voltas atrasadas (vídeo 02); o custo real é um callback longo num intervalo curto, que vale para os dois timers. Com 20 voltas de `setTimeout`, a página segue respondendo: dá para selecionar texto e clicar.
 
+## `console.log`: quando bloqueia de fato
+
+[[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]] repete que o `console.log` é síncrono. A tabela acima simplifica: no Node, depende do destino. Arquivo é sempre síncrono; terminal é síncrono em POSIX e assíncrono no Windows; pipe é o inverso ([external](https://nodejs.org/api/process.html#a-note-on-process-io)). O [[wiki/entities/debug-npm|debug]] ligado usa a mesma escrita, por `process.stderr.write`, então só ajuda quando está desligado. O [[wiki/entities/pino]] reduz o custo com buffer no modo `sync: false`, com risco de perder as últimas mensagens numa queda.
+
 ## Key Sources
 
 - [[wiki/sources/5-dicas-performance-javascript]]
@@ -129,3 +133,4 @@ Em [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]], o `setInterval` 
 - [[wiki/sources/javascript-ninja-sync-vs-async]]: JavaScript Ninja, semana 21, vídeo 01: o loop como "thread separada" (não é) e o for de 10 mil que trava a página
 - [[wiki/sources/javascript-ninja-settimeout]]: JavaScript Ninja, semana 21, vídeo 02: timers na fila; setInterval não empilha; atraso mínimo
 - [[wiki/sources/javascript-ninja-settimeout-vs-setinterval]]: JavaScript Ninja, semana 21, vídeo 03: setInterval "pior para a performance" (é ritmo); página responde durante os timers
+- [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]]: console.log como bloqueante; alternativas debug, Pino e Winston

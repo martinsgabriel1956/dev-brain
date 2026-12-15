@@ -3,8 +3,8 @@ type: concept
 title: "Logging Estruturado"
 aliases: ["structured logging", "logs estruturados", "logging com contexto"]
 date_created: 2026-06-02
-date_updated: 2026-11-30
-source_count: 2
+date_updated: 2026-12-15
+source_count: 3
 tags: [logging, observabilidade, producao, debugging, boas-praticas]
 skill: tech-mentor-leadership
 status: stable
@@ -59,7 +59,12 @@ Logging estruturado é um dos três pilares da [[wiki/concepts/observabilidade|o
 
 Na demo de [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]], os logs saem do *logger provider* do SDK OpenTelemetry em Python, passam pelo Collector e chegam ao Loki, filtrados por `service_name`. O vídeo não mostra a correlação por `trace_id`, que é o que liga um log ao trace correspondente.
 
+## Em Node.js: Pino e Winston
+
+[[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]] recomenda [[wiki/entities/pino]] e Winston para produção, mas não fala de estrutura. `[skill: lang-dynamic]` O Pino já escreve JSON, aceita child logger com `requestId` e tem `redact` para esconder senha e token. O [[wiki/entities/debug-npm|debug]] escreve texto livre: filtra por namespace, mas não substitui log estruturado.
+
 ## Key Sources
 
 - [[wiki/sources/5-principles-that-changed-me-as-a-programmer]]
 - [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]]: logs via SDK OTel → Collector → Loki; sem correlação por trace_id
+- [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]]: Pino e Winston como loggers de produção em Node.js

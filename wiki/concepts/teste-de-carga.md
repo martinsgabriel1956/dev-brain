@@ -3,8 +3,8 @@ type: concept
 title: "Teste de Carga"
 aliases: ["load testing", "load test", "teste de stress", "benchmark http", "autocannon"]
 date_created: 2026-11-11
-date_updated: 2026-11-11
-source_count: 3
+date_updated: 2026-12-15
+source_count: 4
 tags: [performance, teste-de-carga, autocannon, k6, artillery, testes]
 skill: lang-dynamic
 status: stub
@@ -30,8 +30,13 @@ O teste de carga mostra que a rota está lenta; o [[wiki/concepts/cpu-profiling]
 - **Olhe percentis, não só o total.** p95 e p99 mostram a cauda que afeta usuários reais. Ver [[wiki/sources/performance-methods]].
 - **Profiler ligado custa.** Os números servem para comparar rodadas entre si, não como capacidade de produção.
 
+## Desafio: com e sem `console.log`
+
+Em [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]], o autor propõe medir uma aplicação com muitos `console.log` sob 300 usuários simultâneos, remover os logs e repetir o mesmo teste. Ele prevê diferença "considerável", mas não mostra números. Cuidado ao reproduzir: a escrita em terminal e em pipe se comporta de forma diferente ([external](https://nodejs.org/api/process.html#a-note-on-process-io)), então use o mesmo destino de saída da produção.
+
 ## Key sources
 
 - [[wiki/sources/cpu-profiling-nodejs-inspector-autocannon-erick-wendel]]: autocannon com CPU profiling.
 - [[wiki/sources/5-dicas-performance-javascript]]: Playwright, Artillery e OpenTelemetry.
 - [[wiki/sources/performance-methods]]: k6 e thresholds como SLO.
+- [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]]: desafio de 300 usuários com e sem console.log, sem números
