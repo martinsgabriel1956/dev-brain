@@ -3,8 +3,8 @@ type: concept
 title: "Portabilidade de Código entre Arquiteturas"
 aliases: ["interoperabilidade de arquitetura", "compile once, target many", "portabilidade de C"]
 date_created: 2026-10-14
-date_updated: 2026-12-07
-source_count: 2
+date_updated: 2026-12-15
+source_count: 3
 tags: [lang-systems, portabilidade, compiladores, historia, c]
 skill: lang-systems
 status: draft
@@ -16,9 +16,14 @@ Poder pegar o **mesmo programa** e compilá-lo para máquinas/[[wiki/concepts/is
 
 Preço: ao se afastar do hardware, a linguagem precisa de conceitos abstratos (funções, ponteiros, unions) e herda [[wiki/concepts/comportamento-indefinido]]. Para o que não é portável, mistura-se [[wiki/concepts/assembly]]. Interface binária comum: [[wiki/concepts/abi]] (a de C é a "universal"). Origem histórica: [[wiki/concepts/dependencia-de-caminho-em-tecnologia]].
 
+## O que prende um programa em assembly
+
+Em [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]], são duas amarras: a **arquitetura** (instruções e registradores x86-64) e o **sistema operacional** (números e convenção das syscalls do Linux). Mudar qualquer uma exige reescrever. O autor usa isso para valorizar quem mantém linguagens cross-platform.
+
 ## Key sources
 
 - [[wiki/sources/por-que-c-e-alto-nivel-abstracao-portabilidade-hardware]]
+- [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]]: código preso à ISA e ao sistema operacional
 
 ## Três respostas à portabilidade (Curso Java COMPLETO)
 

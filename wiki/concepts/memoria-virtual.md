@@ -3,8 +3,8 @@ type: concept
 title: "Memória Virtual"
 aliases: ["virtual memory", "espaço de endereçamento virtual", "page table", "paging"]
 date_created: 2026-04-22
-date_updated: 2026-08-26
-source_count: 3
+date_updated: 2026-12-15
+source_count: 4
 tags: [sistema-operacional, memória, cs-fundamentals]
 skill: cs-fundamentals
 status: stable
@@ -57,8 +57,13 @@ Cache de traduções recentes (virtual → físico). Quando o [[wiki/concepts/co
 - [[wiki/concepts/kernel]] — mantém e gerencia as page tables
 - [[wiki/concepts/memoria-ram]] — o recurso físico (RAM DDR) que a memória virtual abstrai e compartilha entre processos
 
+## Endereços que mudam a cada execução
+
+O layout do espaço de endereços pode ser sorteado pelo sistema: ver [[wiki/concepts/aslr-e-pie]]. Em [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]], aparece também o segfault: um programa que não chama `exit` segue executando além do próprio código e acessa memória inválida.
+
 ## Key Sources
 
 - [[wiki/sources/sistema-operacional-por-baixo-dos-panos]]
 - [[wiki/sources/como-sistemas-operacionais-funcionam]]
 - [[wiki/sources/evolucao-memorias-ram-ddr1-a-ddr5]] — lado físico (voltagem, pinagem, frequência, gerações DDR1–DDR5) da RAM que esta página abstrai via page table/TLB
+- [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]]: ASLR e segmentation fault num programa mínimo

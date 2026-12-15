@@ -26,6 +26,7 @@ date_updated: 2026-12-15
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]] | Vídeo de 2024, autor não identificado: hello world em [[wiki/concepts/assembly]] x86-64 no Linux sem a biblioteca de C; [[wiki/concepts/registrador-de-cpu\|registradores]], `as` + `gcc -nostdlib`, `_start`, [[wiki/concepts/syscall\|syscalls]] `exit` (60) e `write` (1), `call` × `jmp`, [[wiki/concepts/aslr-e-pie\|PIE e ASLR]]. Código reconstruído e testado. Correções: `.intel_syntax` escolhe Intel × AT&T; o erro de PIE vem do endereço absoluto, não da seção `.data` |
 | [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]] | [[wiki/entities/erick-wendel\|Erick Wendel]]: bibliotecas como o Express usam o pacote [[wiki/entities/debug-npm\|debug]] no lugar de `console.log`; `DEBUG` liga e filtra por namespace (`api:main`, `api:math`); não trocar o `console.log` global; [[wiki/entities/pino\|Pino]] ou Winston em produção. Correções: `debug` ligado também escreve síncrono, e o bloqueio do `console.log` depende do destino (terminal, arquivo, pipe) |
 | [[wiki/sources/como-uma-llm-funciona-por-dentro]] | Vídeo de divulgação, autor não identificado: pipeline da [[wiki/concepts/llm-large-language-model\|LLM]] de ponta a ponta (tokens → embeddings → [[wiki/concepts/self-attention\|atenção Q/K/V]] + feed forward × 96 camadas → próxima palavra); treino em três fases (pré-treino com backpropagation, fine-tuning, [[wiki/concepts/rlhf\|RLHF]]); temperatura, alucinação, janela por custo quadrático; dados × tamanho × alinhamento; pesos abertos de [[wiki/entities/deepseek\|DeepSeek]] R1 (MoE 671B/37B, MIT) e [[wiki/entities/minimax\|MiniMax]]-01 (Lightning Attention, 4M tokens); M2.5 × Opus 4.5 não verificado |
 | [[wiki/sources/spec-driven-development-o-que-e-balta]] | [[wiki/entities/balta\|Balta]], 1º vídeo da série de outubro: o gargalo passou da geração para a revisão; [[wiki/concepts/vibe-coding\|vibe coding]] só para o descartável; [[wiki/concepts/spec-driven-development\|SDD]] com spec durável como fonte de verdade, sete passos do [[wiki/entities/spec-kit\|Spec Kit]] ([[wiki/concepts/constituicao-de-projeto\|constituição]] → spec → clarificação → plano → tarefas → análise → implementação) e desafio de API geradora de senhas em .NET |
@@ -1374,6 +1375,13 @@ date_updated: 2026-12-15
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### Primeiros passos em assembly x86-64 no Linux (2026-12-15)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/registrador-de-cpu]] | Armazenamento nomeado dentro da CPU: `rax`/`eax`/`ax`, papéis e uso em syscalls no x86-64 |
+| [[wiki/concepts/aslr-e-pie]] | Endereços sorteados a cada execução e o executável que permite isso; `-no-pie` × endereço relativo a `rip` |
 
 ### Como uma LLM funciona por dentro (2026-12-14)
 

@@ -3,8 +3,8 @@ type: concept
 title: "Abstração"
 aliases: ["abstraction", "esconder detalhes", "contrato genérico"]
 date_created: 2026-04-25
-date_updated: 2026-12-02
-source_count: 18
+date_updated: 2026-12-15
+source_count: 19
 tags: [abstracao, software-design, clean-code, arquitetura, interfaces]
 skill: tech-mentor-backend
 status: stable
@@ -115,6 +115,10 @@ A 14.2 de [[wiki/sources/filosofia-do-design-de-software-cap-14-escolhendo-nomes
 
 A 15.3 de [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comentarios-primeiro]] tira a consequência prática do cap. 13: se comentários são "a única maneira de capturar totalmente as abstrações", escrevê-los primeiro permite revisar e ajustar a abstração antes de implementar. Escrever um bom comentário exige achar a essência da coisa; sem isso cedo, "você estará apenas escrevendo código no improviso".
 
+## O que existe embaixo de um `print`
+
+[[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]] usa o hello world em assembly para mostrar quanto já vem pronto até em C: entry point, syscalls, tamanho da string, saída do processo. A conclusão é de gratidão a quem escreve essas camadas.
+
 ## Key sources
 
 - [[wiki/sources/code-was-never-the-hard-part-reacao-lucas-montana]] — linguagem natural como nova camada no topo da cadeia assembly→C→bytecode/JVM
@@ -126,6 +130,7 @@ A 15.3 de [[wiki/sources/filosofia-do-design-de-software-cap-15-escreva-os-comen
 - [[wiki/sources/por-que-comecar-com-c-em-2026-cs50-david-malan]] — abstração por camadas no ensino: hash table de C (semana 5) → `dict` de uma linha em Python (semana 6); entender de baixo para cima o que a abstração esconde
 - [[wiki/sources/c-linguagem-do-futuro-na-era-da-ia-bora-tomar-cafe]] — abstração de linguagem como proteção cognitiva com custo de runtime
 - [[wiki/sources/c-linguagem-do-futuro-ia-assembly-opcode-safe-source-ricardo-albuquerque]] — cadeia de abstrações até o opcode; se o humano sai, onde parar? ([[wiki/concepts/ia-gerando-binario-direto]])
+- [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]]: hello world em assembly para enxergar as camadas abaixo da linguagem
 
 ## Key sources (adição 2026-10-14)
 

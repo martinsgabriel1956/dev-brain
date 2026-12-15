@@ -3,8 +3,8 @@ type: concept
 title: "Arquitetura e Organização de Computadores"
 aliases: ["computer architecture", "arquitetura de von neumann", "organização de computadores", "pipeline de execução", "registradores"]
 date_created: 2026-08-27
-date_updated: 2026-12-07
-source_count: 6
+date_updated: 2026-12-15
+source_count: 7
 tags: [cs-fundamentals, lang-systems, arquitetura, hardware, baixo-nivel]
 skill: cs-fundamentals
 status: stub
@@ -39,9 +39,14 @@ A Máquina Analítica de [[wiki/entities/charles-babbage]] (1837) já separava p
 
 [[wiki/sources/por-que-cpus-nao-evoluem-como-antes-power-wall-gpus]] mostra por que esta área ganhou peso: com o [[wiki/concepts/power-wall]], o desempenho da CPU passou a depender de [[wiki/concepts/microarquitetura]] e [[wiki/concepts/multicore]], e a [[wiki/concepts/gpu]] seguiu outro desenho, voltado a throughput.
 
+## Registradores na prática
+
+Em [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]], os registradores aparecem em uso: nomes, tamanhos e papéis no x86-64. Ver [[wiki/concepts/registrador-de-cpu]].
+
 ## Key sources
 
 - [[wiki/sources/guia-programacao-baixo-nivel-c-arquitetura-so-embarcados]]
+- [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]]: registradores x86-64 num programa real
 
 ## Key sources (adição 2026-10-14)
 

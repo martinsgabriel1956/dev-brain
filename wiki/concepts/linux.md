@@ -3,8 +3,8 @@ type: concept
 title: "Linux"
 aliases: ["distro Linux", "GNU/Linux", "Linux kernel"]
 date_created: 2026-07-20
-date_updated: 2026-12-09
-source_count: 5
+date_updated: 2026-12-15
+source_count: 6
 tags: [sistema-operacional, linux, servidor, open-source, cs-fundamentals]
 skill: cs-fundamentals
 status: stub
@@ -37,10 +37,15 @@ Linux é um clone de [[wiki/concepts/unix]] construído do zero (não deriva de 
 
 Segundo [[wiki/sources/comandos-basicos-linux-todo-dev-precisa-conhecer-galego]], conhecer os comandos básicos de Linux importa por dois motivos práticos: ~90% dos servidores rodam Linux/Unix (operados por [[wiki/concepts/ssh|SSH]] e pipelines de [[wiki/concepts/ci-cd|CI/CD]]), e as [[wiki/concepts/harness|harnesses]] de IA manipulam a máquina rodando esses mesmos comandos nativos. Ver [[wiki/concepts/comandos-basicos-linux]] e [[wiki/concepts/shell-terminal]].
 
+## Programa sem biblioteca, direto no kernel
+
+Em [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]], um executável Linux fala com o [[wiki/concepts/kernel]] só por [[wiki/concepts/syscall|syscalls]], usando `as` e `gcc`, e o status de saída é lido com `echo $?`. O mesmo binário não serve para Windows ou macOS.
+
 ## Key Sources
 
 - [[wiki/sources/8-sistemas-operacionais-explicados]] — panorama comparativo de propósito e mercado
 - [[wiki/sources/comandos-basicos-linux-todo-dev-precisa-conhecer-galego]] — comandos básicos de shell e por que devs precisam reconhecê-los na era dos agentes
+- [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]]: hello world com syscalls do Linux; `echo $?`
 
 ## FrontPUSH, hospedagem aula 05
 

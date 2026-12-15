@@ -3,8 +3,8 @@ type: concept
 title: "Syscall"
 aliases: ["syscall", "system call", "chamada de sistema", "chamada ao kernel"]
 date_created: 2026-04-22
-date_updated: 2026-06-26
-source_count: 2
+date_updated: 2026-12-15
+source_count: 3
 tags: [sistema-operacional, kernel, cs-fundamentals]
 skill: cs-fundamentals
 status: stable
@@ -57,7 +57,22 @@ Syscall tem overhead — troca de modo (user → kernel → user) custa dezenas 
 - [[wiki/concepts/interrupcao-de-hardware]] — syscall usa mecanismo similar (software interrupt/trap)
 - [[wiki/concepts/processo]] — contexto em que a syscall é feita
 
+## Uma syscall em assembly (Linux x86-64)
+
+Em [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]], sem biblioteca no meio, dá para ver o que `write()` e `exit()` fazem:
+
+```asm
+mov rax, 1             # número: write
+mov rdi, 1             # 1º argumento: file descriptor (stdout)
+lea rsi, [hello_str]   # 2º: endereço dos dados
+mov rdx, 14            # 3º: quantidade de bytes
+syscall
+```
+
+`exit` é o número 60, com o status em `rdi`. Sem ele, o processador segue executando o que vier depois do programa; no teste, isso terminou em segmentation fault. Os números mudam entre arquiteturas ([external](https://man7.org/linux/man-pages/man2/syscall.2.html)).
+
 ## Key Sources
 
 - [[wiki/sources/sistema-operacional-por-baixo-dos-panos]]
 - [[wiki/sources/como-sistemas-operacionais-funcionam]]
+- [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]]: `write` (1) e `exit` (60) chamadas direto, com argumentos em registradores

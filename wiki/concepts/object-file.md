@@ -3,8 +3,8 @@ type: concept
 title: "Object File"
 aliases: ["arquivo objeto", ".o file", "object code"]
 date_created: 2026-05-02
-date_updated: 2026-05-02
-source_count: 1
+date_updated: 2026-12-15
+source_count: 2
 tags: [compilacao, linking, sistemas]
 skill: lang-systems
 status: stable
@@ -38,6 +38,11 @@ O linker precisa resolver dois problemas:
 
 O object file é o **formato neutro** que permite múltiplas linguagens coexistirem. C, Rust, Fortran e assembly escrito à mão todos geram object files para a mesma arquitetura. O [[wiki/concepts/static-linking]] e [[wiki/concepts/dynamic-linking]] operam sobre esses arquivos.
 
+## Do `.s` ao `.o` à mão
+
+Em [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]], `as asm.s -o asm.o` gera um object file com conteúdo até quando o fonte está vazio: há cabeçalho e metadados. O símbolo `_start` precisa de `.global` para o linker enxergá-lo. Na hora de ligar, `_start` duplicado e endereço absoluto num executável PIE ([[wiki/concepts/aslr-e-pie]]) são erros do linker, não do montador.
+
 ## Key Sources
 
 - [[wiki/sources/como-multiplas-linguagens-vivem-num-unico-binario]]
+- [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]]: `as` gera o `.o`; `.global _start`; erros que só aparecem no link

@@ -3,8 +3,8 @@ type: concept
 title: "Calling Convention"
 aliases: ["convenção de chamada", "calling conventions", "call convention"]
 date_created: 2026-05-02
-date_updated: 2026-05-02
-source_count: 1
+date_updated: 2026-12-15
+source_count: 2
 tags: [abi, sistemas, assembly, registradores]
 skill: lang-systems
 status: stable
@@ -52,6 +52,11 @@ C++ e Rust renomeiam símbolos internamente (ex: `namespace::Foo::bar` vira `_ZN
 - C++: `extern "C" void minha_func() { ... }`
 - Rust: `#[no_mangle] pub extern "C" fn minha_func() { ... }`
 
+## Função × syscall, `call` × `jmp`
+
+Em [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]], `call` executa a função e volta; `jmp` entrega o controle e não volta. O programa usa `call` para imprimir e `jmp` para sair. A syscall do Linux tem convenção própria, parecida com a de função: o 4º argumento vai em `r10`, não em `rcx` ([external](https://man7.org/linux/man-pages/man2/syscall.2.html)).
+
 ## Key Sources
 
 - [[wiki/sources/como-multiplas-linguagens-vivem-num-unico-binario]]
+- [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]]: `call` × `jmp`; argumentos de syscall em registradores

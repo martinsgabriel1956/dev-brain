@@ -3,8 +3,8 @@ type: concept
 title: "Alto Nível vs. Baixo Nível"
 aliases: ["high level vs low level", "C é alto nível?", "nível de abstração"]
 date_created: 2026-10-14
-date_updated: 2026-12-10
-source_count: 5
+date_updated: 2026-12-15
+source_count: 6
 tags: [lang-systems, baixo-nivel, alto-nivel, abstracao, hardware]
 skill: lang-systems
 status: draft
@@ -40,6 +40,10 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-pr
 
 No diagrama da Clean Architecture, quanto mais para dentro, mais alto nível: os círculos externos são mecanismos, os internos são políticas; o mais externo é detalhe concreto de baixo nível e o mais interno é o mais geral ([[wiki/sources/the-clean-architecture-uncle-bob]]).
 
+## O que o baixo nível obriga a fazer
+
+Em [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]], imprimir um texto exige escolher registradores, contar os bytes da string e encerrar o processo à mão. Em C, `printf` e o retorno da `main` escondem tudo isso.
+
 ## Key sources
 
 - [[wiki/sources/por-que-c-e-alto-nivel-abstracao-portabilidade-hardware]]
@@ -47,3 +51,4 @@ No diagrama da Clean Architecture, quanto mais para dentro, mais alto nível: os
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-13-open-closed-principle]]: aula 13: nível como distância da política, não do hardware
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-16-dependency-inversion-principle]]: aula 16: política vs. detalhe no DIP
 - [[wiki/sources/the-clean-architecture-uncle-bob]] — círculos externos como mecanismo, internos como política
+- [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]]: hello world como medida do que a linguagem esconde
