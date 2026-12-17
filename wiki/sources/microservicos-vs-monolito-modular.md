@@ -3,7 +3,7 @@ type: source
 title: "Microsserviços vs Monolito Modular"
 aliases: []
 date_created: 2026-04-22
-date_updated: 2026-04-22
+date_updated: 2026-12-17
 source_file: /home/gabriel-martins/Documentos/dev-study/raw/microservicos-vs-monolito-modular.md
 source_url: ""
 author: ""
@@ -26,7 +26,7 @@ A escolha entre monolito modular e microsserviços deve ser guiada por necessida
 | Um monolito modular bem estruturado tem fronteiras tão claras quanto microsserviços, sem o overhead operacional | Alta |
 | Distributed monolith é o pior resultado: complexidade de microsserviços sem os benefícios | Alta |
 | Conway's Law: a arquitetura do sistema reflete a estrutura de comunicação da organização | Alta |
-| Big-bang rewrites falham em ~80% dos casos (Standish Group) | Média |
+| Big-bang rewrites falham em ~80% dos casos ([[wiki/entities/standish-group\|Standish Group]]; definição de "falham" não informada) | Média |
 | Extrair serviço só faz sentido quando há time com ownership completo (código, banco, deploy, on-call) | Alta |
 
 ## Conceitos Abordados

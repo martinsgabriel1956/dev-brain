@@ -3,8 +3,8 @@ type: concept
 title: "Secrets Management"
 aliases: ["secrets management", "gerenciamento de segredos", "env variables", "credenciais", ".env"]
 date_created: 2026-06-10
-date_updated: 2026-12-14
-source_count: 10
+date_updated: 2026-12-16
+source_count: 11
 tags: [security, secrets-management, env, credenciais, devsecops, ci-cd, under-engineering]
 skill: tech-mentor-security
 status: stable
@@ -98,6 +98,10 @@ Propriedade desejável: **secrets configurados não são mais visíveis** — ne
 
 Ligar cada IDE direto num MCP server do Stripe obriga a distribuir o token para todos os devs ("até pro júnior"). O [[wiki/concepts/mcp-gateway]] guarda a credencial do server num lugar só e entrega ao dev uma chave do gateway. [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]
 
+## Segredo no Histórico do Shell
+
+Token ou senha digitado na linha de comando fica em texto puro em `~/.bash_history`. [[wiki/sources/dicas-do-comando-history-no-linux-linuxtips]] usa `history -c` e `history -d` para esconder comandos, mas nos testes os dois só limparam a memória: o comando já gravado continuou no arquivo até um `history -w`. Prevenção: `HISTCONTROL=ignoreboth` com espaço na frente do comando, ou não passar segredo por argumento. Se já foi gravado, troque a credencial. Ver [[wiki/concepts/historico-de-comandos-do-shell]].
+
 ## Key Sources
 
 - [[wiki/sources/cinco-praticas-seguranca-pragmatic-programmer]] — regra de não commitar + .env + ferramentas de secrets management; história do frontend com credenciais hardcoded
@@ -109,6 +113,7 @@ Ligar cada IDE direto num MCP server do Stripe obriga a distribuir o token para 
 - [[wiki/sources/toolkit-aws-servicos-essenciais-para-aplicacoes-escalaveis]] — menção rápida do AWS Secrets Manager dentro de um tour geral do toolkit da AWS, sem detalhamento além do escopo já documentado nesta página (chaves de API, credenciais de banco de dados)
 - [[wiki/sources/secrets-vazadas-no-github-conceitos-e-riscos]] — ângulo da descoberta em escala: formato reconhecível de chaves por prefixo, limites de indexação da busca do GitHub, por que histórico de git precisa ser varrido
 - [[wiki/sources/dotenv-arquivo-env-boas-praticas-secret-manager]] — `.env` vs cofre: quando usar cada um, fallback ambiente→arquivo, o que não vai no `.env`; ver [[wiki/concepts/dotenv]], [[wiki/concepts/secret-manager]]
+- [[wiki/sources/dicas-do-comando-history-no-linux-linuxtips]] — `history -c` não apaga `~/.bash_history` (ressalva acima)
 
 ## Key sources (adição 2026-12-14)
 

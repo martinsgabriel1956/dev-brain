@@ -3,8 +3,8 @@ type: concept
 title: "Pipe Operator (|)"
 aliases: ["pipe", "pipe operator", "|", "pipeline de shell", "encadear comandos"]
 date_created: 2026-08-11
-date_updated: 2026-08-11
-source_count: 1
+date_updated: 2026-12-16
+source_count: 2
 tags: [linux, shell, pipe-operator, cli, composicao, tech-mentor-infra]
 skill: tech-mentor-infra
 status: stub
@@ -33,6 +33,11 @@ Um padrão comum citado (não demonstrado): matar um processo que ocupa a porta 
 - [[wiki/concepts/comandos-basicos-linux]] — pipe no conjunto básico.
 - [[wiki/concepts/pipeline-de-ci]] — analogia distinta: "pipeline" de CI é fluxo de estágios; aqui é composição de stdout→stdin no shell.
 
+## `history | grep`
+
+Em [[wiki/sources/dicas-do-comando-history-no-linux-linuxtips]], o pipe "joga a saída do `history`" para o `grep`, que filtra comandos antigos. O número de cada linha serve para executar com `!n` ([[wiki/concepts/expansao-de-historico]]). `history | grep vim` também lista a si mesmo, porque a linha entra no histórico antes de rodar (testado).
+
 ## Key Sources
 
 - [[wiki/sources/comandos-basicos-linux-todo-dev-precisa-conhecer-galego]]
+- [[wiki/sources/dicas-do-comando-history-no-linux-linuxtips]] — `history | grep` para achar comandos antigos

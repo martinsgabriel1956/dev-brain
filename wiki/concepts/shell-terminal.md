@@ -3,8 +3,8 @@ type: concept
 title: "Shell / Terminal"
 aliases: ["terminal", "shell", "linha de comando", "cli", "prompt de comando"]
 date_created: 2026-08-11
-date_updated: 2026-11-16
-source_count: 5
+date_updated: 2026-12-16
+source_count: 6
 tags: [shell, terminal, cli, linux, bash, zsh, tech-mentor-infra]
 skill: tech-mentor-infra
 status: stub
@@ -44,6 +44,10 @@ Em [[wiki/sources/nlw-1-dia-4-back-end-node-express-nunjucks-ecoleta]], [[wiki/e
 
 Em [[wiki/sources/frontpush-instalacao-sass-live-sass-compiler-scout-app]], [[wiki/entities/nasser|Násser]] instala o Sass por aplicativo porque a linha de comando "talvez exija de vocês um conhecimento prévio maior" e muda entre Windows, Linux e Mac, embora "não é nenhum bicho de sete cabeças". `[external]` A CLI do Dart Sass via npm é a mesma nos três sistemas.
 
+## Produtividade: o histórico
+
+Em [[wiki/sources/dicas-do-comando-history-no-linux-linuxtips]], [[wiki/entities/jeferson-fernando]] trata dominar o histórico como obrigação de quem usa terminal. No Bash, o [[wiki/concepts/historico-de-comandos-do-shell]] guarda os comandos e a [[wiki/concepts/expansao-de-historico]] (`!!`, `!$`) os reaproveita. É recurso do **shell**, não do terminal: no fish, a sintaxe `!` não existe `[external]` (https://fishshell.com/docs/current/faq.html).
+
 ## Key Sources
 
 - [[wiki/sources/omxterm-terminal-web-pty-websocket-ssh-deploy-docker-traefik-otavio-miranda]] — PTY, TTY, emulador e shell distinguidos, com demo em Python
@@ -51,3 +55,4 @@ Em [[wiki/sources/frontpush-instalacao-sass-live-sass-compiler-scout-app]], [[wi
 - [[wiki/sources/frontpush-configurando-o-ambiente-git-node-yarn-vs-code-extensoes]]: Git Bash como terminal padrão no VS Code; sudo/su
 - [[wiki/sources/nlw-1-dia-4-back-end-node-express-nunjucks-ecoleta]]: Git Bash no Windows; não é Linux
 - [[wiki/sources/frontpush-instalacao-sass-live-sass-compiler-scout-app]]: linha de comando evitada na instalação do Sass
+- [[wiki/sources/dicas-do-comando-history-no-linux-linuxtips]] — histórico do Bash como recurso do shell

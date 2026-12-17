@@ -3,8 +3,8 @@ type: concept
 title: "Tríade Escopo-Tempo-Custo e a Quarta Variável Invisível"
 aliases: ["iron triangle", "triângulo de ferro de projetos", "quarta variável qualidade"]
 date_created: 2026-09-22
-date_updated: 2026-12-14
-source_count: 3
+date_updated: 2026-12-17
+source_count: 4
 tags: [gestao-de-projetos, escopo, qualidade, engineering-management]
 skill: tech-mentor-leadership
 status: stub
@@ -40,8 +40,13 @@ Tempo e custo costumam ser os fatores fixos de um projeto (prazo definido pelo n
 
 O Pragmatic Programmer põe qualidade explicitamente na mesa: escopo e qualidade do sistema "devem ser discutidos como parte dos requisitos", e o usuário participa da decisão de quando está bom o bastante. Com um piso que não se negocia: requisitos do usuário e padrões básicos de desempenho, privacidade e segurança. Prometer prazo impossível cortando o básico de engenharia é antiprofissional [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]]. Ver [[wiki/concepts/good-enough-engineering]].
 
+## Cumprir a Tríade Não É Ter Sucesso
+
+O CHAOS report usava prazo, custo e escopo como definição de sucesso. Fowler responde com o Windows 95, muito atrasado e um enorme sucesso comercial [[wiki/sources/what-is-failure-martin-fowler]]. A tríade serve para negociar restrições durante o projeto; para julgar se ele valeu a pena, a pergunta é valor em relação ao custo. Ver [[wiki/concepts/sucesso-de-projeto-de-software]].
+
 ## Key Sources
 
 - [[wiki/sources/sobre-ser-gerente-fabio-akita]]
 - [[wiki/sources/design-stamina-hypothesis-martin-fowler]] — cortar design para ganhar prazo só funciona abaixo da payoff line
 - [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]] — Dica 8: qualidade como requisito, com piso não negociável
+- [[wiki/sources/what-is-failure-martin-fowler]] — prazo, custo e escopo não definem sucesso; exemplo do Windows 95

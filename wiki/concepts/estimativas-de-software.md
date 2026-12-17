@@ -3,8 +3,8 @@ type: concept
 title: "Estimativas de Software"
 aliases: ["software estimation", "por que subestimamos tarefas", "estimativa de tarefas"]
 date_created: 2026-07-29
-date_updated: 2026-09-22
-source_count: 4
+date_updated: 2026-12-17
+source_count: 5
 tags: [carreira, gestao-de-projetos, planejamento, produtividade]
 skill: tech-mentor-leadership
 status: draft
@@ -69,9 +69,14 @@ Complementando a nota de feedback loop acima: medir o erro não basta — é pre
 - [[wiki/concepts/planning-fallacy]] — mesmo viés comportamental de fundo (planejar para o cenário ideal), com framing mais amplo sobre por que devs são vulneráveis a ele.
 - [[wiki/concepts/story-points]] — a fonte atual questiona a equivalência implícita entre story points e horas dentro de uma sprint, sem contradizer a definição formal de "complexidade relativa" já registrada naquela página.
 
+## Atraso É Falha da Estimativa, Não do Projeto
+
+Para [[wiki/entities/martin-fowler]], um projeto atrasado ou acima do custo mostra uma estimativa que falhou; chamar o projeto de fracasso confunde as duas coisas [[wiki/sources/what-is-failure-martin-fowler]]. Encaixa com a seção acima sobre a estimativa que nunca é invalidada: a organização cobra do projeto o erro que está no número. Fica uma diferença de vocabulário com "Estimativa Não É Previsão": se a estimativa nunca foi promessa, o que falhou foi tratá-la como compromisso. Ver [[wiki/concepts/sucesso-de-projeto-de-software]].
+
 ## Key Sources
 
 - [[wiki/sources/14-habitos-desenvolvedores-altamente-produtivos]] — Hábito 11
 - [[wiki/sources/por-que-code-bases-degradam-estrategias-code-rot]] — foco complementar: mensurar o *erro* da estimativa (gap planejado × entregue por sprint) importa mais do que acertar a estimativa; sem isso a empresa não sabe sua capacidade real
 - [[wiki/sources/por-que-estimativas-de-software-falham-como-melhorar]] — mecanismo organizacional de por que a estimativa original nunca é invalidada, exemplo numérico de custo oculto (2h→6h), método de redução de incerteza, estimativa em range, e calibração da direção do erro
 - [[wiki/sources/sobre-ser-gerente-fabio-akita]] — distinção nomeada entre estimativa e previsão; regra prática de tamanho de história (meio dia, máximo 2-3 dias)
+- [[wiki/sources/what-is-failure-martin-fowler]] — atraso e estouro de custo são falha da estimativa; crítica ao CHAOS report

@@ -3,8 +3,8 @@ type: concept
 title: "Output vs. Outcome (métricas de produtividade)"
 aliases: ["output vs outcome", "metricas de output", "metricas de outcome", "volume vs valor"]
 date_created: 2026-08-10
-date_updated: 2026-10-14
-source_count: 4
+date_updated: 2026-12-17
+source_count: 5
 tags: [engineering-metrics, ia-produtividade, dora, space, goodharts-law]
 skill: tech-mentor-leadership
 status: draft
@@ -42,6 +42,10 @@ São escolhas diferentes que produzem resultados diferentes — e as métricas d
 
 [[wiki/concepts/goodharts-law]] · [[wiki/concepts/dora-metrics]] · [[wiki/concepts/paradoxo-da-aceleracao]] · [[wiki/concepts/roi-de-ia]] · [[wiki/concepts/code-review]]
 
+## Na Escala do Projeto: Cumprir o Plano × Gerar Valor
+
+[[wiki/sources/what-is-failure-martin-fowler]] faz a mesma separação para projetos inteiros, em 2003: prazo, orçamento e funcionalidades entregues são o que se conta com facilidade; o outcome seria o retorno sobre o investimento, quase impossível de medir. Fowler prefere um critério vago e certo (satisfação do negócio em relação ao custo) a um preciso e errado. Ver [[wiki/concepts/sucesso-de-projeto-de-software]].
+
 ## Key Sources
 
 - [[wiki/sources/paradoxo-da-aceleracao-ia-produtividade-metricas]]
@@ -53,3 +57,4 @@ São escolhas diferentes que produzem resultados diferentes — e as métricas d
 [[wiki/sources/5-modelos-economicos-para-vender-servicos-de-ia-ronald-hulk]] aplica a distinção a vendas: o que se cobra deve ser a transformação (outcome), levado ao limite na [[wiki/concepts/cobranca-por-resultado-em-servicos-de-ia|cobrança por resultado]] (% das vendas do agente).
 
 - [[wiki/sources/5-modelos-economicos-para-vender-servicos-de-ia-ronald-hulk]]
+- [[wiki/sources/what-is-failure-martin-fowler]] — prazo e escopo cumpridos × valor de negócio, na escala do projeto

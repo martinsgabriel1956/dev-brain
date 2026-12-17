@@ -3,8 +3,8 @@ type: concept
 title: "Lei de Goodhart"
 aliases: ["Goodhart's Law", "Goodhart's Law Metrics"]
 date_created: 2026-07-28
-date_updated: 2026-09-22
-source_count: 7
+date_updated: 2026-12-17
+source_count: 8
 tags: [metrics, engineering-management, tomada-de-decisao]
 skill: tech-mentor-leadership
 status: stable
@@ -54,6 +54,10 @@ O mesmo mecanismo aparece ao medir produtividade com IA: contagem de PRs e volum
 
 [[wiki/sources/sobre-ser-gerente-fabio-akita]] traz uma instância direta e didática do mecanismo desta página, fora do contexto de story points: uma empresa que mede "quantidade de bugs corrigidos" como métrica positiva, premiando quem mais corrige, cria o incentivo racional oposto ao pretendido — ninguém se preocupa em não gerar bugs novos, porque a métrica premia corrigir, não prevenir. É o mesmo padrão do exemplo de story points forçados já documentado acima, mas isolado como exemplo único de métrica mal desenhada, sem a camada adicional de pressão de PO/Scrum Master.
 
+## Caso: Acerto de Estimativa como Definição de Sucesso
+
+O CHAOS report define sucesso por prazo, custo e escopo previstos, o que Fowler lê como medida de estimativa, não de projeto [[wiki/sources/what-is-failure-martin-fowler]]. Ele não fala em Goodhart; a ligação é desta wiki: se sucesso é bater a estimativa, o caminho mais barato é inflar a estimativa `[inferência]`. Eveleens e Verhoef dizem algo próximo, que guiar-se por essas definições perverte a prática de estimar `[external]` ([IEEE Software, 2010](https://ieeexplore.ieee.org/document/5232804); lido só por resumo de busca). Ver [[wiki/concepts/sucesso-de-projeto-de-software]].
+
 ## Key Sources
 
 - [[wiki/sources/fatores-nao-tecnicos-codigo-ruim-bons-desenvolvedores-bernardo-lobato]]
@@ -63,3 +67,4 @@ O mesmo mecanismo aparece ao medir produtividade com IA: contagem de PRs e volum
 - [[wiki/sources/por-que-code-bases-degradam-estrategias-code-rot]] — aplica a lei a métricas de qualidade: meta de "100% de cobertura" gera testes inúteis, mas 5% de cobertura ainda é sinal legítimo de subteste (a métrica serve como sinal, não como alvo)
 - [[wiki/sources/aprendizado-gestao-e-beira-do-caos-fabio-akita]] — caso histórico Motorola/Six Sigma: números de sucesso genuínos não garantem sucesso de longo prazo
 - [[wiki/sources/sobre-ser-gerente-fabio-akita]] — caso didático isolado: medir "bugs corrigidos" como métrica positiva incentiva criar mais bugs
+- [[wiki/sources/what-is-failure-martin-fowler]] — definição de sucesso que só mede acerto de estimativa (ligação com Goodhart é inferência)

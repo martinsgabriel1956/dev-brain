@@ -3,8 +3,8 @@ type: entity
 title: "Microsoft"
 aliases: []
 date_created: 2026-07-16
-date_updated: 2026-12-09
-source_count: 18
+date_updated: 2026-12-17
+source_count: 19
 tags: [empresa, custo-ia, token-economics, demissao, capital-de-tokens]
 skill: tech-mentor-ai
 status: stub
@@ -104,3 +104,7 @@ Word, Excel e PowerPoint estão entre os programas que o [[wiki/entities/artcraf
 ## Key sources (adição 2026-12-09)
 
 - [[wiki/sources/nao-clonaram-a-adobe-artcraft-software-alem-do-codigo]] — Office como alvo do ArtCraft; Windows sem os devs
+
+## Key sources (adição 2026-12-17)
+
+- [[wiki/sources/what-is-failure-martin-fowler]] — Windows 95: muito atrasado e, ainda assim, enorme sucesso comercial ([[wiki/concepts/sucesso-de-projeto-de-software]])

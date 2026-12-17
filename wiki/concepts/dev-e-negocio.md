@@ -3,8 +3,8 @@ type: concept
 title: "Dev e Negócio"
 aliases: ["desenvolvedor e negócio", "business awareness dev", "entender o negócio"]
 date_created: 2026-04-22
-date_updated: 2026-12-01
-source_count: 7
+date_updated: 2026-12-17
+source_count: 8
 tags: [carreira, senioridade, negócio, receita, impacto, liderança, precificacao]
 skill: tech-mentor-leadership
 status: stable
@@ -52,6 +52,10 @@ Ser sênior não é escala de profundidade técnica. É escala de **escopo de in
 
 Entender o negócio inclui saber **cobrar**. [[wiki/sources/precificacao-ancoragem-anthropic-opus-5-lancamento]] usa a [[wiki/entities/anthropic]] como exemplo de empresa que domina a camada de negócio (venda, [[wiki/concepts/ancoragem-de-preco|ancoragem de preço]], posicionamento) além da técnica — e argumenta que o dev que quer fechar grandes contratos precisa operar nas duas camadas, não em uma só.
 
+## Sucesso do Projeto se Mede no Negócio
+
+Para Fowler, o projeto tem sucesso se o negócio fica satisfeito em relação ao que pagou, não se o cronograma foi cumprido [[wiki/sources/what-is-failure-martin-fowler]]. Para o dev, entregar no prazo não encerra a conversa: falta saber se o que foi entregue valeu o custo. Ver [[wiki/concepts/sucesso-de-projeto-de-software]].
+
 ## Key Sources
 
 
@@ -63,3 +67,4 @@ Entender o negócio inclui saber **cobrar**. [[wiki/sources/precificacao-ancorag
 
 - [[wiki/sources/contribuidor-de-alto-impacto-high-agency-founder-mode-galego]] — saber de onde vem o dinheiro e ter [[wiki/concepts/taste-do-desenvolvedor|taste]] como base do alto impacto
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-4-os-dois-valores-do-software]] — contraponto: "lutar pela arquitetura" e convencer executivos de que a estrutura vale mais que o comportamento
+- [[wiki/sources/what-is-failure-martin-fowler]] — sucesso como satisfação do negócio em relação ao custo

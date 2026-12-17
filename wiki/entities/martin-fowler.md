@@ -3,8 +3,8 @@ type: entity
 title: "Martin Fowler"
 aliases: ["Fowler", "martinfowler.com"]
 date_created: 2026-07-07
-date_updated: 2026-12-14
-source_count: 42
+date_updated: 2026-12-17
+source_count: 43
 tags: [thoughtworks, autor, testes, arquitetura, tech-debt, refactoring, agile]
 skill: tech-mentor-testing
 status: stable
@@ -116,6 +116,10 @@ Em [[wiki/sources/agilidade-manifesto-agil-fabio-akita]], citado como um dos 17 
 
 O Tópico 1 de [[wiki/entities/the-pragmatic-programmer]] atribui a Fowler a frase *change your organization or change your organization* (via wiki C2), usada para sustentar a Dica 3, Você Tem Autonomia. Em inglês a graça é a repetição; a tradução do usuário resolveu com "mudar sua organização ou mudar de organização" [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]].
 
+## Contra a definição de fracasso do CHAOS report (2003)
+
+Em [[wiki/sources/what-is-failure-martin-fowler]], Fowler aplica a projetos a mesma exigência de precisão nos termos: o relatório do [[wiki/entities/standish-group]] mediria fracasso de estimativa, não de projeto. Sucesso seria ROI; como não se mede, ele aceita um critério vago, a satisfação do negócio em relação ao custo. Ver [[wiki/concepts/sucesso-de-projeto-de-software]].
+
 ## Key Sources
 
 - [[wiki/sources/there-is-always-an-exception-xunitpatterns]] — cita o artigo "JunitNewInstance" de Fowler, defendendo a abordagem do JUnit (nova instância por Test Method) contra a exceção do NUnit 2.x/TestNG
@@ -162,3 +166,4 @@ O Tópico 1 de [[wiki/entities/the-pragmatic-programmer]] atribui a Fowler a fra
 - [[wiki/sources/design-stamina-hypothesis-martin-fowler]] — Design Stamina Hypothesis (2007), fonte primária: hipótese assumida como axioma da carreira, payoff line em semanas
 - [[wiki/sources/technical-debt-martin-fowler]] — Technical Debt (2003/2019): cruft, juros × principal, amortização gradual; atribui a metáfora a Cunningham
 - [[wiki/sources/programador-pragmatico-cap-01-uma-filosofia-pragmatica]] — frase "mude sua organização ou mude de organização" citada no Tópico 1
+- [[wiki/sources/what-is-failure-martin-fowler]] — What Is Failure (2003): o CHAOS report mede fracasso de estimativa, não de projeto

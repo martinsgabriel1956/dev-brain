@@ -1,6 +1,6 @@
 ---
 type: index
-date_updated: 2026-12-15
+date_updated: 2026-12-17
 ---
 
 
@@ -26,6 +26,8 @@ date_updated: 2026-12-15
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/what-is-failure-martin-fowler]] | Bliki de [[wiki/entities/martin-fowler\|Fowler]] (15/05/2003, fonte primária; raw reescrito por direitos autorais): os 34% de sucesso do CHAOS report ([[wiki/entities/standish-group\|Standish Group]]) medem acerto de estimativa, não de projeto; Windows 95 atrasou e venceu; [[wiki/concepts/sucesso-de-projeto-de-software\|sucesso]] = satisfação do negócio em relação ao custo. Ressalva: no relatório, projeto atrasado é *challenged*, não *failed* |
+| [[wiki/sources/dicas-do-comando-history-no-linux-linuxtips]] | [[wiki/entities/jeferson-fernando\|Jeferson Fernando]] ([[wiki/entities/linuxtips\|LINUXtips]]): achar, repetir e corrigir comandos no Bash: `history \| grep`, Ctrl+R, [[wiki/concepts/expansao-de-historico\|expansão com `!`]] (`!!`, `!$`, `!cp:2`, `^gep^grep`), `:p` para conferir antes, `HISTTIMEFORMAT`. Comandos testados. Ressalva: `history -c` não apaga o [[wiki/concepts/historico-de-comandos-do-shell\|`~/.bash_history`]]; falta o `history -w` |
 | [[wiki/sources/embeddings-e-bases-vetoriais-por-debaixo-dos-panos-michele-brito]] | [[wiki/entities/michele-brito\|Michele Brito]]: o que fica por baixo do RAG: [[wiki/concepts/modelo-de-embedding\|modelo de embedding]] (não é a LLM do chat) → vetor de dimensão fixa → `content` + `embedding` + `metadata` no [[wiki/concepts/vector-store\|vector store]]; busca com métrica + algoritmo ([[wiki/concepts/busca-de-vizinhos-mais-proximos\|KNN × ANN]], [[wiki/concepts/hnsw\|HNSW]]); [[wiki/concepts/migracao-de-modelo-de-embedding\|trocar o modelo]] refaz a base. Demo em [[wiki/entities/spring-ai\|Spring AI]]. Ressalvas: mais dimensões não garantem precisão; embedding pode ser invertido em texto |
 | [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]] | Vídeo de 2024, autor não identificado: hello world em [[wiki/concepts/assembly]] x86-64 no Linux sem a biblioteca de C; [[wiki/concepts/registrador-de-cpu\|registradores]], `as` + `gcc -nostdlib`, `_start`, [[wiki/concepts/syscall\|syscalls]] `exit` (60) e `write` (1), `call` × `jmp`, [[wiki/concepts/aslr-e-pie\|PIE e ASLR]]. Código reconstruído e testado. Correções: `.intel_syntax` escolhe Intel × AT&T; o erro de PIE vem do endereço absoluto, não da seção `.data` |
 | [[wiki/sources/alternativa-ao-console-log-nodejs-pacote-debug-erick-wendel]] | [[wiki/entities/erick-wendel\|Erick Wendel]]: bibliotecas como o Express usam o pacote [[wiki/entities/debug-npm\|debug]] no lugar de `console.log`; `DEBUG` liga e filtra por namespace (`api:main`, `api:math`); não trocar o `console.log` global; [[wiki/entities/pino\|Pino]] ou Winston em produção. Correções: `debug` ligado também escreve síncrono, e o bloqueio do `console.log` depende do destino (terminal, arquivo, pipe) |
@@ -1376,6 +1378,19 @@ date_updated: 2026-12-15
 | [[wiki/sources/csrf-cross-site-request-forgery]] | Vídeo didático (autor não identificado): CSRF não quebra a same-origin policy; escrita entre origens + cookie automático bastam. Banco com iframe invisível, laboratório da PortSwigger, token e `SameSite` (sem as ressalvas) |
 
 ## Concepts
+
+### What Is Failure: Martin Fowler (2026-12-17)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/sucesso-de-projeto-de-software]] | Cumprir prazo, custo e escopo mede o plano; valor em relação ao custo mede o projeto; como ler "X% dos projetos fracassam" |
+
+### Dicas do comando history no Linux: LINUXtips (2026-12-16)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/expansao-de-historico]] | `!!`, `!n`, `!$`, `!cp:2`, `^a^b`: reaproveitar comandos e argumentos no Bash; cuidados e equivalentes no fish |
+| [[wiki/concepts/historico-de-comandos-do-shell]] | Memória × `~/.bash_history`; apagar de verdade, segredos, data e hora, configuração |
 
 ### Embeddings e bases vetoriais: Michele Brito (2026-12-15)
 
@@ -5201,6 +5216,12 @@ date_updated: 2026-12-15
 
 ## Entities
 
+### What Is Failure: Martin Fowler (2026-12-17)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/standish-group]] | CHAOS report: categorias, troca de critério em 2015 e críticas aos números (stub) |
+
 ### Alternativa ao console.log no Node.js: Erick Wendel (2026-12-15)
 
 | Page | Hook |
@@ -5735,6 +5756,7 @@ date_updated: 2026-12-15
 | [[wiki/entities/frank-rosenblatt]] | Criador do Perceptron (1958), primeiro modelo de rede neural que aprende de exemplos |
 | [[wiki/entities/alexnet]] | Rede profunda que venceu a ImageNet em 2012 e marcou a virada do deep learning |
 | [[wiki/entities/linuxtips]] | Plataforma brasileira de educação em tecnologia — DevOps, Cloud, Kubernetes, podcast Papinho Tech Solo |
+| [[wiki/entities/jeferson-fernando]] | Apresentador do LINUXtips; dicas de terminal e `history` |
 | [[wiki/entities/renato-augusto]] | Desenvolvedor e criador de conteúdo brasileiro — padrões de projeto GoF e orientação a objetos, carreira e soft skills |
 | [[wiki/entities/dale-carnegie]] | Autor de "Como Fazer Amigos e Influenciar Pessoas" (1936) — confiança e influência genuína como base da habilidade interpessoal |
 | [[wiki/entities/randy-nelson]] | Ex-Pixar, hoje Apple — educador; autor da palestra sobre as três características (profundidade, abrangência, comunicação) de um candidato excepcional |

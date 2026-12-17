@@ -3,8 +3,8 @@ type: concept
 title: "Linux"
 aliases: ["distro Linux", "GNU/Linux", "Linux kernel"]
 date_created: 2026-07-20
-date_updated: 2026-12-15
-source_count: 6
+date_updated: 2026-12-16
+source_count: 7
 tags: [sistema-operacional, linux, servidor, open-source, cs-fundamentals]
 skill: cs-fundamentals
 status: stub
@@ -41,11 +41,16 @@ Segundo [[wiki/sources/comandos-basicos-linux-todo-dev-precisa-conhecer-galego]]
 
 Em [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]], um executável Linux fala com o [[wiki/concepts/kernel]] só por [[wiki/concepts/syscall|syscalls]], usando `as` e `gcc`, e o status de saída é lido com `echo $?`. O mesmo binário não serve para Windows ou macOS.
 
+## Histórico do shell
+
+[[wiki/sources/dicas-do-comando-history-no-linux-linuxtips]] mostra como buscar, repetir e apagar comandos no Bash, o shell padrão de muitas distribuições: [[wiki/concepts/historico-de-comandos-do-shell]].
+
 ## Key Sources
 
 - [[wiki/sources/8-sistemas-operacionais-explicados]] — panorama comparativo de propósito e mercado
 - [[wiki/sources/comandos-basicos-linux-todo-dev-precisa-conhecer-galego]] — comandos básicos de shell e por que devs precisam reconhecê-los na era dos agentes
 - [[wiki/sources/primeiros-passos-em-assembly-x86-64-linux-hello-world]]: hello world com syscalls do Linux; `echo $?`
+- [[wiki/sources/dicas-do-comando-history-no-linux-linuxtips]] — dicas do `history` no Bash
 
 ## FrontPUSH, hospedagem aula 05
 

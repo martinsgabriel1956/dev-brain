@@ -3,8 +3,8 @@ type: concept
 title: "ROI de IA"
 aliases: ["retorno de ia", "ai roi", "valor da ia", "ia roi organizacional"]
 date_created: 2026-05-31
-date_updated: 2026-08-10
-source_count: 3
+date_updated: 2026-12-17
+source_count: 4
 tags: [roi-de-ia, ia-organizacional, llmops, token-economics, learning-gap-organizacional]
 skill: tech-mentor-ai
 status: stable
@@ -87,8 +87,13 @@ A [[wiki/entities/gartner]] projeta que o custo de codificação com IA vai supe
 
 [[wiki/sources/paradoxo-da-aceleracao-ia-produtividade-metricas]] dá um número concreto para o "valor que vaza no caminho" descrito acima: 93% de adoção de IA entre devs, mas só **10% de ganho de produtividade organizacional** — mesmo com devs individualmente fazendo +21% de tarefas e ~2x de PRs. O ponto de vazamento identificado é específico: o processo de entrega (a revisão) não mudou, então o ganho individual esbarra no gargalo de code review (+91% no tempo de review). É a versão de engenharia interna do mesmo "ganho individual que não sobe para a empresa" — ver [[wiki/concepts/paradoxo-da-aceleracao]].
 
+## A Dificuldade É Anterior à IA
+
+Em 2003, Fowler já dizia que o ROI seria a medida certa de sucesso de um projeto de software e que quase nunca dá para calculá-lo [[wiki/sources/what-is-failure-martin-fowler]]. Isso ajuda a ler a tabela acima: parte da distância entre as pesquisas vem de medir percepção ou balanço, não da IA `[inferência]`.
+
 ## Key Sources
 
 - [[wiki/sources/ia-custo-roi-bolha-ou-realidade]]
 - [[wiki/sources/custo-real-ia-tokens-produtividade-demissoes]] — previsão Gartner 2028 e o conceito de capital de tokens
 - [[wiki/sources/paradoxo-da-aceleracao-ia-produtividade-metricas]] — 93% adoção vs. 10% de ganho organizacional; o vazamento localizado no gargalo de code review
+- [[wiki/sources/what-is-failure-martin-fowler]] — ROI de software como medida ideal e quase nunca disponível (2003, antes da IA)
