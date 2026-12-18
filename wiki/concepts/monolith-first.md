@@ -3,8 +3,8 @@ type: concept
 title: "Monolith First"
 aliases: ["monolito primeiro", "monolith first", "martinfowler.com/bliki/monolithfirst"]
 date_created: 2026-08-18
-date_updated: 2026-12-11
-source_count: 10
+date_updated: 2026-12-18
+source_count: 11
 tags: [monolito, monolito-modular, microsservicos, martin-fowler, arquitetura, ddd, yagni, bounded-context]
 skill: tech-mentor-backend
 status: stable
@@ -61,6 +61,10 @@ Mesmo sendo caso de microsserviços em escala, o post da Uber aconselha startups
 
 A hipótese que a Shopify cita junto com Monolith First agora tem fonte primária: [[wiki/sources/design-stamina-hypothesis-martin-fowler]]. Começar com monolito não é começar sem design: Fowler põe a payoff line em semanas, não meses.
 
+## Fornecedor de Plataforma Concorda
+
+Até a Red Hat, que vende plataforma para microsserviços, diz que não é preciso começar por eles para acelerar a entrega: legado com arquitetura de serviços pragmática e CI/CD já ajuda ([[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]]).
+
 ## Key Sources
 
 - [[wiki/sources/o-que-estudar-vale-a-pena-aprender-programar-com-ia]] — motivador novo (não presente nas fontes anteriores): monolito preferido atualmente em parte por dar mais contexto de repositório único a agentes de IA
@@ -74,3 +78,4 @@ A hipótese que a Shopify cita junto com Monolith First agora tem fonte primári
 - [[wiki/sources/desconstruindo-o-monolito-shopify]] — Shopify cita Monolith First e Design Stamina na conclusão
 - [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — Uber: startups podem adiar microsserviços
 - [[wiki/sources/design-stamina-hypothesis-martin-fowler]] — fonte primária da hipótese citada junto com Monolith First
+- [[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]] — não é preciso começar por microsserviços (Red Hat)

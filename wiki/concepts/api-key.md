@@ -3,8 +3,8 @@ type: concept
 title: "API Key"
 aliases: ["API Key", "chave de serviço", "service key"]
 date_created: 2026-09-14
-date_updated: 2026-12-10
-source_count: 4
+date_updated: 2026-12-17
+source_count: 5
 tags: [api-key, token, autenticacao, b2b, seguranca]
 skill: tech-mentor-security
 status: draft
@@ -45,9 +45,14 @@ Grandes provedores geram API keys em formato identificável por prefixo (Anthrop
 
 Em [[wiki/sources/frontpush-api-e-protocolo-http-metodos-get-post-put-delete]], uma API pode exigir "uma chave [...] uma senha" ou ser pública. Muitas APIs públicas ainda pedem uma chave gratuita; pública quer dizer aberta, não anônima ([[wiki/concepts/api]]).
 
+## Quando basta
+
+[[wiki/sources/o-que-e-api-management-red-hat]] recomenda API key para APIs menos críticas e OAuth para as externas ou críticas. O critério é incompleto: muitas APIs externas e críticas, como as de pagamento, usam chave. `[external]` A regra da OWASP é mais precisa: a chave autentica o **cliente da API**, nunca o usuário ([API2:2023](https://github.com/OWASP/API-Security/blob/master/editions/2023/en/0xa2-broken-authentication.md)). Se há uma pessoa delegando acesso, o caso é de [[wiki/concepts/oauth2]].
+
 ## Key Sources
 
 - [[wiki/sources/anatomia-de-um-token-1-opaco-vs-autocontido-bernardo-lobato]] — definição, vantagem de simplicidade, risco de vazamento, boas práticas de armazenamento/rotação/mTLS
 - [[wiki/sources/secrets-vazadas-no-github-conceitos-e-riscos]] — formato reconhecível por prefixo como vetor de busca em escala para credenciais vazadas
 - [[wiki/sources/frontpush-api-e-protocolo-http-metodos-get-post-put-delete]]: FrontPUSH, JavaScript aula 13: chave × API pública
 - [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — rate limit aplicado por cliente ou por chave de API no gateway
+- [[wiki/sources/o-que-e-api-management-red-hat]] — chave para APIs menos críticas; critério comentado

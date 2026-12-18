@@ -3,8 +3,8 @@ type: concept
 title: "Tolerância a Falha (Fault Tolerance)"
 aliases: ["FT", "Fault Tolerance", "fault-tolerant", "ativo-ativo"]
 date_created: 2026-08-03
-date_updated: 2026-10-02
-source_count: 3
+date_updated: 2026-12-18
+source_count: 4
 tags: ["tolerancia-a-falha", "alta-disponibilidade", "failover", "cluster", "arquitetura", "infra"]
 skill: tech-mentor-infra
 status: stub
@@ -47,8 +47,13 @@ O custo estrutural mais alto de FT vem de dois fatores, segundo a fonte:
 
 [[wiki/entities/bernardo-lobato]] argumenta que, com [[wiki/concepts/comunicacao-assincrona]], a queda de um serviço não prejudica a experiência global e, ao voltar, ele relê as mensagens que perdeu. Ressalva: isso depende de [[wiki/concepts/garantia-de-entrega]] e de consumidor idempotente.
 
+## Promessa do Cloud-Native
+
+[[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]] lista apps "tolerantes a falha" como resultado do [[wiki/concepts/cloud-native]], sem dizer como. Pelo que esta página registra, tolerância vem de redundância ativa, assincronia e entrega garantida, não do rótulo; quebrar em serviços sem isso aumenta os pontos de falha.
+
 ## Key Sources
 
 - [[wiki/sources/ha-vs-ft-alta-disponibilidade-tolerancia-a-falha]]
 - [[wiki/sources/comunicacao-assincrona-arquiteturas-distribuidas-bernardo-lobato]] — serviço que cai relê mensagens perdidas ao voltar
 - [[wiki/sources/arquitetura-distribuida-introducao-historico-desafios-bernardo-lobato]] — resiliência como motivo de adoção: falha pontual não interrompe todo o sistema, usuário conclui o objetivo 'nem que parcialmente'
+- [[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]] — tolerância a falha prometida pelo cloud-native, sem mecanismo descrito

@@ -3,8 +3,8 @@ type: concept
 title: "Decorator Pattern"
 aliases: ["padrão decorator", "design pattern decorator"]
 date_created: 2026-05-01
-date_updated: 2026-12-10
-source_count: 10
+date_updated: 2026-12-17
+source_count: 11
 tags: [design-patterns, structural, decorator, oop]
 skill: tech-mentor-backend
 status: stub
@@ -68,6 +68,10 @@ Tensão com a skill: a referência `design-patterns.md` descreve o Decorator com
 
 Tensão com a seção acima: são quatro camadas para ler e formatar um texto, exatamente o empilhamento que Ousterhout chama de raso e de [[wiki/concepts/classite]]. O post não discute o custo. Os dois concordam que a extensão deve ficar fora do núcleo; divergem sobre se cada pequena variação merece uma classe.
 
+## O jeito de estender uma classe final (Yegor, 2014)
+
+Em [[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]], o Decorator é a contrapartida de proibir a herança: se a classe é `final`, estende-se embrulhando a instância. O exemplo é `OnlyValidStatus`, que recebe um `Status`, chama `read()` e lança exceção acima de 400. Ao contrário da sobrescrita, os métodos internos do objeto original continuam chamando a versão deles. O pré-requisito é a classe implementar uma interface. Ver [[wiki/concepts/classe-final-ou-abstrata]].
+
 ## Key Sources
 
 - [[wiki/sources/decorator-xunitpatterns]]
@@ -80,3 +84,4 @@ Tensão com a seção acima: são quatro camadas para ler e formatar um texto, e
 - [[wiki/sources/filosofia-do-design-de-software-cap-04-modulos-devem-ser-profundos]] — `java.io` como classite e a regra de tornar o caso comum simples (4.7)
 - [[wiki/sources/filosofia-do-design-de-software-cap-07-camada-diferente-abstracao-diferente]] — 7.3: decorators rasos, quatro alternativas, `java.io` deveria ser uma classe só
 - [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] — mixins quebram encapsulamento; decoradores componíveis como alternativa, sem discutir o custo
+- [[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]] — decorar em vez de herdar quando a classe é final

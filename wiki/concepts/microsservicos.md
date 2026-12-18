@@ -3,8 +3,8 @@ type: concept
 title: "Microsserviços"
 aliases: ["microsservicos", "microservices", "arquitetura de microsserviços", "decomposição por domínio"]
 date_created: 2026-07-24
-date_updated: 2026-12-10
-source_count: 42
+date_updated: 2026-12-18
+source_count: 45
 tags: [microsservicos, arquitetura, bounded-context, distributed-monolith, circuit-breaker, resiliencia]
 skill: tech-mentor-backend
 status: draft
@@ -142,6 +142,14 @@ Na demo de [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fa
 
 Em [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]], a [[wiki/entities/uber]] descreve o outro lado da curva: com ~2.200 serviços críticos e milhares de engenheiros, investigar um problema atravessava ~50 serviços de 12 times e features simples exigiam 10 pontos de contato. Em vez de juntar serviços, a empresa pôs estrutura acima deles: [[wiki/concepts/doma-domain-oriented-microservice-architecture|DOMA]] (domínios, camadas, gateway por domínio, extensões). A tese é que microsserviço é uma biblioteca com custo de rede e o conjunto é um grande programa distribuído, então os princípios de organização de código continuam valendo. Também mediu a meia-vida de um microsserviço em 1,5 ano.
 
+## Na Receita Cloud-Native: Opcional, Não Ponto de Partida
+
+[[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]] repete a definição de Fowler & Lewis (capacidade de negócio, processo próprio, comunicação por API ou mensageria) e os põe como um dos quatro blocos de [[wiki/concepts/cloud-native]]. Mas avisa que não é preciso começar por eles: legado com arquitetura de serviços pragmática e CI/CD já acelera a entrega. Mesma conclusão de [[wiki/concepts/monolith-first]], vinda de um fornecedor que vende plataforma para microsserviços.
+
+## Microsserviços Serverless
+
+[[wiki/sources/o-que-e-serverless-red-hat]] chama de microsserviços serverless a combinação de arquitetura [[wiki/concepts/serverless]] com microsserviços, e diz que dá para misturar componentes serverless e tradicionais no mesmo app. O [[wiki/entities/knative]] roda os dois no Kubernetes, com [[wiki/concepts/scale-to-zero]] para os que ficam sem tráfego.
+
 ## Key Sources
 
 - [[wiki/sources/microsservicos-historia-soa-esb-bernardo-lobato]] — origem histórica (Peter Rogers 2005, SOA/ESB como contraponto, "Microservices — Java, the Unix Way" 2012), três requisitos práticos (standalone, deploy independente, funcionalidade útil), e o desafio de capacitação de time como diferença entre projetos que dão certo e os que fracassam
@@ -176,6 +184,7 @@ Em [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]], 
 - [[wiki/sources/rabbitmq-como-funciona-producer-exchange-fila-consumer-simulador]] — monolito distribuído como armadilha
 - [[wiki/sources/anti-corruption-layer-microsservicos-requisitos-arquiteturais]] — ACL na migração para microsserviços
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-2-o-que-e-arquitetura-de-software]] — citado como exemplo de estilo arquitetural, que o autor prefere não chamar de "arquitetura de software em si"
+- [[wiki/sources/o-que-e-api-management-red-hat]] — três desafios (quebrar, coordenar, proteger) e o papel do API management
 
 ## Key sources (adição 2026-10-06)
 
@@ -190,3 +199,5 @@ Em [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]], 
 - [[wiki/sources/desconstruindo-o-monolito-shopify]] — a Shopify recusou microsserviços por custo (pipelines, rede, deploys coordenados) e foi para monolito modular; corrige a nota da Kiper Academy acima
 - [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — Uber: microsserviços em escala degeneram em monolito em rede; DOMA como resposta (2.200 serviços → 70 domínios)
 - [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — com microsserviços, uma requisição pode exigir dezenas de chamadas; o gateway esconde isso do cliente
+- [[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]] — cloud-native não exige começar por microsserviços; definição clássica como bloco do cloud-native
+- [[wiki/sources/o-que-e-serverless-red-hat]] — microsserviços serverless; mistura de componentes serverless e tradicionais

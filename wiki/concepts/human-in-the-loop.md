@@ -3,8 +3,8 @@ type: concept
 title: "Human-in-the-Loop (HITL)"
 aliases: ["HITL", "human in the loop", "aprovação humana agente"]
 date_created: 2026-06-02
-date_updated: 2026-12-14
-source_count: 15
+date_updated: 2026-12-17
+source_count: 16
 tags: [hitl, human-in-the-loop, agente, spec-driven, aprovacao, controle, checkpoint, erros-compostos]
 skill: tech-mentor-ai
 status: stable
@@ -75,6 +75,10 @@ No [[wiki/entities/california-dmv]], a saída de ARC + watsonx passa por revisor
 
 No [[wiki/concepts/spec-driven-development]] do Balta, a validação humana entre fases ("revision gates") é um dos quatro princípios: depois da clarificação, sobre o relatório de análise e depois da implementação. O erro comum é aprovar sem ler. Motivo: código gerado rápido acumula decisões implícitas da IA que ninguém revisou. [[wiki/sources/spec-driven-development-o-que-e-balta]]
 
+## Na compra feita por agente
+
+[[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]] descreve uma compra sem humano até o relatório final. Na prática, o fluxo da Shopify para agentes ainda pede que o comprador confirme o total ou pague na página da loja `[external]` ([docs](https://shopify.dev/docs/agents)). Ver [[wiki/concepts/pagamento-por-agente]].
+
 ## Key Sources
 
 - [[wiki/sources/agentes-core]] — Um agente é um LLM em loop: decide, age via tools, observa resultado, itera. A diferença para um pipeline é a capacidade de roteamento dinâmico — o LLM escolhe o próximo passo. Complexidade...
@@ -102,3 +106,4 @@ No [[wiki/concepts/spec-driven-development]] do Balta, a validação humana entr
 ## Key sources (adição 2026-12-14)
 
 - [[wiki/sources/spec-driven-development-o-que-e-balta]]: portões de revisão humana entre as fases do SDD
+- [[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]]: compra autônoma × confirmação humana

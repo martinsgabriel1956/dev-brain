@@ -3,8 +3,8 @@ type: concept
 title: "Stateless"
 aliases: ["servidor stateless", "sem estado", "stateless server", "stateless architecture"]
 date_created: 2026-06-26
-date_updated: 2026-11-30
-source_count: 9
+date_updated: 2026-12-18
+source_count: 10
 tags: [system-design, stateless, escalabilidade, load-balancer, sessao]
 skill: tech-mentor-system-design
 status: draft
@@ -66,6 +66,10 @@ O mesmo trade-off aparece na dupla access token / refresh token: manter o access
 
 O [[wiki/entities/better-auth|Better Auth]] usa sessão stateful por padrão e oferece JWT como opção. O autor cita CSRF como custo. O ganho, que ele não cita, é a revogação imediata. Ver [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]].
 
+## Stateless Como Requisito do Serverless
+
+No FaaS, o contêiner é stateless e efêmero, e a página da Red Hat diz que serverless serve melhor a apps assíncronos e stateless que iniciam na hora ([[wiki/sources/o-que-e-serverless-red-hat]]). Estado precisa ir para banco, cache ou storage externo, pelo mesmo motivo do load balancer e do auto scaling registrado aqui.
+
 ## Key sources
 
 - [[wiki/sources/escalabilidade-vertical-horizontal-system-design]]
@@ -90,3 +94,4 @@ Upload salvo no disco local torna o servidor stateful: o load balancer manda o d
 
 - [[wiki/sources/upload-download-arquivos-gigantes-presigned-url-multipart-tier-s]] — upload no disco local quebra com load balancer e auto scaling
 - [[wiki/sources/better-auth-no-front-end-com-react-diego-fernandes]]: Better Auth: sessão stateful por padrão
+- [[wiki/sources/o-que-e-serverless-red-hat]] — contêiner de FaaS stateless e efêmero; serverless pede app stateless

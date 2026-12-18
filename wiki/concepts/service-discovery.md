@@ -3,8 +3,8 @@ type: concept
 title: "Service Discovery"
 aliases: ["service discovery", "descoberta de serviços", "service registry"]
 date_created: 2026-04-22
-date_updated: 2026-12-10
-source_count: 4
+date_updated: 2026-12-17
+source_count: 5
 tags: [sistemas-distribuidos, networking, microsservicos, kubernetes, consul]
 skill: tech-mentor-system-design
 status: stable
@@ -96,9 +96,14 @@ const services = await consul.health.service({ service: "order-service", passing
 | Server-side | Envoy, Kong, AWS ALB | Clientes simples, LB centralizado |
 | Service Mesh | Istio, Linkerd | Discovery + mTLS + observabilidade integrados |
 
+## Não é catálogo de APIs
+
+[[wiki/sources/o-que-e-api-management-red-hat]] diz que a plataforma de [[wiki/concepts/api-management]] fornece a descoberta dos microsserviços, com a documentação no portal. São dois problemas: esta página trata de software achando o endereço de uma instância em tempo de execução; o [[wiki/concepts/portal-do-desenvolvedor]] trata de pessoas achando qual API usar.
+
 ## Key Sources
 
 - [[wiki/sources/service-discovery]]
 - [[wiki/sources/api-gateway-padrao-essencial-arquiteturas-distribuidas]]
 - [[wiki/sources/reacao-artigo-visual-algoritmos-load-balancing]] — pré-requisito implícito de todo algoritmo de balanceamento simulado: o load balancer precisa conhecer o conjunto de servidores disponíveis antes de poder escolher entre eles
 - [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — gateway usa a service discovery por DNS do Kubernetes para rotear sem configuração manual
+- [[wiki/sources/o-que-e-api-management-red-hat]] — descoberta atribuída ao API management; mistura com catálogo

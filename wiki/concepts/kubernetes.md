@@ -3,8 +3,8 @@ type: concept
 title: "Kubernetes"
 aliases: ["k8s", "orquestrador de contêineres"]
 date_created: 2026-11-03
-date_updated: 2026-12-10
-source_count: 2
+date_updated: 2026-12-18
+source_count: 3
 tags: [kubernetes, conteineres, orquestracao, infra]
 skill: tech-mentor-infra
 status: stub
@@ -28,6 +28,10 @@ A fonte diz que Kubernetes evita lock-in porque todos os grandes provedores o of
 
 Segundo [[wiki/sources/o-que-faz-um-api-gateway-red-hat]], o [[wiki/concepts/api-gateway]] pode atuar como **Ingress controller** (intercepta o HTTP que entra no cluster e roteia por regras), usar a [[wiki/concepts/service-discovery]] por DNS do Kubernetes para achar os backends sem configuração manual, aplicar políticas de tráfego e de segurança, gerar observabilidade (logs, métricas, tracing distribuído) e se integrar a [[wiki/concepts/service-mesh]] como Istio e Linkerd. A fonte é da [[wiki/entities/red-hat]] e chama o OpenShift de "a forma mais eficiente" de orquestrar, o que é propaganda.
 
+## Serverless no Kubernetes: Knative
+
+Segundo [[wiki/sources/o-que-e-serverless-red-hat]], o Kubernetes não suporta workloads serverless nativamente: pods ficam ligados mesmo sem tráfego. O [[wiki/entities/knative]] acrescenta escala por requisição, [[wiki/concepts/scale-to-zero]] e eventos, e roda em qualquer cluster, inclusive on-premise.
+
 ## Key Sources
 
 - [[wiki/sources/utilizar-ou-nao-kubernetes-fluxo-de-decisao-cloud]] — quando usar e quando não usar
@@ -35,3 +39,4 @@ Segundo [[wiki/sources/o-que-faz-um-api-gateway-red-hat]], o [[wiki/concepts/api
 - [[wiki/sources/kubernetes-security]] — segurança em cinco camadas
 - [[wiki/sources/k8s-autoscaling]] — autoscaling
 - [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — API gateway como Ingress controller, com service discovery por DNS e integração com Istio/Linkerd
+- [[wiki/sources/o-que-e-serverless-red-hat]] — Kubernetes sem serverless nativo; Knative como camada serverless

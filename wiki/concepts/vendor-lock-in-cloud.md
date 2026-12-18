@@ -3,8 +3,8 @@ type: concept
 title: "Vendor Lock-in em Cloud"
 aliases: ["vendor lock-in", "lock-in de nuvem", "aprisionamento a provedor"]
 date_created: 2026-08-04
-date_updated: 2026-11-30
-source_count: 6
+date_updated: 2026-12-18
+source_count: 9
 tags: ["vendor-lock-in", "aws", "cloud", "arquitetura", "infra", "custo"]
 skill: tech-mentor-infra
 status: stub
@@ -49,6 +49,18 @@ Fonte sobre compute em nuvem: rodar em serviço proprietário prende ao provedor
 
 Sem padrão, cada backend de observabilidade (Prometheus, Zabbix, Datadog, Elastic) exige SDK e formato próprios, e trocar de ferramenta "muitas vezes até inviabiliza". Com [[wiki/concepts/opentelemetry]] e o [[wiki/concepts/opentelemetry-collector|Collector]], a troca vira configuração de exportador ([[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]]).
 
+## Agentes reduzem o lock-in?
+
+Segundo [[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]], um agente que compara e troca a cada uso derruba parte do [[wiki/concepts/custo-de-troca]]. Vale mais para serviço sem estado (OCR, PDF) do que para os casos desta página, em que o que prende é arquitetura e dado (inferência da wiki).
+
+## Cloud-Native: Portabilidade ou Lock-in?
+
+O termo [[wiki/concepts/cloud-native]] tem dois sentidos que dão respostas opostas aqui. Para Red Hat e CNCF, é rodar igual em nuvem pública, privada ou híbrida, o que reduz lock-in ([[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]]). No debate de multi-cloud, é usar os serviços gerenciados de um provedor e aceitar o lock-in onde a produtividade compensa [skill: tech-mentor-infra]. A mesma página da Red Hat recomenda [[wiki/concepts/serverless]], que costuma prender mais.
+
+## Serverless Admite o Lock-in
+
+A página da Red Hat sobre serverless lista vendor lock-in como desvantagem explícita: serviços muito integrados ao ecossistema do provedor dificultam migrar. A saída que ela vende é o [[wiki/entities/knative]] sobre Kubernetes, que troca dependência de provedor por custo de operar o cluster ([[wiki/sources/o-que-e-serverless-red-hat]]).
+
 ## Key Sources
 
 - [[wiki/sources/mainframe-as-a-service-casas-bahia-sulamerica-kyndryl]] — MaaS troca dependência de hardware por dependência de provedor (inferência; não discutido)
@@ -57,3 +69,6 @@ Sem padrão, cada backend de observabilidade (Prometheus, Zabbix, Datadog, Elast
 - [[wiki/sources/openrouter-como-profissional-provedores-quantizacao-retencao-fallback-ronald-hulk]] — open weight + agregador reduz dependência de um único fornecedor de modelo
 - [[wiki/sources/utilizar-ou-nao-kubernetes-fluxo-de-decisao-cloud]] — lock-in de serviços proprietários vs. portabilidade de Kubernetes e contêineres
 - [[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-telemetria-fabricio-veronez]]: lock-in de observabilidade e a saída via OTLP + Collector
+- [[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]]: agentes e custo de troca
+- [[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]] — cloud-native como portabilidade entre nuvens; tensão com serverless
+- [[wiki/sources/o-que-e-serverless-red-hat]] — lock-in como desvantagem do serverless; Knative como saída

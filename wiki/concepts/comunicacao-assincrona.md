@@ -3,8 +3,8 @@ type: concept
 title: "Comunicação Assíncrona"
 aliases: ["asynchronous communication", "comunicação assincrona", "async communication"]
 date_created: 2026-09-30
-date_updated: 2026-10-06
-source_count: 5
+date_updated: 2026-12-18
+source_count: 6
 tags: [comunicacao-assincrona, mensageria, polling, webhook, acoplamento, resiliencia, consistencia-eventual, arquiteturas-distribuidas]
 skill: tech-mentor-backend
 status: draft
@@ -53,6 +53,10 @@ Polling e webhook são comuns quando não se controla todos os sistemas (ex.: AP
 
 Pedidos publica 'pedido criado' e responde ao usuário; Pagamentos e E-mail reagem depois ([[wiki/concepts/monolito-distribuido]] é o que acontece sem isso). [[wiki/sources/rabbitmq-como-funciona-producer-exchange-fila-consumer-simulador]]
 
+## Serverless Favorece o Assíncrono
+
+A Red Hat aponta apps assíncronos como o melhor encaixe do [[wiki/concepts/serverless]], e a complexidade de muitas funções assíncronas como o primeiro contra ([[wiki/sources/o-que-e-serverless-red-hat]]).
+
 ## Key sources
 
 - [[wiki/sources/comunicacao-assincrona-arquiteturas-distribuidas-bernardo-lobato]] — definição, formas, exemplo de pedidos e três desafios
@@ -63,3 +67,4 @@ Pedidos publica 'pedido criado' e responde ao usuário; Pagamentos e E-mail reag
 ## Key sources (adição 2026-10-06)
 
 - [[wiki/sources/introducao-arquitetura-de-software-conceitos-decisoes-kiper-academy]] — responder 200 OK e avisar depois quando o processamento depende de terceiro lento.
+- [[wiki/sources/o-que-e-serverless-red-hat]] — assíncrono como melhor encaixe e primeiro contra do serverless

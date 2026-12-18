@@ -3,8 +3,8 @@ type: concept
 title: "Programação Orientada a Objetos"
 aliases: ["POO", "OOP", "object-oriented programming", "orientação a objetos"]
 date_created: 2026-11-03
-date_updated: 2026-12-10
-source_count: 17
+date_updated: 2026-12-17
+source_count: 18
 tags: [poo, oop, paradigma, historia-do-software, encapsulamento, polimorfismo, heranca, java]
 skill: tech-mentor-backend
 status: draft
@@ -89,6 +89,10 @@ Java foi revolução no mercado corporativo por ser "totalmente orientada a obje
 
 [[wiki/entities/yegor-bugayenko]], apoiado em *Object Thinking* (David West), defende uma definição estrita: em [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]], traits e [[wiki/concepts/mixin-oop|mixins]] ficam de fora, junto com [[wiki/concepts/classe-utilitaria|classes utilitárias]], getters, DTOs e anotações. O critério é o objeto não ter seu interior lido nem seu comportamento espalhado. É uma posição minoritária e polêmica, útil como contraste à OOP de mercado.
 
+## As sete virtudes (Yegor, 2014)
+
+[[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]] é a versão afirmativa da seção acima: o que um bom objeto deve ser, em sete regras, com avaliação em [[wiki/concepts/objetos-elegantes]]. A primeira, "existe na vida real", é justamente a definição de OO que Martin descarta por vaga. O autor também rejeita a classe como molde: ela seria a criadora ativa dos objetos.
+
 ## Key sources
 
 - [[wiki/sources/onde-foi-parar-programacao-orientada-a-objetos-bernardo-lobato]] — história do paradigma e tese de que ele mudou de lugar na arquitetura
@@ -108,3 +112,4 @@ Java foi revolução no mercado corporativo por ser "totalmente orientada a obje
 - [[wiki/sources/curso-java-completo-cap-03-03-historico-e-edicoes-de-java]]: Java "totalmente orientada a objetos" (precisão)
 - [[wiki/sources/curso-java-completo-cap-03-05-estrutura-de-uma-aplicacao-java]]: classe como unidade lógica básica
 - [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] — traits e mixins excluídos de uma definição estrita de OOP
+- [[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]] — sete regras para um bom objeto; classe como criadora, não molde

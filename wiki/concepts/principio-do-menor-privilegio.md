@@ -3,8 +3,8 @@ type: concept
 title: "Princípio do Menor Privilégio"
 aliases: ["least privilege", "principle of least privilege", "PoLP", "menor privilégio", "permissão mínima"]
 date_created: 2026-06-10
-date_updated: 2026-12-14
-source_count: 6
+date_updated: 2026-12-17
+source_count: 7
 tags: [security, least-privilege, iam, vpc, appsec, arquitetura-seguranca, defense-in-depth]
 skill: tech-mentor-security
 status: stable
@@ -65,6 +65,10 @@ O menor privilégio também se aplica ao próprio acesso SSH: [[wiki/concepts/ss
 
 Um [[wiki/concepts/mcp-gateway]] por perfil: júnior só com alguns apps e só leitura; sênior/tech lead com escrita. Filtrar tools (Stripe só `read`, sem `get users` no Notion) limita o que o agente faz em nome do usuário. [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]
 
+## Agente que gasta dinheiro
+
+[[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]] pergunta como impedir que um agente comprometido gaste tudo o que alcança. O menor privilégio aqui é teto de valor, fornecedor permitido e validade, aplicados no servidor. Ver [[wiki/concepts/pagamento-por-agente]].
+
 ## Key Sources
 
 - [[wiki/sources/cinco-praticas-seguranca-pragmatic-programmer]] — exemplos: backend read-only, banco dentro de VPC, bastion host para acesso externo
@@ -76,3 +80,4 @@ Um [[wiki/concepts/mcp-gateway]] por perfil: júnior só com alguns apps e só l
 ## Key sources (adição 2026-12-14)
 
 - [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]: menor privilégio aplicado a tools de agente
+- [[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]]: limite de gasto para agentes

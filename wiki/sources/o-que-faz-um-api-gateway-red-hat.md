@@ -3,7 +3,7 @@ type: source
 title: "O que faz um API gateway? (Red Hat)"
 aliases: ["what does an api gateway do", "api gateway red hat", "api gateway e gerenciamento de apis"]
 date_created: 2026-12-10
-date_updated: 2026-12-10
+date_updated: 2026-12-17
 source_count: 0
 tags: [api-gateway, api-management, rate-limiting, circuit-breaker, kubernetes, ingress, service-mesh, serverless, red-hat, 3scale]
 skill: tech-mentor-backend
@@ -51,14 +51,14 @@ Página de tópico da [[wiki/entities/red-hat]] (publicada em 2019, com seções
 
 ## Contradições e ressalvas
 
-- **REST "escala pior por statelessness" está ao contrário.** Ausência de estado no servidor é justamente o que permite escalar horizontalmente: qualquer instância atende qualquer requisição. A wiki já registra as duas metades: REST tem comunicação sem estado como pilar ([[wiki/concepts/api-rest]]) e servidores precisam ser stateless para o balanceador distribuir livremente ([[wiki/concepts/load-balancer]]). O texto também trata "HTTP API" e "REST API" como categorias gerais, quando o par parece vir dos dois tipos de produto do AWS API Gateway (HTTP API e REST API), em que a diferença é de features e preço do serviço, não de estilo arquitetural ([[wiki/sources/15-servicos-essenciais-aws-para-dominar-qualquer-arquitetura]]; [skill: tech-mentor-backend] tabela "HTTP API vs REST API" em `api-gateway.md`). Confiança alta de que o trecho está confuso; média de que veio da AWS.
+- **REST "escala pior por statelessness" está ao contrário.** Ausência de estado no servidor é justamente o que permite escalar horizontalmente: qualquer instância atende qualquer requisição. A wiki já registra as duas metades: REST tem comunicação sem estado como pilar ([[wiki/concepts/api-rest]]) e servidores precisam ser stateless para o balanceador distribuir livremente ([[wiki/concepts/load-balancer]]). O texto também trata "HTTP API" e "REST API" como categorias gerais, quando o par parece vir dos dois tipos de produto do AWS API Gateway (HTTP API e REST API), em que a diferença é de features e preço do serviço, não de estilo arquitetural ([[wiki/sources/15-servicos-essenciais-aws-para-dominar-qualquer-arquitetura]]; [skill: tech-mentor-backend] tabela "HTTP API vs REST API" em `api-gateway.md`). Confiança alta de que o trecho está confuso; média de que veio da AWS. **Atualização (2026-12-17):** agora alta. A página irmã [[wiki/sources/o-que-e-api-management-red-hat]] repete a lista de recursos da documentação da AWS para o produto "REST API".
 - **Gateway que escala a infraestrutura sozinho.** A seção "infraestrutura de rede global" diz que o gateway escala recursos dinamicamente e faz pagar só pelo que se usa. Isso descreve um gateway gerenciado (serverless) ou o autoscaling da plataforma, não algo que um gateway faz por si. Confiança média.
 - **Edge functions sem custo.** A Red Hat lista billing, analytics, alertas e políticas como funções do gateway sem falar de custo. [[wiki/sources/api-gateway-padrao-essencial-arquiteturas-distribuidas]] avisa que acumular funções de borda vira gargalo, e o texto também não menciona o gateway como single point of failure. Viés de fornecedor: o texto vende uma plataforma de API management.
 - **Data.** O cabeçalho diz 8 jan 2019, mas as seções de Kubernetes/Istio e de custo têm cara de acréscimo posterior. A página não mostra data de atualização.
 
 ## Open Questions
 
-- Onde termina o API gateway e começa o API management? O texto põe o gateway como interceptador e o "sistema de gestão" como executor das funções. Em produtos como Kong ou 3scale, o gateway (data plane) aplica as políticas e o management (control plane, portal, analytics) as configura. A wiki ainda não tem fonte que trate data plane × control plane.
+- (Respondida em parte por [[wiki/sources/o-que-e-api-management-red-hat]]: o gateway é um componente, ao lado de portal, ciclo de vida e analytics.) Onde termina o API gateway e começa o API management? O texto põe o gateway como interceptador e o "sistema de gestão" como executor das funções. Em produtos como Kong ou 3scale, o gateway (data plane) aplica as políticas e o management (control plane, portal, analytics) as configura. A wiki ainda não tem fonte que trate data plane × control plane.
 - Ingress controller × API gateway × Gateway API do Kubernetes: a wiki não tem página de Ingress. Fica como candidato a stub quando aparecer uma fonte de infra.
 - Throttling × rate limiting: o texto separa os dois, mas não diz onde um acaba e o outro começa. [[wiki/concepts/rate-limiting]] trata os dois juntos.
 

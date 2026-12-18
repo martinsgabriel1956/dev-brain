@@ -3,8 +3,8 @@ type: concept
 title: "API Economy"
 aliases: ["economia das APIs", "API como produto", "API-as-a-product"]
 date_created: 2026-08-18
-date_updated: 2026-12-10
-source_count: 4
+date_updated: 2026-12-17
+source_count: 6
 tags: [api-economy, modelo-de-negocio, api, historia-da-computacao]
 skill: tech-mentor-backend
 status: stub
@@ -31,9 +31,19 @@ O crescimento do consumo massivo de APIs públicas/comerciais é uma das forças
 
 Com a popularização das APIs e da API Economy, o controle de taxa migrou das redes para APIs, gateways e LBs. Ver [[wiki/concepts/rate-limiting]].
 
+## Terceira onda? O consumidor da API é um agente
+
+[[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]] sugere o passo seguinte: quem escolhe a API, não só quem a chama, passa a ser software. O fornecedor compete por tarefa, com preço e limites legíveis por máquina. É tese, sem dado de adoção. Ver [[wiki/concepts/agente-como-cliente-de-software]].
+
+## O contrato de uso (Red Hat)
+
+[[wiki/sources/o-que-e-api-management-red-hat]] descreve a mecânica da monetização: contrato de uso com base numa métrica, como número de chamadas, e consumidores divididos em faixas com acesso e qualidade de serviço diferentes. [skill: tech-mentor-backend] lembra que a medição vira infraestrutura crítica, porque erro nela é erro na fatura.
+
 ## Key Sources
 
 - [[wiki/sources/historia-e-evolucao-das-apis-bernardo-lobato]] — as duas ondas de API economy (anos 2000 abertura pública, anos 2010 API como produto), e a pressão resultante por segurança/governança nos anos 2020
 - [[wiki/sources/historia-oauth2-antipadrao-senha-bernardo-lobato]] — 2006 como o momento em que o antipadrão da senha se tornou insustentável frente ao crescimento da API Economy, motivando a criação do OAuth
 - [[wiki/sources/rate-limit-arquitetura-onde-aplicar-estado-compartilhado-bernardo-lobato]] — controle de taxa chega a APIs e gateways
 - [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — APIs monetizadas ligadas a billing e consumo em camadas (tiered consumption) via gateway
+- [[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]]: agente como quem escolhe a API
+- [[wiki/sources/o-que-e-api-management-red-hat]] — monetização por contratos de uso e faixas

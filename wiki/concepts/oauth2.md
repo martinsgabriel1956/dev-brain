@@ -3,8 +3,8 @@ type: concept
 title: "OAuth 2.0"
 aliases: ["OAuth", "OAuth 2.0", "delegação de acesso", "authorization code flow"]
 date_created: 2026-07-27
-date_updated: 2026-11-03
-source_count: 10
+date_updated: 2026-12-17
+source_count: 11
 tags: [oauth2, autorizacao, autenticacao, seguranca, delegacao-de-acesso]
 skill: tech-mentor-security
 status: draft
@@ -118,3 +118,4 @@ Em ambientes corporativos que já usam [[wiki/concepts/saml|SAML]] para federaç
 - [[wiki/sources/historia-e-evolucao-das-apis-bernardo-lobato]] — OAuth situado na linha do tempo geral das APIs: consolidação nos anos 2020 como resposta de governança/segurança à escala de consumo de API alcançada pelas duas ondas de [[wiki/concepts/api-economy]] das décadas anteriores
 - [[wiki/sources/autenticacao-federada-sso-saml-bernardo-lobato]] — ponte SAML→OAuth: assertion SAML validada por um Authorization Server em troca de um access token
 - [[wiki/sources/historia-oauth2-antipadrao-senha-bernardo-lobato]] — origem histórica exata (Blaine Cook/Twitter, Larry Halff/Magnolia, RFC 5849/6749), antipadrão da senha nomeado, os quatro pilares, grant types (Authorization Code/Client Credentials/Refresh Token) e distinção token opaco (introspecção) vs. autoassinado (validação local)
+- [[wiki/sources/o-que-e-api-management-red-hat]] — OAuth recomendado para APIs externas ou críticas, sem separar autorização de autenticação

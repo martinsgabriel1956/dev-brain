@@ -3,8 +3,8 @@ type: concept
 title: "Getters e Setters (métodos de acesso)"
 aliases: ["getters e setters", "getFoo setFoo", "accessor methods", "métodos de acesso", "getters and setters", "métodos getter e setter"]
 date_created: 2026-12-03
-date_updated: 2026-12-10
-source_count: 2
+date_updated: 2026-12-17
+source_count: 3
 tags: [design, ousterhout, poo, java, encapsulamento, ocultamento-de-informacao, modulo-raso]
 skill: tech-mentor-backend
 status: draft
@@ -39,7 +39,12 @@ Eles permitem pôr lógica na leitura ou escrita (atualizar valores relacionados
 
 [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] põe getters ao lado de anotações, DTOs, classes utilitárias e [[wiki/concepts/mixin-oop|mixins]]: tudo isso, para [[wiki/entities/yegor-bugayenko]], desmonta o objeto e deixa funcionalidade onde ele não vê. Converge com a crítica de Ousterhout acima por outro caminho (pureza OOP em vez de profundidade de módulo).
 
+## Setter como traição (Yegor, 2014)
+
+Em [[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]], o setter é recusado pela [[wiki/concepts/imutabilidade]], não pela interface rasa de Ousterhout nem pela invariante: o objeto representa uma entidade, e um `setURL()` o faria passar a representar outra. Três caminhos diferentes para a mesma recusa.
+
 ## Key Sources
 
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.6: getters e setters como métodos rasos e exposição de implementação
 - [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] — getters na mesma família de mixins, DTOs e anotações
+- [[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]] — setter quebra a imutabilidade e a identidade do objeto

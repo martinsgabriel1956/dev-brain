@@ -26,6 +26,11 @@ date_updated: 2026-12-17
 
 | Página | TL;DR |
 |---|---|
+| [[wiki/sources/o-que-e-serverless-red-hat]] | Página de tópico da [[wiki/entities/red-hat\|Red Hat]] (2024, atualizada em 2026; raw reescrito por direitos autorais): [[wiki/concepts/serverless\|serverless]] por evento e por uso; computação × arquitetura; FaaS, BaaS, banco, contêiner, edge; casos de uso stateless e assíncronos; [[wiki/entities/knative\|Knative]] e [[wiki/concepts/scale-to-zero\|scale-to-zero]] no Kubernetes; ressalvas: Knative Build descontinuado, faltam cold start e custo sem teto |
+| [[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]] | Página de tópico da [[wiki/entities/red-hat\|Red Hat]] (2022; raw reescrito por direitos autorais): [[wiki/concepts/cloud-native\|cloud-native]] = serviços pequenos e fracamente acoplados, portáveis entre nuvens; DevOps, microsserviços, APIs e contêineres; não precisa começar por microsserviços; [[wiki/concepts/serverless\|serverless]] como passo seguinte; ressalvas: dois sentidos do termo, serverless prende ao provedor |
+| [[wiki/sources/o-que-e-api-management-red-hat]] | Página de tópico da [[wiki/entities/red-hat\|Red Hat]] (2019, modificada em 2025; raw reescrito por direitos autorais): [[wiki/concepts/api-management\|API management]] como controle centralizado: gateway, [[wiki/concepts/portal-do-desenvolvedor\|portal]], ciclo de vida, analytics, monetização; cinco [[wiki/concepts/objetivos-de-desempenho-de-api\|objetivos de desempenho]]; ressalvas: 3scale em fim de vida, "API REST" copia o produto da AWS, catálogo ≠ service discovery |
+| [[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]] | [[wiki/entities/yegor-bugayenko\|Yegor Bugayenko]] (20/11/2014; raw reescrito por causa da licença): [[wiki/concepts/objetos-elegantes\|sete virtudes]] do bom objeto: existe na vida real, trabalha por contrato, é único, é imutável, nada estático, nome não é cargo, [[wiki/concepts/classe-final-ou-abstrata\|classe final ou abstrata]]; conferência: `equals` do exemplo dá `false`, a classe abstrata não compila, estático não é inseguro entre threads por definição |
+| [[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]] | [[wiki/entities/max-lorian\|Max Lorian]] (Medium, 22/09/2026; raw reescrito por direitos autorais): o [[wiki/concepts/agente-como-cliente-de-software\|comprador de software]] passa a ser um agente, que derruba [[wiki/concepts/custo-de-troca]] e teatro de preços; falta [[wiki/concepts/pagamento-por-agente\|identidade, permissão e pagamento]] para máquinas ([[wiki/concepts/http-402-payment-required\|HTTP 402]]). Ressalvas: sem dado de adoção; Pay Per Crawl em beta fechado; estudos mostram agentes manipuláveis por descrição e posição |
 | [[wiki/sources/what-is-failure-martin-fowler]] | Bliki de [[wiki/entities/martin-fowler\|Fowler]] (15/05/2003, fonte primária; raw reescrito por direitos autorais): os 34% de sucesso do CHAOS report ([[wiki/entities/standish-group\|Standish Group]]) medem acerto de estimativa, não de projeto; Windows 95 atrasou e venceu; [[wiki/concepts/sucesso-de-projeto-de-software\|sucesso]] = satisfação do negócio em relação ao custo. Ressalva: no relatório, projeto atrasado é *challenged*, não *failed* |
 | [[wiki/sources/dicas-do-comando-history-no-linux-linuxtips]] | [[wiki/entities/jeferson-fernando\|Jeferson Fernando]] ([[wiki/entities/linuxtips\|LINUXtips]]): achar, repetir e corrigir comandos no Bash: `history \| grep`, Ctrl+R, [[wiki/concepts/expansao-de-historico\|expansão com `!`]] (`!!`, `!$`, `!cp:2`, `^gep^grep`), `:p` para conferir antes, `HISTTIMEFORMAT`. Comandos testados. Ressalva: `history -c` não apaga o [[wiki/concepts/historico-de-comandos-do-shell\|`~/.bash_history`]]; falta o `history -w` |
 | [[wiki/sources/embeddings-e-bases-vetoriais-por-debaixo-dos-panos-michele-brito]] | [[wiki/entities/michele-brito\|Michele Brito]]: o que fica por baixo do RAG: [[wiki/concepts/modelo-de-embedding\|modelo de embedding]] (não é a LLM do chat) → vetor de dimensão fixa → `content` + `embedding` + `metadata` no [[wiki/concepts/vector-store\|vector store]]; busca com métrica + algoritmo ([[wiki/concepts/busca-de-vizinhos-mais-proximos\|KNN × ANN]], [[wiki/concepts/hnsw\|HNSW]]); [[wiki/concepts/migracao-de-modelo-de-embedding\|trocar o modelo]] refaz a base. Demo em [[wiki/entities/spring-ai\|Spring AI]]. Ressalvas: mais dimensões não garantem precisão; embedding pode ser invertido em texto |
@@ -1379,6 +1384,42 @@ date_updated: 2026-12-17
 
 ## Concepts
 
+### O que é serverless: Red Hat (2026-12-18)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/scale-to-zero]] | Sem tráfego, nenhuma instância e nenhum custo de computação; o preço é o cold start |
+
+### Entendendo aplicações cloud-native: Red Hat (2026-12-18)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/cloud-native]] | Serviços pequenos e fracamente acoplados, contêiner, DevOps, CI/CD; portável entre nuvens, ou nativo de um provedor, conforme quem usa o termo |
+| [[wiki/concepts/serverless]] | Provedor cuida de servidor e escala; função × contêiner; cold start, custo sem teto e lock-in |
+
+### O que é API management: Red Hat (2026-12-17)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/portal-do-desenvolvedor]] | Autoatendimento de quem consome a API: documentação, SDKs, cadastro, chaves; não é service discovery |
+| [[wiki/concepts/objetivos-de-desempenho-de-api]] | Confiabilidade, flexibilidade, qualidade, velocidade e custo; o que medir em cada um |
+
+### Sete virtudes de um bom objeto: Yegor Bugayenko (2026-12-17)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/objetos-elegantes]] | Escola de OOP de Yegor: objeto como representante de algo real; sete virtudes, com avaliação de quanto cada uma se sustenta |
+| [[wiki/concepts/classe-final-ou-abstrata]] | Projetar para herança ou proibi-la; classe base frágil; Bloch, Fowler, Kotlin, `sealed` |
+
+### Clientes de software estão virando software: Max Lorian (2026-12-17)
+
+| Page | Hook |
+|---|---|
+| [[wiki/concepts/agente-como-cliente-de-software]] | O agente descobre, compara e opera o serviço; o que muda para quem vende e por que ele não é comprador racional |
+| [[wiki/concepts/custo-de-troca]] | O que prende o cliente ao fornecedor; o que um agente remove e o que não remove |
+| [[wiki/concepts/pagamento-por-agente]] | Identidade × delegação × liquidação; mandato com teto, limite no servidor, idempotência |
+| [[wiki/concepts/http-402-payment-required]] | Reservado na RFC, usado por Pay Per Crawl, MPP e x402 para cobrar de máquinas |
+
 ### What Is Failure: Martin Fowler (2026-12-17)
 
 | Page | Hook |
@@ -1455,7 +1496,7 @@ date_updated: 2026-12-17
 
 | Page | Hook |
 |---|---|
-| [[wiki/concepts/api-management]] | Sistema de gestão de APIs (auth, rate limit, billing, analytics, políticas); o gateway é uma parte dele (stub) |
+| [[wiki/concepts/api-management]] | Distribuir, controlar e analisar APIs: gateway, portal, ciclo de vida, segurança, analytics e monetização |
 
 ### O Programador Pragmático: prefácio da primeira edição (2026-12-10)
 
@@ -5216,6 +5257,18 @@ date_updated: 2026-12-17
 
 ## Entities
 
+### O que é serverless: Red Hat (2026-12-18)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/knative]] | Serverless sobre qualquer Kubernetes: Serving, Eventing, Functions; o Build foi descontinuado em 2019 |
+
+### Clientes de software estão virando software: Max Lorian (2026-12-17)
+
+| Page | Hook |
+|---|---|
+| [[wiki/entities/max-lorian]] | Autor do Medium ("Maxime"); ensaios sobre agentes e IA de código (stub) |
+
 ### What Is Failure: Martin Fowler (2026-12-17)
 
 | Page | Hook |
@@ -5263,7 +5316,7 @@ date_updated: 2026-12-17
 
 | Page | Hook |
 |---|---|
-| [[wiki/entities/red-hat]] | Empresa open source; OpenShift, OpenShift API Management e 3scale API Management (stub) |
+| [[wiki/entities/red-hat]] | Empresa open source; OpenShift; 3scale e OpenShift API Management em fim de vida (stub) |
 
 ### O Programador Pragmático: prefácio da primeira edição (2026-12-10)
 
@@ -5276,7 +5329,7 @@ date_updated: 2026-12-17
 
 | Page | Hook |
 |---|---|
-| [[wiki/entities/yegor-bugayenko]] | Autor do blog yegor256.com e de *Elegant Objects*; OOP estrita contra utilitários, getters, DTOs, anotações e mixins |
+| [[wiki/entities/yegor-bugayenko]] | Autor do blog yegor256.com e de *Elegant Objects*; OOP estrita contra utilitários, getters, DTOs, anotações e mixins; sete virtudes do bom objeto |
 
 ### Introducing DOMA: Uber (2026-12-09)
 

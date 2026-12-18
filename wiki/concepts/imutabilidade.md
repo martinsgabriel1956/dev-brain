@@ -3,8 +3,8 @@ type: concept
 title: "Imutabilidade"
 aliases: ["immutability", "dados imutáveis", "readonly"]
 date_created: 2026-04-25
-date_updated: 2026-12-10
-source_count: 28
+date_updated: 2026-12-17
+source_count: 29
 tags: [imutabilidade, software-design, estado, clean-code, programacao-funcional, datomic, event-sourcing, strings, encoding]
 skill: tech-mentor-backend
 status: stable
@@ -112,11 +112,18 @@ Em [[wiki/sources/javascript-ninja-objeto-string]], `concat`, `replace`, `slice`
 
 Em [[wiki/sources/javascript-ninja-objeto-string-parte-2]], a primeira letra maiúscula só aparece em `fer` porque o resultado é atribuído de volta (`fer = fer[0].toUpperCase() + fer.slice(1)`); `toUpperCase` e `slice` não mexem na string original ([[wiki/concepts/metodos-de-string-javascript]]).
 
+## Objeto imutável com resposta variável (Yegor Bugayenko)
+
+[[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]] separa duas coisas que se confundem: **estado encapsulado** fixo e **valor devolvido** fixo. Um objeto que guarda uma URL e consulta o status dela a cada chamada é imutável, porque aponta sempre para a mesma página, mesmo que a resposta mude. Não é função pura, já que há I/O.
+
+Benefícios que o post lista: construir, testar e usar é mais simples; segurança entre threads; sem [[wiki/concepts/temporal-coupling|acoplamento temporal]]; sem cópia defensiva; falha atômica; cache fácil; menos `null`. `[external]` Em Java, a garantia entre threads depende de os campos serem `final` ([JLS 17.5](https://docs.oracle.com/javase/specs/jls/se21/html/jls-17.html)), detalhe que o exemplo do post esquece. É a quarta virtude dos [[wiki/concepts/objetos-elegantes|objetos elegantes]].
+
 ## Key sources
 
 - [[wiki/sources/acoplamento-abstracao-estado]]
 - [[wiki/sources/nubank-clojure-datomic-event-sourcing]]
 - [[wiki/sources/como-strings-realmente-funcionam]] — motivação técnica para imutabilidade de strings: proteger encoding UTF-8 de corrupção por indexação de bytes
+- [[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]] — virtude 4: estado fixo, resposta pode variar; sem setters
 
 ## Na NLW #2, dia 3 (Diego Fernandes)
 

@@ -3,8 +3,8 @@ type: concept
 title: "Service Mesh"
 aliases: ["service mesh", "malha de serviços"]
 date_created: 2026-04-22
-date_updated: 2026-12-10
-source_count: 3
+date_updated: 2026-12-18
+source_count: 4
 tags: [service-mesh, kubernetes, microsservicos, infraestrutura, resiliencia, seguranca]
 skill: tech-mentor-system-design
 status: stable
@@ -70,8 +70,13 @@ Kiali visualiza o service graph com taxas de erro por link e status mTLS em temp
 
 [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] descreve o gateway integrado a Istio e Linkerd no [[wiki/concepts/kubernetes]]: o mesh cuida do tráfego interno e o gateway acrescenta ingress externo, segurança de borda e gerenciamento global de tráfego. Confirma a divisão norte-sul × leste-oeste já registrada aqui.
 
+## Opcional no Cloud-Native
+
+[[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]] cita o mesh só de passagem: a comunicação entre microsserviços "pode ser" gerenciada por ele. Bate com a seção Quando Usar / Evitar desta página: é peça para quando há muitos serviços, não requisito do [[wiki/concepts/cloud-native]].
+
 ## Key Sources
 
 - [[wiki/sources/grpc]] — gRPC usa HTTP/2 + Protobuf para comunicação entre serviços. Schema-first via `.proto`. 4 padrões de comunicação: Unary, Server Streaming, Client Streaming, Bidirectional Streaming. Vantagens vs REST:...
 - [[wiki/sources/service-mesh]]
 - [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — gateway integrado a Istio e Linkerd para ingress externo e segurança de borda
+- [[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]] — mesh como camada opcional de comunicação entre microsserviços

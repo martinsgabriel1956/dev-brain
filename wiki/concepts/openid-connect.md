@@ -3,8 +3,8 @@ type: concept
 title: "OpenID Connect (OIDC)"
 aliases: ["OIDC", "OpenID Connect", "ID Token", "Entrar com Google", "login social"]
 date_created: 2026-07-27
-date_updated: 2026-11-24
-source_count: 4
+date_updated: 2026-12-17
+source_count: 5
 tags: [oidc, openid-connect, autenticacao, identidade-federada, jwt, seguranca]
 skill: tech-mentor-security
 status: draft
@@ -74,3 +74,4 @@ Na [[wiki/sources/frontpush-dashboards-principios-parte-1|aula 04 do módulo de 
 - [[wiki/sources/autenticacao-moderna-senha-sessao-jwt-oauth-mfa-passkeys]] — nonce contra replay; escopos e princípio do menor privilégio
 - [[wiki/sources/openid-connect-oidc-autenticacao-alem-do-oauth]] — contexto histórico do OpenID original vs. OIDC; JSON vs. XML; ROPC; fluxo completo
 - [[wiki/sources/frontpush-dashboards-principios-parte-1]]: FrontPUSH, dashboards aula 04: login social como fluxo
+- [[wiki/sources/o-que-e-api-management-red-hat]] — OpenID como recurso de identidade de uma plataforma de [[wiki/concepts/api-management]]

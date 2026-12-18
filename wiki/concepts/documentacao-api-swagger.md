@@ -3,8 +3,8 @@ type: concept
 title: "Documentação de API com Swagger/Scalar"
 aliases: ["swagger", "scalar", "api reference", "openapi portfolio"]
 date_created: 2026-04-25
-date_updated: 2026-08-24
-source_count: 3
+date_updated: 2026-12-17
+source_count: 4
 tags: [documentacao, swagger, scalar, openapi, api, portfolio]
 skill: tech-mentor-leadership
 status: stub
@@ -40,8 +40,13 @@ Demonstra que o candidato pensa em quem vai consumir a API, não só em quem vai
 - [[spec-driven-development]] — OpenAPI/Swagger como artefato de spec de boundary REST, ao lado de `.proto` (gRPC) e schema (GraphQL)
 - [[wiki/concepts/javadoc-api-reference]] — mesmo papel (referência exaustiva de métodos/parâmetros/retornos), aplicado a bibliotecas/linguagens em vez de APIs HTTP
 
+## Dentro de um portal
+
+Documentação é o núcleo do [[wiki/concepts/portal-do-desenvolvedor]], que soma cadastro, credenciais, exemplos e SDKs ([[wiki/sources/o-que-e-api-management-red-hat]]). A rota `/docs` desta página é a versão mínima da mesma ideia.
+
 ## Key sources
 
 - [[wiki/sources/diferenciais-portfolio-backend-junior]]
 - [[wiki/sources/tdd-sdd-bdd-era-ia]]
 - [[wiki/sources/como-ler-documentacao-de-uma-linguagem-de-programacao]] — API reference generalizada para o contexto de linguagem/framework (JavaDoc)
+- [[wiki/sources/o-que-e-api-management-red-hat]] — documentação como parte do portal do desenvolvedor

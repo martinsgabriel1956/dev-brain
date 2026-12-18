@@ -3,8 +3,8 @@ type: concept
 title: "Mensageria"
 aliases: ["message broker", "queue", "stream", "eda", "event driven"]
 date_created: 2026-04-23
-date_updated: 2026-10-08
-source_count: 18
+date_updated: 2026-12-18
+source_count: 19
 tags: [mensageria, kafka, rabbitmq, sqs, queue, stream, eda, at-least-once, dlq]
 skill: tech-mentor-backend
 status: stub
@@ -49,6 +49,10 @@ Visão introdutória: produtor → fila/log → consumidores no seu ritmo; desac
 
 O produtor publica numa exchange, não na fila ([[wiki/concepts/modelo-mental-rabbitmq]]); critério de uso em [[wiki/concepts/quando-usar-mensageria]]. [[wiki/sources/rabbitmq-como-funciona-producer-exchange-fila-consumer-simulador]]
 
+## Mensageria no Cloud-Native
+
+No [[wiki/concepts/cloud-native]], microsserviços se comunicam por [[wiki/concepts/api]] ou por mensageria ([[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]]). A página não diz quando usar cada um; ver [[wiki/concepts/quando-usar-mensageria]].
+
 ## Key Sources
 
 
@@ -70,3 +74,4 @@ O produtor publica numa exchange, não na fila ([[wiki/concepts/modelo-mental-ra
 - [[wiki/sources/cqrs-desbalanco-leitura-escrita-banco-de-leitura-eventos]] — eventos de CQRS transportados como mensagens numa fila gerenciada por broker; consumer assíncrono apartado da aplicação de escrita
 - [[wiki/sources/rabbitmq-como-funciona-producer-exchange-fila-consumer-simulador]] — exemplo de loja síncrona vs eventos, exchanges e ack
 - [[wiki/sources/arquitetura-orientada-a-eventos-luiz-gago-faria-otavio-santana-eduardo-macris]] — mensageria sozinha (broker como mediador, ex.: webhook→fila) não é EDA; ver [[wiki/concepts/mensageria-vs-eda]]
+- [[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]] — mensageria como um dos dois meios de comunicação entre microsserviços

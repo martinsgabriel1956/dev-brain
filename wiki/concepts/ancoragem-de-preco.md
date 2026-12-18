@@ -3,8 +3,8 @@ type: concept
 title: "Ancoragem de Preço"
 aliases: ["price anchoring", "ancoragem de valor", "efeito de ancoragem", "anchoring", "decoy premium"]
 date_created: 2026-08-11
-date_updated: 2026-11-23
-source_count: 2
+date_updated: 2026-12-17
+source_count: 3
 tags: [precificacao, negocio, psicologia-de-preco, posicionamento, mercado-de-ia, freelance]
 skill: tech-mentor-ai
 status: stub
@@ -50,7 +50,12 @@ A ancoragem não teria função sem [[wiki/concepts/corrida-preco-qualidade-llm|
 
 Na [[wiki/sources/frontpush-monetizacao-freelancer-como-criar-boas-ofertas|aula 09 do módulo Monetização e Freelancer]], [[wiki/entities/nasser|Násser]] ancora pelo valor, não por uma oferta premium: explicar todas as etapas antes, para que o preço seja comparado ao valor já percebido e não ao que o cliente "já sabe" ([[wiki/concepts/criar-consciencia-no-cliente]]).
 
+## Funciona com um agente comprador?
+
+[[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]] aposta que não: o agente calcula o custo unitário e ignora o plano feito para os outros parecerem baratos. Cautela: agentes não têm preferência neutra. Em testes, posição e descrição mudaram a escolha, e a sensibilidade a preço variou muito entre modelos `[external]` ([Allouah et al., 2025](https://arxiv.org/abs/2508.02630)).
+
 ## Key Sources
 
 - [[wiki/sources/precificacao-ancoragem-anthropic-opus-5-lancamento]] — único source até o momento.
 - [[wiki/sources/frontpush-monetizacao-freelancer-como-criar-boas-ofertas]]: valor explicado antes do preço
+- [[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]]: teatro de planos perde efeito quando o comprador é software

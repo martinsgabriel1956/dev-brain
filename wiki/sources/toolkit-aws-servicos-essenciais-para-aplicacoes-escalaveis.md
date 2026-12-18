@@ -3,7 +3,7 @@ type: source
 title: "Toolkit da AWS — Serviços Essenciais para Aplicações Escaláveis"
 aliases: ["toolkit AWS", "80/20 da AWS", "serviços essenciais AWS"]
 date_created: 2026-08-04
-date_updated: 2026-08-04
+date_updated: 2026-12-18
 source_count: 0
 tags: ["aws", "cloud", "ec2", "s3", "lambda", "ecs", "fargate", "elastic-beanstalk", "rds", "dynamodb", "api-gateway", "load-balancer", "vendor-lock-in", "serverless", "arquitetura"]
 skill: tech-mentor-infra
@@ -64,14 +64,14 @@ Vídeo em português (transcrição, sem necessidade de tradução) que percorre
 - [[wiki/concepts/secrets-management]]
 - [[wiki/concepts/aws-cloudfront]]
 - [[wiki/concepts/vendor-lock-in-cloud]]
-- [[wiki/concepts/serverless]] (mencionado, sem página própria — ver open question)
+- [[wiki/concepts/serverless]] (página criada em 2026-12-18)
 
 Mencionados sem página dedicada (cobertura breve na fonte, não central): SQS, SNS, CloudWatch, Amplify.
 
 ## Open Questions
 
 - A fonte afirma que RDS "não dá suporte a NoSQL" com baixa confiança do próprio autor ("vamos presumir que não [...] não sei também") — isso é tecnicamente correto (RDS é só para engines relacionais: MySQL, PostgreSQL, MariaDB, Oracle, SQL Server; NoSQL gerenciado na AWS é DynamoDB/DocumentDB/Keyspaces), mas vale registrar que a fonte não afirma isso com certeza.
-- A wiki ainda não tem uma página `wiki/concepts/serverless.md` central que unifique Lambda, Fargate e Aurora Serverless sob o mesmo trade-off (pay-per-use vs. cold start vs. custo de tempo ocioso de I/O) — esta fonte é a primeira a articular claramente o argumento de "custo de tempo ocioso em I/O" como contra específico do modelo serverless de função (Lambda), que pode valer a pena promover a uma página própria quando houver mais fontes sobre o tema.
+- **Respondida em 2026-12-18:** a página [[wiki/concepts/serverless]] foi criada a partir de [[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]] e reúne função × contêiner e os trade-offs desta fonte. Texto original da pergunta: a wiki ainda não tinha uma página `wiki/concepts/serverless.md` central que unifique Lambda, Fargate e Aurora Serverless sob o mesmo trade-off (pay-per-use vs. cold start vs. custo de tempo ocioso de I/O) — esta fonte é a primeira a articular claramente o argumento de "custo de tempo ocioso em I/O" como contra específico do modelo serverless de função (Lambda), que pode valer a pena promover a uma página própria quando houver mais fontes sobre o tema.
 - A fonte não entra em detalhes de EKS (Kubernetes gerenciado na AWS) — cobre EC2, ECS e Fargate como as três formas de computação em container/servidor, mas não posiciona EKS na mesma árvore de decisão. Fica como gap explícito, já coberto de forma mais completa na referência da skill (`tech-mentor-infra/references/cloud/aws.md`, seção "EKS vs ECS vs Lambda — Árvore de Decisão") mas não na wiki-fonte ainda.
 - Comparação de custo entre Fargate, Lambda e EC2 é qualitativa ("depende do workload") em toda a fonte — nenhum número concreto é dado, ao contrário de, por exemplo, [[wiki/sources/aws-infraestrutura-global]] que tem métricas concretas de infraestrutura.
 

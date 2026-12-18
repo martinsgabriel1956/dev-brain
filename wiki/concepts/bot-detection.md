@@ -3,8 +3,8 @@ type: concept
 title: "Detecção de Bots"
 aliases: ["bot detection", "anti-bot", "detecção de automação"]
 date_created: 2026-09-29
-date_updated: 2026-09-29
-source_count: 1
+date_updated: 2026-12-17
+source_count: 2
 tags: [seguranca, bot-detection, fraude, anti-abuso]
 skill: tech-mentor-security
 status: draft
@@ -18,6 +18,11 @@ Sinais citados: idade do cookie, fingerprint do navegador, ambiente. Limite estr
 
 **Divergência a registrar:** a fonte diz que o movimento do mouse não afetou o reCAPTCHA em testes; a skill lista dinâmica de mouse como sinal comum de bot detection [skill: tech-mentor-security]. Ver Open Questions na fonte.
 
+## Nem todo robô é abuso
+
+Com agentes agindo por usuários reais, a pergunta muda de "é humano?" para "que robô é este e o que pode fazer?" [[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]]. O Web Bot Auth, da [[wiki/entities/cloudflare]], troca adivinhação por assinatura: a requisição vai assinada (Ed25519) e a chave pública fica em um diretório do operador `[external]` ([docs](https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/)). Isso identifica o operador, não o usuário representado; ver [[wiki/concepts/pagamento-por-agente]].
+
 ## Key sources
 
 - [[wiki/sources/historia-do-captcha-do-teste-de-turing-ao-turnstile]]
+- [[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]]: distinguir agente legítimo de crawler

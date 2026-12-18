@@ -3,8 +3,8 @@ type: concept
 title: "Observabilidade"
 aliases: ["observabilidade", "observability", "três pilares", "metrics logs traces"]
 date_created: 2026-04-22
-date_updated: 2026-12-10
-source_count: 23
+date_updated: 2026-12-17
+source_count: 24
 tags: [observabilidade, metricas, logs, traces, prometheus, sre, infraestrutura]
 skill: tech-mentor-system-design
 status: stable
@@ -193,6 +193,7 @@ Para uma introdução ([[wiki/sources/opentelemetry-padrao-de-instrumentacao-e-t
 - [[wiki/sources/comunicacao-assincrona-arquiteturas-distribuidas-bernardo-lobato]] — debug em fluxo assíncrono como motivação para rastreabilidade
 - [[wiki/sources/arquitetura-distribuida-introducao-historico-desafios-bernardo-lobato]] — tracing/logs/métricas como desafio de [[wiki/concepts/arquitetura-distribuida]]; debug 'disciplina à parte'; série própria anunciada
 - [[wiki/sources/cpu-profiling-nodejs-inspector-autocannon-erick-wendel]]: sem APM, visibilidade improvisada com [[wiki/concepts/cpu-profiling]] nativo do Node.js; o autor diz que o difícil é ver, não corrigir
+- [[wiki/sources/o-que-e-api-management-red-hat]] — analytics de API: tráfego, tempo de resposta, erro e endpoints mais usados; ver [[wiki/concepts/objetivos-de-desempenho-de-api]]
 
 ## Observabilidade com camada anticorrupção
 

@@ -3,8 +3,8 @@ type: concept
 title: "Vendor Lock-in em Memória Organizacional de IA"
 aliases: ["lock-in de ia", "ai vendor lock-in", "lock-in de memória de agente"]
 date_created: 2026-07-30
-date_updated: 2026-07-30
-source_count: 1
+date_updated: 2026-12-17
+source_count: 2
 tags: [vendor-lock-in, claude-tag, agent-memory, estrategia-de-plataforma]
 skill: tech-mentor-ai
 status: draft
@@ -32,7 +32,9 @@ A tese subjacente é que a *camada de agente organizacional* (orquestração, me
 - [[wiki/concepts/camada-de-aplicacao-vs-modelo]] — mesma lógica de "a camada de aplicação é onde está o valor defensável, o modelo por baixo é trocável" aplicada aqui à camada de memória/integração organizacional.
 - [[wiki/concepts/corrida-preco-qualidade-llm]] — concorrência de preço entre modelos reforça o incentivo a não se prender a um único fornecedor no nível de modelo.
 - [[wiki/concepts/vendor-lock-in-cloud]] — variante mais concreta e tática do mesmo problema: lá o lock-in é de uma ferramenta cliente (ex.: Claude Code) só aceitar nativamente modelos de um único provider, contornável via [[wiki/concepts/ai-gateway-llm-router]]; aqui o lock-in é de memória/contexto organizacional acumulado, sem solução tão simples quanto trocar uma `base_url`.
+- [[wiki/concepts/custo-de-troca]] — agentes baixam o custo de trocar o fornecedor embaixo deles e sobem o de trocar o próprio agente ([[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]]).
 
 ## Key Sources
 
 - [[wiki/sources/claude-tag-slack-terceiro-paradigma-llm]] — origem do argumento de lock-in nesta wiki
+- [[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]] — contraponto: agentes reduzem o lock-in dos serviços embaixo deles

@@ -3,8 +3,8 @@ type: concept
 title: "Conteinerização"
 aliases: ["contêiner", "container", "docker", "contêineres", "containers"]
 date_created: 2026-11-03
-date_updated: 2026-11-03
-source_count: 1
+date_updated: 2026-12-18
+source_count: 3
 tags: [conteineres, docker, portabilidade, infra]
 skill: tech-mentor-infra
 status: stub
@@ -25,6 +25,16 @@ Executar processos de forma isolada dentro de contêineres, sendo o Docker a fer
 
 Rodar sem contêiner continua possível: o App Service aceita código direto, por exemplo. O autor apenas não recomenda.
 
+## Contêiner como Unidade de Implantação do Cloud-Native
+
+A Red Hat põe o contêiner como unidade de implantação ideal e ambiente autocontido: empacota o app com todo o ambiente de execução e facilita movê-lo entre ambientes. Com DevOps, permite lançar serviços soltos em vez de uma release grande ([[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]]). É a base da portabilidade prometida pelo [[wiki/concepts/cloud-native]].
+
+## Contêiner Também no Serverless
+
+Para a Red Hat, o código serverless é empacotado em contêiner ([[wiki/sources/o-que-e-serverless-red-hat]]). Vale para Knative, Cloud Run e Fargate, não para o Lambda com ZIP. Onde vale, a mesma imagem roda com servidor ou sem, o que reforça a portabilidade descrita aqui.
+
 ## Key Sources
 
 - [[wiki/sources/utilizar-ou-nao-kubernetes-fluxo-de-decisao-cloud]]
+- [[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]] — contêiner como unidade de implantação e base da portabilidade entre nuvens
+- [[wiki/sources/o-que-e-serverless-red-hat]] — contêiner como unidade do serverless (com exceções)

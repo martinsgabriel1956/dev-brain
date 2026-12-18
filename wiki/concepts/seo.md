@@ -3,7 +3,7 @@ type: concept
 title: "SEO (Search Engine Optimization)"
 aliases: ["otimização para buscadores", "SEO técnico", "indexação", "ranqueamento"]
 date_created: 2026-11-19
-date_updated: 2026-11-19
+date_updated: 2026-12-17
 source_count: 2
 tags: [seo, google, indexacao, html-semantico, meta-tags, core-web-vitals, frontend]
 skill: tech-mentor-frontend
@@ -35,6 +35,10 @@ Tornar páginas fáceis de encontrar, entender e preferir num buscador. São tr�
 
 - [[wiki/sources/frontpush-introducao-otimizacao-web-minificacao-css-js]]: SEO como consequência das otimizações; "o Google vai melhor indexar a sua página de acordo com a experiência do usuário" (confunde indexação e ranking).
 - [[wiki/sources/frontpush-google-pagespeed-core-web-vitals-acessibilidade-meta-tags]]: o Google "baixa a internet todos os dias"; links em `header`/`nav`/`menu`; `meta keywords` geradas no ChatGPT.
+
+## Quando quem busca é um agente
+
+Pesquisas mostram que a descrição de uma ferramenta ou produto muda a escolha do modelo, o que cria incentivo a um "SEO para agentes" (inferência). Ver [[wiki/concepts/agente-como-cliente-de-software]].
 
 ## Key sources
 

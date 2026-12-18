@@ -3,8 +3,8 @@ type: concept
 title: "API Gateway"
 aliases: ["api gateway", "gateway de api", "ponto único de entrada de api"]
 date_created: 2026-07-23
-date_updated: 2026-12-14
-source_count: 15
+date_updated: 2026-12-18
+source_count: 17
 tags: [api-gateway, arquitetura-distribuida, gatekeeper, roteamento, edge-functions, single-point-of-failure]
 skill: tech-mentor-backend
 status: stable
@@ -106,6 +106,10 @@ A Uber usa o conceito dentro da malha, não só na borda: cada domínio tem um g
 
 O padrão de ponto de entrada único reaparece entre agentes de IA e MCP servers: [[wiki/concepts/mcp-gateway]] (auth com token, políticas, rate limit, roteamento para o server certo). [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]
 
+## Gateway na Frente de Funções
+
+No FaaS, as funções são chamadas por API, e o provedor as expõe por um API gateway ([[wiki/sources/o-que-e-serverless-red-hat]]). É o par Lambda + API Gateway já registrado nesta página.
+
 ## Key Sources
 
 - [[wiki/sources/api-gateway-bff]]
@@ -122,7 +126,9 @@ O padrão de ponto de entrada único reaparece entre agentes de IA e MCP servers
 - [[wiki/sources/arquitetura-orientada-a-eventos-luiz-gago-faria-otavio-santana-eduardo-macris]] — gestão de API (credenciais, quem consome qual dado) é reaproveitada ao buscar o dado completo após evento enxuto
 - [[wiki/sources/introduzindo-doma-microsservicos-orientados-a-dominio-uber]] — gateway como entrada única de cada domínio, não só da borda
 - [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — gateway como reverse proxy e parte de um sistema de [[wiki/concepts/api-management]]; cinco políticas de tráfego; Ingress controller no Kubernetes
+- [[wiki/sources/o-que-e-api-management-red-hat]] — gateway como um dos componentes da plataforma, ao lado de portal, ciclo de vida e analytics
 
 ## Key sources (adição 2026-12-14)
 
 - [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]: API gateway como analogia para o MCP gateway
+- [[wiki/sources/o-que-e-serverless-red-hat]] — funções FaaS expostas por API gateway

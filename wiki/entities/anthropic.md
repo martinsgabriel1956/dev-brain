@@ -3,8 +3,8 @@ type: entity
 title: "Anthropic"
 aliases: ["Anthropic", "Antrópica"]
 date_created: 2026-06-02
-date_updated: 2026-12-14
-source_count: 43
+date_updated: 2026-12-17
+source_count: 44
 tags: [anthropic, claude, llm, harness, mcp, ia-para-devs, custo-de-ia, loop-engineering, claude-tag, slack, memory-layers, prompt-caching]
 skill: tech-mentor-ai
 status: stable
@@ -138,6 +138,10 @@ Em [[wiki/sources/frontpush-ia-o-que-sao-as-llms]], "o modelo Mythos lá da Anth
 
 O vídeo de divulgação [[wiki/sources/principais-modelos-de-ia-e-o-que-diferencia-cada-um]] resume o Claude como foco em segurança e alinhamento, respostas "mais calmas e organizadas" em textos longos e capacidade de processar documentos muito longos. A ressalva `[skill: tech-mentor-ai]`: em 2026 o contexto do Claude (200K, 1M em beta) é menor que o do Gemini (1M a 2M) e o do Llama 4 Scout (10M), e o diferencial técnico que a referência destaca é uso de ferramentas e fluxos agênticos.
 
+## MCP como infraestrutura de compra
+
+[[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]] cita o [[wiki/concepts/model-context-protocol|MCP]], criado pela Anthropic, como parte da base para agentes escolherem e operarem serviços.
+
 ## Key Sources
 
 - [[wiki/sources/code-was-never-the-hard-part-reacao-lucas-montana]] — previsão de Dario Amodei sobre fim do código manual em ~6 meses, e hipótese não verificada de acesso interno antecipado a modelos mais avançados
@@ -204,3 +208,4 @@ O [[wiki/entities/artcraft]], suíte de alternativas à Adobe e ao Office, foi f
 
 - [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]: MCP apresentado como protocolo aberto criado pela Anthropic
 - [[wiki/sources/como-uma-llm-funciona-por-dentro]]: Claude como modelo fechado; alinhamento como "personalidade" (Claude responde diferente do GPT)
+- [[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]]: criadora do MCP, na economia de agentes

@@ -3,8 +3,8 @@ type: concept
 title: "AWS Lambda"
 aliases: ["Lambda", "AWS Lambda Function"]
 date_created: 2026-08-04
-date_updated: 2026-11-30
-source_count: 4
+date_updated: 2026-12-18
+source_count: 6
 tags: ["aws", "lambda", "serverless", "faas", "infra", "cloud"]
 skill: tech-mentor-infra
 status: stub
@@ -47,6 +47,14 @@ Triggers mais comuns: [[wiki/concepts/api-gateway|API Gateway]] (HTTP), [[wiki/c
 
 Em [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], o back-end do encurtador num projeto sério seria Lambda: operação "computacionalmente muito leve", barata por request, com rate limit para "essa conta não estourar". A frase "1 milhão de requests em 15 segundos" (cerca de 66 mil req/s) ignora as cotas de concorrência por região, que precisariam ser aumentadas `[external, não verificado nesta sessão]`.
 
+## Lambda Como Serverless de Função
+
+A página geral sobre o modelo agora é [[wiki/concepts/serverless]]. [[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]] apresenta serverless só pelo lado bom (sem servidor, sem escala para gerenciar, produção mais rápida); os contras desta página continuam valendo.
+
+## Lambda Como FaaS na Taxonomia da Red Hat
+
+[[wiki/sources/o-que-e-serverless-red-hat]] cita o Lambda como exemplo de FaaS: função em contêiner stateless, efêmero e disparado por evento, chamada por API via [[wiki/concepts/api-gateway]]. A página diz que o código serverless é sempre empacotado em contêiner, o que não vale para o Lambda com ZIP. Cold start e teto de 15 min, registrados aqui, ficam fora da lista de contras dela.
+
 ## Key Sources
 
 - [[wiki/sources/toolkit-aws-servicos-essenciais-para-aplicacoes-escalaveis]]
@@ -61,3 +69,5 @@ Em [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]], o bac
 
 - [[wiki/sources/polling-sse-websocket-comunicacao-em-tempo-real]] — limite de WebSocket em serverless, relativizado pelo API Gateway WebSocket
 - [[wiki/sources/encurtador-de-url-do-brainstorm-ao-mvp-augusto-galego]]: Lambda para o encurtador; o número de escala ignora cotas
+- [[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]] — serverless definido sem contras; página geral em serverless
+- [[wiki/sources/o-que-e-serverless-red-hat]] — Lambda como exemplo de FaaS; contras de cold start e teto ausentes na fonte

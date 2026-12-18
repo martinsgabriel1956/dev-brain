@@ -3,8 +3,8 @@ type: concept
 title: "Naming"
 aliases: ["nomeação", "naming things", "nomear variáveis", "nomes ruins"]
 date_created: 2026-04-26
-date_updated: 2026-12-03
-source_count: 21
+date_updated: 2026-12-17
+source_count: 22
 tags: [naming, clean-code, craftsmanship, legibilidade, carreira]
 skill: tech-mentor-leadership
 status: draft
@@ -115,6 +115,10 @@ A 18.1 de [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-
 
 [[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] lista "nomes genéricos demais" entre os três sinais de alerta que resume do livro, ao lado do vazamento de informação e das condições de erro desnecessárias. É o quadro Nome Vago do cap. 14 ([[wiki/concepts/red-flags-de-design]]).
 
+## O nome diz o que é, não o que faz (Yegor Bugayenko)
+
+Em [[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]], nome de objeto não é cargo: `DataFile` em vez de `FileReader`, livro em vez de "agregador de páginas". Dois testes rápidos: dá para desenhar a coisa? O nome termina em "-er"? Combina com o teste da imagem de Ousterhout (14.2) e com a crítica a `manager` e `handler` na tabela acima, mas vai mais longe: condena também parser, validador e controller. `[inferência]` Vale como alerta de classe que é só um procedimento; como proibição, briga com nomes consagrados que o leitor reconhece na hora. Contexto em [[wiki/concepts/objetos-elegantes|objetos elegantes]].
+
 ## Key Sources
 
 - [[wiki/sources/two-hard-things-martin-fowler]] — origem (incerta) e curadoria da citação de Phil Karlton sobre naming como um dos dois problemas difíceis
@@ -138,3 +142,4 @@ A 18.1 de [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-
 - [[wiki/sources/filosofia-do-design-de-software-cap-18-codigo-deve-ser-obvio]] — 18.1 e 18.2: nomes como técnica de código óbvio; `getKey()`/`getValue()` do `Pair`
 - [[wiki/sources/filosofia-do-design-de-software-cap-21-decida-o-que-importa]] — 21.1 e 21.3: listar palavras candidatas e ficar com as que dizem mais; nomes como lugar de destaque
 - [[wiki/sources/filosofia-do-design-de-software-cap-22-conclusao]] — cap. 22: nomes genéricos demais como um dos três sinais de alerta da recapitulação
+- [[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]] — virtude 6: nome não é cargo; evitar "-er"

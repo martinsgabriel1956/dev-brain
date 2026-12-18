@@ -3,8 +3,8 @@ type: concept
 title: "Singleton Pattern"
 aliases: ["singleton"]
 date_created: 2026-05-05
-date_updated: 2026-12-03
-source_count: 11
+date_updated: 2026-12-17
+source_count: 12
 tags: [design-patterns, creational, singleton, gof]
 skill: tech-mentor-backend
 status: stable
@@ -67,6 +67,10 @@ Use quando a unicidade é **genuinamente necessária**, não para ter estado glo
 
 Em [[wiki/sources/javascript-ninja-module-pattern]] e [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]], `window.app = app()` executa a função uma vez e guarda o objeto num global. `[external]` Com a forma clássica do [[wiki/concepts/module-pattern|module pattern]] (IIFE), o módulo é por construção um singleton; a função `app` da aula, chamada de novo, criaria outro estado.
 
+## Fora da lista de bons objetos (Yegor, 2014)
+
+[[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]] rejeita o singleton por outro motivo que não teste ou estado global: ele não representa nada que exista fora do programa, só serve para ligar outros objetos, e o nome descreve um papel. Ver [[wiki/concepts/objetos-elegantes|objetos elegantes]].
+
 ## Key Sources
 
 - [[wiki/sources/sete-padroes-de-design-de-software]]
@@ -76,6 +80,7 @@ Em [[wiki/sources/javascript-ninja-module-pattern]] e [[wiki/sources/javascript-
 - [[wiki/sources/connection-pooling-pool-vs-polling-serverless]] — pool de conexões como singleton de módulo em Node.js
 - [[wiki/sources/recriando-zustand-javascript-puro-sem-provider]] — store de estado global (estilo Zustand) como singleton de módulo no front end
 - [[wiki/sources/jstack-o-que-sao-modulos]]: cache do require como singleton implícito
+- [[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]] — singleton como objeto que não representa nada real
 
 ## Key sources (adição 2026-10-05)
 

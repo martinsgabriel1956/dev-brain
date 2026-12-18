@@ -3,8 +3,8 @@ type: concept
 title: "Idempotência"
 aliases: ["idempotência", "idempotency", "idempotency key"]
 date_created: 2026-04-22
-date_updated: 2026-12-01
-source_count: 16
+date_updated: 2026-12-17
+source_count: 17
 tags: [distribuidos, resiliencia, api, retry, mensageria, double-spend, double-submit, webhook, fintech]
 skill: tech-mentor-system-design
 status: stable
@@ -180,6 +180,10 @@ Exemplo do Código Fonte TV: consumidor falha no meio, mensagem volta e "cobrar 
 
 [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] redefine o `unset` do Tcl de "excluir a variável" para "garantir que a variável não exista mais"; chamar de novo não é erro (10.3). O livro não usa a palavra, mas a operação vira idempotente pelo estado final, como `rm -f` ou `DROP TABLE IF EXISTS`. A 10.1 mostra o outro lado: reenviar um pacote atrasado gera duplicata, e é a idempotência do destino que absorve essa exceção secundária. Leitura da wiki: um DELETE HTTP que responde 404 na segunda chamada é idempotente no estado, mas ainda entrega ao cliente o caso que o `unset` corrigido elimina.
 
+## Agente repetindo pagamento
+
+Agentes refazem chamadas, e numa compra isso vira cobrança dupla. O fechamento precisa de chave de idempotência [skill: tech-mentor-ai]. Contexto: [[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]] e [[wiki/concepts/pagamento-por-agente]].
+
 ## Key Sources
 
 
@@ -206,3 +210,4 @@ Exemplo do Código Fonte TV: consumidor falha no meio, mensagem volta e "cobrar 
 
 - [[wiki/sources/desafio-sistema-notificacao-system-design-reprova-senior-ana]] — idempotency key (Redis, TTL) na API de ingestão de notificações.
 - [[wiki/sources/filosofia-do-design-de-software-cap-10-defina-os-erros-para-fora-da-existencia]] — 10.3: `unset` como "garantir que não existe"; 10.1: duplicata do reenvio como exceção secundária
+- [[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]]: contexto de agentes que pagam por requisição

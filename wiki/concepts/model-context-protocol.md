@@ -3,8 +3,8 @@ type: concept
 title: "Model Context Protocol (MCP)"
 aliases: ["MCP", "model context protocol", "protocol mcp"]
 date_created: 2026-06-02
-date_updated: 2026-12-14
-source_count: 12
+date_updated: 2026-12-17
+source_count: 13
 tags: [mcp, model-context-protocol, tools, harness, json-rpc, anthropic]
 skill: tech-mentor-ai
 status: stable
@@ -77,6 +77,10 @@ MCPs aparecem como parte da capacidade "lembrar e acessar novos conhecimentos" a
 
 Vídeo introdutório explica o MCP pela analogia com o HTTP (mesmo protocolo, qualquer host fala com qualquer server) e mostra o próximo passo em empresa: em vez de cada IDE ligar direto em cada server com o próprio token, um [[wiki/concepts/mcp-gateway]] centraliza credenciais, servers aprovados e filtro de tools. O vídeo só cobre a primitiva tools. [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]
 
+## MCP e a escolha do fornecedor
+
+[[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]] inclui o MCP na infraestrutura que permite a um agente trocar de serviço. O protocolo padroniza a **conexão**, o que barateia a troca, mas não diz qual servidor é melhor. O modelo decide pela descrição das tools, e editar a descrição já bastou para multiplicar o uso por mais de 10 `[external]` ([Faghih et al., 2025](https://arxiv.org/abs/2505.18135)). Ver [[wiki/concepts/agente-como-cliente-de-software]].
+
 ## Key Sources
 
 - [[wiki/sources/fluxo-completo-feature-com-ia-design-doc-worktrees-valdemar-neto]] — MCP para o remoto; uso de só dois servidores
@@ -95,3 +99,4 @@ Vídeo introdutório explica o MCP pela analogia com o HTTP (mesmo protocolo, qu
 ## Key sources (adição 2026-12-14)
 
 - [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]: introdução + MCP gateway (conteúdo patrocinado pela Storm MCP)
+- [[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]]: MCP como encanamento da economia de agentes

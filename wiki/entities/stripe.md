@@ -3,8 +3,8 @@ type: entity
 title: "Stripe"
 aliases: []
 date_created: 2026-10-07
-date_updated: 2026-12-14
-source_count: 6
+date_updated: 2026-12-17
+source_count: 7
 tags: [organizacao, pagamentos, cultura]
 skill: tech-mentor-leadership
 status: draft
@@ -26,6 +26,10 @@ Na aula de variação de cores, a base da Stripe "talvez seja o azul, mas só qu
 
 Em [[wiki/sources/acompanhando-as-applications-galego]], o Stripe é a empresa do exemplo do board de candidaturas: etapa LinkedIn, e-mail, Applied e, sem resposta em duas semanas, follow-up ([[wiki/concepts/acompanhamento-de-candidaturas]]).
 
+## Machine Payments Protocol
+
+Protocolo aberto para agentes pagarem por requisição, feito com a Tempo, sobre [[wiki/concepts/http-402-payment-required|HTTP 402]], com cartão (token) ou stablecoin `[external]` ([docs](https://docs.stripe.com/payments/machine/mpp)). Citado em [[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]].
+
 ## Key Sources
 
 - [[wiki/sources/contribuidor-de-alto-impacto-high-agency-founder-mode-galego]]
@@ -37,3 +41,4 @@ Em [[wiki/sources/acompanhando-as-applications-galego]], o Stripe é a empresa d
 ## Key sources (adição 2026-12-14)
 
 - [[wiki/sources/mcp-o-que-e-como-funciona-e-mcp-gateway]]: MCP server do Stripe como exemplo de token sensível e de tool limitada a leitura num [[wiki/concepts/mcp-gateway]]
+- [[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]]: Machine Payments Protocol

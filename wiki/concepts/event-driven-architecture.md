@@ -3,8 +3,8 @@ type: concept
 title: "Event-Driven Architecture (EDA)"
 aliases: ["arquitetura orientada a eventos", "eda", "event driven"]
 date_created: 2026-07-30
-date_updated: 2026-11-03
-source_count: 12
+date_updated: 2026-12-18
+source_count: 13
 tags: [event-driven, mensageria, saga-pattern, cqrs, microsservicos, arquitetura]
 skill: tech-mentor-backend
 status: stub
@@ -42,6 +42,10 @@ Ganha-se desacoplamento e ausência de gargalo síncrono; perde-se consistência
 
 Evento 'pedido criado' consumido por Pagamentos, que publica 'pagamento aprovado/reprovado' consumido por E-mail ([[wiki/concepts/modelo-mental-rabbitmq]]). [[wiki/sources/rabbitmq-como-funciona-producer-exchange-fila-consumer-simulador]]
 
+## Serverless É Orientado a Eventos
+
+[[wiki/sources/o-que-e-serverless-red-hat]] define a computação [[wiki/concepts/serverless]] como orientada a eventos: a função só roda quando um evento a dispara. A primeira desvantagem que a página aponta é a mesma desta página: com várias funções interagindo de forma assíncrona, o fluxo fica difícil de seguir.
+
 ## Key Sources
 
 - [[wiki/sources/event-driven-architecture]] — EDA desacopla produtores de consumidores via eventos — comunicação assíncrona, temporal decoupling. Dois padrões de coordenação: Choreography (cada serviço reage a eventos, sem coordenador) e...
@@ -62,3 +66,4 @@ Evento 'pedido criado' consumido por Pagamentos, que publica 'pagamento aprovado
 ## Key sources (adição 2026-11-03)
 
 - [[wiki/sources/cinco-design-patterns-strategy-observer-adapter-state-machine-retry-circuit-breaker]] — emissor desacoplado dos ouvintes no exemplo de compra e analytics; o autor trata event driven como mais amplo que Observer
+- [[wiki/sources/o-que-e-serverless-red-hat]] — serverless como execução por evento; complexidade de várias funções assíncronas

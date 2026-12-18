@@ -3,8 +3,8 @@ type: concept
 title: "Temporal Coupling"
 aliases: ["temporal coupling", "acoplamento temporal", "ordem implícita de chamadas"]
 date_created: 2026-04-23
-date_updated: 2026-11-25
-source_count: 3
+date_updated: 2026-12-17
+source_count: 4
 tags: [temporal-coupling, api-design, acoplamento, ordem-implícita, design-patterns]
 skill: tech-mentor-system-design
 status: stable
@@ -102,3 +102,4 @@ Caso didático de [[wiki/entities/bernardo-lobato]]: sistema bloqueado aguardand
 - [[wiki/sources/conceitos-que-ninguem-ensina]]
 - [[wiki/sources/comunicacao-assincrona-arquiteturas-distribuidas-bernardo-lobato]] — exemplo de autenticação síncrona e resposta via comunicação assíncrona
 - [[wiki/sources/filosofia-do-design-de-software-cap-05-ocultacao-de-informacao-e-vazamento]] — decomposição temporal no servidor HTTP gerando ordem obrigatória de chamadas
+- [[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]] — imutabilidade como forma de evitar acoplamento temporal: o objeto nasce completo

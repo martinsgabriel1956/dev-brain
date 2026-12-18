@@ -3,8 +3,8 @@ type: concept
 title: "Herança vs. Composição"
 aliases: ["composição sobre herança", "acoplamento por herança"]
 date_created: 2026-10-05
-date_updated: 2026-12-10
-source_count: 7
+date_updated: 2026-12-17
+source_count: 8
 tags: [heranca, composicao, oop, acoplamento, testes]
 skill: tech-mentor-testing
 status: draft
@@ -40,6 +40,10 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-pri
 
 [[wiki/concepts/mixin-oop|Mixins]] parecem composição (montar a classe com módulos), mas o mecanismo é herança de implementação: o módulo entra na cadeia de ancestrais, sobrescreve métodos e chama `super`. [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] propõe trocar por [[wiki/concepts/decorator-pattern|decoradores]], composição de fato, em que cada objeto só usa a interface do outro. A leitura de que mixin é herança é desta wiki, não do post, que fala só em encapsulamento.
 
+## Final ou abstrata (Yegor, 2014)
+
+[[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]] leva a preferência por composição para a declaração da classe: ou `final`, e só se estende por [[wiki/concepts/decorator-pattern|decorador]], ou `abstract`, com os pontos de extensão marcados. O argumento é o da classe base frágil citada acima: sobrescrever um método muda todos os métodos do pai que o chamam. Detalhes, com Bloch, Fowler, Kotlin e `sealed`, em [[wiki/concepts/classe-final-ou-abstrata]].
+
 ## Key sources
 
 - [[wiki/sources/tres-tipos-de-acoplamento-que-impedem-teste-unitario-andre-casciotti]]
@@ -49,3 +53,4 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-pri
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.1: herança de interface como alavanca, herança de implementação como vazamento, composição com classes auxiliares
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-principle]]: aula 14: quadrado e retângulo como herança que viola o LSP
 - [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] — mixins vs. decoradores componíveis
+- [[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]] — sobrescrever injeta código no pai; final + decorador

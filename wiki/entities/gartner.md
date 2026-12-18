@@ -3,8 +3,8 @@ type: entity
 title: "Gartner"
 aliases: ["Gartner Inc"]
 date_created: 2026-07-16
-date_updated: 2026-09-30
-source_count: 4
+date_updated: 2026-12-18
+source_count: 5
 tags: [consultoria, pesquisa-de-mercado, custo-ia, token-economics, roi-de-ia, devsecops]
 skill: tech-mentor-ai
 status: draft
@@ -32,3 +32,4 @@ Segundo [[wiki/sources/times-menores-multiplos-papeis-ia-compressao-cruzamento-v
 - [[wiki/sources/custo-real-ia-tokens-produtividade-demissoes]]
 - [[wiki/sources/devsecops-origem-cultura-manifesto]] — creditada como quem cunhou "DevSecOps" em 2012 (sem citação direta ao relatório original na fonte)
 - [[wiki/sources/times-menores-multiplos-papeis-ia-compressao-cruzamento-valorizacao]]
+- [[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]] — Red Hat citada como líder no Magic Quadrant 2025 de plataformas de aplicações cloud-native (banner de fornecedor)

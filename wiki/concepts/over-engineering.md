@@ -3,8 +3,8 @@ type: concept
 title: "Over-Engineering"
 aliases: ["overengineering", "verde neném", "engenharia excessiva", "gold plating"]
 date_created: 2026-06-09
-date_updated: 2026-11-30
-source_count: 22
+date_updated: 2026-12-17
+source_count: 23
 tags: [design, qualidade, anti-pattern, aprendizado, design-patterns, dora, under-engineering]
 skill: tech-mentor-leadership
 status: stable
@@ -132,6 +132,10 @@ Caso de dados: colocar cinco tecnologias de armazenamento numa loja pequena; ver
 
 [[wiki/entities/valdemar-neto]]: só dá para dizer que algo é over engineering contra métricas acordadas pelo time (performance de um endpoint nomeado, complexidade, por exemplo "no máximo cinco services chamando"). Dentro delas, não é. O antiexemplo clássico é a startup de 2 a 3 devs com microsserviços, 70–80% do tempo em infraestrutura e sem logs, "mas um dia vamos ter 1 milhão de usuários". Ele também nomeia o oposto, under engineering, e trata o ex-Google que cria 30 microsserviços em um mês como sênior que não sabe fazer trade-off ([[wiki/sources/papinho-tech-valdemar-neto-senior-mais-tech-lead]]).
 
+## "Todo método público vem de uma interface"
+
+A segunda virtude de [[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]] gera em massa o terceiro sintoma da lista acima: interface com uma única implementação. Um dos motivos dados, permitir mock, não exige isso: o Mockito faz mock de classe concreta, e desde a 5.0.0 também de classe final por padrão `[external]` ([fonte](https://github.com/mockito/mockito/blob/main/mockito-core/src/main/java/org/mockito/Mockito.java)). O outro, decorar, é real, mas a interface pode ser extraída quando o primeiro decorador aparecer ([[wiki/concepts/extract-interface]]).
+
 ## Key Sources
 - [[wiki/sources/o-que-faz-um-engenheiro-de-ia-ser-bom-ronald-hulk]] — complexidade adicionada para satisfazer o ego/currículo vs. resolver o problema de negócio ([[wiki/concepts/competencias-do-engenheiro-de-ia]])
 
@@ -156,6 +160,7 @@ Caso de dados: colocar cinco tecnologias de armazenamento numa loja pequena; ver
 - [[wiki/sources/decisoes-de-arquitetura-tradeoffs-e-contexto-bernardo-lobato]] — migrar para microsserviços sem diagnosticar o gargalo adiciona complexidade sem ganho ("de brinde"); decisão válida só após entender o problema ([[wiki/concepts/diagnostico-antes-de-reestruturar]]).
 - [[wiki/sources/arquitetura-orientada-a-eventos-luiz-gago-faria-otavio-santana-eduardo-macris]] — EDA, DDD e microsserviços 'de fachada' como over-engineering sem benefício ([[wiki/concepts/eda-de-fachada]]); startup parada 3 meses
 - [[wiki/sources/como-evitar-overengineering-kiss-yagni-decisoes-embasadas-abordagem-evolutiva]] — cinco defesas práticas contra o excesso; começar simples não é o erro, manter mal é
+- [[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]] — interface obrigatória para todo método público
 
 ## Key sources (adição 2026-10-09)
 

@@ -3,8 +3,8 @@ type: concept
 title: "API REST (RESTful)"
 aliases: ["REST", "RESTful", "API RESTful", "REST API"]
 date_created: 2026-11-16
-date_updated: 2026-12-10
-source_count: 15
+date_updated: 2026-12-17
+source_count: 16
 tags: [api, rest, http, json, backend, arquitetura]
 skill: lang-dynamic
 status: stub
@@ -56,6 +56,10 @@ Em [[wiki/sources/javascript-ninja-ajax-revisao-e-introducao-a-api-rest]], a API
 
 Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-principle]], um agregador de táxis despacha por PUT para `purplecab.com/driver/Bob/pickupAddress/.../pickupTime/.../destination/...`. A forma da URI é uma interface que todas as empresas devem cumprir; a Acme abrevia `destination` para `dest`, e o agregador precisa de código especial. É o [[wiki/concepts/liskov-substitution-principle|LSP]] aplicado a serviços.
 
+## "API REST" da Red Hat é o produto da AWS
+
+As duas páginas da Red Hat na wiki opõem "APIs HTTP" a "APIs REST". A segunda ([[wiki/sources/o-que-e-api-management-red-hat]]) diz que REST facilita API keys, throttling por cliente, validação de requisição e endpoints privados: é quase a lista da AWS sobre quando escolher o tipo "REST API" no API Gateway `[external]` ([docs](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-vs-rest.html)). São recursos do gateway. Nada no estilo REST dá ou tira isso.
+
 ## Key sources
 
 - [[wiki/sources/nlw-1-diego-fernandes-dia-1-ecoleta-api-rest-typescript-react-native]]: MVC com template engine x API REST com JSON; um back-end para web e mobile
@@ -73,3 +77,4 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-pri
 - [[wiki/sources/javascript-ninja-testes-introducao-ao-tdd]]: JavaScript Ninja, semana 33, vídeo 01: fecho da semana 32 (PUT e DELETE como próximos passos)
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-14-liskov-substitution-principle]]: aula 14: forma da URI REST como interface substituível
 - [[wiki/sources/o-que-faz-um-api-gateway-red-hat]] — afirma que REST escala pior que "HTTP API" por statelessness, o que contradiz o pilar sem estado (ver ressalva na fonte)
+- [[wiki/sources/o-que-e-api-management-red-hat]] — lista de recursos "REST" que vem do AWS API Gateway

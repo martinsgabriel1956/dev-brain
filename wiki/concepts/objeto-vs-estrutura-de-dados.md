@@ -3,8 +3,8 @@ type: concept
 title: "Objeto vs. Estrutura de Dados"
 aliases: ["object vs data structure", "objetos e estruturas de dados", "data structure antithesis"]
 date_created: 2026-07-24
-date_updated: 2026-12-10
-source_count: 6
+date_updated: 2026-12-17
+source_count: 7
 tags: [clean-architecture, uncle-bob, oop, encapsulamento, dto, orm, modelo-de-dominio-anemico, expression-problem, dependency-inversion]
 skill: tech-mentor-backend
 status: stable
@@ -82,6 +82,10 @@ Sete anos antes de "Classes vs. Data Structures", Martin já dizia que só estru
 
 [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] lista DTOs entre os recursos que "desmontam" objetos, ao lado de getters, anotações e [[wiki/concepts/mixin-oop|mixins]]. Para Uncle Bob, a estrutura de dados é legítima, só oposta ao objeto; para [[wiki/entities/yegor-bugayenko]], ela não deveria estar num design OO. Divergência de tom, não de definição.
 
+## O objeto como representante (Yegor, 2014)
+
+[[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]] abre com a mesma separação desta página (objeto não é estrutura de dados) e acrescenta uma definição positiva: o objeto é o representante, dentro do programa, de algo que existe fora dele, como um arquivo ou uma requisição. Ver [[wiki/concepts/objetos-elegantes|objetos elegantes]].
+
 ## Key Sources
 
 - [[wiki/sources/objetos-vs-estruturas-de-dados-clean-architecture]] — transcrição de vídeo sobre o post do blog de Uncle Bob, e as duas implicações práticas (ORM, diagrama de Clean Architecture web)
@@ -90,3 +94,4 @@ Sete anos antes de "Classes vs. Data Structures", Martin já dizia que só estru
 - [[wiki/sources/frontpush-objetos-javascript-atributos-metodos-this]]: FrontPUSH, JavaScript aula 05: objeto literal com atributos expostos
 - [[wiki/sources/the-clean-architecture-uncle-bob]] — só estruturas de dados simples cruzam fronteiras; Entity pode ser objeto ou estrutura de dados
 - [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]] — DTOs como objetos desmontados, posição mais radical que a de Uncle Bob
+- [[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]] — objeto como representante de entidade externa

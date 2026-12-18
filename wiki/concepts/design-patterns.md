@@ -3,8 +3,8 @@ type: concept
 title: "Design Patterns"
 aliases: ["padrões de projeto", "GoF", "Gang of Four patterns"]
 date_created: 2026-05-16
-date_updated: 2026-12-03
-source_count: 14
+date_updated: 2026-12-17
+source_count: 15
 tags: [design, arquitetura, padroes, programacao]
 skill: tech-mentor-leadership
 status: stable
@@ -78,6 +78,10 @@ Os design patterns anunciados desde a semana 19 começam pelo [[wiki/concepts/mo
 
 A 19.5 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]]: padrões são uma alternativa ao design (aplicar uma solução consolidada em vez de inventar), e quase sempre é bom; quando um padrão cabe, é difícil fazer melhor. O risco é forçar o problema no padrão quando uma solução própria seria mais limpa: "quanto mais padrões, melhor" não se segue. A 19.6 dá o caso de getters e setters em Java ([[wiki/concepts/getters-e-setters]]). Ver [[wiki/concepts/over-engineering]].
 
+## "A maioria é antipadrão" (Yegor Bugayenko)
+
+[[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]] diz de passagem que a maior parte dos padrões do GoF é antipadrão, porque factory, singleton e afins não representam nada do mundo real. O mesmo post depende de dois deles, [[wiki/concepts/decorator-pattern]] e [[wiki/concepts/template-method-pattern]]. `[external]` Em [post de 2016](https://www.yegor256.com/2016/02/03/design-patterns-and-anti-patterns.html) ele avalia um a um: aprova Decorator, Composite, Adapter e Strategy, acha Abstract Factory aceitável, e reprova Singleton, Facade, Builder e Template Method. A nota individual é bem mais branda que o "a maioria".
+
 ## Key Sources
 
 - [[wiki/sources/akita-como-aprender-programacao]] — quando *não* estudar patterns; origem em Christopher Alexander; relação com GoF e Java; patterns como nomes para o que você já fazia
@@ -94,3 +98,4 @@ A 19.5 de [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-so
 - [[wiki/sources/javascript-ninja-module-pattern]]: JavaScript Ninja, semana 29, vídeo 01: module pattern
 - [[wiki/sources/javascript-ninja-module-pattern-parte-2-revealing-module-pattern]]: JavaScript Ninja, semana 29, vídeo 02: revealing module pattern
 - [[wiki/sources/filosofia-do-design-de-software-cap-19-tendencias-de-software]] — 19.5: padrões quando cabem; aplicação excessiva como risco
+- [[wiki/sources/sete-virtudes-de-um-bom-objeto-yegor-bugayenko]] — GoF como antipadrão, com exceções

@@ -3,8 +3,8 @@ type: entity
 title: "Shopify"
 aliases: ["shopify inc"]
 date_created: 2026-07-07
-date_updated: 2026-12-09
-source_count: 4
+date_updated: 2026-12-17
+source_count: 5
 tags: [e-commerce, mysql, redis, skip-locked, escala, grande-rollback, claude-code, agents-md, agentes-ia]
 skill: tech-mentor-backend
 status: stub
@@ -38,6 +38,10 @@ Segundo [[wiki/sources/desconstruindo-o-monolito-shopify]] ([[wiki/entities/kirs
 
 **Correção:** a nota da Kiper Academy abaixo ("migrou de monolito para microsserviços") contradiz a fonte primária, que descreve monolito → monolito modular.
 
+## Comércio por agentes
+
+Oferece servidor MCP e catálogo para agentes buscarem produtos, montarem carrinho e iniciarem checkout; o comprador ainda confirma o total ou paga na página da loja `[external]` ([docs](https://shopify.dev/docs/agents)). Citado em [[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]].
+
 ## Key Sources
 
 - [[wiki/sources/shopify-redis-para-mysql-skip-locked-black-friday]]
@@ -47,3 +51,4 @@ Segundo [[wiki/sources/desconstruindo-o-monolito-shopify]] ([[wiki/entities/kirs
 
 - [[wiki/sources/introducao-arquitetura-de-software-conceitos-decisoes-kiper-academy]] — citada como caso de transição de monolito para microsserviços (relato do áudio, não verificado).
 - [[wiki/sources/desconstruindo-o-monolito-shopify]] — monolito modular, Componentization, Wedge; fonte primária
+- [[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]]: agentes descobrindo produtos e passando pelo checkout

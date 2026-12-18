@@ -3,8 +3,8 @@ type: entity
 title: "IBM"
 aliases: ["IBM", "International Business Machines"]
 date_created: 2026-08-13
-date_updated: 2026-12-10
-source_count: 8
+date_updated: 2026-12-18
+source_count: 9
 tags: [ibm, hardware, storage, fita-magnetica, lto, organização]
 skill: tech-mentor-data
 status: stub
@@ -38,6 +38,10 @@ Participou da fase de discovery do DXP e estimou ~5 anos para análise manual; f
 
 O prefácio de [[wiki/entities/the-pragmatic-programmer]] ([[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]]) toma o antigo lema corporativo da IBM, *THINK!*, como mantra da Dica 2, "Pense! Sobre o Seu Trabalho" ([[wiki/concepts/programador-pragmatico]]).
 
+## IBM Cloud Functions
+
+[[wiki/sources/o-que-e-serverless-red-hat]] cita o IBM Cloud Functions entre as ofertas de FaaS dos grandes provedores. O status atual do produto não foi verificado. A Red Hat pertence à IBM desde 2019 `[external]`.
+
 ## Key Sources
 
 - [[wiki/sources/programador-pragmatico-prefacio-primeira-edicao]] — lema THINK! como mantra da Dica 2
@@ -51,3 +55,4 @@ O prefácio de [[wiki/entities/the-pragmatic-programmer]] ([[wiki/sources/progra
 ## Key sources (adição 2026-10-30)
 
 - [[wiki/sources/historia-do-computador-da-antikythera-ao-computador-quantico]] — Harvard Mark I, IBM 1401, RAMAC; Hollerith como antecessor
+- [[wiki/sources/o-que-e-serverless-red-hat]] — IBM Cloud Functions citado como oferta de FaaS

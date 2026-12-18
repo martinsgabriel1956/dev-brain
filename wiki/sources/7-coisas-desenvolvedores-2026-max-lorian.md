@@ -3,7 +3,7 @@ type: source
 title: "7 Coisas Que Desenvolvedores Estão Fazendo em 2026 Que Pareceriam Loucura Há Três Anos"
 aliases: ["7 things developers are doing in 2026"]
 date_created: 2026-09-21
-date_updated: 2026-09-21
+date_updated: 2026-12-17
 source_count: 0
 tags: [agentes-ia, ia-para-devs, coding-agents, automacao, agents-md, worktree, code-review, containment, event-driven]
 skill: tech-mentor-ai
@@ -64,6 +64,7 @@ Ensaio de opinião (Medium, publicação The Coding Front) listando sete comport
 
 ## Entidades
 
+- [[wiki/entities/max-lorian]] — autor
 - [[wiki/entities/cursor]] — Cursor Automations (evento/agendamento), execução multi-modelo em worktrees paralelas, desktop operável por agente
 - [[wiki/entities/codex-openai]] — projeto interno da OpenAI com ~1M linhas geradas via Codex, zero código manual
 - [[wiki/entities/openai]] — dona do Codex; caso do produto interno "zero manually written code"

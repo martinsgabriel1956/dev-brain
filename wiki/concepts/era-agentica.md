@@ -3,8 +3,8 @@ type: concept
 title: "Era Agêntica"
 aliases: ["agentic era", "era dos agentes", "agentes de ia em producao"]
 date_created: 2026-05-31
-date_updated: 2026-09-21
-source_count: 8
+date_updated: 2026-12-17
+source_count: 9
 tags: [era-agentica, agente-ia, token-economics, paradoxo-de-jevons, llmops]
 skill: tech-mentor-ai
 status: stable
@@ -84,6 +84,10 @@ Satya Nadella (CEO da [[wiki/entities/microsoft]]) descreve essa migração de c
 
 [[wiki/sources/7-coisas-desenvolvedores-2026-max-lorian]] descreve o sintoma mais visível da era agêntica no dia a dia: atribuir uma issue ao GitHub Copilot, mencionar o [[wiki/entities/cursor|Cursor]] a partir do Slack/Linear, ou passar uma tarefa ao [[wiki/entities/codex-openai|Codex]] — e sair, sem acompanhar a execução. O agente recebe ambiente próprio, edita o repositório, roda comandos, testa e abre PR sozinho. O autor argumenta que isso rompe o vocabulário de "assistente": assistente assiste enquanto alguém faz algo; um sistema que trabalha a tarefa inteira enquanto o humano está em outra sala é **delegação**, não assistência — reforçando, de outro ângulo, a mesma mudança de unidade de trabalho (autocomplete → tarefa completa) que esta página já documenta pelo lado do custo.
 
+## O agente também compra
+
+[[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]] leva a era agêntica ao lado da compra: o agente escolhe e opera serviços, e a cobrança tende ao uso ou à tarefa. A mudança do GitLab, de assento para tarefa, citada acima, vai na mesma direção. Ver [[wiki/concepts/agente-como-cliente-de-software]].
+
 ## Key Sources
 
 - [[wiki/sources/ia-custo-roi-bolha-ou-realidade]]
@@ -94,3 +98,4 @@ Satya Nadella (CEO da [[wiki/entities/microsoft]]) descreve essa migração de c
 - [[wiki/sources/7-coisas-desenvolvedores-2026-max-lorian]] — "dar o ticket e ir embora": delegação, não assistência, como sintoma cotidiano da era agêntica
 - [[wiki/sources/claude-tag-slack-terceiro-paradigma-llm]] — paradigma de agente como membro assíncrono do time organizacional (Claude Tag), complementar à mudança de modelo de custo
 - [[wiki/sources/oracle-demite-milhares-anatomia-agente-dba-autonomo]] — caso concreto de agente orientado a evento (trigger) em produção substituindo tarefa de DBA, usado como estudo de caso do layoff da Oracle
+- [[wiki/sources/clientes-de-software-estao-virando-software-max-lorian]]: agentes como compradores de software

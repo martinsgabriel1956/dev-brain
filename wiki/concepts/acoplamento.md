@@ -3,8 +3,8 @@ type: concept
 title: "Acoplamento"
 aliases: ["coupling", "baixo acoplamento", "alto acoplamento"]
 date_created: 2026-04-25
-date_updated: 2026-12-10
-source_count: 27
+date_updated: 2026-12-18
+source_count: 28
 tags: [acoplamento, software-design, clean-code, arquitetura, under-engineering]
 skill: tech-mentor-backend
 status: stable
@@ -142,6 +142,10 @@ Em [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-p
 
 Parente da *feature envy* acima: em [[wiki/sources/traits-e-mixins-nao-sao-oop-yegor-bugayenko]], o [[wiki/concepts/mixin-oop|mixin]] depende do nome e do formato de um atributo privado (`@title`) da classe que o inclui. Renomear o atributo quebra o módulo sem erro de compilação e sem import visível, a dependência escondida da seção acima. [[wiki/entities/yegor-bugayenko]] diz que esse acoplamento só produz código difícil de entender e manter.
 
+## Baixo Acoplamento Como Definição de Cloud-Native
+
+A Red Hat e a CNCF definem [[wiki/concepts/cloud-native]] pelo baixo acoplamento: serviços pequenos, independentes e "loosely coupled" ([[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]]). Aqui o termo vale entre serviços implantáveis, não entre classes: a independência que importa é poder lançar um sem o outro.
+
 ## Key sources
 
 - [[wiki/sources/medindo-e-entendendo-acoplamento-matheus-castiglioni]] — taxonomia (6 tipos + 2 categorias) e as métricas de Uncle Bob (aferente/eferente, abstração A, instabilidade I, distância D, zonas de dor/inutilidade)
@@ -177,3 +181,4 @@ Parente da *feature envy* acima: em [[wiki/sources/traits-e-mixins-nao-sao-oop-y
 - [[wiki/sources/desconstruindo-o-monolito-shopify]] — caso Shopify: impostos afetando frete, testes em cascata; associação entre componentes como violação
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-12-single-responsibility-principle]]: aula 12: acoplamento entre atores numa classe
 - [[wiki/sources/arquitetura-limpa-otavio-lemos-aula-15-interface-segregation-principle]]: aula 15: acoplamento a operações e features não usadas
+- [[wiki/sources/entendendo-aplicacoes-cloud-native-red-hat]] — baixo acoplamento entre serviços como definição de cloud-native
